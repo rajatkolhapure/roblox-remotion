@@ -15,6 +15,8 @@ import {
   CrystalAbyss,
   CyberNeonArena,
   DanielBedroom,
+  IndoorLoungeCorner,
+  InvertedAbyssBasement,
   MansionInterior,
   MansionNeighborhood,
   MayorsVault,
@@ -27,22 +29,30 @@ import {
   SecretAuraFarm,
   SecretSleepBunker,
   ShadowForest,
+  SinTowerStreet,
   VIPLounge,
+  SCENE_VARIANTS,
+  resolveSceneVariant,
+  type BaseLocationId,
+  type SceneMood,
+  type TownMood,
 } from '../locations';
+import {type SkyMode} from '../components/RobloxSkybox';
 import {
   RobloxSeedCharacter,
-  type CharacterArchetype,
+  type RobloxSeedCharacterProps,
 } from '../components/RobloxSeedCharacter';
-import {type CustomAnatomySpec} from '../components/CustomCharacterRig';
 import {ModularSceneProps, type ModularPropSpec} from '../components/ModularSceneProps';
 import {FloatingHeadNumber} from '../components/FloatingHeadNumber';
-import {ShortsHUD, type CaptionCue} from '../components/ShortsHUD';
+import {ShortsHUD, type CaptionCue, type CaptionStyle} from '../components/ShortsHUD';
 import {IS_FAST_RENDER} from '../config/renderMode';
 import {
+  CHARACTER_PRESETS,
   FACE_EMOTIONS,
   HAIRSTYLES,
   OUTFITS,
   createCharacterFromSeed,
+  getCharacterPreset,
   type FaceId,
   type HairId,
   type OutfitId,
@@ -66,26 +76,39 @@ export const DYNAMIC_STORY_DURATION =
 const CAPTIONS = (Array.isArray(cuesData?.captions) ? cuesData.captions : []) as CaptionCue[];
 const TIMINGS = Array.isArray(cuesData?.beatTimings) ? cuesData.beatTimings : [];
 
-const SUPPORTED_LOCATIONS = new Set([
-  'RobloxTown',
-  'SchoolExterior',
-  'SchoolHallway',
-  'SchoolClassroom',
-  'DanielBedroom',
-  'MansionInterior',
-  'VIPLounge',
-  'MayorsVault',
-  'CelestialSanctuary',
-  'CrystalAbyss',
-  'SchoolBasement',
-  'BakeryInterior',
-  'MansionNeighborhood',
-  'SecretAuraFarm',
-  'SecretSleepBunker',
-  'SCPContainmentLab',
-  'CyberNeonArena',
-  'ShadowForest',
-]);
+function toSkyMode(mood: string, fallback: SkyMode = 'day'): SkyMode {
+  switch (mood) {
+    case 'night':
+    case 'neon':
+      return 'night';
+    case 'sunset':
+    case 'golden_hour':
+      return 'sunset';
+    case 'alert':
+    case 'stormy':
+      return 'alert';
+    case 'day':
+      return 'day';
+    default:
+      return fallback;
+  }
+}
+
+function toTownMood(mood: string): TownMood {
+  switch (mood) {
+    case 'night':
+    case 'neon':
+      return 'night';
+    case 'sunset':
+    case 'golden_hour':
+      return 'golden';
+    case 'alert':
+    case 'stormy':
+      return 'alert';
+    default:
+      return 'day';
+  }
+}
 
 const VALID_POSES = new Set<PoseName>([
   'idle',
@@ -165,34 +188,24 @@ function sanitizeHair(hair: unknown): HairId {
 interface CharacterDef {
   id: string;
   name: string;
-  outfit: OutfitId;
-  hair: HairId;
+  presetId?: string;
+  outfit?: OutfitId;
+  hair?: HairId | null;
   hatPath?: string | null;
   skinColor?: string;
-  archetype?: CharacterArchetype;
-  customAnatomy?: Partial<CustomAnatomySpec>;
   heightScale?: number;
   emissiveEyes?: string;
   wearingShades?: boolean;
-  outfitTrim?: {
-    collar?: boolean;
-    belt?: boolean;
-    cuffs?: boolean;
-    scarf?: boolean;
-    accentColor?: string;
-  };
-  details?: {
-    watch?: boolean;
-    pocketSquare?: boolean;
-    headphones?: boolean;
-  };
+  outfitTrim?: RobloxSeedCharacterProps['outfitTrim'];
+  details?: RobloxSeedCharacterProps['details'];
+  accentColor?: string;
 }
 
 interface ActorBeatState {
   pos: [number, number, number];
   rotY: number;
   pose: PoseName;
-  face: FaceId;
+  face?: FaceId;
   headNumber?: string | number;
   headNumberColor?: string;
 }
@@ -200,11 +213,12 @@ interface ActorBeatState {
 interface BeatSpec {
   id: string;
   location: string;
-  mood?: 'day' | 'night' | 'sunset' | 'alert';
+  mood?: SceneMood | 'alert';
   camera: {
     start: CameraShot;
     end: CameraShot;
   };
+  props?: ModularPropSpec[];
   sceneProps?: ModularPropSpec[];
   actors: Record<string, ActorBeatState>;
 }
@@ -212,6 +226,8 @@ interface BeatSpec {
 const STORYBOARD = storyboardData as unknown as {
   title: string;
   description?: string;
+  timeOfDay?: 'auto' | SceneMood | 'alert';
+  captionStyle?: CaptionStyle;
   bgSeedBase?: number;
   sceneProps?: ModularPropSpec[];
   characters: CharacterDef[];
@@ -319,6 +335,21 @@ const BG_SLOTS_BY_LOCATION: Record<
     {pos: [6.4, 0.02, -3.2], rotY: -0.5, pose: 'idle', face: 'hmph'},
     {pos: [-6.0, 0.02, 2.8], rotY: 0.9, pose: 'wave', face: 'happy'},
   ],
+  IndoorLoungeCorner: [
+    {pos: [-6.0, 0.02, -3.5], rotY: 0.5, pose: 'talk', face: 'happy'},
+    {pos: [6.0, 0.02, -3.5], rotY: -0.5, pose: 'crossedArms', face: 'closedSmile'},
+    {pos: [-5.6, 0.02, 2.8], rotY: 0.9, pose: 'idle', face: 'neutral'},
+  ],
+  SinTowerStreet: [
+    {pos: [-6.4, 0.02, -2.0], rotY: 0.5, pose: 'crossedArms', face: 'neutral'},
+    {pos: [6.4, 0.02, -2.2], rotY: -0.6, pose: 'talk', face: 'happy'},
+    {pos: [-5.0, 0.02, -5.8], rotY: 0.3, pose: 'idle', face: 'hmph'},
+  ],
+  InvertedAbyssBasement: [
+    {pos: [-6.0, 0.02, -3.2], rotY: 0.5, pose: 'scared', face: 'ohMy'},
+    {pos: [6.0, 0.02, -3.2], rotY: -0.5, pose: 'crossedArms', face: 'neutral'},
+    {pos: [-5.6, 0.02, 2.8], rotY: 0.9, pose: 'idle', face: 'hmph'},
+  ],
 };
 
 const SEED_BASE =
@@ -334,7 +365,7 @@ const BG_PEERS = [
   createCharacterFromSeed(SEED_BASE + 4),
 ];
 
-const INTERIOR_BOUNDS_KEYS: Record<string, RoomCameraId> = {
+const INTERIOR_BOUNDS_KEYS: Partial<Record<BaseLocationId, RoomCameraId>> = {
   SchoolHallway: 'SchoolHallway',
   SchoolClassroom: 'SchoolClassroom',
   DanielBedroom: 'DanielBedroom',
@@ -347,6 +378,8 @@ const INTERIOR_BOUNDS_KEYS: Record<string, RoomCameraId> = {
   BakeryInterior: 'BakeryInterior',
   SecretAuraFarm: 'SecretAuraFarm',
   SecretSleepBunker: 'SecretSleepBunker',
+  IndoorLoungeCorner: 'IndoorLoungeCorner',
+  InvertedAbyssBasement: 'InvertedAbyssBasement',
 };
 
 export const DynamicStoryShort: React.FC = () => {
@@ -379,11 +412,13 @@ export const DynamicStoryShort: React.FC = () => {
     return map;
   }, [beats, characters]);
 
+  const captionStyle: CaptionStyle = STORYBOARD?.captionStyle ?? 'classic_pop';
+
   if (beats.length === 0) {
     return (
       <AbsoluteFill style={{backgroundColor: '#000000'}}>
         <Audio src={staticFile('audio/dynamic-story.wav')} />
-        <ShortsHUD captions={CAPTIONS} />
+        <ShortsHUD captions={CAPTIONS} captionStyle={captionStyle} />
       </AbsoluteFill>
     );
   }
@@ -416,7 +451,8 @@ export const DynamicStoryShort: React.FC = () => {
   let cam = interpolateShot(camStart, camEnd, progress, {
     easing: 'smootherstep',
   });
-  const location = SUPPORTED_LOCATIONS.has(beat.location) ? beat.location : 'RobloxTown';
+  const variant = SCENE_VARIANTS[beat.location] ?? resolveSceneVariant(beat.location);
+  const location: BaseLocationId = variant.baseLocation;
   const boundsKey = INTERIOR_BOUNDS_KEYS[location];
   if (boundsKey) {
     cam = clampCameraShot(cam, {...ROOM_CAMERA_BOUNDS[boundsKey], margin: 0.45});
@@ -424,7 +460,17 @@ export const DynamicStoryShort: React.FC = () => {
 
   const rawBgSlots = BG_SLOTS_BY_LOCATION[location] ?? BG_SLOTS_BY_LOCATION.RobloxTown;
   const bgSlots = IS_FAST_RENDER ? rawBgSlots.slice(0, 2) : rawBgSlots;
-  const mood = beat.mood ?? 'day';
+  const storyboardTimeOfDay = STORYBOARD?.timeOfDay;
+  const mood: string =
+    storyboardTimeOfDay && storyboardTimeOfDay !== 'auto'
+      ? storyboardTimeOfDay
+      : beat.mood ?? variant.mood;
+  const skyMode = toSkyMode(mood);
+  const isAlert = mood === 'alert' || mood === 'stormy';
+  const mergedProps: ModularPropSpec[] = [
+    ...variant.defaultProps,
+    ...(beat.props ?? beat.sceneProps ?? STORYBOARD?.sceneProps ?? []),
+  ];
 
   return (
     <AbsoluteFill style={{backgroundColor: '#000000'}}>
@@ -440,27 +486,30 @@ export const DynamicStoryShort: React.FC = () => {
         <CinematicCamera {...cam} />
 
         {/* === ACTIVE 3D LOCATION === */}
-        {location === 'RobloxTown' && <RobloxTown mood={mood === 'night' ? 'night' : mood === 'sunset' ? 'golden' : mood === 'alert' ? 'alert' : 'day'} hideSigns />}
-        {location === 'SchoolExterior' && <SchoolExterior mood={mood === 'sunset' ? 'sunset' : 'day'} />}
-        {location === 'SchoolHallway' && <SchoolHallway tense={mood === 'alert'} />}
-        {location === 'SchoolClassroom' && <SchoolClassroom dimmed={mood === 'night'} />}
-        {location === 'DanielBedroom' && <DanielBedroom clockTime="12:04" phoneLit />}
-        {location === 'MansionInterior' && <MansionInterior lightsOn showNoteOnTable />}
-        {location === 'VIPLounge' && <VIPLounge alertLights={mood === 'alert'} />}
-        {location === 'MayorsVault' && <MayorsVault alertLights={mood === 'alert'} />}
-        {location === 'CelestialSanctuary' && <CelestialSanctuary skyMode={mood === 'night' ? 'night' : mood === 'sunset' ? 'sunset' : 'day'} hideBackgroundChars />}
-        {location === 'CrystalAbyss' && <CrystalAbyss />}
-        {location === 'SchoolBasement' && <SchoolBasement />}
+        {location === 'RobloxTown' && <RobloxTown mood={toTownMood(mood)} hideSigns />}
+        {location === 'SchoolExterior' && <SchoolExterior mood={skyMode === 'sunset' ? 'sunset' : 'day'} />}
+        {location === 'SchoolHallway' && <SchoolHallway tense={isAlert || skyMode === 'night'} />}
+        {location === 'SchoolClassroom' && <SchoolClassroom dimmed={skyMode === 'night' || isAlert} />}
+        {location === 'DanielBedroom' && <DanielBedroom clockTime="12:04" phoneLit windowTownLightsOn={skyMode !== 'night'} />}
+        {location === 'MansionInterior' && <MansionInterior lightsOn={mood !== 'stormy'} showNoteOnTable />}
+        {location === 'VIPLounge' && <VIPLounge alertLights={isAlert} />}
+        {location === 'MayorsVault' && <MayorsVault alertLights={isAlert} />}
+        {location === 'CelestialSanctuary' && <CelestialSanctuary skyMode={skyMode} hideBackgroundChars />}
+        {location === 'CrystalAbyss' && <CrystalAbyss skyMode={skyMode} hideBackgroundChars />}
+        {location === 'SchoolBasement' && <SchoolBasement uvFloodlights={mood === 'neon' || isAlert} />}
         {location === 'BakeryInterior' && <BakeryInterior />}
-        {location === 'MansionNeighborhood' && <MansionNeighborhood gateOpen mansionLightsOn={mood !== 'day'} />}
-        {location === 'SecretAuraFarm' && <SecretAuraFarm />}
-        {location === 'SecretSleepBunker' && <SecretSleepBunker />}
-        {location === 'SCPContainmentLab' && <SCPContainmentLab alertMode={mood === 'alert'} />}
-        {location === 'CyberNeonArena' && <CyberNeonArena mood={mood === 'day' ? 'day' : 'night'} />}
-        {location === 'ShadowForest' && <ShadowForest mood={mood === 'sunset' ? 'sunset' : 'night'} />}
+        {location === 'MansionNeighborhood' && <MansionNeighborhood gateOpen mansionLightsOn={skyMode !== 'day'} />}
+        {location === 'SecretAuraFarm' && <SecretAuraFarm alertLights={isAlert} />}
+        {location === 'SecretSleepBunker' && <SecretSleepBunker alertLights={isAlert} />}
+        {location === 'SCPContainmentLab' && <SCPContainmentLab alertMode={isAlert} accentColor={variant.accentColor} />}
+        {location === 'CyberNeonArena' && <CyberNeonArena mood={toSkyMode(mood, 'night')} neonColor={variant.accentColor} />}
+        {location === 'ShadowForest' && <ShadowForest mood={toSkyMode(mood, 'night')} runeColor={variant.accentColor} />}
+        {location === 'IndoorLoungeCorner' && <IndoorLoungeCorner alertLights={isAlert} />}
+        {location === 'SinTowerStreet' && <SinTowerStreet skyMode={skyMode} shaking={isAlert} />}
+        {location === 'InvertedAbyssBasement' && <InvertedAbyssBasement />}
 
         {/* === AI MODULAR SCENE PROPS === */}
-        <ModularSceneProps props={beat.sceneProps ?? STORYBOARD?.sceneProps} />
+        <ModularSceneProps props={mergedProps} />
 
         {/* === SEEDED BACKGROUND CHARACTERS (3-5 per scene) === */}
         {bgSlots.map((slot, idx) => {
@@ -488,24 +537,41 @@ export const DynamicStoryShort: React.FC = () => {
           const safePos = sanitizeVec3(actor.pos, [0, 0, 0]);
           const safeRotY =
             typeof actor.rotY === 'number' && Number.isFinite(actor.rotY) ? actor.rotY : 0;
-          const charHeightMult =
-            (char.customAnatomy?.heightScale ?? char.heightScale ?? 1.0);
+          const preset = char.presetId
+            ? (CHARACTER_PRESETS[char.presetId] ?? getCharacterPreset(char.presetId))
+            : undefined;
+          const resolvedOutfit = char.outfit
+            ? sanitizeOutfit(char.outfit)
+            : preset
+              ? preset.outfit
+              : 'Street_Hoodie_Green';
+          const resolvedHair =
+            char.hair !== undefined
+              ? char.hair === null
+                ? null
+                : sanitizeHair(char.hair)
+              : (preset?.hair ?? 'Bacon_Brown');
+          const resolvedHat =
+            char.hatPath !== undefined ? char.hatPath : (preset?.hatPath ?? null);
+          const resolvedSkin = char.skinColor ?? preset?.skinColor ?? '#F5DEC9';
+          const resolvedFace = sanitizeFace(actor.face ?? preset?.face);
+          const charHeightMult = char.heightScale ?? 1.0;
           return (
             <React.Fragment key={char.id}>
               <RobloxSeedCharacter
-                outfit={sanitizeOutfit(char.outfit)}
-                hair={sanitizeHair(char.hair)}
-                hatPath={char.hatPath ?? null}
-                skinColor={char.skinColor ?? '#F5DEC9'}
-                archetype={char.archetype ?? 'human'}
-                customAnatomy={char.customAnatomy}
-                heightScale={char.heightScale ?? 1.0}
+                outfit={resolvedOutfit}
+                hair={resolvedHair}
+                hatPath={resolvedHat}
+                skinColor={resolvedSkin}
+                archetype="human"
+                heightScale={charHeightMult}
                 emissiveEyes={char.emissiveEyes}
                 wearingShades={char.wearingShades ?? false}
-                outfitTrim={char.outfitTrim}
-                details={char.details}
+                outfitTrim={char.outfitTrim ?? preset?.outfitTrim}
+                details={char.details ?? preset?.details}
+                accentColor={char.accentColor ?? preset?.accentColor}
                 poses={poseTimelines[char.id]}
-                face={sanitizeFace(actor.face)}
+                face={resolvedFace}
                 position={safePos}
                 rotation={[0, safeRotY, 0]}
                 rimLight
@@ -522,7 +588,7 @@ export const DynamicStoryShort: React.FC = () => {
         })}
       </ThreeCanvas>
 
-      <ShortsHUD captions={CAPTIONS} />
+      <ShortsHUD captions={CAPTIONS} captionStyle={captionStyle} />
     </AbsoluteFill>
   );
 };

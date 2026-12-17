@@ -1,0 +1,1527 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 81.614,
+  "durationInFrames": 2449,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "I caught an angel's falling halo right before the abyss exploded.",
+      "startFrame": 5,
+      "endFrame": 87,
+      "startSec": 0.16,
+      "endSec": 2.896
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "seraphina",
+      "text": "Kael, drop that broken shard right now! The Sanctuary gate is tearing wide open!",
+      "startFrame": 89,
+      "endFrame": 189,
+      "startSec": 2.971,
+      "endSec": 6.288
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "kael",
+      "text": "Relax, Seraphina. If it's glowing this bright, someone broke it on purpose.",
+      "startFrame": 191,
+      "endFrame": 280,
+      "startSec": 6.363,
+      "endSec": 9.338
+    },
+    {
+      "id": "esc_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Sirens echoed across Celestial Sanctuary as an Abyss Stalker clawed onto the plaza.",
+      "startFrame": 282,
+      "endFrame": 392,
+      "startSec": 9.413,
+      "endSec": 13.081
+    },
+    {
+      "id": "esc_2",
+      "scene": "stakes",
+      "speaker": "vanguard",
+      "text": "CADETS, FALL BACK! NO ROOKIE TOUCHES THIS BREACH UNDER MY COMMAND!",
+      "startFrame": 395,
+      "endFrame": 479,
+      "startSec": 13.156,
+      "endSec": 15.967
+    },
+    {
+      "id": "esc_3",
+      "scene": "stakes",
+      "speaker": "lyra",
+      "text": "Kael, Commander Vanguard's shield squad is locking down the outer bridge right now!",
+      "startFrame": 481,
+      "endFrame": 572,
+      "startSec": 16.042,
+      "endSec": 19.073
+    },
+    {
+      "id": "esc_4",
+      "scene": "stakes",
+      "speaker": "kael",
+      "text": "Look closer, Lyra. That beast isn't hunting us at all, it's aiming at the core.",
+      "startFrame": 574,
+      "endFrame": 662,
+      "startSec": 19.148,
+      "endSec": 22.054
+    },
+    {
+      "id": "esc_5",
+      "scene": "stakes",
+      "speaker": "abyss_stalker",
+      "text": "THE CORE... MUST NOT... BE DRAINED! STAY BACK, YOU FOOLISH SKYWARDENS!",
+      "startFrame": 664,
+      "endFrame": 755,
+      "startSec": 22.129,
+      "endSec": 25.176
+    },
+    {
+      "id": "act_1",
+      "scene": "action",
+      "speaker": "dax",
+      "text": "Wait, did that monster just speak?! It's charging straight for the core conduit!",
+      "startFrame": 758,
+      "endFrame": 846,
+      "startSec": 25.251,
+      "endSec": 28.188
+    },
+    {
+      "id": "act_2",
+      "scene": "action",
+      "speaker": "vanguard",
+      "text": "IGNORE ITS LIES! BLAST IT BACK INTO THE CRYSTAL ABYSS NOW!",
+      "startFrame": 848,
+      "endFrame": 933,
+      "startSec": 28.263,
+      "endSec": 31.088
+    },
+    {
+      "id": "act_3",
+      "scene": "action",
+      "speaker": "kael",
+      "text": "Too slow, Commander. Watch how you actually redirect a beast's momentum.",
+      "startFrame": 935,
+      "endFrame": 1022,
+      "startSec": 31.163,
+      "endSec": 34.074
+    },
+    {
+      "id": "act_4",
+      "scene": "action",
+      "speaker": "narrator",
+      "text": "I sidestepped the glowing claws, tapped my gauntlet, and launched it straight through the rift.",
+      "startFrame": 1024,
+      "endFrame": 1124,
+      "startSec": 34.149,
+      "endSec": 37.453
+    },
+    {
+      "id": "abyss_1",
+      "scene": "abyss",
+      "speaker": "seraphina",
+      "text": "Kael, wait! You cannot jump into the Crystal Abyss without Vanguard's clearance!",
+      "startFrame": 1126,
+      "endFrame": 1214,
+      "startSec": 37.528,
+      "endSec": 40.461
+    },
+    {
+      "id": "abyss_2",
+      "scene": "abyss",
+      "speaker": "kael",
+      "text": "If Vanguard wanted answers, he wouldn't try to vaporize the only witness.",
+      "startFrame": 1216,
+      "endFrame": 1305,
+      "startSec": 40.536,
+      "endSec": 43.502
+    },
+    {
+      "id": "abyss_3",
+      "scene": "abyss",
+      "speaker": "narrator",
+      "text": "Seraphina and Lyra dropped beside me onto the jagged purple crystal floor.",
+      "startFrame": 1307,
+      "endFrame": 1399,
+      "startSec": 43.577,
+      "endSec": 46.644
+    },
+    {
+      "id": "abyss_4",
+      "scene": "abyss",
+      "speaker": "malakor",
+      "text": "WELL, WELL! VANGUARD'S LITTLE PETS FINALLY CRAWLED DOWN INTO MY DOMAIN!",
+      "startFrame": 1402,
+      "endFrame": 1491,
+      "startSec": 46.719,
+      "endSec": 49.692
+    },
+    {
+      "id": "confront_1",
+      "scene": "confront",
+      "speaker": "lyra",
+      "text": "That's Malakor, a Demon Lieutenant! His crystal pillars are charging an ambush!",
+      "startFrame": 1493,
+      "endFrame": 1582,
+      "startSec": 49.767,
+      "endSec": 52.746
+    },
+    {
+      "id": "confront_2",
+      "scene": "confront",
+      "speaker": "malakor",
+      "text": "BOW BEFORE THE ABYSS, HUMAN! YOU HAVE ZERO REAL POWER DOWN HERE!",
+      "startFrame": 1585,
+      "endFrame": 1673,
+      "startSec": 52.821,
+      "endSec": 55.763
+    },
+    {
+      "id": "confront_3",
+      "scene": "confront",
+      "speaker": "kael",
+      "text": "Funny. Your glowing pillars vibrate at the exact frequency of this halo shard.",
+      "startFrame": 1675,
+      "endFrame": 1767,
+      "startSec": 55.838,
+      "endSec": 58.895
+    },
+    {
+      "id": "confront_4",
+      "scene": "confront",
+      "speaker": "narrator",
+      "text": "I tossed the halo shard at the base crystal, shattering Malakor's whole trap.",
+      "startFrame": 1769,
+      "endFrame": 1860,
+      "startSec": 58.97,
+      "endSec": 61.991
+    },
+    {
+      "id": "turn_1",
+      "scene": "turn",
+      "speaker": "malakor",
+      "text": "IMPOSSIBLE! HOW DID A ROOKIE CRACK MY RESONANCE IN THREE SECONDS?!",
+      "startFrame": 1862,
+      "endFrame": 1946,
+      "startSec": 62.066,
+      "endSec": 64.876
+    },
+    {
+      "id": "turn_2",
+      "scene": "turn",
+      "speaker": "seraphina",
+      "text": "He's pinned the Stalker! Malakor's retreating\u2014keep your eyes locked on the ridge!",
+      "startFrame": 1949,
+      "endFrame": 2040,
+      "startSec": 64.951,
+      "endSec": 67.996
+    },
+    {
+      "id": "turn_3",
+      "scene": "turn",
+      "speaker": "malakor",
+      "text": "LAUGH WHILE YOU CAN, BOY! YOUR PRECIOUS COMMANDER IS THE ONE DRAINING THE SKY!",
+      "startFrame": 2042,
+      "endFrame": 2142,
+      "startSec": 68.071,
+      "endSec": 71.409
+    },
+    {
+      "id": "cliff_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The defeated Stalker dissolved into mist, dropping something heavy on the stone.",
+      "startFrame": 2145,
+      "endFrame": 2239,
+      "startSec": 71.484,
+      "endSec": 74.62
+    },
+    {
+      "id": "cliff_2",
+      "scene": "finale",
+      "speaker": "kael",
+      "text": "Gold and crimson... That's not an abyssal relic. That's a Vanguard Commander crest.",
+      "startFrame": 2241,
+      "endFrame": 2333,
+      "startSec": 74.695,
+      "endSec": 77.773
+    },
+    {
+      "id": "cliff_3",
+      "scene": "finale",
+      "speaker": "seraphina",
+      "text": "No way... Why would a cursed abyss monster carry Commander Vanguard's personal seal?!",
+      "startFrame": 2335,
+      "endFrame": 2422,
+      "startSec": 77.848,
+      "endSec": 80.739
+    }
+  ],
+  "captions": [
+    {
+      "text": "I caught",
+      "startFrame": 5,
+      "endFrame": 15,
+      "highlight": false
+    },
+    {
+      "text": "an angel's",
+      "startFrame": 15,
+      "endFrame": 29,
+      "highlight": false
+    },
+    {
+      "text": "falling halo",
+      "startFrame": 29,
+      "endFrame": 45,
+      "highlight": false
+    },
+    {
+      "text": "right before",
+      "startFrame": 45,
+      "endFrame": 62,
+      "highlight": false
+    },
+    {
+      "text": "the abyss",
+      "startFrame": 62,
+      "endFrame": 73,
+      "highlight": false
+    },
+    {
+      "text": "exploded.",
+      "startFrame": 73,
+      "endFrame": 87,
+      "highlight": false
+    },
+    {
+      "text": "Kael, drop",
+      "startFrame": 89,
+      "endFrame": 103,
+      "highlight": false
+    },
+    {
+      "text": "that broken",
+      "startFrame": 103,
+      "endFrame": 117,
+      "highlight": false
+    },
+    {
+      "text": "shard right",
+      "startFrame": 117,
+      "endFrame": 132,
+      "highlight": false
+    },
+    {
+      "text": "now! The",
+      "startFrame": 132,
+      "endFrame": 143,
+      "highlight": false
+    },
+    {
+      "text": "Sanctuary gate",
+      "startFrame": 143,
+      "endFrame": 162,
+      "highlight": false
+    },
+    {
+      "text": "is tearing wide",
+      "startFrame": 162,
+      "endFrame": 181,
+      "highlight": false
+    },
+    {
+      "text": "open!",
+      "startFrame": 181,
+      "endFrame": 189,
+      "highlight": false
+    },
+    {
+      "text": "Relax,",
+      "startFrame": 191,
+      "endFrame": 199,
+      "highlight": false
+    },
+    {
+      "text": "Seraphina. If",
+      "startFrame": 199,
+      "endFrame": 216,
+      "highlight": false
+    },
+    {
+      "text": "it's glowing",
+      "startFrame": 216,
+      "endFrame": 231,
+      "highlight": false
+    },
+    {
+      "text": "this bright,",
+      "startFrame": 231,
+      "endFrame": 247,
+      "highlight": false
+    },
+    {
+      "text": "someone broke",
+      "startFrame": 247,
+      "endFrame": 263,
+      "highlight": false
+    },
+    {
+      "text": "it on",
+      "startFrame": 263,
+      "endFrame": 269,
+      "highlight": false
+    },
+    {
+      "text": "purpose.",
+      "startFrame": 269,
+      "endFrame": 280,
+      "highlight": false
+    },
+    {
+      "text": "Sirens echoed",
+      "startFrame": 282,
+      "endFrame": 301,
+      "highlight": false
+    },
+    {
+      "text": "across",
+      "startFrame": 301,
+      "endFrame": 310,
+      "highlight": false
+    },
+    {
+      "text": "Celestial",
+      "startFrame": 310,
+      "endFrame": 324,
+      "highlight": false
+    },
+    {
+      "text": "Sanctuary as",
+      "startFrame": 324,
+      "endFrame": 341,
+      "highlight": false
+    },
+    {
+      "text": "an Abyss Stalker",
+      "startFrame": 341,
+      "endFrame": 363,
+      "highlight": false
+    },
+    {
+      "text": "clawed onto",
+      "startFrame": 363,
+      "endFrame": 378,
+      "highlight": false
+    },
+    {
+      "text": "the plaza.",
+      "startFrame": 378,
+      "endFrame": 392,
+      "highlight": false
+    },
+    {
+      "text": "CADETS,",
+      "startFrame": 395,
+      "endFrame": 405,
+      "highlight": true
+    },
+    {
+      "text": "FALL",
+      "startFrame": 405,
+      "endFrame": 411,
+      "highlight": true
+    },
+    {
+      "text": "BACK!",
+      "startFrame": 411,
+      "endFrame": 419,
+      "highlight": true
+    },
+    {
+      "text": "NO",
+      "startFrame": 419,
+      "endFrame": 422,
+      "highlight": true
+    },
+    {
+      "text": "ROOKIE",
+      "startFrame": 422,
+      "endFrame": 431,
+      "highlight": true
+    },
+    {
+      "text": "TOUCHES",
+      "startFrame": 431,
+      "endFrame": 441,
+      "highlight": true
+    },
+    {
+      "text": "THIS",
+      "startFrame": 441,
+      "endFrame": 447,
+      "highlight": true
+    },
+    {
+      "text": "BREACH",
+      "startFrame": 447,
+      "endFrame": 456,
+      "highlight": true
+    },
+    {
+      "text": "UNDER",
+      "startFrame": 456,
+      "endFrame": 464,
+      "highlight": true
+    },
+    {
+      "text": "MY",
+      "startFrame": 464,
+      "endFrame": 467,
+      "highlight": true
+    },
+    {
+      "text": "COMMAND!",
+      "startFrame": 467,
+      "endFrame": 479,
+      "highlight": true
+    },
+    {
+      "text": "Kael, Commander",
+      "startFrame": 481,
+      "endFrame": 499,
+      "highlight": false
+    },
+    {
+      "text": "Vanguard's",
+      "startFrame": 499,
+      "endFrame": 512,
+      "highlight": false
+    },
+    {
+      "text": "shield squad",
+      "startFrame": 512,
+      "endFrame": 526,
+      "highlight": false
+    },
+    {
+      "text": "is locking down",
+      "startFrame": 526,
+      "endFrame": 543,
+      "highlight": false
+    },
+    {
+      "text": "the outer bridge",
+      "startFrame": 543,
+      "endFrame": 561,
+      "highlight": false
+    },
+    {
+      "text": "right now!",
+      "startFrame": 561,
+      "endFrame": 572,
+      "highlight": false
+    },
+    {
+      "text": "Look closer,",
+      "startFrame": 574,
+      "endFrame": 589,
+      "highlight": false
+    },
+    {
+      "text": "Lyra. That",
+      "startFrame": 589,
+      "endFrame": 601,
+      "highlight": false
+    },
+    {
+      "text": "beast isn't",
+      "startFrame": 601,
+      "endFrame": 615,
+      "highlight": false
+    },
+    {
+      "text": "hunting us",
+      "startFrame": 615,
+      "endFrame": 627,
+      "highlight": false
+    },
+    {
+      "text": "at all, it's",
+      "startFrame": 627,
+      "endFrame": 640,
+      "highlight": false
+    },
+    {
+      "text": "aiming at",
+      "startFrame": 640,
+      "endFrame": 651,
+      "highlight": false
+    },
+    {
+      "text": "the core.",
+      "startFrame": 651,
+      "endFrame": 662,
+      "highlight": false
+    },
+    {
+      "text": "THE",
+      "startFrame": 664,
+      "endFrame": 668,
+      "highlight": true
+    },
+    {
+      "text": "CORE...",
+      "startFrame": 668,
+      "endFrame": 679,
+      "highlight": true
+    },
+    {
+      "text": "MUST",
+      "startFrame": 679,
+      "endFrame": 685,
+      "highlight": true
+    },
+    {
+      "text": "NOT...",
+      "startFrame": 685,
+      "endFrame": 694,
+      "highlight": true
+    },
+    {
+      "text": "BE",
+      "startFrame": 694,
+      "endFrame": 697,
+      "highlight": true
+    },
+    {
+      "text": "DRAINED!",
+      "startFrame": 697,
+      "endFrame": 710,
+      "highlight": true
+    },
+    {
+      "text": "STAY",
+      "startFrame": 710,
+      "endFrame": 716,
+      "highlight": true
+    },
+    {
+      "text": "BACK,",
+      "startFrame": 716,
+      "endFrame": 723,
+      "highlight": true
+    },
+    {
+      "text": "YOU",
+      "startFrame": 723,
+      "endFrame": 728,
+      "highlight": true
+    },
+    {
+      "text": "FOOLISH",
+      "startFrame": 728,
+      "endFrame": 739,
+      "highlight": true
+    },
+    {
+      "text": "SKYWARDENS!",
+      "startFrame": 739,
+      "endFrame": 755,
+      "highlight": true
+    },
+    {
+      "text": "Wait, did",
+      "startFrame": 758,
+      "endFrame": 768,
+      "highlight": false
+    },
+    {
+      "text": "that monster",
+      "startFrame": 768,
+      "endFrame": 782,
+      "highlight": false
+    },
+    {
+      "text": "just speak?!",
+      "startFrame": 782,
+      "endFrame": 796,
+      "highlight": false
+    },
+    {
+      "text": "It's charging",
+      "startFrame": 796,
+      "endFrame": 812,
+      "highlight": false
+    },
+    {
+      "text": "straight for",
+      "startFrame": 812,
+      "endFrame": 826,
+      "highlight": false
+    },
+    {
+      "text": "the core conduit!",
+      "startFrame": 826,
+      "endFrame": 846,
+      "highlight": false
+    },
+    {
+      "text": "IGNORE",
+      "startFrame": 848,
+      "endFrame": 858,
+      "highlight": true
+    },
+    {
+      "text": "ITS",
+      "startFrame": 858,
+      "endFrame": 864,
+      "highlight": true
+    },
+    {
+      "text": "LIES!",
+      "startFrame": 864,
+      "endFrame": 873,
+      "highlight": true
+    },
+    {
+      "text": "BLAST",
+      "startFrame": 873,
+      "endFrame": 881,
+      "highlight": true
+    },
+    {
+      "text": "IT",
+      "startFrame": 881,
+      "endFrame": 885,
+      "highlight": true
+    },
+    {
+      "text": "BACK",
+      "startFrame": 885,
+      "endFrame": 892,
+      "highlight": true
+    },
+    {
+      "text": "INTO",
+      "startFrame": 892,
+      "endFrame": 899,
+      "highlight": true
+    },
+    {
+      "text": "THE",
+      "startFrame": 899,
+      "endFrame": 904,
+      "highlight": true
+    },
+    {
+      "text": "CRYSTAL",
+      "startFrame": 904,
+      "endFrame": 917,
+      "highlight": true
+    },
+    {
+      "text": "ABYSS",
+      "startFrame": 917,
+      "endFrame": 926,
+      "highlight": true
+    },
+    {
+      "text": "NOW!",
+      "startFrame": 926,
+      "endFrame": 933,
+      "highlight": true
+    },
+    {
+      "text": "Too slow,",
+      "startFrame": 935,
+      "endFrame": 946,
+      "highlight": false
+    },
+    {
+      "text": "Commander.",
+      "startFrame": 946,
+      "endFrame": 960,
+      "highlight": false
+    },
+    {
+      "text": "Watch how",
+      "startFrame": 960,
+      "endFrame": 972,
+      "highlight": false
+    },
+    {
+      "text": "you actually",
+      "startFrame": 972,
+      "endFrame": 987,
+      "highlight": false
+    },
+    {
+      "text": "redirect a",
+      "startFrame": 987,
+      "endFrame": 1000,
+      "highlight": false
+    },
+    {
+      "text": "beast's",
+      "startFrame": 1000,
+      "endFrame": 1010,
+      "highlight": false
+    },
+    {
+      "text": "momentum.",
+      "startFrame": 1010,
+      "endFrame": 1022,
+      "highlight": false
+    },
+    {
+      "text": "I sidestepped",
+      "startFrame": 1024,
+      "endFrame": 1039,
+      "highlight": false
+    },
+    {
+      "text": "the glowing",
+      "startFrame": 1039,
+      "endFrame": 1051,
+      "highlight": false
+    },
+    {
+      "text": "claws, tapped",
+      "startFrame": 1051,
+      "endFrame": 1066,
+      "highlight": false
+    },
+    {
+      "text": "my gauntlet, and",
+      "startFrame": 1066,
+      "endFrame": 1083,
+      "highlight": false
+    },
+    {
+      "text": "launched it",
+      "startFrame": 1083,
+      "endFrame": 1095,
+      "highlight": false
+    },
+    {
+      "text": "straight",
+      "startFrame": 1095,
+      "endFrame": 1105,
+      "highlight": false
+    },
+    {
+      "text": "through the",
+      "startFrame": 1105,
+      "endFrame": 1117,
+      "highlight": false
+    },
+    {
+      "text": "rift.",
+      "startFrame": 1117,
+      "endFrame": 1124,
+      "highlight": false
+    },
+    {
+      "text": "Kael, wait!",
+      "startFrame": 1126,
+      "endFrame": 1139,
+      "highlight": false
+    },
+    {
+      "text": "You cannot",
+      "startFrame": 1139,
+      "endFrame": 1150,
+      "highlight": false
+    },
+    {
+      "text": "jump into",
+      "startFrame": 1150,
+      "endFrame": 1160,
+      "highlight": false
+    },
+    {
+      "text": "the Crystal Abyss",
+      "startFrame": 1160,
+      "endFrame": 1179,
+      "highlight": false
+    },
+    {
+      "text": "without",
+      "startFrame": 1179,
+      "endFrame": 1188,
+      "highlight": false
+    },
+    {
+      "text": "Vanguard's",
+      "startFrame": 1188,
+      "endFrame": 1201,
+      "highlight": false
+    },
+    {
+      "text": "clearance!",
+      "startFrame": 1201,
+      "endFrame": 1214,
+      "highlight": false
+    },
+    {
+      "text": "If Vanguard",
+      "startFrame": 1216,
+      "endFrame": 1230,
+      "highlight": false
+    },
+    {
+      "text": "wanted answers,",
+      "startFrame": 1230,
+      "endFrame": 1251,
+      "highlight": false
+    },
+    {
+      "text": "he wouldn't",
+      "startFrame": 1251,
+      "endFrame": 1265,
+      "highlight": false
+    },
+    {
+      "text": "try to",
+      "startFrame": 1265,
+      "endFrame": 1272,
+      "highlight": false
+    },
+    {
+      "text": "vaporize the",
+      "startFrame": 1272,
+      "endFrame": 1288,
+      "highlight": false
+    },
+    {
+      "text": "only witness.",
+      "startFrame": 1288,
+      "endFrame": 1305,
+      "highlight": false
+    },
+    {
+      "text": "Seraphina and",
+      "startFrame": 1307,
+      "endFrame": 1325,
+      "highlight": false
+    },
+    {
+      "text": "Lyra dropped",
+      "startFrame": 1325,
+      "endFrame": 1341,
+      "highlight": false
+    },
+    {
+      "text": "beside me",
+      "startFrame": 1341,
+      "endFrame": 1353,
+      "highlight": false
+    },
+    {
+      "text": "onto the",
+      "startFrame": 1353,
+      "endFrame": 1363,
+      "highlight": false
+    },
+    {
+      "text": "jagged purple",
+      "startFrame": 1363,
+      "endFrame": 1380,
+      "highlight": false
+    },
+    {
+      "text": "crystal floor.",
+      "startFrame": 1380,
+      "endFrame": 1399,
+      "highlight": false
+    },
+    {
+      "text": "WELL,",
+      "startFrame": 1402,
+      "endFrame": 1409,
+      "highlight": true
+    },
+    {
+      "text": "WELL!",
+      "startFrame": 1409,
+      "endFrame": 1416,
+      "highlight": true
+    },
+    {
+      "text": "VANGUARD'S",
+      "startFrame": 1416,
+      "endFrame": 1431,
+      "highlight": true
+    },
+    {
+      "text": "LITTLE",
+      "startFrame": 1431,
+      "endFrame": 1440,
+      "highlight": true
+    },
+    {
+      "text": "PETS",
+      "startFrame": 1440,
+      "endFrame": 1445,
+      "highlight": true
+    },
+    {
+      "text": "FINALLY",
+      "startFrame": 1445,
+      "endFrame": 1456,
+      "highlight": true
+    },
+    {
+      "text": "CRAWLED",
+      "startFrame": 1456,
+      "endFrame": 1466,
+      "highlight": true
+    },
+    {
+      "text": "DOWN",
+      "startFrame": 1466,
+      "endFrame": 1472,
+      "highlight": true
+    },
+    {
+      "text": "INTO",
+      "startFrame": 1472,
+      "endFrame": 1478,
+      "highlight": true
+    },
+    {
+      "text": "MY",
+      "startFrame": 1478,
+      "endFrame": 1481,
+      "highlight": true
+    },
+    {
+      "text": "DOMAIN!",
+      "startFrame": 1481,
+      "endFrame": 1491,
+      "highlight": true
+    },
+    {
+      "text": "That's Malakor,",
+      "startFrame": 1493,
+      "endFrame": 1511,
+      "highlight": false
+    },
+    {
+      "text": "a Demon",
+      "startFrame": 1511,
+      "endFrame": 1519,
+      "highlight": false
+    },
+    {
+      "text": "Lieutenant! His",
+      "startFrame": 1519,
+      "endFrame": 1538,
+      "highlight": false
+    },
+    {
+      "text": "crystal pillars",
+      "startFrame": 1538,
+      "endFrame": 1556,
+      "highlight": false
+    },
+    {
+      "text": "are charging an",
+      "startFrame": 1556,
+      "endFrame": 1573,
+      "highlight": false
+    },
+    {
+      "text": "ambush!",
+      "startFrame": 1573,
+      "endFrame": 1582,
+      "highlight": false
+    },
+    {
+      "text": "BOW",
+      "startFrame": 1585,
+      "endFrame": 1590,
+      "highlight": true
+    },
+    {
+      "text": "BEFORE",
+      "startFrame": 1590,
+      "endFrame": 1600,
+      "highlight": true
+    },
+    {
+      "text": "THE",
+      "startFrame": 1600,
+      "endFrame": 1605,
+      "highlight": true
+    },
+    {
+      "text": "ABYSS,",
+      "startFrame": 1605,
+      "endFrame": 1615,
+      "highlight": true
+    },
+    {
+      "text": "HUMAN!",
+      "startFrame": 1615,
+      "endFrame": 1625,
+      "highlight": true
+    },
+    {
+      "text": "YOU",
+      "startFrame": 1625,
+      "endFrame": 1630,
+      "highlight": true
+    },
+    {
+      "text": "HAVE",
+      "startFrame": 1630,
+      "endFrame": 1636,
+      "highlight": true
+    },
+    {
+      "text": "ZERO",
+      "startFrame": 1636,
+      "endFrame": 1643,
+      "highlight": true
+    },
+    {
+      "text": "REAL",
+      "startFrame": 1643,
+      "endFrame": 1650,
+      "highlight": true
+    },
+    {
+      "text": "POWER",
+      "startFrame": 1650,
+      "endFrame": 1658,
+      "highlight": true
+    },
+    {
+      "text": "DOWN",
+      "startFrame": 1658,
+      "endFrame": 1665,
+      "highlight": true
+    },
+    {
+      "text": "HERE!",
+      "startFrame": 1665,
+      "endFrame": 1673,
+      "highlight": true
+    },
+    {
+      "text": "Funny. Your",
+      "startFrame": 1675,
+      "endFrame": 1689,
+      "highlight": false
+    },
+    {
+      "text": "glowing pillars",
+      "startFrame": 1689,
+      "endFrame": 1708,
+      "highlight": false
+    },
+    {
+      "text": "vibrate at",
+      "startFrame": 1708,
+      "endFrame": 1721,
+      "highlight": false
+    },
+    {
+      "text": "the exact",
+      "startFrame": 1721,
+      "endFrame": 1732,
+      "highlight": false
+    },
+    {
+      "text": "frequency of",
+      "startFrame": 1732,
+      "endFrame": 1747,
+      "highlight": false
+    },
+    {
+      "text": "this halo",
+      "startFrame": 1747,
+      "endFrame": 1759,
+      "highlight": false
+    },
+    {
+      "text": "shard.",
+      "startFrame": 1759,
+      "endFrame": 1767,
+      "highlight": false
+    },
+    {
+      "text": "I tossed",
+      "startFrame": 1769,
+      "endFrame": 1779,
+      "highlight": false
+    },
+    {
+      "text": "the halo shard",
+      "startFrame": 1779,
+      "endFrame": 1796,
+      "highlight": false
+    },
+    {
+      "text": "at the base",
+      "startFrame": 1796,
+      "endFrame": 1808,
+      "highlight": false
+    },
+    {
+      "text": "crystal,",
+      "startFrame": 1808,
+      "endFrame": 1819,
+      "highlight": false
+    },
+    {
+      "text": "shattering",
+      "startFrame": 1819,
+      "endFrame": 1833,
+      "highlight": false
+    },
+    {
+      "text": "Malakor's whole",
+      "startFrame": 1833,
+      "endFrame": 1853,
+      "highlight": false
+    },
+    {
+      "text": "trap.",
+      "startFrame": 1853,
+      "endFrame": 1860,
+      "highlight": false
+    },
+    {
+      "text": "IMPOSSIBLE!",
+      "startFrame": 1862,
+      "endFrame": 1878,
+      "highlight": true
+    },
+    {
+      "text": "HOW",
+      "startFrame": 1878,
+      "endFrame": 1883,
+      "highlight": true
+    },
+    {
+      "text": "DID",
+      "startFrame": 1883,
+      "endFrame": 1887,
+      "highlight": true
+    },
+    {
+      "text": "A",
+      "startFrame": 1887,
+      "endFrame": 1890,
+      "highlight": false
+    },
+    {
+      "text": "ROOKIE",
+      "startFrame": 1890,
+      "endFrame": 1899,
+      "highlight": true
+    },
+    {
+      "text": "CRACK",
+      "startFrame": 1899,
+      "endFrame": 1906,
+      "highlight": true
+    },
+    {
+      "text": "MY",
+      "startFrame": 1906,
+      "endFrame": 1909,
+      "highlight": true
+    },
+    {
+      "text": "RESONANCE",
+      "startFrame": 1909,
+      "endFrame": 1923,
+      "highlight": true
+    },
+    {
+      "text": "IN",
+      "startFrame": 1923,
+      "endFrame": 1926,
+      "highlight": true
+    },
+    {
+      "text": "THREE",
+      "startFrame": 1926,
+      "endFrame": 1933,
+      "highlight": true
+    },
+    {
+      "text": "SECONDS?!",
+      "startFrame": 1933,
+      "endFrame": 1946,
+      "highlight": true
+    },
+    {
+      "text": "He's pinned",
+      "startFrame": 1949,
+      "endFrame": 1962,
+      "highlight": false
+    },
+    {
+      "text": "the Stalker!",
+      "startFrame": 1962,
+      "endFrame": 1976,
+      "highlight": false
+    },
+    {
+      "text": "Malakor's",
+      "startFrame": 1976,
+      "endFrame": 1988,
+      "highlight": false
+    },
+    {
+      "text": "retreating keep",
+      "startFrame": 1988,
+      "endFrame": 2007,
+      "highlight": false
+    },
+    {
+      "text": "your eyes",
+      "startFrame": 2007,
+      "endFrame": 2017,
+      "highlight": false
+    },
+    {
+      "text": "locked on",
+      "startFrame": 2017,
+      "endFrame": 2028,
+      "highlight": false
+    },
+    {
+      "text": "the ridge!",
+      "startFrame": 2028,
+      "endFrame": 2040,
+      "highlight": false
+    },
+    {
+      "text": "LAUGH",
+      "startFrame": 2042,
+      "endFrame": 2050,
+      "highlight": true
+    },
+    {
+      "text": "WHILE",
+      "startFrame": 2050,
+      "endFrame": 2058,
+      "highlight": true
+    },
+    {
+      "text": "YOU",
+      "startFrame": 2058,
+      "endFrame": 2062,
+      "highlight": true
+    },
+    {
+      "text": "CAN,",
+      "startFrame": 2062,
+      "endFrame": 2068,
+      "highlight": true
+    },
+    {
+      "text": "BOY!",
+      "startFrame": 2068,
+      "endFrame": 2074,
+      "highlight": true
+    },
+    {
+      "text": "YOUR",
+      "startFrame": 2074,
+      "endFrame": 2081,
+      "highlight": true
+    },
+    {
+      "text": "PRECIOUS",
+      "startFrame": 2081,
+      "endFrame": 2093,
+      "highlight": true
+    },
+    {
+      "text": "COMMANDER",
+      "startFrame": 2093,
+      "endFrame": 2107,
+      "highlight": true
+    },
+    {
+      "text": "IS",
+      "startFrame": 2107,
+      "endFrame": 2110,
+      "highlight": true
+    },
+    {
+      "text": "THE",
+      "startFrame": 2110,
+      "endFrame": 2115,
+      "highlight": true
+    },
+    {
+      "text": "ONE",
+      "startFrame": 2115,
+      "endFrame": 2119,
+      "highlight": true
+    },
+    {
+      "text": "DRAINING",
+      "startFrame": 2119,
+      "endFrame": 2131,
+      "highlight": true
+    },
+    {
+      "text": "THE",
+      "startFrame": 2131,
+      "endFrame": 2136,
+      "highlight": true
+    },
+    {
+      "text": "SKY!",
+      "startFrame": 2136,
+      "endFrame": 2142,
+      "highlight": true
+    },
+    {
+      "text": "The defeated",
+      "startFrame": 2145,
+      "endFrame": 2160,
+      "highlight": false
+    },
+    {
+      "text": "Stalker",
+      "startFrame": 2160,
+      "endFrame": 2169,
+      "highlight": false
+    },
+    {
+      "text": "dissolved into",
+      "startFrame": 2169,
+      "endFrame": 2187,
+      "highlight": false
+    },
+    {
+      "text": "mist, dropping",
+      "startFrame": 2187,
+      "endFrame": 2205,
+      "highlight": false
+    },
+    {
+      "text": "something heavy",
+      "startFrame": 2205,
+      "endFrame": 2224,
+      "highlight": false
+    },
+    {
+      "text": "on the stone.",
+      "startFrame": 2224,
+      "endFrame": 2239,
+      "highlight": false
+    },
+    {
+      "text": "Gold and",
+      "startFrame": 2241,
+      "endFrame": 2250,
+      "highlight": false
+    },
+    {
+      "text": "crimson...",
+      "startFrame": 2250,
+      "endFrame": 2263,
+      "highlight": false
+    },
+    {
+      "text": "That's not",
+      "startFrame": 2263,
+      "endFrame": 2275,
+      "highlight": false
+    },
+    {
+      "text": "an abyssal relic.",
+      "startFrame": 2275,
+      "endFrame": 2294,
+      "highlight": false
+    },
+    {
+      "text": "That's a",
+      "startFrame": 2294,
+      "endFrame": 2303,
+      "highlight": false
+    },
+    {
+      "text": "Vanguard",
+      "startFrame": 2303,
+      "endFrame": 2314,
+      "highlight": false
+    },
+    {
+      "text": "Commander",
+      "startFrame": 2314,
+      "endFrame": 2325,
+      "highlight": false
+    },
+    {
+      "text": "crest.",
+      "startFrame": 2325,
+      "endFrame": 2333,
+      "highlight": false
+    },
+    {
+      "text": "No way...",
+      "startFrame": 2335,
+      "endFrame": 2345,
+      "highlight": false
+    },
+    {
+      "text": "Why would",
+      "startFrame": 2345,
+      "endFrame": 2354,
+      "highlight": false
+    },
+    {
+      "text": "a cursed abyss",
+      "startFrame": 2354,
+      "endFrame": 2369,
+      "highlight": false
+    },
+    {
+      "text": "monster carry",
+      "startFrame": 2369,
+      "endFrame": 2383,
+      "highlight": false
+    },
+    {
+      "text": "Commander",
+      "startFrame": 2383,
+      "endFrame": 2394,
+      "highlight": false
+    },
+    {
+      "text": "Vanguard's",
+      "startFrame": 2394,
+      "endFrame": 2406,
+      "highlight": false
+    },
+    {
+      "text": "personal seal?!",
+      "startFrame": 2406,
+      "endFrame": 2422,
+      "highlight": false
+    }
+  ]
+}

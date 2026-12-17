@@ -1,6 +1,7 @@
 import React from 'react';
 import {Composition} from 'remotion';
 import {AuraLawShort, AURA_LAW_DURATION} from './scenes/AuraLawShort';
+import {Floor151Short, FLOOR151_DURATION} from './scenes/Floor151Short';
 import {PartyLawShort, PARTY_LAW_DURATION} from './scenes/PartyLawShort';
 import {SmileLawShort, SMILE_LAW_DURATION} from './scenes/SmileLawShort';
 import {OneDollarLawShort, ONE_DOLLAR_LAW_DURATION} from './scenes/OneDollarLawShort';
@@ -40,6 +41,10 @@ import {
   MidnightBedroomTrapShort,
   MIDNIGHT_BEDROOM_TRAP_DURATION,
 } from './scenes/MidnightBedroomTrapShort';
+import {
+  CrushClosetTrapShort,
+  CRUSH_CLOSET_TRAP_DURATION,
+} from './scenes/CrushClosetTrapShort';
 import {RobloxShowcase} from './scenes/RobloxShowcase';
 import {ShowcaseOutfitsWide, ShowcaseStillsPortrait} from './scenes/ShowcaseStills';
 import {
@@ -50,6 +55,18 @@ import {
   DynamicStoryShort,
   DYNAMIC_STORY_DURATION,
 } from './scenes/DynamicStoryShort';
+import {
+  SerializedSagaShort,
+  SERIALIZED_SAGA_DURATION,
+} from './scenes/SerializedSagaShort';
+import {
+  ShadowDealShort,
+  SHADOW_DEAL_DURATION,
+} from './scenes/ShadowDealShort';
+import {
+  CheatRobotShort,
+  CHEAT_ROBOT_DURATION,
+} from './scenes/CheatRobotShort';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -159,6 +176,22 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="CrushClosetTrapShort"
+        component={CrushClosetTrapShort}
+        durationInFrames={CRUSH_CLOSET_TRAP_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Floor151Short"
+        component={Floor151Short}
+        durationInFrames={FLOOR151_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="RobloxShowcase"
         component={RobloxShowcase}
         durationInFrames={180}
@@ -194,6 +227,30 @@ export const RemotionRoot: React.FC = () => {
         id="DynamicStoryShort"
         component={DynamicStoryShort}
         durationInFrames={DYNAMIC_STORY_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SerializedSagaShort"
+        component={SerializedSagaShort}
+        durationInFrames={SERIALIZED_SAGA_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ShadowDealShort"
+        component={ShadowDealShort}
+        durationInFrames={SHADOW_DEAL_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CheatRobotShort"
+        component={CheatRobotShort}
+        durationInFrames={CHEAT_ROBOT_DURATION}
         fps={30}
         width={1080}
         height={1920}

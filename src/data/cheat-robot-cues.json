@@ -1,0 +1,1523 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 82.745,
+  "durationInFrames": 2483,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "classroom",
+      "speaker": "narrator",
+      "text": "The rich kid stole my project, so my robot ruined him.",
+      "startFrame": 5,
+      "endFrame": 79,
+      "startSec": 0.16,
+      "endSec": 2.621
+    },
+    {
+      "id": "class_1",
+      "scene": "classroom",
+      "speaker": "trent",
+      "text": "Nice box, nerd. My dad bought me first place already.",
+      "startFrame": 81,
+      "endFrame": 158,
+      "startSec": 2.696,
+      "endSec": 5.276
+    },
+    {
+      "id": "class_2",
+      "scene": "classroom",
+      "speaker": "leo",
+      "text": "Keep the plastic trophy, Trent. You will need it tonight.",
+      "startFrame": 161,
+      "endFrame": 222,
+      "startSec": 5.351,
+      "endSec": 7.384
+    },
+    {
+      "id": "class_3",
+      "scene": "classroom",
+      "speaker": "narrator",
+      "text": "Trent grabbed my notes and kicked my table to the floor.",
+      "startFrame": 224,
+      "endFrame": 290,
+      "startSec": 7.459,
+      "endSec": 9.67
+    },
+    {
+      "id": "class_4",
+      "scene": "classroom",
+      "speaker": "maya",
+      "text": "Leo, he took your whole science project! Tell the teacher!",
+      "startFrame": 292,
+      "endFrame": 355,
+      "startSec": 9.745,
+      "endSec": 11.82
+    },
+    {
+      "id": "class_5",
+      "scene": "classroom",
+      "speaker": "leo",
+      "text": "No need, Maya. I have a better helper waiting at home.",
+      "startFrame": 357,
+      "endFrame": 420,
+      "startSec": 11.895,
+      "endSec": 14.009
+    },
+    {
+      "id": "room_1",
+      "scene": "bedroom",
+      "speaker": "narrator",
+      "text": "That night, I opened my secret desk in my bedroom.",
+      "startFrame": 423,
+      "endFrame": 481,
+      "startSec": 14.084,
+      "endSec": 16.018
+    },
+    {
+      "id": "room_2",
+      "scene": "bedroom",
+      "speaker": "narrator",
+      "text": "I powered up Beep Nine, a smart robot I built myself.",
+      "startFrame": 483,
+      "endFrame": 557,
+      "startSec": 16.093,
+      "endSec": 18.56
+    },
+    {
+      "id": "robot_1",
+      "scene": "bedroom",
+      "speaker": "robot",
+      "text": "Power online, Leo. Who are we teaching a lesson today?",
+      "startFrame": 559,
+      "endFrame": 618,
+      "startSec": 18.635,
+      "endSec": 20.592
+    },
+    {
+      "id": "leo_plan_1",
+      "scene": "bedroom",
+      "speaker": "leo",
+      "text": "Trent stole my work. I want you to scan his phone.",
+      "startFrame": 620,
+      "endFrame": 678,
+      "startSec": 20.667,
+      "endSec": 22.599
+    },
+    {
+      "id": "robot_2",
+      "scene": "bedroom",
+      "speaker": "robot",
+      "text": "Easy job. Where will he be hiding tomorrow morning?",
+      "startFrame": 680,
+      "endFrame": 731,
+      "startSec": 22.674,
+      "endSec": 24.37
+    },
+    {
+      "id": "robot_3",
+      "scene": "bedroom",
+      "speaker": "robot",
+      "text": "Loading voice scanner and big screen hack right now.",
+      "startFrame": 733,
+      "endFrame": 785,
+      "startSec": 24.445,
+      "endSec": 26.165
+    },
+    {
+      "id": "leo_plan_2",
+      "scene": "bedroom",
+      "speaker": "leo",
+      "text": "In the school hall, bragging to every kid he sees.",
+      "startFrame": 787,
+      "endFrame": 844,
+      "startSec": 26.24,
+      "endSec": 28.148
+    },
+    {
+      "id": "hall_1",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "The next morning, Trent walked down the school hall like a king.",
+      "startFrame": 847,
+      "endFrame": 914,
+      "startSec": 28.223,
+      "endSec": 30.478
+    },
+    {
+      "id": "hall_2",
+      "scene": "hallway",
+      "speaker": "trent",
+      "text": "Look at this gold cup! I am the smartest kid here!",
+      "startFrame": 917,
+      "endFrame": 979,
+      "startSec": 30.553,
+      "endSec": 32.644
+    },
+    {
+      "id": "hall_3",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "Then heavy metal steps echoed from the end of the hall.",
+      "startFrame": 982,
+      "endFrame": 1045,
+      "startSec": 32.719,
+      "endSec": 34.82
+    },
+    {
+      "id": "hall_4",
+      "scene": "hallway",
+      "speaker": "maya",
+      "text": "Whoa! What is that blue robot walking right toward us?!",
+      "startFrame": 1047,
+      "endFrame": 1105,
+      "startSec": 34.895,
+      "endSec": 36.823
+    },
+    {
+      "id": "hall_5",
+      "scene": "hallway",
+      "speaker": "robot",
+      "text": "Target found. Scanning Trent's backpack and phone now.",
+      "startFrame": 1107,
+      "endFrame": 1164,
+      "startSec": 36.898,
+      "endSec": 38.794
+    },
+    {
+      "id": "hall_6",
+      "scene": "hallway",
+      "speaker": "trent",
+      "text": "HEY! Get this tin can away from me right now!",
+      "startFrame": 1166,
+      "endFrame": 1219,
+      "startSec": 38.869,
+      "endSec": 40.623
+    },
+    {
+      "id": "hall_6b",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "Every kid pulled out their phone and started filming Trent.",
+      "startFrame": 1221,
+      "endFrame": 1287,
+      "startSec": 40.698,
+      "endSec": 42.905
+    },
+    {
+      "id": "hall_7",
+      "scene": "hallway",
+      "speaker": "leo",
+      "text": "Careful, Trent. My robot is live on every school screen.",
+      "startFrame": 1289,
+      "endFrame": 1363,
+      "startSec": 42.98,
+      "endSec": 45.44
+    },
+    {
+      "id": "vip_1",
+      "scene": "vip",
+      "speaker": "narrator",
+      "text": "Trent panicked and ran inside the Principal's VIP room.",
+      "startFrame": 1365,
+      "endFrame": 1438,
+      "startSec": 45.515,
+      "endSec": 47.922
+    },
+    {
+      "id": "vip_2",
+      "scene": "vip",
+      "speaker": "trent",
+      "text": "Lock the door! That crazy robot is trying to ruin me!",
+      "startFrame": 1440,
+      "endFrame": 1508,
+      "startSec": 47.997,
+      "endSec": 50.273
+    },
+    {
+      "id": "vip_3",
+      "scene": "vip",
+      "speaker": "principal",
+      "text": "Relax, Trent. Nobody without a VIP pass gets in here.",
+      "startFrame": 1510,
+      "endFrame": 1597,
+      "startSec": 50.348,
+      "endSec": 53.233
+    },
+    {
+      "id": "vip_4",
+      "scene": "vip",
+      "speaker": "narrator",
+      "text": "Suddenly, the big VIP screen behind them flashed bright blue.",
+      "startFrame": 1599,
+      "endFrame": 1675,
+      "startSec": 53.308,
+      "endSec": 55.823
+    },
+    {
+      "id": "vip_5",
+      "scene": "vip",
+      "speaker": "robot",
+      "text": "Access granted. Playing Trent's voice note from last night.",
+      "startFrame": 1677,
+      "endFrame": 1741,
+      "startSec": 55.898,
+      "endSec": 58.028
+    },
+    {
+      "id": "vip_5b",
+      "scene": "vip",
+      "speaker": "narrator",
+      "text": "Trent's own voice came out of the giant VIP speakers.",
+      "startFrame": 1743,
+      "endFrame": 1809,
+      "startSec": 58.103,
+      "endSec": 60.301
+    },
+    {
+      "id": "vip_6",
+      "scene": "vip",
+      "speaker": "trent",
+      "text": "Wait, turn it off! Do not play that in front of him!",
+      "startFrame": 1811,
+      "endFrame": 1870,
+      "startSec": 60.376,
+      "endSec": 62.319
+    },
+    {
+      "id": "vip_7",
+      "scene": "vip",
+      "speaker": "principal",
+      "text": "You stole Leo's project AND lied to my face?!",
+      "startFrame": 1872,
+      "endFrame": 1934,
+      "startSec": 62.394,
+      "endSec": 64.459
+    },
+    {
+      "id": "vip_8",
+      "scene": "vip",
+      "speaker": "leo",
+      "text": "Even your VIP scanner knows who built the real robot.",
+      "startFrame": 1936,
+      "endFrame": 2008,
+      "startSec": 64.534,
+      "endSec": 66.941
+    },
+    {
+      "id": "vip_9",
+      "scene": "vip",
+      "speaker": "trent",
+      "text": "Please! Do not kick me out! My dad will be so mad!",
+      "startFrame": 2010,
+      "endFrame": 2073,
+      "startSec": 67.016,
+      "endSec": 69.107
+    },
+    {
+      "id": "vip_10",
+      "scene": "vip",
+      "speaker": "principal",
+      "text": "Give Leo his trophy back, and pack your bags right now.",
+      "startFrame": 2075,
+      "endFrame": 2151,
+      "startSec": 69.182,
+      "endSec": 71.694
+    },
+    {
+      "id": "ext_1",
+      "scene": "school_ext",
+      "speaker": "narrator",
+      "text": "Minutes later, Trent walked out the front doors in shame.",
+      "startFrame": 2153,
+      "endFrame": 2216,
+      "startSec": 71.769,
+      "endSec": 73.879
+    },
+    {
+      "id": "ext_1b",
+      "scene": "school_ext",
+      "speaker": "trent",
+      "text": "Wait until my dad hears about this stupid robot!",
+      "startFrame": 2219,
+      "endFrame": 2279,
+      "startSec": 73.954,
+      "endSec": 75.983
+    },
+    {
+      "id": "ext_2",
+      "scene": "school_ext",
+      "speaker": "maya",
+      "text": "You actually beat him with a robot! That was awesome!",
+      "startFrame": 2282,
+      "endFrame": 2338,
+      "startSec": 76.058,
+      "endSec": 77.93
+    },
+    {
+      "id": "ext_3",
+      "scene": "school_ext",
+      "speaker": "robot",
+      "text": "Mission complete, Leo. First place belongs to you now.",
+      "startFrame": 2340,
+      "endFrame": 2401,
+      "startSec": 78.005,
+      "endSec": 80.019
+    },
+    {
+      "id": "ext_4",
+      "scene": "school_ext",
+      "speaker": "leo",
+      "text": "Good work, buddy. Never mess with the quiet kid.",
+      "startFrame": 2403,
+      "endFrame": 2456,
+      "startSec": 80.094,
+      "endSec": 81.87
+    }
+  ],
+  "captions": [
+    {
+      "text": "The rich kid",
+      "startFrame": 5,
+      "endFrame": 22,
+      "highlight": false
+    },
+    {
+      "text": "stole my",
+      "startFrame": 22,
+      "endFrame": 33,
+      "highlight": false
+    },
+    {
+      "text": "project, so",
+      "startFrame": 33,
+      "endFrame": 50,
+      "highlight": false
+    },
+    {
+      "text": "my robot ruined",
+      "startFrame": 50,
+      "endFrame": 72,
+      "highlight": false
+    },
+    {
+      "text": "him.",
+      "startFrame": 72,
+      "endFrame": 79,
+      "highlight": false
+    },
+    {
+      "text": "Nice box,",
+      "startFrame": 81,
+      "endFrame": 95,
+      "highlight": false
+    },
+    {
+      "text": "nerd. My",
+      "startFrame": 95,
+      "endFrame": 107,
+      "highlight": false
+    },
+    {
+      "text": "dad bought",
+      "startFrame": 107,
+      "endFrame": 123,
+      "highlight": false
+    },
+    {
+      "text": "me first",
+      "startFrame": 123,
+      "endFrame": 135,
+      "highlight": false
+    },
+    {
+      "text": "place already.",
+      "startFrame": 135,
+      "endFrame": 158,
+      "highlight": false
+    },
+    {
+      "text": "Keep the",
+      "startFrame": 161,
+      "endFrame": 169,
+      "highlight": false
+    },
+    {
+      "text": "plastic trophy,",
+      "startFrame": 169,
+      "endFrame": 187,
+      "highlight": false
+    },
+    {
+      "text": "Trent. You",
+      "startFrame": 187,
+      "endFrame": 199,
+      "highlight": false
+    },
+    {
+      "text": "will need",
+      "startFrame": 199,
+      "endFrame": 209,
+      "highlight": false
+    },
+    {
+      "text": "it tonight.",
+      "startFrame": 209,
+      "endFrame": 222,
+      "highlight": false
+    },
+    {
+      "text": "Trent grabbed",
+      "startFrame": 224,
+      "endFrame": 241,
+      "highlight": false
+    },
+    {
+      "text": "my notes and",
+      "startFrame": 241,
+      "endFrame": 255,
+      "highlight": false
+    },
+    {
+      "text": "kicked my",
+      "startFrame": 255,
+      "endFrame": 267,
+      "highlight": false
+    },
+    {
+      "text": "table to",
+      "startFrame": 267,
+      "endFrame": 277,
+      "highlight": false
+    },
+    {
+      "text": "the floor.",
+      "startFrame": 277,
+      "endFrame": 290,
+      "highlight": false
+    },
+    {
+      "text": "Leo, he",
+      "startFrame": 292,
+      "endFrame": 300,
+      "highlight": false
+    },
+    {
+      "text": "took your",
+      "startFrame": 300,
+      "endFrame": 310,
+      "highlight": false
+    },
+    {
+      "text": "whole science",
+      "startFrame": 310,
+      "endFrame": 325,
+      "highlight": false
+    },
+    {
+      "text": "project! Tell",
+      "startFrame": 325,
+      "endFrame": 341,
+      "highlight": false
+    },
+    {
+      "text": "the teacher!",
+      "startFrame": 341,
+      "endFrame": 355,
+      "highlight": false
+    },
+    {
+      "text": "No need,",
+      "startFrame": 357,
+      "endFrame": 367,
+      "highlight": false
+    },
+    {
+      "text": "Maya. I",
+      "startFrame": 367,
+      "endFrame": 376,
+      "highlight": false
+    },
+    {
+      "text": "have a",
+      "startFrame": 376,
+      "endFrame": 383,
+      "highlight": false
+    },
+    {
+      "text": "better helper",
+      "startFrame": 383,
+      "endFrame": 400,
+      "highlight": false
+    },
+    {
+      "text": "waiting at",
+      "startFrame": 400,
+      "endFrame": 413,
+      "highlight": false
+    },
+    {
+      "text": "home.",
+      "startFrame": 413,
+      "endFrame": 420,
+      "highlight": false
+    },
+    {
+      "text": "That night,",
+      "startFrame": 423,
+      "endFrame": 437,
+      "highlight": false
+    },
+    {
+      "text": "I opened",
+      "startFrame": 437,
+      "endFrame": 447,
+      "highlight": false
+    },
+    {
+      "text": "my secret desk",
+      "startFrame": 447,
+      "endFrame": 464,
+      "highlight": false
+    },
+    {
+      "text": "in my bedroom.",
+      "startFrame": 464,
+      "endFrame": 481,
+      "highlight": false
+    },
+    {
+      "text": "I powered",
+      "startFrame": 483,
+      "endFrame": 497,
+      "highlight": false
+    },
+    {
+      "text": "up Beep",
+      "startFrame": 497,
+      "endFrame": 507,
+      "highlight": false
+    },
+    {
+      "text": "Nine, a",
+      "startFrame": 507,
+      "endFrame": 517,
+      "highlight": false
+    },
+    {
+      "text": "smart robot",
+      "startFrame": 517,
+      "endFrame": 534,
+      "highlight": false
+    },
+    {
+      "text": "I built",
+      "startFrame": 534,
+      "endFrame": 545,
+      "highlight": false
+    },
+    {
+      "text": "myself.",
+      "startFrame": 545,
+      "endFrame": 557,
+      "highlight": false
+    },
+    {
+      "text": "Power online,",
+      "startFrame": 559,
+      "endFrame": 575,
+      "highlight": false
+    },
+    {
+      "text": "Leo. Who",
+      "startFrame": 575,
+      "endFrame": 584,
+      "highlight": false
+    },
+    {
+      "text": "are we teaching",
+      "startFrame": 584,
+      "endFrame": 601,
+      "highlight": false
+    },
+    {
+      "text": "a lesson today?",
+      "startFrame": 601,
+      "endFrame": 618,
+      "highlight": false
+    },
+    {
+      "text": "Trent stole",
+      "startFrame": 620,
+      "endFrame": 635,
+      "highlight": false
+    },
+    {
+      "text": "my work. I",
+      "startFrame": 635,
+      "endFrame": 646,
+      "highlight": false
+    },
+    {
+      "text": "want you",
+      "startFrame": 646,
+      "endFrame": 656,
+      "highlight": false
+    },
+    {
+      "text": "to scan his",
+      "startFrame": 656,
+      "endFrame": 669,
+      "highlight": false
+    },
+    {
+      "text": "phone.",
+      "startFrame": 669,
+      "endFrame": 678,
+      "highlight": false
+    },
+    {
+      "text": "Easy job.",
+      "startFrame": 680,
+      "endFrame": 690,
+      "highlight": false
+    },
+    {
+      "text": "Where will",
+      "startFrame": 690,
+      "endFrame": 700,
+      "highlight": false
+    },
+    {
+      "text": "he be",
+      "startFrame": 700,
+      "endFrame": 705,
+      "highlight": false
+    },
+    {
+      "text": "hiding tomorrow",
+      "startFrame": 705,
+      "endFrame": 722,
+      "highlight": false
+    },
+    {
+      "text": "morning?",
+      "startFrame": 722,
+      "endFrame": 731,
+      "highlight": false
+    },
+    {
+      "text": "Loading voice",
+      "startFrame": 733,
+      "endFrame": 747,
+      "highlight": false
+    },
+    {
+      "text": "scanner and",
+      "startFrame": 747,
+      "endFrame": 759,
+      "highlight": false
+    },
+    {
+      "text": "big screen",
+      "startFrame": 759,
+      "endFrame": 770,
+      "highlight": false
+    },
+    {
+      "text": "hack right",
+      "startFrame": 770,
+      "endFrame": 780,
+      "highlight": false
+    },
+    {
+      "text": "now.",
+      "startFrame": 780,
+      "endFrame": 785,
+      "highlight": false
+    },
+    {
+      "text": "In the school",
+      "startFrame": 787,
+      "endFrame": 803,
+      "highlight": false
+    },
+    {
+      "text": "hall, bragging",
+      "startFrame": 803,
+      "endFrame": 821,
+      "highlight": false
+    },
+    {
+      "text": "to every kid",
+      "startFrame": 821,
+      "endFrame": 835,
+      "highlight": false
+    },
+    {
+      "text": "he sees.",
+      "startFrame": 835,
+      "endFrame": 844,
+      "highlight": false
+    },
+    {
+      "text": "The next morning,",
+      "startFrame": 847,
+      "endFrame": 866,
+      "highlight": false
+    },
+    {
+      "text": "Trent walked",
+      "startFrame": 866,
+      "endFrame": 880,
+      "highlight": false
+    },
+    {
+      "text": "down the",
+      "startFrame": 880,
+      "endFrame": 889,
+      "highlight": false
+    },
+    {
+      "text": "school hall",
+      "startFrame": 889,
+      "endFrame": 902,
+      "highlight": false
+    },
+    {
+      "text": "like a",
+      "startFrame": 902,
+      "endFrame": 908,
+      "highlight": false
+    },
+    {
+      "text": "king.",
+      "startFrame": 908,
+      "endFrame": 914,
+      "highlight": false
+    },
+    {
+      "text": "Look at",
+      "startFrame": 917,
+      "endFrame": 926,
+      "highlight": false
+    },
+    {
+      "text": "this gold",
+      "startFrame": 926,
+      "endFrame": 939,
+      "highlight": false
+    },
+    {
+      "text": "cup! I",
+      "startFrame": 939,
+      "endFrame": 946,
+      "highlight": false
+    },
+    {
+      "text": "am the",
+      "startFrame": 946,
+      "endFrame": 954,
+      "highlight": false
+    },
+    {
+      "text": "smartest kid",
+      "startFrame": 954,
+      "endFrame": 971,
+      "highlight": false
+    },
+    {
+      "text": "here!",
+      "startFrame": 971,
+      "endFrame": 979,
+      "highlight": false
+    },
+    {
+      "text": "Then heavy",
+      "startFrame": 982,
+      "endFrame": 994,
+      "highlight": false
+    },
+    {
+      "text": "metal steps",
+      "startFrame": 994,
+      "endFrame": 1008,
+      "highlight": false
+    },
+    {
+      "text": "echoed from",
+      "startFrame": 1008,
+      "endFrame": 1022,
+      "highlight": false
+    },
+    {
+      "text": "the end of",
+      "startFrame": 1022,
+      "endFrame": 1033,
+      "highlight": false
+    },
+    {
+      "text": "the hall.",
+      "startFrame": 1033,
+      "endFrame": 1045,
+      "highlight": false
+    },
+    {
+      "text": "Whoa! What",
+      "startFrame": 1047,
+      "endFrame": 1058,
+      "highlight": false
+    },
+    {
+      "text": "is that blue",
+      "startFrame": 1058,
+      "endFrame": 1071,
+      "highlight": false
+    },
+    {
+      "text": "robot walking",
+      "startFrame": 1071,
+      "endFrame": 1086,
+      "highlight": false
+    },
+    {
+      "text": "right toward",
+      "startFrame": 1086,
+      "endFrame": 1100,
+      "highlight": false
+    },
+    {
+      "text": "us?!",
+      "startFrame": 1100,
+      "endFrame": 1105,
+      "highlight": false
+    },
+    {
+      "text": "Target found.",
+      "startFrame": 1107,
+      "endFrame": 1121,
+      "highlight": false
+    },
+    {
+      "text": "Scanning",
+      "startFrame": 1121,
+      "endFrame": 1131,
+      "highlight": false
+    },
+    {
+      "text": "Trent's",
+      "startFrame": 1131,
+      "endFrame": 1140,
+      "highlight": false
+    },
+    {
+      "text": "backpack and",
+      "startFrame": 1140,
+      "endFrame": 1153,
+      "highlight": false
+    },
+    {
+      "text": "phone now.",
+      "startFrame": 1153,
+      "endFrame": 1164,
+      "highlight": false
+    },
+    {
+      "text": "HEY!",
+      "startFrame": 1166,
+      "endFrame": 1172,
+      "highlight": true
+    },
+    {
+      "text": "Get this",
+      "startFrame": 1172,
+      "endFrame": 1182,
+      "highlight": false
+    },
+    {
+      "text": "tin can",
+      "startFrame": 1182,
+      "endFrame": 1191,
+      "highlight": false
+    },
+    {
+      "text": "away from",
+      "startFrame": 1191,
+      "endFrame": 1203,
+      "highlight": false
+    },
+    {
+      "text": "me right",
+      "startFrame": 1203,
+      "endFrame": 1213,
+      "highlight": false
+    },
+    {
+      "text": "now!",
+      "startFrame": 1213,
+      "endFrame": 1219,
+      "highlight": false
+    },
+    {
+      "text": "Every kid",
+      "startFrame": 1221,
+      "endFrame": 1232,
+      "highlight": false
+    },
+    {
+      "text": "pulled out",
+      "startFrame": 1232,
+      "endFrame": 1243,
+      "highlight": false
+    },
+    {
+      "text": "their phone",
+      "startFrame": 1243,
+      "endFrame": 1257,
+      "highlight": false
+    },
+    {
+      "text": "and started",
+      "startFrame": 1257,
+      "endFrame": 1270,
+      "highlight": false
+    },
+    {
+      "text": "filming Trent.",
+      "startFrame": 1270,
+      "endFrame": 1287,
+      "highlight": false
+    },
+    {
+      "text": "Careful, Trent.",
+      "startFrame": 1289,
+      "endFrame": 1311,
+      "highlight": false
+    },
+    {
+      "text": "My robot is",
+      "startFrame": 1311,
+      "endFrame": 1326,
+      "highlight": false
+    },
+    {
+      "text": "live on",
+      "startFrame": 1326,
+      "endFrame": 1335,
+      "highlight": false
+    },
+    {
+      "text": "every school",
+      "startFrame": 1335,
+      "endFrame": 1352,
+      "highlight": false
+    },
+    {
+      "text": "screen.",
+      "startFrame": 1352,
+      "endFrame": 1363,
+      "highlight": false
+    },
+    {
+      "text": "Trent panicked",
+      "startFrame": 1365,
+      "endFrame": 1385,
+      "highlight": false
+    },
+    {
+      "text": "and ran inside",
+      "startFrame": 1385,
+      "endFrame": 1404,
+      "highlight": false
+    },
+    {
+      "text": "the Principal's",
+      "startFrame": 1404,
+      "endFrame": 1425,
+      "highlight": false
+    },
+    {
+      "text": "VIP",
+      "startFrame": 1425,
+      "endFrame": 1430,
+      "highlight": true
+    },
+    {
+      "text": "room.",
+      "startFrame": 1430,
+      "endFrame": 1438,
+      "highlight": false
+    },
+    {
+      "text": "Lock the",
+      "startFrame": 1440,
+      "endFrame": 1451,
+      "highlight": false
+    },
+    {
+      "text": "door! That",
+      "startFrame": 1451,
+      "endFrame": 1465,
+      "highlight": false
+    },
+    {
+      "text": "crazy robot",
+      "startFrame": 1465,
+      "endFrame": 1481,
+      "highlight": false
+    },
+    {
+      "text": "is trying to",
+      "startFrame": 1481,
+      "endFrame": 1497,
+      "highlight": false
+    },
+    {
+      "text": "ruin me!",
+      "startFrame": 1497,
+      "endFrame": 1508,
+      "highlight": false
+    },
+    {
+      "text": "Relax, Trent.",
+      "startFrame": 1510,
+      "endFrame": 1534,
+      "highlight": false
+    },
+    {
+      "text": "Nobody without",
+      "startFrame": 1534,
+      "endFrame": 1559,
+      "highlight": false
+    },
+    {
+      "text": "a",
+      "startFrame": 1559,
+      "endFrame": 1562,
+      "highlight": false
+    },
+    {
+      "text": "VIP",
+      "startFrame": 1562,
+      "endFrame": 1568,
+      "highlight": true
+    },
+    {
+      "text": "pass gets",
+      "startFrame": 1568,
+      "endFrame": 1584,
+      "highlight": false
+    },
+    {
+      "text": "in here.",
+      "startFrame": 1584,
+      "endFrame": 1597,
+      "highlight": false
+    },
+    {
+      "text": "Suddenly, the",
+      "startFrame": 1599,
+      "endFrame": 1617,
+      "highlight": false
+    },
+    {
+      "text": "big",
+      "startFrame": 1617,
+      "endFrame": 1621,
+      "highlight": false
+    },
+    {
+      "text": "VIP",
+      "startFrame": 1621,
+      "endFrame": 1625,
+      "highlight": true
+    },
+    {
+      "text": "screen behind",
+      "startFrame": 1625,
+      "endFrame": 1643,
+      "highlight": false
+    },
+    {
+      "text": "them flashed",
+      "startFrame": 1643,
+      "endFrame": 1659,
+      "highlight": false
+    },
+    {
+      "text": "bright blue.",
+      "startFrame": 1659,
+      "endFrame": 1675,
+      "highlight": false
+    },
+    {
+      "text": "Access granted.",
+      "startFrame": 1677,
+      "endFrame": 1694,
+      "highlight": false
+    },
+    {
+      "text": "Playing Trent's",
+      "startFrame": 1694,
+      "endFrame": 1712,
+      "highlight": false
+    },
+    {
+      "text": "voice note",
+      "startFrame": 1712,
+      "endFrame": 1723,
+      "highlight": false
+    },
+    {
+      "text": "from last",
+      "startFrame": 1723,
+      "endFrame": 1733,
+      "highlight": false
+    },
+    {
+      "text": "night.",
+      "startFrame": 1733,
+      "endFrame": 1741,
+      "highlight": false
+    },
+    {
+      "text": "Trent's own",
+      "startFrame": 1743,
+      "endFrame": 1758,
+      "highlight": false
+    },
+    {
+      "text": "voice came",
+      "startFrame": 1758,
+      "endFrame": 1772,
+      "highlight": false
+    },
+    {
+      "text": "out of",
+      "startFrame": 1772,
+      "endFrame": 1779,
+      "highlight": false
+    },
+    {
+      "text": "the giant",
+      "startFrame": 1779,
+      "endFrame": 1791,
+      "highlight": false
+    },
+    {
+      "text": "VIP",
+      "startFrame": 1791,
+      "endFrame": 1796,
+      "highlight": true
+    },
+    {
+      "text": "speakers.",
+      "startFrame": 1796,
+      "endFrame": 1809,
+      "highlight": false
+    },
+    {
+      "text": "Wait, turn",
+      "startFrame": 1811,
+      "endFrame": 1824,
+      "highlight": false
+    },
+    {
+      "text": "it off!",
+      "startFrame": 1824,
+      "endFrame": 1833,
+      "highlight": false
+    },
+    {
+      "text": "Do not",
+      "startFrame": 1833,
+      "endFrame": 1840,
+      "highlight": false
+    },
+    {
+      "text": "play that",
+      "startFrame": 1840,
+      "endFrame": 1851,
+      "highlight": false
+    },
+    {
+      "text": "in front of",
+      "startFrame": 1851,
+      "endFrame": 1864,
+      "highlight": false
+    },
+    {
+      "text": "him!",
+      "startFrame": 1864,
+      "endFrame": 1870,
+      "highlight": false
+    },
+    {
+      "text": "You stole",
+      "startFrame": 1872,
+      "endFrame": 1885,
+      "highlight": false
+    },
+    {
+      "text": "Leo's project",
+      "startFrame": 1885,
+      "endFrame": 1905,
+      "highlight": false
+    },
+    {
+      "text": "AND",
+      "startFrame": 1905,
+      "endFrame": 1910,
+      "highlight": true
+    },
+    {
+      "text": "lied to",
+      "startFrame": 1910,
+      "endFrame": 1920,
+      "highlight": false
+    },
+    {
+      "text": "my face?!",
+      "startFrame": 1920,
+      "endFrame": 1934,
+      "highlight": false
+    },
+    {
+      "text": "Even your",
+      "startFrame": 1936,
+      "endFrame": 1949,
+      "highlight": false
+    },
+    {
+      "text": "VIP",
+      "startFrame": 1949,
+      "endFrame": 1954,
+      "highlight": true
+    },
+    {
+      "text": "scanner knows",
+      "startFrame": 1954,
+      "endFrame": 1974,
+      "highlight": false
+    },
+    {
+      "text": "who built",
+      "startFrame": 1974,
+      "endFrame": 1987,
+      "highlight": false
+    },
+    {
+      "text": "the real robot.",
+      "startFrame": 1987,
+      "endFrame": 2008,
+      "highlight": false
+    },
+    {
+      "text": "Please! Do",
+      "startFrame": 2010,
+      "endFrame": 2025,
+      "highlight": false
+    },
+    {
+      "text": "not kick me",
+      "startFrame": 2025,
+      "endFrame": 2039,
+      "highlight": false
+    },
+    {
+      "text": "out! My",
+      "startFrame": 2039,
+      "endFrame": 2049,
+      "highlight": false
+    },
+    {
+      "text": "dad will",
+      "startFrame": 2049,
+      "endFrame": 2060,
+      "highlight": false
+    },
+    {
+      "text": "be so",
+      "startFrame": 2060,
+      "endFrame": 2067,
+      "highlight": false
+    },
+    {
+      "text": "mad!",
+      "startFrame": 2067,
+      "endFrame": 2073,
+      "highlight": false
+    },
+    {
+      "text": "Give Leo",
+      "startFrame": 2075,
+      "endFrame": 2087,
+      "highlight": false
+    },
+    {
+      "text": "his trophy back,",
+      "startFrame": 2087,
+      "endFrame": 2111,
+      "highlight": false
+    },
+    {
+      "text": "and pack your",
+      "startFrame": 2111,
+      "endFrame": 2129,
+      "highlight": false
+    },
+    {
+      "text": "bags right",
+      "startFrame": 2129,
+      "endFrame": 2144,
+      "highlight": false
+    },
+    {
+      "text": "now.",
+      "startFrame": 2144,
+      "endFrame": 2151,
+      "highlight": false
+    },
+    {
+      "text": "Minutes later,",
+      "startFrame": 2153,
+      "endFrame": 2170,
+      "highlight": false
+    },
+    {
+      "text": "Trent walked",
+      "startFrame": 2170,
+      "endFrame": 2185,
+      "highlight": false
+    },
+    {
+      "text": "out the",
+      "startFrame": 2185,
+      "endFrame": 2193,
+      "highlight": false
+    },
+    {
+      "text": "front doors",
+      "startFrame": 2193,
+      "endFrame": 2206,
+      "highlight": false
+    },
+    {
+      "text": "in shame.",
+      "startFrame": 2206,
+      "endFrame": 2216,
+      "highlight": false
+    },
+    {
+      "text": "Wait until",
+      "startFrame": 2219,
+      "endFrame": 2232,
+      "highlight": false
+    },
+    {
+      "text": "my dad hears",
+      "startFrame": 2232,
+      "endFrame": 2248,
+      "highlight": false
+    },
+    {
+      "text": "about this",
+      "startFrame": 2248,
+      "endFrame": 2261,
+      "highlight": false
+    },
+    {
+      "text": "stupid robot!",
+      "startFrame": 2261,
+      "endFrame": 2279,
+      "highlight": false
+    },
+    {
+      "text": "You actually",
+      "startFrame": 2282,
+      "endFrame": 2296,
+      "highlight": false
+    },
+    {
+      "text": "beat him",
+      "startFrame": 2296,
+      "endFrame": 2305,
+      "highlight": false
+    },
+    {
+      "text": "with a",
+      "startFrame": 2305,
+      "endFrame": 2311,
+      "highlight": false
+    },
+    {
+      "text": "robot! That",
+      "startFrame": 2311,
+      "endFrame": 2324,
+      "highlight": false
+    },
+    {
+      "text": "was awesome!",
+      "startFrame": 2324,
+      "endFrame": 2338,
+      "highlight": false
+    },
+    {
+      "text": "Mission",
+      "startFrame": 2340,
+      "endFrame": 2349,
+      "highlight": false
+    },
+    {
+      "text": "complete, Leo.",
+      "startFrame": 2349,
+      "endFrame": 2366,
+      "highlight": false
+    },
+    {
+      "text": "First place",
+      "startFrame": 2366,
+      "endFrame": 2380,
+      "highlight": false
+    },
+    {
+      "text": "belongs to",
+      "startFrame": 2380,
+      "endFrame": 2391,
+      "highlight": false
+    },
+    {
+      "text": "you now.",
+      "startFrame": 2391,
+      "endFrame": 2401,
+      "highlight": false
+    },
+    {
+      "text": "Good work,",
+      "startFrame": 2403,
+      "endFrame": 2415,
+      "highlight": false
+    },
+    {
+      "text": "buddy. Never",
+      "startFrame": 2415,
+      "endFrame": 2429,
+      "highlight": false
+    },
+    {
+      "text": "mess with",
+      "startFrame": 2429,
+      "endFrame": 2440,
+      "highlight": false
+    },
+    {
+      "text": "the quiet kid.",
+      "startFrame": 2440,
+      "endFrame": 2456,
+      "highlight": false
+    }
+  ]
+}

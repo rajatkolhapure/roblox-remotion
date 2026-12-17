@@ -1,0 +1,657 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 34.483,
+  "durationInFrames": 1035,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "lounge",
+      "speaker": "narrator",
+      "text": "My crush dragged me into the dark lounge\u2014and locked the door.",
+      "startFrame": 5,
+      "endFrame": 79,
+      "startSec": 0.16,
+      "endSec": 2.647
+    },
+    {
+      "id": "setup_1",
+      "scene": "lounge",
+      "speaker": "maya",
+      "text": "Shh. Jax thinks we're sneaking around\u2014watch his locker on my tablet.",
+      "startFrame": 82,
+      "endFrame": 172,
+      "startSec": 2.722,
+      "endSec": 5.742
+    },
+    {
+      "id": "setup_2",
+      "scene": "lounge",
+      "speaker": "kai",
+      "text": "Let him brag. The locker mic is already wired to the hallway.",
+      "startFrame": 175,
+      "endFrame": 243,
+      "startSec": 5.817,
+      "endSec": 8.09
+    },
+    {
+      "id": "hall_1",
+      "scene": "hallway",
+      "speaker": "jax",
+      "text": "PRINCIPAL VANCE! KAI STOLE THE TROPHY\u2014CHECK HIS LOCKER!",
+      "startFrame": 245,
+      "endFrame": 314,
+      "startSec": 8.165,
+      "endSec": 10.459
+    },
+    {
+      "id": "hall_2",
+      "scene": "hallway",
+      "speaker": "principal",
+      "text": "Unlock it right now. Expulsion is one click away.",
+      "startFrame": 316,
+      "endFrame": 389,
+      "startSec": 10.534,
+      "endSec": 12.978
+    },
+    {
+      "id": "hall_2b",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "Everyone in the hallway leaned in, waiting for Kai to get busted.",
+      "startFrame": 392,
+      "endFrame": 470,
+      "startSec": 13.053,
+      "endSec": 15.667
+    },
+    {
+      "id": "hall_3",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "They swung Kai's locker open\u2014and found nothing but a juice box.",
+      "startFrame": 472,
+      "endFrame": 556,
+      "startSec": 15.742,
+      "endSec": 18.534
+    },
+    {
+      "id": "hall_4",
+      "scene": "hallway",
+      "speaker": "jax",
+      "text": "Wait\u2014WHAT?! I literally put the trophy in there myself!",
+      "startFrame": 558,
+      "endFrame": 617,
+      "startSec": 18.609,
+      "endSec": 20.562
+    },
+    {
+      "id": "twist_1",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "The whole hallway froze\u2014and the lounge door clicked open.",
+      "startFrame": 619,
+      "endFrame": 689,
+      "startSec": 20.637,
+      "endSec": 22.977
+    },
+    {
+      "id": "twist_2",
+      "scene": "hallway",
+      "speaker": "kai",
+      "text": "Thanks for confessing on live mic, Jax. Maya's dad heard everything.",
+      "startFrame": 692,
+      "endFrame": 775,
+      "startSec": 23.052,
+      "endSec": 25.828
+    },
+    {
+      "id": "climax_1",
+      "scene": "hallway",
+      "speaker": "principal",
+      "text": "YOU FRAMED HIM?! JAX, MY OFFICE. RIGHT NOW!",
+      "startFrame": 777,
+      "endFrame": 836,
+      "startSec": 25.903,
+      "endSec": 27.862
+    },
+    {
+      "id": "climax_2",
+      "scene": "hallway",
+      "speaker": "jax",
+      "text": "NO! IT WAS JUST A PRANK! PLEASE!",
+      "startFrame": 838,
+      "endFrame": 882,
+      "startSec": 27.937,
+      "endSec": 29.391
+    },
+    {
+      "id": "finale_1",
+      "scene": "hallway",
+      "speaker": "maya",
+      "text": "Next time, don't mess with the Principal's favorite student.",
+      "startFrame": 884,
+      "endFrame": 943,
+      "startSec": 29.466,
+      "endSec": 31.444
+    },
+    {
+      "id": "finale_2",
+      "scene": "hallway",
+      "speaker": "kai",
+      "text": "Case closed\u2014and yes, Maya, I'll take that coffee now.",
+      "startFrame": 946,
+      "endFrame": 1008,
+      "startSec": 31.519,
+      "endSec": 33.608
+    }
+  ],
+  "captions": [
+    {
+      "text": "My crush dragged",
+      "startFrame": 5,
+      "endFrame": 26,
+      "highlight": false
+    },
+    {
+      "text": "me into",
+      "startFrame": 26,
+      "endFrame": 35,
+      "highlight": false
+    },
+    {
+      "text": "the dark lounge",
+      "startFrame": 35,
+      "endFrame": 54,
+      "highlight": false
+    },
+    {
+      "text": "and locked the",
+      "startFrame": 54,
+      "endFrame": 72,
+      "highlight": false
+    },
+    {
+      "text": "door.",
+      "startFrame": 72,
+      "endFrame": 79,
+      "highlight": false
+    },
+    {
+      "text": "Shh. Jax",
+      "startFrame": 82,
+      "endFrame": 93,
+      "highlight": false
+    },
+    {
+      "text": "thinks we're",
+      "startFrame": 93,
+      "endFrame": 110,
+      "highlight": false
+    },
+    {
+      "text": "sneaking around",
+      "startFrame": 110,
+      "endFrame": 133,
+      "highlight": false
+    },
+    {
+      "text": "watch his",
+      "startFrame": 133,
+      "endFrame": 145,
+      "highlight": false
+    },
+    {
+      "text": "locker on",
+      "startFrame": 145,
+      "endFrame": 158,
+      "highlight": false
+    },
+    {
+      "text": "my tablet.",
+      "startFrame": 158,
+      "endFrame": 172,
+      "highlight": false
+    },
+    {
+      "text": "Let him",
+      "startFrame": 175,
+      "endFrame": 183,
+      "highlight": false
+    },
+    {
+      "text": "brag. The",
+      "startFrame": 183,
+      "endFrame": 194,
+      "highlight": false
+    },
+    {
+      "text": "locker mic",
+      "startFrame": 194,
+      "endFrame": 206,
+      "highlight": false
+    },
+    {
+      "text": "is already wired",
+      "startFrame": 206,
+      "endFrame": 225,
+      "highlight": false
+    },
+    {
+      "text": "to the hallway.",
+      "startFrame": 225,
+      "endFrame": 243,
+      "highlight": false
+    },
+    {
+      "text": "PRINCIPAL",
+      "startFrame": 245,
+      "endFrame": 258,
+      "highlight": true
+    },
+    {
+      "text": "VANCE!",
+      "startFrame": 258,
+      "endFrame": 267,
+      "highlight": true
+    },
+    {
+      "text": "KAI",
+      "startFrame": 267,
+      "endFrame": 271,
+      "highlight": true
+    },
+    {
+      "text": "STOLE",
+      "startFrame": 271,
+      "endFrame": 279,
+      "highlight": true
+    },
+    {
+      "text": "THE",
+      "startFrame": 279,
+      "endFrame": 283,
+      "highlight": true
+    },
+    {
+      "text": "TROPHY",
+      "startFrame": 283,
+      "endFrame": 292,
+      "highlight": true
+    },
+    {
+      "text": "CHECK",
+      "startFrame": 292,
+      "endFrame": 299,
+      "highlight": true
+    },
+    {
+      "text": "HIS",
+      "startFrame": 299,
+      "endFrame": 304,
+      "highlight": true
+    },
+    {
+      "text": "LOCKER!",
+      "startFrame": 304,
+      "endFrame": 314,
+      "highlight": true
+    },
+    {
+      "text": "Unlock it",
+      "startFrame": 316,
+      "endFrame": 330,
+      "highlight": false
+    },
+    {
+      "text": "right now.",
+      "startFrame": 330,
+      "endFrame": 346,
+      "highlight": false
+    },
+    {
+      "text": "Expulsion is",
+      "startFrame": 346,
+      "endFrame": 366,
+      "highlight": false
+    },
+    {
+      "text": "one click",
+      "startFrame": 366,
+      "endFrame": 380,
+      "highlight": false
+    },
+    {
+      "text": "away.",
+      "startFrame": 380,
+      "endFrame": 389,
+      "highlight": false
+    },
+    {
+      "text": "Everyone in",
+      "startFrame": 392,
+      "endFrame": 406,
+      "highlight": false
+    },
+    {
+      "text": "the hallway",
+      "startFrame": 406,
+      "endFrame": 421,
+      "highlight": false
+    },
+    {
+      "text": "leaned in,",
+      "startFrame": 421,
+      "endFrame": 434,
+      "highlight": false
+    },
+    {
+      "text": "waiting for",
+      "startFrame": 434,
+      "endFrame": 448,
+      "highlight": false
+    },
+    {
+      "text": "Kai to",
+      "startFrame": 448,
+      "endFrame": 455,
+      "highlight": false
+    },
+    {
+      "text": "get busted.",
+      "startFrame": 455,
+      "endFrame": 470,
+      "highlight": false
+    },
+    {
+      "text": "They swung",
+      "startFrame": 472,
+      "endFrame": 487,
+      "highlight": false
+    },
+    {
+      "text": "Kai's locker",
+      "startFrame": 487,
+      "endFrame": 504,
+      "highlight": false
+    },
+    {
+      "text": "open and",
+      "startFrame": 504,
+      "endFrame": 516,
+      "highlight": false
+    },
+    {
+      "text": "found nothing",
+      "startFrame": 516,
+      "endFrame": 535,
+      "highlight": false
+    },
+    {
+      "text": "but a juice",
+      "startFrame": 535,
+      "endFrame": 550,
+      "highlight": false
+    },
+    {
+      "text": "box.",
+      "startFrame": 550,
+      "endFrame": 556,
+      "highlight": false
+    },
+    {
+      "text": "Wait",
+      "startFrame": 558,
+      "endFrame": 563,
+      "highlight": false
+    },
+    {
+      "text": "WHAT?!",
+      "startFrame": 563,
+      "endFrame": 571,
+      "highlight": true
+    },
+    {
+      "text": "I literally",
+      "startFrame": 571,
+      "endFrame": 584,
+      "highlight": false
+    },
+    {
+      "text": "put the",
+      "startFrame": 584,
+      "endFrame": 591,
+      "highlight": false
+    },
+    {
+      "text": "trophy in",
+      "startFrame": 591,
+      "endFrame": 602,
+      "highlight": false
+    },
+    {
+      "text": "there myself!",
+      "startFrame": 602,
+      "endFrame": 617,
+      "highlight": false
+    },
+    {
+      "text": "The whole hallway",
+      "startFrame": 619,
+      "endFrame": 641,
+      "highlight": false
+    },
+    {
+      "text": "froze and",
+      "startFrame": 641,
+      "endFrame": 653,
+      "highlight": false
+    },
+    {
+      "text": "the lounge door",
+      "startFrame": 653,
+      "endFrame": 672,
+      "highlight": false
+    },
+    {
+      "text": "clicked open.",
+      "startFrame": 672,
+      "endFrame": 689,
+      "highlight": false
+    },
+    {
+      "text": "Thanks for",
+      "startFrame": 692,
+      "endFrame": 704,
+      "highlight": false
+    },
+    {
+      "text": "confessing on",
+      "startFrame": 704,
+      "endFrame": 722,
+      "highlight": false
+    },
+    {
+      "text": "live mic,",
+      "startFrame": 722,
+      "endFrame": 733,
+      "highlight": false
+    },
+    {
+      "text": "Jax. Maya's",
+      "startFrame": 733,
+      "endFrame": 748,
+      "highlight": false
+    },
+    {
+      "text": "dad heard",
+      "startFrame": 748,
+      "endFrame": 759,
+      "highlight": false
+    },
+    {
+      "text": "everything.",
+      "startFrame": 759,
+      "endFrame": 775,
+      "highlight": false
+    },
+    {
+      "text": "YOU",
+      "startFrame": 777,
+      "endFrame": 782,
+      "highlight": true
+    },
+    {
+      "text": "FRAMED",
+      "startFrame": 782,
+      "endFrame": 792,
+      "highlight": true
+    },
+    {
+      "text": "HIM?!",
+      "startFrame": 792,
+      "endFrame": 800,
+      "highlight": true
+    },
+    {
+      "text": "JAX,",
+      "startFrame": 800,
+      "endFrame": 806,
+      "highlight": true
+    },
+    {
+      "text": "MY",
+      "startFrame": 806,
+      "endFrame": 810,
+      "highlight": true
+    },
+    {
+      "text": "OFFICE.",
+      "startFrame": 810,
+      "endFrame": 821,
+      "highlight": true
+    },
+    {
+      "text": "RIGHT",
+      "startFrame": 821,
+      "endFrame": 829,
+      "highlight": true
+    },
+    {
+      "text": "NOW!",
+      "startFrame": 829,
+      "endFrame": 836,
+      "highlight": true
+    },
+    {
+      "text": "NO!",
+      "startFrame": 838,
+      "endFrame": 843,
+      "highlight": true
+    },
+    {
+      "text": "IT",
+      "startFrame": 843,
+      "endFrame": 846,
+      "highlight": true
+    },
+    {
+      "text": "WAS",
+      "startFrame": 846,
+      "endFrame": 851,
+      "highlight": true
+    },
+    {
+      "text": "JUST",
+      "startFrame": 851,
+      "endFrame": 857,
+      "highlight": true
+    },
+    {
+      "text": "A",
+      "startFrame": 857,
+      "endFrame": 861,
+      "highlight": false
+    },
+    {
+      "text": "PRANK!",
+      "startFrame": 861,
+      "endFrame": 870,
+      "highlight": true
+    },
+    {
+      "text": "PLEASE!",
+      "startFrame": 870,
+      "endFrame": 882,
+      "highlight": true
+    },
+    {
+      "text": "Next time,",
+      "startFrame": 884,
+      "endFrame": 894,
+      "highlight": false
+    },
+    {
+      "text": "don't mess",
+      "startFrame": 894,
+      "endFrame": 905,
+      "highlight": false
+    },
+    {
+      "text": "with the",
+      "startFrame": 905,
+      "endFrame": 913,
+      "highlight": false
+    },
+    {
+      "text": "Principal's",
+      "startFrame": 913,
+      "endFrame": 925,
+      "highlight": false
+    },
+    {
+      "text": "favorite",
+      "startFrame": 925,
+      "endFrame": 934,
+      "highlight": false
+    },
+    {
+      "text": "student.",
+      "startFrame": 934,
+      "endFrame": 943,
+      "highlight": false
+    },
+    {
+      "text": "Case closed",
+      "startFrame": 946,
+      "endFrame": 960,
+      "highlight": false
+    },
+    {
+      "text": "and yes, Maya,",
+      "startFrame": 960,
+      "endFrame": 977,
+      "highlight": false
+    },
+    {
+      "text": "I'll take",
+      "startFrame": 977,
+      "endFrame": 988,
+      "highlight": false
+    },
+    {
+      "text": "that coffee",
+      "startFrame": 988,
+      "endFrame": 1003,
+      "highlight": false
+    },
+    {
+      "text": "now.",
+      "startFrame": 1003,
+      "endFrame": 1008,
+      "highlight": false
+    }
+  ]
+}

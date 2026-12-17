@@ -178,13 +178,14 @@ export const VisualQualityTest: React.FC = () => {
 
                 {/* Police Officer (transforms to demon archetype in night shot showcase) */}
                 <RobloxSeedCharacter
+                  key={isNight ? 'officer-demon' : 'officer-human'}
                   outfit="Police_Blue"
                   hatPath={isNight ? null : 'assets/accessories/hats/Police_Hat_14.glb'}
                   face="neutral"
                   archetype={isNight ? 'demon' : 'human'}
                   emissiveEyes={isNight ? '#38bdf8' : undefined}
                   outfitTrim={{collar: true, belt: true, cuffs: true}}
-                  pose="crossedArms"
+                  pose={isNight ? 'talk' : 'crossedArms'}
                   position={OFFICER_POS}
                   rotation={[0, -0.45, 0]}
                   rimLight={isNight}

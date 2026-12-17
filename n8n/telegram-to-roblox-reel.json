@@ -1,0 +1,480 @@
+{
+  "name": "Telegram to Roblox Reel Factory (3-Option Picker)",
+  "nodes": [
+    {
+      "parameters": {
+        "updates": [
+          "message",
+          "callback_query"
+        ],
+        "additionalFields": {}
+      },
+      "id": "4a547cd7-b9f2-40a9-8a90-228be6a969ab",
+      "name": "Telegram Trigger",
+      "type": "n8n-nodes-base.telegramTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        -1100,
+        120
+      ],
+      "webhookId": "b8c9d0e1-1111-4222-8333-444455556666",
+      "credentials": {
+        "telegramApi": {
+          "id": "4h1d72aLAF6IW2IC",
+          "name": "Telegram account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "cond-is-callback",
+              "leftValue": "={{ Boolean($json.callback_query) }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "11111111-2222-4333-8444-555555550001",
+      "name": "IF Button Tap",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        -860,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "x-goog-api-key",
+              "value": "YOUR_GEMINI_API_KEY"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  \"contents\": [\n    {\n      \"role\": \"user\",\n      \"parts\": [\n        {\n          \"text\": \"You are the Capability Gatekeeper & Creative Director for an automated 9:16 Roblox 3D Storytelling Shorts/Reels Factory.\\n\\nSUPPORTED CAPABILITIES (STRICT):\\n- Video Format: 9:16 vertical (1080x1920, 30fps) 3D Roblox storytelling Shorts/Reels ONLY.\\n- Characters: Human R6 Roblox characters ONLY (120 human presets, 2 to 4 characters per story). NO robots, demons, angels, monsters, aliens, beasts, cyborgs, or SCP anomalies.\\n- Scenes: 126 Roblox 3D scenes across 21 base locations (RobloxTown, SchoolExterior, SchoolHallway, SchoolClassroom, SchoolBasement, DanielBedroom, MansionNeighborhood, MansionInterior, MayorsVault, VIPLounge, BakeryInterior, SecretAuraFarm, SecretSleepBunker, IndoorLoungeCorner, SCPContainmentLab, CyberNeonArena, ShadowForest, CelestialSanctuary, CrystalAbyss, SinTowerStreet, InvertedAbyssBasement). Each base location has 6 mood variants (_Day, _Sunset, _Night, _Neon, _GoldenHour, _Stormy).\\n- Genres: teen_outsmart, cyber_sci_fi, mystery_thriller, luxury_flex, school_drama, action_heist, comedy_chaos.\\n- Story Tones: auto, funny_savage, dramatic_twist, wholesome_karma, creepy_mystery, chaotic_school.\\n- Durations: auto, short_30s (30s), medium_45s (45s), long_60s (60s). Maximum supported length is 90s.\\n- Kokoro TTS Voices (5): am_adam_helium (default helium male), am_adam_normal (normal male), af_heart_fast (fast female), bm_george_deep (deep British male), bf_emma_crisp (crisp British female).\\n- Caption Styles (4): classic_pop, bold_yellow, neon_cyan, minimal_clean.\\n- Time of Day: auto, day, sunset, night, neon_night.\\n- Additional Options (options_json): character_count (integer 2-4), camera_style (dynamic_cut | cinematic_orbit | handheld_fast | dramatic_zoom), ending_style (twist | karma | cliffhanger | mic_drop).\\n\\nMANDATORY REJECTION RULES (return supported: false with clear reason):\\n1. NSFW, explicit, gore, or unsafe content.\\n2. 16:9 landscape, widescreen, or horizontal video requests.\\n3. Live-action footage, real photos, 2D anime, or non-Roblox 3D styles.\\n4. Copyrighted music, licensed songs, or custom external audio tracks.\\n5. Celebrity voice cloning or any voice outside the 5 Kokoro voices.\\n6. Videos longer than 90 seconds.\\n7. Non-human characters: robots, demons, angels, monsters, aliens, beasts, cyborgs, or SCPs.\\n8. Empty, /start, or non-story/non-video requests.\\n\\nIf the request is open-ended (e.g. 'make a reel', 'surprise me', 'give me 3 options', or a 1-2 word topic), supported MUST be true and you MUST invent and ENHANCE 3 distinct, punchy viral Roblox Shorts concepts (each with a strong 0-second hook <12 words, confident/clever MC, and a clear twist/payoff, varying the genre, scene, or tone across the 3 options).\\n\\nUSER REQUEST:\\n\" + ($json.message?.text || $json.message?.caption || \"\") + \"\\n\\nRespond ONLY with valid JSON matching this exact schema:\\n{\\n  \\\"supported\\\": boolean,\\n  \\\"reason\\\": \\\"string (empty if supported; concise explanation if false)\\\",\\n  \\\"options\\\": [\\n    {\\n      \\\"title\\\": \\\"Short 3-5 word catchy title\\\",\\n      \\\"custom_topic\\\": \\\"2-3 sentence enhanced story brief with 0s hook, clever MC, and twist\\\",\\n      \\\"genre\\\": \\\"teen_outsmart | cyber_sci_fi | mystery_thriller | luxury_flex | school_drama | action_heist | comedy_chaos\\\",\\n      \\\"start_location\\\": \\\"scene ID or base location\\\",\\n      \\\"story_tone\\\": \\\"funny_savage | dramatic_twist | wholesome_karma | creepy_mystery | chaotic_school\\\",\\n      \\\"duration_preset\\\": \\\"short_30s | medium_45s | long_60s\\\",\\n      \\\"voice_style\\\": \\\"am_adam_helium | am_adam_normal | af_heart_fast | bm_george_deep | bf_emma_crisp\\\",\\n      \\\"caption_style\\\": \\\"classic_pop | bold_yellow | neon_cyan | minimal_clean\\\",\\n      \\\"time_of_day\\\": \\\"day | sunset | night | neon_night\\\",\\n      \\\"skip_upload\\\": false,\\n      \\\"options_json\\\": {\\n        \\\"character_count\\\": 3,\\n        \\\"camera_style\\\": \\\"dynamic_cut\\\",\\n        \\\"ending_style\\\": \\\"twist\\\"\\n      }\\n    }\\n  ]\\n}\"\n        }\n      ]\n    }\n  ],\n  \"generationConfig\": {\n    \"temperature\": 0.5,\n    \"responseMimeType\": \"application/json\"\n  }\n}) }}",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "07e793a2-422a-4dad-b34b-6a4d3d104e21",
+      "name": "Gemini Capability Gatekeeper",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -600,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const triggerMsg = $('Telegram Trigger').first().json.message || {};\nconst chatId = triggerMsg.chat?.id ?? '';\nconst messageId = triggerMsg.message_id ?? '';\nconst rawUserText = (triggerMsg.text || triggerMsg.caption || '').trim();\n\nconst VALID_GENRES = new Set([\n  '',\n  'teen_outsmart',\n  'cyber_sci_fi',\n  'mystery_thriller',\n  'luxury_flex',\n  'school_drama',\n  'action_heist',\n  'comedy_chaos',\n]);\nconst VALID_TONES = new Set([\n  'auto',\n  'funny_savage',\n  'dramatic_twist',\n  'wholesome_karma',\n  'creepy_mystery',\n  'chaotic_school',\n]);\nconst VALID_DURATIONS = new Set(['auto', 'short_30s', 'medium_45s', 'long_60s']);\nconst VALID_VOICES = new Set([\n  'am_adam_helium',\n  'am_adam_normal',\n  'af_heart_fast',\n  'bm_george_deep',\n  'bf_emma_crisp',\n]);\nconst VALID_CAPTIONS = new Set(['classic_pop', 'bold_yellow', 'neon_cyan', 'minimal_clean']);\nconst VALID_TIMES = new Set(['auto', 'day', 'sunset', 'night', 'neon_night']);\nconst VALID_CAMERA_STYLES = new Set([\n  'dynamic_cut',\n  'cinematic_orbit',\n  'handheld_fast',\n  'dramatic_zoom',\n]);\nconst VALID_ENDING_STYLES = new Set(['twist', 'karma', 'cliffhanger', 'mic_drop']);\n\nconst geminiResponse = $input.first().json;\nconst rawText = geminiResponse?.candidates?.[0]?.content?.parts?.[0]?.text || '';\n\nlet parsed;\ntry {\n  const cleaned = rawText\n    .replace(/^```(?:json)?\\s*/i, '')\n    .replace(/```\\s*$/i, '')\n    .trim();\n  parsed = JSON.parse(cleaned);\n} catch (err) {\n  return [\n    {\n      json: {\n        supported: false,\n        reason: 'Could not parse capability check response from Gemini. Please rephrase your reel idea.',\n        chat_id: chatId,\n        message_id: messageId,\n      },\n    },\n  ];\n}\n\nconst supported = parsed?.supported === true;\nconst reason = typeof parsed?.reason === 'string' && parsed.reason.trim()\n  ? parsed.reason.trim()\n  : 'Requested feature is not supported by the Roblox Reel Factory.';\n\nconst rawOptions = Array.isArray(parsed?.options) ? parsed.options.slice(0, 3) : [];\nif (!supported || rawOptions.length === 0) {\n  return [\n    {\n      json: {\n        supported: false,\n        reason: !supported ? reason : 'Gemini did not return 3 reel options. Please try again.',\n        chat_id: chatId,\n        message_id: messageId,\n      },\n    },\n  ];\n}\n\nconst sanitizeOption = (opt, idx) => {\n  const rawOpts = opt.options_json && typeof opt.options_json === 'object' ? opt.options_json : {};\n  const rawCharCount = Number(rawOpts.character_count);\n  const characterCount = Number.isFinite(rawCharCount)\n    ? Math.min(4, Math.max(2, Math.round(rawCharCount)))\n    : 3;\n  const cameraStyle = VALID_CAMERA_STYLES.has(rawOpts.camera_style) ? rawOpts.camera_style : 'dynamic_cut';\n  const endingStyle = VALID_ENDING_STYLES.has(rawOpts.ending_style) ? rawOpts.ending_style : 'twist';\n  const optionsObj = {\n    character_count: characterCount,\n    camera_style: cameraStyle,\n    ending_style: endingStyle,\n  };\n  return {\n    title: (typeof opt.title === 'string' && opt.title.trim()) ? opt.title.trim() : `Option ${idx + 1}`,\n    inputs: {\n      custom_topic: (typeof opt.custom_topic === 'string' && opt.custom_topic.trim())\n        ? opt.custom_topic.trim()\n        : rawUserText,\n      genre: VALID_GENRES.has(opt.genre) ? opt.genre : '',\n      start_location: typeof opt.start_location === 'string' ? opt.start_location.trim() : '',\n      story_tone: VALID_TONES.has(opt.story_tone) ? opt.story_tone : 'auto',\n      duration_preset: VALID_DURATIONS.has(opt.duration_preset) ? opt.duration_preset : 'auto',\n      voice_style: VALID_VOICES.has(opt.voice_style) ? opt.voice_style : 'am_adam_helium',\n      caption_style: VALID_CAPTIONS.has(opt.caption_style) ? opt.caption_style : 'classic_pop',\n      time_of_day: VALID_TIMES.has(opt.time_of_day) ? opt.time_of_day : 'auto',\n      skip_upload: Boolean(opt.skip_upload === true),\n      options_json: JSON.stringify(optionsObj),\n    },\n    options_parsed: optionsObj,\n  };\n};\n\nconst options = rawOptions.map(sanitizeOption);\nconst reqId = Date.now().toString(36);\nconst store = $getWorkflowStaticData('global');\nstore.pending = store.pending || {};\nstore.pending[reqId] = { chatId, options, createdAt: Date.now() };\n\n// Keep only latest 20 pending requests in static memory\nconst keys = Object.keys(store.pending);\nif (keys.length > 20) {\n  keys.slice(0, keys.length - 20).forEach((k) => delete store.pending[k]);\n}\n\nreturn [\n  {\n    json: {\n      supported: true,\n      req_id: reqId,\n      chat_id: chatId,\n      message_id: messageId,\n      options,\n    },\n  },\n];"
+      },
+      "id": "d901c008-15fc-4d14-9165-9d2cc8d0918f",
+      "name": "Parse & Save 3 Options",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -360,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "cond-supported-true",
+              "leftValue": "={{ $json.supported }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "1aa0114d-ddcb-49dc-86e0-c1f1ff81e46c",
+      "name": "IF Supported",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        -120,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chat_id }}",
+        "text": "={{ (() => { const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); const pretty = (s, fb = 'Auto') => { const v = String(s ?? '').trim(); return v ? v.replace(/_/g, ' ').replace(/\\b\\w/g, (c) => c.toUpperCase()) : fb; }; const opts = $json.options || []; return '🎬 <b>Pick a Reel Concept</b>\\n\\n' + opts.map((o, i) => '<b>' + (i + 1) + '. ' + esc(o.title) + '</b>\\n<blockquote>' + esc(o.inputs.custom_topic) + '</blockquote>\\n<i>' + esc(pretty(o.inputs.genre)) + ' • ' + esc(o.inputs.start_location || 'Auto') + ' • ' + esc(pretty(o.inputs.story_tone)) + ' • ' + esc(pretty(o.inputs.duration_preset)) + '</i>').join('\\n\\n'); })() }}",
+        "replyMarkup": "inlineKeyboard",
+        "inlineKeyboard": {
+          "rows": [
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "={{ '1️⃣ ' + ($json.options[0]?.title || 'Option 1').slice(0, 22) }}",
+                    "additionalFields": {
+                      "callback_data": "={{ 'pick:' + $json.req_id + ':0' }}"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "={{ '2️⃣ ' + ($json.options[1]?.title || 'Option 2').slice(0, 22) }}",
+                    "additionalFields": {
+                      "callback_data": "={{ 'pick:' + $json.req_id + ':1' }}"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "row": {
+                "buttons": [
+                  {
+                    "text": "={{ '3️⃣ ' + ($json.options[2]?.title || 'Option 3').slice(0, 22) }}",
+                    "additionalFields": {
+                      "callback_data": "={{ 'pick:' + $json.req_id + ':2' }}"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML",
+          "reply_to_message_id": "={{ $json.message_id }}"
+        }
+      },
+      "id": "22222222-3333-4444-8555-666666660002",
+      "name": "Send 3 Reel Options",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        140,
+        140
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "4h1d72aLAF6IW2IC",
+          "name": "Telegram account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chat_id }}",
+        "text": "={{ (() => { const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); return '🚫 <b>Request Not Supported</b>\\n\\n<blockquote>' + esc($json.reason) + '</blockquote>\\n\\n<b>What you can request:</b>\\n• <b>Format:</b> 9:16 vertical Roblox 3D Shorts (30s / 45s / 60s, max 90s)\\n• <b>Characters:</b> 2–4 Roblox R6 humans (no robots, demons, or angels)\\n• <b>Scenes:</b> 126 Roblox 3D scenes across 21 locations\\n• <b>Genres:</b> Teen Outsmart, Cyber Sci-Fi, Mystery, Luxury Flex, School Drama, Heist, Comedy\\n• <b>Tones:</b> Funny/Savage, Dramatic Twist, Wholesome Karma, Creepy Mystery, Chaotic School\\n• <b>Voices:</b> Helium Male, Normal Male, Fast Female, Deep British Male, Crisp British Female\\n• <b>Captions:</b> Classic Pop, Bold Yellow, Neon Cyan, Minimal Clean\\n• <b>Lighting:</b> Day, Sunset, Night, Neon Night\\n• <b>Extras:</b> Character count (2–4), camera style, ending style'; })() }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML",
+          "reply_to_message_id": "={{ $json.message_id }}"
+        }
+      },
+      "id": "a0f3fc0a-9be6-4dc1-82ad-08b300e44021",
+      "name": "Reply Unsupported",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        140,
+        380
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "4h1d72aLAF6IW2IC",
+          "name": "Telegram account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const cb = $('Telegram Trigger').first().json.callback_query || {};\nconst data = String(cb.data || '');\nconst chatId = cb.message?.chat?.id ?? cb.from?.id ?? '';\nconst messageId = cb.message?.message_id ?? '';\n\nconst match = data.match(/^pick:([^:]+):(\\d+)$/);\nif (!match) {\n  return [{ json: { found: false, chat_id: chatId, message_id: messageId, reason: 'Invalid selection.' } }];\n}\n\nconst reqId = match[1];\nconst idx = Number(match[2]);\nconst store = $getWorkflowStaticData('global');\nconst entry = store.pending?.[reqId];\nconst chosen = entry?.options?.[idx];\n\nif (!chosen) {\n  return [{ json: { found: false, chat_id: chatId, message_id: messageId, reason: 'This option expired. Please send your reel idea again.' } }];\n}\n\nreturn [\n  {\n    json: {\n      found: true,\n      chat_id: chatId,\n      message_id: messageId,\n      title: chosen.title,\n      inputs: chosen.inputs,\n      options_parsed: chosen.options_parsed,\n    },\n  },\n];"
+      },
+      "id": "33333333-4444-4555-8666-777777770003",
+      "name": "Load Chosen Option",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -600,
+        -60
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "cond-option-found",
+              "leftValue": "={{ $json.found }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "44444444-5555-4666-8777-888888880004",
+      "name": "IF Option Found",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        -360,
+        -60
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.github.com/repos/rajatkolhapure/roblox-remotion/actions/workflows/daily-reels.yml/dispatches",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_GITHUB_PAT"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  \"ref\": \"main\",\n  \"inputs\": {\n    \"custom_topic\": $json.inputs.custom_topic,\n    \"genre\": $json.inputs.genre,\n    \"start_location\": $json.inputs.start_location,\n    \"story_tone\": $json.inputs.story_tone,\n    \"duration_preset\": $json.inputs.duration_preset,\n    \"voice_style\": $json.inputs.voice_style,\n    \"caption_style\": $json.inputs.caption_style,\n    \"time_of_day\": $json.inputs.time_of_day,\n    \"skip_upload\": $json.inputs.skip_upload,\n    \"options_json\": $json.inputs.options_json\n  }\n}) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "ccb69cc5-949f-4f74-bad9-f2b98e1709c8",
+      "name": "Trigger GitHub Workflow",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -120,
+        -140
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $('Load Chosen Option').first().json.chat_id }}",
+        "text": "={{ (() => { const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); const pretty = (s, fb = 'Auto') => { const v = String(s ?? '').trim(); return v ? v.replace(/_/g, ' ').replace(/\\b\\w/g, (c) => c.toUpperCase()) : fb; }; const p = $('Load Chosen Option').first().json; const i = p.inputs; const o = p.options_parsed || {}; return '🎬 <b>Reel Queued: ' + esc(p.title) + '</b>\\n\\n<blockquote>' + esc(i.custom_topic) + '</blockquote>\\n\\n• <b>Genre:</b> ' + esc(pretty(i.genre)) + '\\n• <b>Scene:</b> ' + esc(i.start_location || 'Auto') + '\\n• <b>Tone:</b> ' + esc(pretty(i.story_tone)) + ' • <b>Length:</b> ' + esc(pretty(i.duration_preset)) + '\\n• <b>Voice:</b> ' + esc(pretty(i.voice_style)) + '\\n• <b>Captions:</b> ' + esc(pretty(i.caption_style)) + ' • <b>Lighting:</b> ' + esc(pretty(i.time_of_day)) + '\\n• <b>Cast &amp; Camera:</b> ' + esc(o.character_count || 3) + ' chars • ' + esc(pretty(o.camera_style)) + ' • ' + esc(pretty(o.ending_style)); })() }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML",
+          "reply_to_message_id": "={{ $('Load Chosen Option').first().json.message_id }}"
+        }
+      },
+      "id": "417a79ee-f5c6-47ff-aecb-9731634c2e13",
+      "name": "Reply Reel Queued",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        140,
+        -140
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "4h1d72aLAF6IW2IC",
+          "name": "Telegram account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chat_id }}",
+        "text": "={{ '⚠️ ' + $json.reason }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "reply_to_message_id": "={{ $json.message_id }}"
+        }
+      },
+      "id": "55555555-6666-4777-8888-999999990005",
+      "name": "Reply Expired",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        -120,
+        40
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "4h1d72aLAF6IW2IC",
+          "name": "Telegram account 2"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Telegram Trigger": {
+      "main": [
+        [
+          {
+            "node": "IF Button Tap",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF Button Tap": {
+      "main": [
+        [
+          {
+            "node": "Load Chosen Option",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Gemini Capability Gatekeeper",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini Capability Gatekeeper": {
+      "main": [
+        [
+          {
+            "node": "Parse & Save 3 Options",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse & Save 3 Options": {
+      "main": [
+        [
+          {
+            "node": "IF Supported",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF Supported": {
+      "main": [
+        [
+          {
+            "node": "Send 3 Reel Options",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Reply Unsupported",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Load Chosen Option": {
+      "main": [
+        [
+          {
+            "node": "IF Option Found",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF Option Found": {
+      "main": [
+        [
+          {
+            "node": "Trigger GitHub Workflow",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Reply Expired",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trigger GitHub Workflow": {
+      "main": [
+        [
+          {
+            "node": "Reply Reel Queued",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

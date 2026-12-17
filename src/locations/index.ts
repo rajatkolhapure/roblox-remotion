@@ -25,3 +25,13 @@ export {CrystalAbyss, type CrystalAbyssProps} from './CrystalAbyss';
 export {SCPContainmentLab, type SCPContainmentLabProps} from './SCPContainmentLab';
 export {CyberNeonArena, type CyberNeonArenaProps} from './CyberNeonArena';
 export {ShadowForest, type ShadowForestProps} from './ShadowForest';
+export {SinTowerStreet, type SinTowerStreetProps} from './SinTowerStreet';
+export {InvertedAbyssBasement, type InvertedAbyssBasementProps} from './InvertedAbyssBasement';
+export {
+  SCENE_VARIANTS,
+  SCENE_VARIANT_IDS,
+  resolveSceneVariant,
+  type SceneVariant,
+  type SceneMood,
+  type BaseLocationId,
+} from './sceneVariants';

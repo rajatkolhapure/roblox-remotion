@@ -41,7 +41,8 @@ export type RoomCameraId =
   | 'SchoolBasement'
   | 'VIPLounge'
   | 'CrystalAbyss'
-  | 'SCPContainmentLab';
+  | 'SCPContainmentLab'
+  | 'InvertedAbyssBasement';
 
 /**
  * Verified interior camera bounds derived directly from the wall, floor, and ceiling
@@ -182,6 +183,15 @@ export const ROOM_CAMERA_BOUNDS: Record<RoomCameraId, CameraBounds> = {
     maxY: 9.0,
     minZ: -8.2,
     maxZ: 10.5,
+  },
+  // InvertedAbyssBasement: walls at x=+-9.8 (pillars +-8.8), z=-10.5..+11.0, ceiling y=9.8
+  InvertedAbyssBasement: {
+    minX: -8.3,
+    maxX: 8.3,
+    minY: 0.9,
+    maxY: 8.4,
+    minZ: -8.8,
+    maxZ: 9.5,
   },
 };
 

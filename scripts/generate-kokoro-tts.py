@@ -1,6 +1,7 @@
 import argparse
 import json
 import math
+import os
 import re
 from pathlib import Path
 
@@ -20,9 +21,25 @@ FPS = 30
 
 # Signature Roblox Shorts voice profile:
 # Kokoro am_adam + strong tasteful helium/Alvin pitch shift (+5.2 semitones) & snappy pacing!
-DEFAULT_VOICE = "am_adam"
-DEFAULT_BASE_SPEED = 1.02
-DEFAULT_PITCH_SPEED_FACTOR = 1.35  # +5.20 semitones helium/chipmunk vibe, clearly intelligible & fast
+DEFAULT_VOICE_STYLE = "am_adam_helium"
+VOICE_PRESETS = {
+    "am_adam_helium": {"voice": "am_adam", "base_speed": 1.02, "pitch_factor": 1.35},
+    "am_adam_normal": {"voice": "am_adam", "base_speed": 1.02, "pitch_factor": 1.0},
+    "af_heart_fast": {"voice": "af_heart", "base_speed": 1.08, "pitch_factor": 1.08},
+    "bm_george_deep": {"voice": "bm_george", "base_speed": 1.0, "pitch_factor": 0.95},
+    "bf_emma_crisp": {"voice": "bf_emma", "base_speed": 1.04, "pitch_factor": 1.02},
+}
+
+DEFAULT_VOICE = VOICE_PRESETS[DEFAULT_VOICE_STYLE]["voice"]
+DEFAULT_BASE_SPEED = VOICE_PRESETS[DEFAULT_VOICE_STYLE]["base_speed"]
+DEFAULT_PITCH_SPEED_FACTOR = VOICE_PRESETS[DEFAULT_VOICE_STYLE]["pitch_factor"]  # +5.20 semitones helium/chipmunk vibe, clearly intelligible & fast
+
+
+def resolve_voice_style(raw_style: str | None) -> tuple[str, dict]:
+    key = (raw_style or "").strip().lower()
+    if key in VOICE_PRESETS:
+        return key, VOICE_PRESETS[key]
+    return DEFAULT_VOICE_STYLE, VOICE_PRESETS[DEFAULT_VOICE_STYLE]
 
 DEFAULT_BEATS = [
     {"id": "hook_1", "scene": "hook", "text": "In this town, the Mayor passed one completely absurd law.", "sfx": "gavel"},
@@ -62,6 +79,8 @@ def pitch_and_speed_shift(samples: np.ndarray, factor: float) -> np.ndarray:
     if len(samples) == 0:
         return samples.astype(np.float32)
     safe_factor = factor if (math.isfinite(factor) and factor > 0) else DEFAULT_PITCH_SPEED_FACTOR
+    if abs(safe_factor - 1.0) < 1e-4:
+        return samples.astype(np.float32)
     up = 100
     down = max(1, int(round(100 * safe_factor)))
     return resample_poly(samples.astype(np.float64), up, down).astype(np.float32)
@@ -210,11 +229,17 @@ def main():
     parser.add_argument("--script", type=str, default=None, help="Path to JSON file containing {beats: [{id, scene, text, sfx?, pitchBoost?}]}")
     parser.add_argument("--out-wav", type=str, default=str(PUBLIC_DIR / "soundtrack.wav"))
     parser.add_argument("--out-json", type=str, default=str(PUBLIC_DIR / "kokoro-cues.json"))
-    parser.add_argument("--voice", type=str, default=DEFAULT_VOICE)
-    parser.add_argument("--base-speed", type=float, default=DEFAULT_BASE_SPEED)
-    parser.add_argument("--pitch-factor", type=float, default=DEFAULT_PITCH_SPEED_FACTOR)
+    parser.add_argument("--voice-style", type=str, default=os.environ.get("VOICE_STYLE", DEFAULT_VOICE_STYLE), help="Preset voice style (am_adam_helium, am_adam_normal, af_heart_fast, bm_george_deep, bf_emma_crisp)")
+    parser.add_argument("--voice", type=str, default=None)
+    parser.add_argument("--base-speed", type=float, default=None)
+    parser.add_argument("--pitch-factor", type=float, default=None)
     parser.add_argument("--no-bgm", action="store_true", help="Skip synthetic BGM so external song can be mixed in Remotion")
     args = parser.parse_args()
+
+    voice_style, preset = resolve_voice_style(args.voice_style)
+    voice_name = args.voice if args.voice is not None else preset["voice"]
+    base_speed = args.base_speed if args.base_speed is not None else preset["base_speed"]
+    pitch_factor = args.pitch_factor if args.pitch_factor is not None else preset["pitch_factor"]
 
     beats = DEFAULT_BEATS
     if args.script:
@@ -228,7 +253,7 @@ def main():
         if not p.is_file() or p.stat().st_size < 1024:
             raise FileNotFoundError(f"Missing or corrupted Kokoro model file: {p}")
 
-    print(f"Loading Kokoro ONNX ({args.voice}, base_speed={args.base_speed}, pitch_factor={args.pitch_factor})...")
+    print(f"Loading Kokoro ONNX (style={voice_style}, voice={voice_name}, base_speed={base_speed}, pitch_factor={pitch_factor})...")
     kokoro = Kokoro(str(MODEL_PATH), str(VOICES_PATH))
 
     pause_samples = int(SR * 0.075)
@@ -247,8 +272,8 @@ def main():
         extra_pitch = float(beat.get("pitchBoost", 1.04 if beat_id == "twist_2" else 1.0))
         raw, sample_rate = kokoro.create(
             beat_text,
-            voice=beat.get("voice", args.voice),
-            speed=float(beat.get("baseSpeed", args.base_speed)),
+            voice=beat.get("voice", voice_name),
+            speed=float(beat.get("baseSpeed", base_speed)),
             lang="en-us",
         )
         raw_arr = np.asarray(raw, dtype=np.float32).reshape(-1)
@@ -256,7 +281,7 @@ def main():
             raw_arr = resample_poly(raw_arr.astype(np.float64), SR, int(sample_rate)).astype(np.float32)
 
         trimmed = trim_silence(raw_arr)
-        shifted = pitch_and_speed_shift(trimmed, args.pitch_factor * extra_pitch)
+        shifted = pitch_and_speed_shift(trimmed, pitch_factor * extra_pitch)
         if len(shifted) == 0:
             shifted = np.zeros(int(SR * 0.3), dtype=np.float32)
         peak = float(np.max(np.abs(shifted)))
@@ -328,9 +353,10 @@ def main():
         "sampleRate": SR,
         "durationInSeconds": round(total_sec, 3),
         "durationInFrames": duration_in_frames,
-        "voice": args.voice,
-        "baseSpeed": args.base_speed,
-        "pitchSpeedFactor": args.pitch_factor,
+        "voiceStyle": voice_style,
+        "voice": voice_name,
+        "baseSpeed": base_speed,
+        "pitchSpeedFactor": pitch_factor,
         "beatTimings": beat_timings,
         "captions": captions,
     }

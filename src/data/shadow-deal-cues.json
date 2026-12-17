@@ -1,0 +1,1569 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 84.488,
+  "durationInFrames": 2535,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "The school bully stole my bike, so I sold his shadow.",
+      "startFrame": 5,
+      "endFrame": 69,
+      "startSec": 0.16,
+      "endSec": 2.289
+    },
+    {
+      "id": "setup_1",
+      "scene": "school_ext",
+      "speaker": "jax",
+      "text": "Nice bike, loser. You can walk home today.",
+      "startFrame": 71,
+      "endFrame": 126,
+      "startSec": 2.364,
+      "endSec": 4.187
+    },
+    {
+      "id": "setup_2",
+      "scene": "school_ext",
+      "speaker": "leo",
+      "text": "Keep it, Jax. You will pay me back tonight.",
+      "startFrame": 128,
+      "endFrame": 175,
+      "startSec": 4.262,
+      "endSec": 5.837
+    },
+    {
+      "id": "setup_3",
+      "scene": "school_ext",
+      "speaker": "narrator",
+      "text": "Jax just laughed and rode away. He did not know my plan.",
+      "startFrame": 177,
+      "endFrame": 251,
+      "startSec": 5.912,
+      "endSec": 8.36
+    },
+    {
+      "id": "setup_4",
+      "scene": "school_ext",
+      "speaker": "maya",
+      "text": "Leo, are you okay? Jax takes things from everyone here!",
+      "startFrame": 253,
+      "endFrame": 315,
+      "startSec": 8.435,
+      "endSec": 10.491
+    },
+    {
+      "id": "setup_5",
+      "scene": "school_ext",
+      "speaker": "leo",
+      "text": "Do not worry, Maya. Watch what happens to him tomorrow.",
+      "startFrame": 317,
+      "endFrame": 386,
+      "startSec": 10.566,
+      "endSec": 12.85
+    },
+    {
+      "id": "town_1",
+      "scene": "town_night",
+      "speaker": "narrator",
+      "text": "At midnight, I walked down to the dark town square.",
+      "startFrame": 388,
+      "endFrame": 443,
+      "startSec": 12.925,
+      "endSec": 14.766
+    },
+    {
+      "id": "town_2",
+      "scene": "town_night",
+      "speaker": "narrator",
+      "text": "A tall shadow demon was waiting by the street lamp.",
+      "startFrame": 445,
+      "endFrame": 504,
+      "startSec": 14.841,
+      "endSec": 16.802
+    },
+    {
+      "id": "demon_1",
+      "scene": "town_night",
+      "speaker": "demon",
+      "text": "You called me, kid. What do you want to trade?",
+      "startFrame": 506,
+      "endFrame": 564,
+      "startSec": 16.877,
+      "endSec": 18.791
+    },
+    {
+      "id": "leo_deal",
+      "scene": "town_night",
+      "speaker": "leo",
+      "text": "Take Jax's shadow. Just give me my bike back, plus his gold.",
+      "startFrame": 566,
+      "endFrame": 645,
+      "startSec": 18.866,
+      "endSec": 21.504
+    },
+    {
+      "id": "demon_2",
+      "scene": "town_night",
+      "speaker": "demon",
+      "text": "Tell me one thing. Why do you hate this boy so much?",
+      "startFrame": 647,
+      "endFrame": 718,
+      "startSec": 21.579,
+      "endSec": 23.93
+    },
+    {
+      "id": "leo_deal_2",
+      "scene": "town_night",
+      "speaker": "leo",
+      "text": "Because he hurts weak kids. And his dad hides gold at home.",
+      "startFrame": 720,
+      "endFrame": 793,
+      "startSec": 24.005,
+      "endSec": 26.449
+    },
+    {
+      "id": "demon_3",
+      "scene": "town_night",
+      "speaker": "demon",
+      "text": "Deal. When the sun comes up, his shadow is mine.",
+      "startFrame": 796,
+      "endFrame": 859,
+      "startSec": 26.524,
+      "endSec": 28.634
+    },
+    {
+      "id": "hall_1",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "The next morning, Jax walked into the busy school hall.",
+      "startFrame": 861,
+      "endFrame": 924,
+      "startSec": 28.709,
+      "endSec": 30.812
+    },
+    {
+      "id": "hall_2",
+      "scene": "hallway",
+      "speaker": "maya",
+      "text": "Wait, Jax! Why is there no shadow under your feet?",
+      "startFrame": 927,
+      "endFrame": 981,
+      "startSec": 30.887,
+      "endSec": 32.699
+    },
+    {
+      "id": "hall_3",
+      "scene": "hallway",
+      "speaker": "jax",
+      "text": "What? Stop lying! It is just a dumb trick of the light!",
+      "startFrame": 983,
+      "endFrame": 1051,
+      "startSec": 32.774,
+      "endSec": 35.018
+    },
+    {
+      "id": "hall_3b",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "Every kid in the hall stopped and stared at the floor.",
+      "startFrame": 1053,
+      "endFrame": 1110,
+      "startSec": 35.093,
+      "endSec": 36.985
+    },
+    {
+      "id": "hall_4",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "Then the hall lights went dim, and the air turned freezing cold.",
+      "startFrame": 1112,
+      "endFrame": 1186,
+      "startSec": 37.06,
+      "endSec": 39.524
+    },
+    {
+      "id": "hall_4b",
+      "scene": "hallway",
+      "speaker": "demon",
+      "text": "Jax. Your time is up. You belong to me now.",
+      "startFrame": 1188,
+      "endFrame": 1251,
+      "startSec": 39.599,
+      "endSec": 41.701
+    },
+    {
+      "id": "hall_5",
+      "scene": "hallway",
+      "speaker": "jax",
+      "text": "NO WAY! Why is my own shadow standing in front of me?!",
+      "startFrame": 1253,
+      "endFrame": 1313,
+      "startSec": 41.776,
+      "endSec": 43.767
+    },
+    {
+      "id": "hall_6",
+      "scene": "hallway",
+      "speaker": "leo",
+      "text": "He wants what you owe him, Jax. Better start running.",
+      "startFrame": 1315,
+      "endFrame": 1375,
+      "startSec": 43.842,
+      "endSec": 45.845
+    },
+    {
+      "id": "mansion_1",
+      "scene": "mansion",
+      "speaker": "narrator",
+      "text": "Jax ran all the way home to his dad's big mansion.",
+      "startFrame": 1378,
+      "endFrame": 1440,
+      "startSec": 45.92,
+      "endSec": 47.997
+    },
+    {
+      "id": "mansion_1b",
+      "scene": "mansion",
+      "speaker": "narrator",
+      "text": "The guards tried to stop him, but Jax pushed right past.",
+      "startFrame": 1442,
+      "endFrame": 1507,
+      "startSec": 48.072,
+      "endSec": 50.23
+    },
+    {
+      "id": "mansion_2",
+      "scene": "mansion",
+      "speaker": "jax",
+      "text": "LOCK THE DOORS! Something from school is chasing me!",
+      "startFrame": 1509,
+      "endFrame": 1566,
+      "startSec": 50.305,
+      "endSec": 52.208
+    },
+    {
+      "id": "mansion_2b",
+      "scene": "mansion",
+      "speaker": "mayor",
+      "text": "Who is chasing you? I own this whole town!",
+      "startFrame": 1568,
+      "endFrame": 1630,
+      "startSec": 52.283,
+      "endSec": 54.33
+    },
+    {
+      "id": "mansion_3",
+      "scene": "mansion",
+      "speaker": "jax",
+      "text": "It is a real monster! It came straight out of the floor!",
+      "startFrame": 1632,
+      "endFrame": 1697,
+      "startSec": 54.405,
+      "endSec": 56.561
+    },
+    {
+      "id": "mansion_3b",
+      "scene": "mansion",
+      "speaker": "mayor",
+      "text": "Calm down, son. Nothing can get inside my steel vault.",
+      "startFrame": 1699,
+      "endFrame": 1780,
+      "startSec": 56.636,
+      "endSec": 59.317
+    },
+    {
+      "id": "vault_1",
+      "scene": "vault",
+      "speaker": "narrator",
+      "text": "They ran into the gold vault and slammed the heavy door shut.",
+      "startFrame": 1782,
+      "endFrame": 1851,
+      "startSec": 59.392,
+      "endSec": 61.708
+    },
+    {
+      "id": "vault_2",
+      "scene": "vault",
+      "speaker": "jax",
+      "text": "Haha! We are safe now. That shadow can never touch me here.",
+      "startFrame": 1853,
+      "endFrame": 1927,
+      "startSec": 61.783,
+      "endSec": 64.237
+    },
+    {
+      "id": "vault_2b",
+      "scene": "vault",
+      "speaker": "mayor",
+      "text": "See? Thick steel walls. Nobody knows how to get in.",
+      "startFrame": 1929,
+      "endFrame": 1999,
+      "startSec": 64.312,
+      "endSec": 66.631
+    },
+    {
+      "id": "vault_3",
+      "scene": "vault",
+      "speaker": "narrator",
+      "text": "Then they looked at the gold pile, and both of them froze.",
+      "startFrame": 2001,
+      "endFrame": 2063,
+      "startSec": 66.706,
+      "endSec": 68.774
+    },
+    {
+      "id": "vault_4",
+      "scene": "vault",
+      "speaker": "leo",
+      "text": "Surprise, Jax. I was already waiting inside.",
+      "startFrame": 2065,
+      "endFrame": 2123,
+      "startSec": 68.849,
+      "endSec": 70.77
+    },
+    {
+      "id": "vault_4b",
+      "scene": "vault",
+      "speaker": "mayor",
+      "text": "WAIT! How did a kid break into my secret vault?!",
+      "startFrame": 2125,
+      "endFrame": 2185,
+      "startSec": 70.845,
+      "endSec": 72.825
+    },
+    {
+      "id": "vault_5",
+      "scene": "vault",
+      "speaker": "leo",
+      "text": "You left the back window open, Mayor. And I brought a friend.",
+      "startFrame": 2187,
+      "endFrame": 2252,
+      "startSec": 72.9,
+      "endSec": 75.079
+    },
+    {
+      "id": "vault_5b",
+      "scene": "vault",
+      "speaker": "demon",
+      "text": "And you led me straight to your dad's gold.",
+      "startFrame": 2255,
+      "endFrame": 2304,
+      "startSec": 75.154,
+      "endSec": 76.796
+    },
+    {
+      "id": "vault_6",
+      "scene": "vault",
+      "speaker": "jax",
+      "text": "PLEASE! Take the bike! Take all my money! Just leave!",
+      "startFrame": 2306,
+      "endFrame": 2362,
+      "startSec": 76.871,
+      "endSec": 78.737
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "leo",
+      "text": "Keep the change, Jax. I only came for my bike.",
+      "startFrame": 2364,
+      "endFrame": 2426,
+      "startSec": 78.812,
+      "endSec": 80.86
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Leo walked out on top, and Jax never stole from anyone again.",
+      "startFrame": 2428,
+      "endFrame": 2508,
+      "startSec": 80.935,
+      "endSec": 83.613
+    }
+  ],
+  "captions": [
+    {
+      "text": "The school bully",
+      "startFrame": 5,
+      "endFrame": 26,
+      "highlight": false
+    },
+    {
+      "text": "stole my",
+      "startFrame": 26,
+      "endFrame": 36,
+      "highlight": false
+    },
+    {
+      "text": "bike, so",
+      "startFrame": 36,
+      "endFrame": 46,
+      "highlight": false
+    },
+    {
+      "text": "I sold",
+      "startFrame": 46,
+      "endFrame": 54,
+      "highlight": false
+    },
+    {
+      "text": "his shadow.",
+      "startFrame": 54,
+      "endFrame": 69,
+      "highlight": false
+    },
+    {
+      "text": "Nice bike,",
+      "startFrame": 71,
+      "endFrame": 85,
+      "highlight": false
+    },
+    {
+      "text": "loser. You",
+      "startFrame": 85,
+      "endFrame": 99,
+      "highlight": false
+    },
+    {
+      "text": "can walk",
+      "startFrame": 99,
+      "endFrame": 110,
+      "highlight": false
+    },
+    {
+      "text": "home today.",
+      "startFrame": 110,
+      "endFrame": 126,
+      "highlight": false
+    },
+    {
+      "text": "Keep it,",
+      "startFrame": 128,
+      "endFrame": 137,
+      "highlight": false
+    },
+    {
+      "text": "Jax. You",
+      "startFrame": 137,
+      "endFrame": 147,
+      "highlight": false
+    },
+    {
+      "text": "will pay",
+      "startFrame": 147,
+      "endFrame": 156,
+      "highlight": false
+    },
+    {
+      "text": "me back",
+      "startFrame": 156,
+      "endFrame": 164,
+      "highlight": false
+    },
+    {
+      "text": "tonight.",
+      "startFrame": 164,
+      "endFrame": 175,
+      "highlight": false
+    },
+    {
+      "text": "Jax just",
+      "startFrame": 177,
+      "endFrame": 189,
+      "highlight": false
+    },
+    {
+      "text": "laughed and",
+      "startFrame": 189,
+      "endFrame": 205,
+      "highlight": false
+    },
+    {
+      "text": "rode away.",
+      "startFrame": 205,
+      "endFrame": 220,
+      "highlight": false
+    },
+    {
+      "text": "He did",
+      "startFrame": 220,
+      "endFrame": 228,
+      "highlight": false
+    },
+    {
+      "text": "not know my",
+      "startFrame": 228,
+      "endFrame": 243,
+      "highlight": false
+    },
+    {
+      "text": "plan.",
+      "startFrame": 243,
+      "endFrame": 251,
+      "highlight": false
+    },
+    {
+      "text": "Leo, are",
+      "startFrame": 253,
+      "endFrame": 262,
+      "highlight": false
+    },
+    {
+      "text": "you okay?",
+      "startFrame": 262,
+      "endFrame": 273,
+      "highlight": false
+    },
+    {
+      "text": "Jax takes",
+      "startFrame": 273,
+      "endFrame": 284,
+      "highlight": false
+    },
+    {
+      "text": "things from",
+      "startFrame": 284,
+      "endFrame": 297,
+      "highlight": false
+    },
+    {
+      "text": "everyone here!",
+      "startFrame": 297,
+      "endFrame": 315,
+      "highlight": false
+    },
+    {
+      "text": "Do not",
+      "startFrame": 317,
+      "endFrame": 324,
+      "highlight": false
+    },
+    {
+      "text": "worry, Maya.",
+      "startFrame": 324,
+      "endFrame": 341,
+      "highlight": false
+    },
+    {
+      "text": "Watch what",
+      "startFrame": 341,
+      "endFrame": 354,
+      "highlight": false
+    },
+    {
+      "text": "happens to",
+      "startFrame": 354,
+      "endFrame": 368,
+      "highlight": false
+    },
+    {
+      "text": "him tomorrow.",
+      "startFrame": 368,
+      "endFrame": 386,
+      "highlight": false
+    },
+    {
+      "text": "At midnight, I",
+      "startFrame": 388,
+      "endFrame": 404,
+      "highlight": false
+    },
+    {
+      "text": "walked down",
+      "startFrame": 404,
+      "endFrame": 417,
+      "highlight": false
+    },
+    {
+      "text": "to the dark",
+      "startFrame": 417,
+      "endFrame": 429,
+      "highlight": false
+    },
+    {
+      "text": "town square.",
+      "startFrame": 429,
+      "endFrame": 443,
+      "highlight": false
+    },
+    {
+      "text": "A tall shadow",
+      "startFrame": 445,
+      "endFrame": 461,
+      "highlight": false
+    },
+    {
+      "text": "demon was",
+      "startFrame": 461,
+      "endFrame": 472,
+      "highlight": false
+    },
+    {
+      "text": "waiting by",
+      "startFrame": 472,
+      "endFrame": 484,
+      "highlight": false
+    },
+    {
+      "text": "the street lamp.",
+      "startFrame": 484,
+      "endFrame": 504,
+      "highlight": false
+    },
+    {
+      "text": "You called",
+      "startFrame": 506,
+      "endFrame": 520,
+      "highlight": false
+    },
+    {
+      "text": "me, kid.",
+      "startFrame": 520,
+      "endFrame": 531,
+      "highlight": false
+    },
+    {
+      "text": "What do",
+      "startFrame": 531,
+      "endFrame": 540,
+      "highlight": false
+    },
+    {
+      "text": "you want",
+      "startFrame": 540,
+      "endFrame": 551,
+      "highlight": false
+    },
+    {
+      "text": "to trade?",
+      "startFrame": 551,
+      "endFrame": 564,
+      "highlight": false
+    },
+    {
+      "text": "Take Jax's",
+      "startFrame": 566,
+      "endFrame": 581,
+      "highlight": false
+    },
+    {
+      "text": "shadow. Just",
+      "startFrame": 581,
+      "endFrame": 598,
+      "highlight": false
+    },
+    {
+      "text": "give me",
+      "startFrame": 598,
+      "endFrame": 608,
+      "highlight": false
+    },
+    {
+      "text": "my bike back,",
+      "startFrame": 608,
+      "endFrame": 626,
+      "highlight": false
+    },
+    {
+      "text": "plus his",
+      "startFrame": 626,
+      "endFrame": 637,
+      "highlight": false
+    },
+    {
+      "text": "gold.",
+      "startFrame": 637,
+      "endFrame": 645,
+      "highlight": false
+    },
+    {
+      "text": "Tell me",
+      "startFrame": 647,
+      "endFrame": 658,
+      "highlight": false
+    },
+    {
+      "text": "one thing.",
+      "startFrame": 658,
+      "endFrame": 673,
+      "highlight": false
+    },
+    {
+      "text": "Why do",
+      "startFrame": 673,
+      "endFrame": 682,
+      "highlight": false
+    },
+    {
+      "text": "you hate",
+      "startFrame": 682,
+      "endFrame": 694,
+      "highlight": false
+    },
+    {
+      "text": "this boy",
+      "startFrame": 694,
+      "endFrame": 706,
+      "highlight": false
+    },
+    {
+      "text": "so much?",
+      "startFrame": 706,
+      "endFrame": 718,
+      "highlight": false
+    },
+    {
+      "text": "Because he",
+      "startFrame": 720,
+      "endFrame": 734,
+      "highlight": false
+    },
+    {
+      "text": "hurts weak",
+      "startFrame": 734,
+      "endFrame": 748,
+      "highlight": false
+    },
+    {
+      "text": "kids. And",
+      "startFrame": 748,
+      "endFrame": 760,
+      "highlight": false
+    },
+    {
+      "text": "his dad hides",
+      "startFrame": 760,
+      "endFrame": 777,
+      "highlight": false
+    },
+    {
+      "text": "gold at",
+      "startFrame": 777,
+      "endFrame": 786,
+      "highlight": false
+    },
+    {
+      "text": "home.",
+      "startFrame": 786,
+      "endFrame": 793,
+      "highlight": false
+    },
+    {
+      "text": "Deal. When",
+      "startFrame": 796,
+      "endFrame": 810,
+      "highlight": false
+    },
+    {
+      "text": "the sun comes",
+      "startFrame": 810,
+      "endFrame": 828,
+      "highlight": false
+    },
+    {
+      "text": "up, his",
+      "startFrame": 828,
+      "endFrame": 838,
+      "highlight": false
+    },
+    {
+      "text": "shadow is",
+      "startFrame": 838,
+      "endFrame": 851,
+      "highlight": false
+    },
+    {
+      "text": "mine.",
+      "startFrame": 851,
+      "endFrame": 859,
+      "highlight": false
+    },
+    {
+      "text": "The next morning,",
+      "startFrame": 861,
+      "endFrame": 882,
+      "highlight": false
+    },
+    {
+      "text": "Jax walked",
+      "startFrame": 882,
+      "endFrame": 894,
+      "highlight": false
+    },
+    {
+      "text": "into the",
+      "startFrame": 894,
+      "endFrame": 904,
+      "highlight": false
+    },
+    {
+      "text": "busy school",
+      "startFrame": 904,
+      "endFrame": 917,
+      "highlight": false
+    },
+    {
+      "text": "hall.",
+      "startFrame": 917,
+      "endFrame": 924,
+      "highlight": false
+    },
+    {
+      "text": "Wait, Jax!",
+      "startFrame": 927,
+      "endFrame": 939,
+      "highlight": false
+    },
+    {
+      "text": "Why is",
+      "startFrame": 939,
+      "endFrame": 945,
+      "highlight": false
+    },
+    {
+      "text": "there no",
+      "startFrame": 945,
+      "endFrame": 954,
+      "highlight": false
+    },
+    {
+      "text": "shadow under",
+      "startFrame": 954,
+      "endFrame": 969,
+      "highlight": false
+    },
+    {
+      "text": "your feet?",
+      "startFrame": 969,
+      "endFrame": 981,
+      "highlight": false
+    },
+    {
+      "text": "What? Stop",
+      "startFrame": 983,
+      "endFrame": 997,
+      "highlight": false
+    },
+    {
+      "text": "lying! It",
+      "startFrame": 997,
+      "endFrame": 1009,
+      "highlight": false
+    },
+    {
+      "text": "is just a",
+      "startFrame": 1009,
+      "endFrame": 1020,
+      "highlight": false
+    },
+    {
+      "text": "dumb trick",
+      "startFrame": 1020,
+      "endFrame": 1034,
+      "highlight": false
+    },
+    {
+      "text": "of the light!",
+      "startFrame": 1034,
+      "endFrame": 1051,
+      "highlight": false
+    },
+    {
+      "text": "Every kid",
+      "startFrame": 1053,
+      "endFrame": 1063,
+      "highlight": false
+    },
+    {
+      "text": "in the hall",
+      "startFrame": 1063,
+      "endFrame": 1075,
+      "highlight": false
+    },
+    {
+      "text": "stopped and",
+      "startFrame": 1075,
+      "endFrame": 1088,
+      "highlight": false
+    },
+    {
+      "text": "stared at",
+      "startFrame": 1088,
+      "endFrame": 1098,
+      "highlight": false
+    },
+    {
+      "text": "the floor.",
+      "startFrame": 1098,
+      "endFrame": 1110,
+      "highlight": false
+    },
+    {
+      "text": "Then the",
+      "startFrame": 1112,
+      "endFrame": 1122,
+      "highlight": false
+    },
+    {
+      "text": "hall lights",
+      "startFrame": 1122,
+      "endFrame": 1136,
+      "highlight": false
+    },
+    {
+      "text": "went dim,",
+      "startFrame": 1136,
+      "endFrame": 1147,
+      "highlight": false
+    },
+    {
+      "text": "and the air",
+      "startFrame": 1147,
+      "endFrame": 1159,
+      "highlight": false
+    },
+    {
+      "text": "turned freezing",
+      "startFrame": 1159,
+      "endFrame": 1179,
+      "highlight": false
+    },
+    {
+      "text": "cold.",
+      "startFrame": 1179,
+      "endFrame": 1186,
+      "highlight": false
+    },
+    {
+      "text": "Jax. Your",
+      "startFrame": 1188,
+      "endFrame": 1203,
+      "highlight": false
+    },
+    {
+      "text": "time is",
+      "startFrame": 1203,
+      "endFrame": 1214,
+      "highlight": false
+    },
+    {
+      "text": "up. You",
+      "startFrame": 1214,
+      "endFrame": 1225,
+      "highlight": false
+    },
+    {
+      "text": "belong to",
+      "startFrame": 1225,
+      "endFrame": 1240,
+      "highlight": false
+    },
+    {
+      "text": "me now.",
+      "startFrame": 1240,
+      "endFrame": 1251,
+      "highlight": false
+    },
+    {
+      "text": "NO",
+      "startFrame": 1253,
+      "endFrame": 1256,
+      "highlight": true
+    },
+    {
+      "text": "WAY!",
+      "startFrame": 1256,
+      "endFrame": 1262,
+      "highlight": true
+    },
+    {
+      "text": "Why is",
+      "startFrame": 1262,
+      "endFrame": 1269,
+      "highlight": false
+    },
+    {
+      "text": "my own shadow",
+      "startFrame": 1269,
+      "endFrame": 1284,
+      "highlight": false
+    },
+    {
+      "text": "standing in",
+      "startFrame": 1284,
+      "endFrame": 1298,
+      "highlight": false
+    },
+    {
+      "text": "front of",
+      "startFrame": 1298,
+      "endFrame": 1307,
+      "highlight": false
+    },
+    {
+      "text": "me?!",
+      "startFrame": 1307,
+      "endFrame": 1313,
+      "highlight": false
+    },
+    {
+      "text": "He wants",
+      "startFrame": 1315,
+      "endFrame": 1325,
+      "highlight": false
+    },
+    {
+      "text": "what you",
+      "startFrame": 1325,
+      "endFrame": 1334,
+      "highlight": false
+    },
+    {
+      "text": "owe him,",
+      "startFrame": 1334,
+      "endFrame": 1344,
+      "highlight": false
+    },
+    {
+      "text": "Jax. Better",
+      "startFrame": 1344,
+      "endFrame": 1358,
+      "highlight": false
+    },
+    {
+      "text": "start running.",
+      "startFrame": 1358,
+      "endFrame": 1375,
+      "highlight": false
+    },
+    {
+      "text": "Jax ran",
+      "startFrame": 1378,
+      "endFrame": 1387,
+      "highlight": false
+    },
+    {
+      "text": "all the",
+      "startFrame": 1387,
+      "endFrame": 1396,
+      "highlight": false
+    },
+    {
+      "text": "way home",
+      "startFrame": 1396,
+      "endFrame": 1407,
+      "highlight": false
+    },
+    {
+      "text": "to his dad's",
+      "startFrame": 1407,
+      "endFrame": 1423,
+      "highlight": false
+    },
+    {
+      "text": "big mansion.",
+      "startFrame": 1423,
+      "endFrame": 1440,
+      "highlight": false
+    },
+    {
+      "text": "The guards tried",
+      "startFrame": 1442,
+      "endFrame": 1462,
+      "highlight": false
+    },
+    {
+      "text": "to stop him,",
+      "startFrame": 1462,
+      "endFrame": 1476,
+      "highlight": false
+    },
+    {
+      "text": "but Jax pushed",
+      "startFrame": 1476,
+      "endFrame": 1493,
+      "highlight": false
+    },
+    {
+      "text": "right past.",
+      "startFrame": 1493,
+      "endFrame": 1507,
+      "highlight": false
+    },
+    {
+      "text": "LOCK",
+      "startFrame": 1509,
+      "endFrame": 1514,
+      "highlight": true
+    },
+    {
+      "text": "THE",
+      "startFrame": 1514,
+      "endFrame": 1518,
+      "highlight": true
+    },
+    {
+      "text": "DOORS!",
+      "startFrame": 1518,
+      "endFrame": 1526,
+      "highlight": true
+    },
+    {
+      "text": "Something from",
+      "startFrame": 1526,
+      "endFrame": 1543,
+      "highlight": false
+    },
+    {
+      "text": "school is",
+      "startFrame": 1543,
+      "endFrame": 1553,
+      "highlight": false
+    },
+    {
+      "text": "chasing me!",
+      "startFrame": 1553,
+      "endFrame": 1566,
+      "highlight": false
+    },
+    {
+      "text": "Who is",
+      "startFrame": 1568,
+      "endFrame": 1578,
+      "highlight": false
+    },
+    {
+      "text": "chasing you?",
+      "startFrame": 1578,
+      "endFrame": 1597,
+      "highlight": false
+    },
+    {
+      "text": "I own",
+      "startFrame": 1597,
+      "endFrame": 1605,
+      "highlight": false
+    },
+    {
+      "text": "this whole",
+      "startFrame": 1605,
+      "endFrame": 1621,
+      "highlight": false
+    },
+    {
+      "text": "town!",
+      "startFrame": 1621,
+      "endFrame": 1630,
+      "highlight": false
+    },
+    {
+      "text": "It is",
+      "startFrame": 1632,
+      "endFrame": 1638,
+      "highlight": false
+    },
+    {
+      "text": "a real monster!",
+      "startFrame": 1638,
+      "endFrame": 1657,
+      "highlight": false
+    },
+    {
+      "text": "It came",
+      "startFrame": 1657,
+      "endFrame": 1665,
+      "highlight": false
+    },
+    {
+      "text": "straight out",
+      "startFrame": 1665,
+      "endFrame": 1681,
+      "highlight": false
+    },
+    {
+      "text": "of the floor!",
+      "startFrame": 1681,
+      "endFrame": 1697,
+      "highlight": false
+    },
+    {
+      "text": "Calm down,",
+      "startFrame": 1699,
+      "endFrame": 1715,
+      "highlight": false
+    },
+    {
+      "text": "son. Nothing",
+      "startFrame": 1715,
+      "endFrame": 1735,
+      "highlight": false
+    },
+    {
+      "text": "can get",
+      "startFrame": 1735,
+      "endFrame": 1746,
+      "highlight": false
+    },
+    {
+      "text": "inside my",
+      "startFrame": 1746,
+      "endFrame": 1760,
+      "highlight": false
+    },
+    {
+      "text": "steel vault.",
+      "startFrame": 1760,
+      "endFrame": 1780,
+      "highlight": false
+    },
+    {
+      "text": "They ran",
+      "startFrame": 1782,
+      "endFrame": 1791,
+      "highlight": false
+    },
+    {
+      "text": "into the",
+      "startFrame": 1791,
+      "endFrame": 1801,
+      "highlight": false
+    },
+    {
+      "text": "gold vault",
+      "startFrame": 1801,
+      "endFrame": 1814,
+      "highlight": false
+    },
+    {
+      "text": "and slammed the",
+      "startFrame": 1814,
+      "endFrame": 1832,
+      "highlight": false
+    },
+    {
+      "text": "heavy door",
+      "startFrame": 1832,
+      "endFrame": 1844,
+      "highlight": false
+    },
+    {
+      "text": "shut.",
+      "startFrame": 1844,
+      "endFrame": 1851,
+      "highlight": false
+    },
+    {
+      "text": "Haha! We",
+      "startFrame": 1853,
+      "endFrame": 1864,
+      "highlight": false
+    },
+    {
+      "text": "are safe now.",
+      "startFrame": 1864,
+      "endFrame": 1881,
+      "highlight": false
+    },
+    {
+      "text": "That shadow",
+      "startFrame": 1881,
+      "endFrame": 1896,
+      "highlight": false
+    },
+    {
+      "text": "can never",
+      "startFrame": 1896,
+      "endFrame": 1909,
+      "highlight": false
+    },
+    {
+      "text": "touch me",
+      "startFrame": 1909,
+      "endFrame": 1919,
+      "highlight": false
+    },
+    {
+      "text": "here.",
+      "startFrame": 1919,
+      "endFrame": 1927,
+      "highlight": false
+    },
+    {
+      "text": "See? Thick",
+      "startFrame": 1929,
+      "endFrame": 1944,
+      "highlight": false
+    },
+    {
+      "text": "steel walls.",
+      "startFrame": 1944,
+      "endFrame": 1962,
+      "highlight": false
+    },
+    {
+      "text": "Nobody knows",
+      "startFrame": 1962,
+      "endFrame": 1981,
+      "highlight": false
+    },
+    {
+      "text": "how to",
+      "startFrame": 1981,
+      "endFrame": 1989,
+      "highlight": false
+    },
+    {
+      "text": "get in.",
+      "startFrame": 1989,
+      "endFrame": 1999,
+      "highlight": false
+    },
+    {
+      "text": "Then they",
+      "startFrame": 2001,
+      "endFrame": 2012,
+      "highlight": false
+    },
+    {
+      "text": "looked at",
+      "startFrame": 2012,
+      "endFrame": 2022,
+      "highlight": false
+    },
+    {
+      "text": "the gold pile,",
+      "startFrame": 2022,
+      "endFrame": 2038,
+      "highlight": false
+    },
+    {
+      "text": "and both of",
+      "startFrame": 2038,
+      "endFrame": 2050,
+      "highlight": false
+    },
+    {
+      "text": "them froze.",
+      "startFrame": 2050,
+      "endFrame": 2063,
+      "highlight": false
+    },
+    {
+      "text": "Surprise, Jax.",
+      "startFrame": 2065,
+      "endFrame": 2085,
+      "highlight": false
+    },
+    {
+      "text": "I was",
+      "startFrame": 2085,
+      "endFrame": 2091,
+      "highlight": false
+    },
+    {
+      "text": "already waiting",
+      "startFrame": 2091,
+      "endFrame": 2112,
+      "highlight": false
+    },
+    {
+      "text": "inside.",
+      "startFrame": 2112,
+      "endFrame": 2123,
+      "highlight": false
+    },
+    {
+      "text": "WAIT!",
+      "startFrame": 2125,
+      "endFrame": 2133,
+      "highlight": true
+    },
+    {
+      "text": "How did",
+      "startFrame": 2133,
+      "endFrame": 2142,
+      "highlight": false
+    },
+    {
+      "text": "a kid break",
+      "startFrame": 2142,
+      "endFrame": 2156,
+      "highlight": false
+    },
+    {
+      "text": "into my",
+      "startFrame": 2156,
+      "endFrame": 2165,
+      "highlight": false
+    },
+    {
+      "text": "secret vault?!",
+      "startFrame": 2165,
+      "endFrame": 2185,
+      "highlight": false
+    },
+    {
+      "text": "You left",
+      "startFrame": 2187,
+      "endFrame": 2196,
+      "highlight": false
+    },
+    {
+      "text": "the back window",
+      "startFrame": 2196,
+      "endFrame": 2213,
+      "highlight": false
+    },
+    {
+      "text": "open, Mayor.",
+      "startFrame": 2213,
+      "endFrame": 2228,
+      "highlight": false
+    },
+    {
+      "text": "And I brought",
+      "startFrame": 2228,
+      "endFrame": 2242,
+      "highlight": false
+    },
+    {
+      "text": "a friend.",
+      "startFrame": 2242,
+      "endFrame": 2252,
+      "highlight": false
+    },
+    {
+      "text": "And you led",
+      "startFrame": 2255,
+      "endFrame": 2267,
+      "highlight": false
+    },
+    {
+      "text": "me straight",
+      "startFrame": 2267,
+      "endFrame": 2281,
+      "highlight": false
+    },
+    {
+      "text": "to your dad's",
+      "startFrame": 2281,
+      "endFrame": 2297,
+      "highlight": false
+    },
+    {
+      "text": "gold.",
+      "startFrame": 2297,
+      "endFrame": 2304,
+      "highlight": false
+    },
+    {
+      "text": "PLEASE!",
+      "startFrame": 2306,
+      "endFrame": 2315,
+      "highlight": true
+    },
+    {
+      "text": "Take the",
+      "startFrame": 2315,
+      "endFrame": 2324,
+      "highlight": false
+    },
+    {
+      "text": "bike! Take",
+      "startFrame": 2324,
+      "endFrame": 2335,
+      "highlight": false
+    },
+    {
+      "text": "all my",
+      "startFrame": 2335,
+      "endFrame": 2342,
+      "highlight": false
+    },
+    {
+      "text": "money! Just",
+      "startFrame": 2342,
+      "endFrame": 2354,
+      "highlight": false
+    },
+    {
+      "text": "leave!",
+      "startFrame": 2354,
+      "endFrame": 2362,
+      "highlight": false
+    },
+    {
+      "text": "Keep the",
+      "startFrame": 2364,
+      "endFrame": 2376,
+      "highlight": false
+    },
+    {
+      "text": "change, Jax.",
+      "startFrame": 2376,
+      "endFrame": 2394,
+      "highlight": false
+    },
+    {
+      "text": "I only",
+      "startFrame": 2394,
+      "endFrame": 2403,
+      "highlight": false
+    },
+    {
+      "text": "came for",
+      "startFrame": 2403,
+      "endFrame": 2414,
+      "highlight": false
+    },
+    {
+      "text": "my bike.",
+      "startFrame": 2414,
+      "endFrame": 2426,
+      "highlight": false
+    },
+    {
+      "text": "Leo walked",
+      "startFrame": 2428,
+      "endFrame": 2443,
+      "highlight": false
+    },
+    {
+      "text": "out on",
+      "startFrame": 2443,
+      "endFrame": 2451,
+      "highlight": false
+    },
+    {
+      "text": "top, and",
+      "startFrame": 2451,
+      "endFrame": 2462,
+      "highlight": false
+    },
+    {
+      "text": "Jax never",
+      "startFrame": 2462,
+      "endFrame": 2475,
+      "highlight": false
+    },
+    {
+      "text": "stole from",
+      "startFrame": 2475,
+      "endFrame": 2489,
+      "highlight": false
+    },
+    {
+      "text": "anyone again.",
+      "startFrame": 2489,
+      "endFrame": 2508,
+      "highlight": false
+    }
+  ]
+}

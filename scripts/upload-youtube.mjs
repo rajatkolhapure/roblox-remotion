@@ -5,6 +5,34 @@ import {fileURLToPath} from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
+async function loadEnvLocal() {
+  const envPath = path.join(ROOT, '.env.local');
+  let raw;
+  try {
+    raw = await fs.readFile(envPath, 'utf8');
+  } catch (err) {
+    if (err && err.code === 'ENOENT') return;
+    throw err;
+  }
+  for (const line of raw.split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('#')) continue;
+    const eqIdx = trimmed.indexOf('=');
+    if (eqIdx <= 0) continue;
+    const key = trimmed.slice(0, eqIdx).trim();
+    let val = trimmed.slice(eqIdx + 1).trim();
+    if (
+      (val.startsWith('"') && val.endsWith('"')) ||
+      (val.startsWith("'") && val.endsWith("'"))
+    ) {
+      val = val.slice(1, -1);
+    }
+    if (key && process.env[key] === undefined) {
+      process.env[key] = val;
+    }
+  }
+}
+
 async function getAccessToken(clientId, clientSecret, refreshToken) {
   const res = await fetch('https://oauth2.googleapis.com/token', {
     method: 'POST',
@@ -77,6 +105,8 @@ async function initiateResumableUpload(accessToken, videoLength, snippet, privac
 }
 
 async function main() {
+  await loadEnvLocal();
+
   const clientId = process.env.YOUTUBE_CLIENT_ID;
   const clientSecret = process.env.YOUTUBE_CLIENT_SECRET;
   const refreshToken = process.env.YOUTUBE_REFRESH_TOKEN;
@@ -86,10 +116,13 @@ async function main() {
     return;
   }
 
-  const videoPath = path.join(ROOT, 'out', 'dynamic-story.mp4');
-  const storyboard = JSON.parse(
-    await fs.readFile(path.join(ROOT, 'src', 'data', 'dynamic-storyboard.json'), 'utf8')
-  );
+  const videoPath = process.env.VIDEO_PATH
+    ? path.resolve(ROOT, process.env.VIDEO_PATH)
+    : path.join(ROOT, 'out', 'dynamic-story.mp4');
+  const storyboardPath = process.env.STORYBOARD_PATH
+    ? path.resolve(ROOT, process.env.STORYBOARD_PATH)
+    : path.join(ROOT, 'src', 'data', 'dynamic-storyboard.json');
+  const storyboard = JSON.parse(await fs.readFile(storyboardPath, 'utf8'));
   const videoBytes = await fs.readFile(videoPath);
   if (videoBytes.length === 0) {
     throw new Error(`YouTube upload aborted: ${videoPath} is empty (0 bytes).`);

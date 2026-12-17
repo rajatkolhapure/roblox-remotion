@@ -1,13 +1,11 @@
-name: Daily Roblox Shorts & Reels (4x/day)
+name: Roblox Shorts & Reels (Telegram / Manual)
 
 on:
-  schedule:
-    # Runs 4 times daily at 04:00, 10:00, 16:00, and 22:00 UTC (09:30, 15:30, 21:30, 03:30 IST)
-    - cron: '0 4,10,16,22 * * *'
   workflow_dispatch:
     inputs:
       custom_topic:
         description: 'Optional custom story topic (leave blank for random)'
+        type: string
         required: false
         default: ''
       genre:
@@ -17,34 +15,85 @@ on:
         default: ''
         options:
           - ''
-          - scp_containment
-          - celestial_war
-          - cyber_sci_fi
-          - abyss_fantasy
-          - superhero_clash
           - teen_outsmart
+          - cyber_sci_fi
+          - mystery_thriller
+          - luxury_flex
+          - school_drama
+          - action_heist
+          - comedy_chaos
       start_location:
-        description: 'Optional starting 3D location ID (leave blank for genre-matched auto)'
+        description: 'Optional starting 3D location ID (any of 120+ scene IDs or 21 base locations; leave blank for auto)'
+        type: string
         required: false
         default: ''
-      character_models:
-        description: 'Use non-human / custom models (Angels, SCPs, Demons, Robots)?'
+      story_tone:
+        description: 'Story tone override'
         type: choice
         required: false
         default: 'auto'
         options:
           - auto
-          - 'yes'
-          - 'no'
+          - funny_savage
+          - dramatic_twist
+          - wholesome_karma
+          - creepy_mystery
+          - chaotic_school
+      duration_preset:
+        description: 'Target video duration preset'
+        type: choice
+        required: false
+        default: 'auto'
+        options:
+          - auto
+          - short_30s
+          - medium_45s
+          - long_60s
+      voice_style:
+        description: 'Kokoro TTS voice style'
+        type: choice
+        required: false
+        default: 'am_adam_helium'
+        options:
+          - am_adam_helium
+          - am_adam_normal
+          - af_heart_fast
+          - bm_george_deep
+          - bf_emma_crisp
+      caption_style:
+        description: 'On-screen caption style'
+        type: choice
+        required: false
+        default: 'classic_pop'
+        options:
+          - classic_pop
+          - bold_yellow
+          - neon_cyan
+          - minimal_clean
+      time_of_day:
+        description: 'Lighting and skybox time of day'
+        type: choice
+        required: false
+        default: 'auto'
+        options:
+          - auto
+          - day
+          - sunset
+          - night
+          - neon_night
       skip_upload:
         description: 'Skip YouTube & Instagram uploads (benchmark/test mode)'
         type: boolean
         required: false
         default: false
-      reuse_run_id:
-        description: 'Optional: reuse chunks from a previous run ID (skips render, tests merge & upload in ~1 min)'
+      options_json:
+        description: 'Optional JSON for character_count, camera_style, ending_style, reuse_run_id'
+        type: string
         required: false
-        default: ''
+        default: '{}'
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
 
 permissions:
   contents: write
@@ -52,7 +101,7 @@ permissions:
 
 jobs:
   prepare:
-    if: github.event_name != 'workflow_dispatch' || github.event.inputs.reuse_run_id == ''
+    if: github.event_name != 'workflow_dispatch' || !contains(github.event.inputs.options_json, 'reuse_run_id') || (fromJson(github.event.inputs.options_json).reuse_run_id || '') == ''
     runs-on: ubuntu-latest
     timeout-minutes: 20
     outputs:
@@ -106,23 +155,31 @@ jobs:
           fi
 
       - name: Generate daily story & storyboard (Gemini API)
-        timeout-minutes: 5
+        timeout-minutes: 10
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CUSTOM_TOPIC: ${{ github.event.inputs.custom_topic }}
           FORCE_GENRE: ${{ github.event.inputs.genre }}
           FORCE_LOCATION: ${{ github.event.inputs.start_location }}
-          CHARACTER_MODELS: ${{ github.event.inputs.character_models }}
+          STORY_TONE: ${{ github.event.inputs.story_tone }}
+          DURATION_PRESET: ${{ github.event.inputs.duration_preset }}
+          VOICE_STYLE: ${{ github.event.inputs.voice_style }}
+          CAPTION_STYLE: ${{ github.event.inputs.caption_style }}
+          TIME_OF_DAY: ${{ github.event.inputs.time_of_day }}
+          OPTIONS_JSON: ${{ github.event.inputs.options_json }}
         run: node scripts/generate-daily-story.mjs
 
-      - name: Generate Kokoro am_adam helium voiceover
+      - name: Generate Kokoro voiceover
         timeout-minutes: 5
+        env:
+          VOICE_STYLE: ${{ github.event.inputs.voice_style || 'am_adam_helium' }}
         run: |
           mkdir -p public/audio
           python scripts/generate-kokoro-tts.py \
             --script stories/dynamic-story.json \
             --out-wav public/audio/dynamic-story.wav \
-            --out-json src/data/dynamic-cues.json
+            --out-json src/data/dynamic-cues.json \
+            --voice-style "$VOICE_STYLE"
 
       - name: Bundle Remotion project once (REMOTION_FAST_RENDER=1)
         timeout-minutes: 5
@@ -223,7 +280,7 @@ jobs:
 
   merge-and-publish:
     needs: [prepare, render-chunk]
-    if: always() && (needs.render-chunk.result == 'success' || (github.event_name == 'workflow_dispatch' && github.event.inputs.reuse_run_id != ''))
+    if: always() && (needs.render-chunk.result == 'success' || (github.event_name == 'workflow_dispatch' && contains(github.event.inputs.options_json, 'reuse_run_id') && (fromJson(github.event.inputs.options_json).reuse_run_id || '') != ''))
     runs-on: ubuntu-latest
     timeout-minutes: 15
 
@@ -237,6 +294,24 @@ jobs:
           node-version: '20'
           cache: 'npm'
 
+      - name: Parse options_json for reuse_run_id
+        id: parse-options
+        env:
+          OPTIONS_JSON: ${{ github.event.inputs.options_json || '{}' }}
+        run: |
+          REUSE_RUN_ID=$(node -e '
+            try {
+              const opts = JSON.parse(process.env.OPTIONS_JSON || "{}");
+              const id = opts && opts.reuse_run_id ? String(opts.reuse_run_id).trim() : "";
+              process.stdout.write(id);
+            } catch {
+              process.stdout.write("");
+            }
+          ')
+          TARGET_RUN_ID="${REUSE_RUN_ID:-${{ github.run_id }}}"
+          echo "reuse_run_id=${REUSE_RUN_ID}" >> "$GITHUB_OUTPUT"
+          echo "target_run_id=${TARGET_RUN_ID}" >> "$GITHUB_OUTPUT"
+
       - name: Install Node dependencies
         if: github.event.inputs.skip_upload != 'true'
         run: npm ci
@@ -245,7 +320,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           path: artifacts
-          run-id: ${{ github.event.inputs.reuse_run_id || github.run_id }}
+          run-id: ${{ steps.parse-options.outputs.target_run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Concatenate chunks, upscale to 1080x1920, and mux audio
@@ -253,7 +328,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq --no-install-recommends ffmpeg
           mkdir -p out
-          TARGET_RUN_ID="${{ github.event.inputs.reuse_run_id || github.run_id }}"
+          TARGET_RUN_ID="${{ steps.parse-options.outputs.target_run_id }}"
           ls -v artifacts/chunk-${TARGET_RUN_ID}-*/chunk-*.mp4 | sed "s|^|file '|;s|$|'|" > chunks.txt
           cat chunks.txt
           ffmpeg -y -f concat -safe 0 -i chunks.txt \
@@ -276,7 +351,7 @@ jobs:
         if: github.event.inputs.skip_upload != 'true'
         run: |
           mkdir -p stories src/data
-          TARGET_RUN_ID="${{ github.event.inputs.reuse_run_id || github.run_id }}"
+          TARGET_RUN_ID="${{ steps.parse-options.outputs.target_run_id }}"
           cp "artifacts/render-bundle-${TARGET_RUN_ID}/stories/dynamic-story.json" stories/dynamic-story.json
           cp "artifacts/render-bundle-${TARGET_RUN_ID}/src/data/dynamic-cues.json" src/data/dynamic-cues.json
           if [ -f "artifacts/render-bundle-${TARGET_RUN_ID}/src/data/dynamic-storyboard.json" ]; then
@@ -333,7 +408,7 @@ jobs:
           gh release delete "$TAG" --yes --cleanup-tag || true
 
       - name: Persist reel history for anti-repetition & keep schedule active
-        if: github.event.inputs.reuse_run_id == '' && github.event.inputs.skip_upload != 'true'
+        if: steps.parse-options.outputs.reuse_run_id == '' && github.event.inputs.skip_upload != 'true'
         run: |
           TARGET_RUN_ID="${{ github.run_id }}"
           if [ -f "artifacts/render-bundle-${TARGET_RUN_ID}/stories/history.json" ]; then

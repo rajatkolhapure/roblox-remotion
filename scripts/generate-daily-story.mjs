@@ -1,11 +1,40 @@
 import fs from 'node:fs/promises';
+import fsSync from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {LOCATION_PRESETS, LOCATION_IDS} from './location-presets.mjs';
+import {LOCATION_PRESETS, LOCATION_IDS, BASE_LOCATION_IDS} from './location-presets.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const HISTORY_PATH = path.join(ROOT, 'stories', 'history.json');
+
+function loadCharacterPresetsFromCatalog() {
+  try {
+    const src = fsSync.readFileSync(path.join(ROOT, 'src', 'assets', 'catalog.ts'), 'utf8');
+    const hatsMatch = src.match(/export const HATS\s*=\s*(\{[\s\S]*?\})\s*as const;/);
+    const skinMatch = src.match(/export const SKIN_TONES\s*=\s*(\[[\s\S]*?\])\s*as const;/);
+    const presetsMatch = src.match(
+      /export const CHARACTER_PRESETS(?:\s*:\s*[^=]+)?\s*=\s*(\{[\s\S]*?\n\});/,
+    );
+    if (!hatsMatch || !skinMatch || !presetsMatch) {
+      return {};
+    }
+    const hatsObj = new Function(`return (${hatsMatch[1]});`)();
+    const skinArr = new Function(`return (${skinMatch[1]});`)();
+    const presetsObj = new Function(
+      'HATS',
+      'SKIN_TONES',
+      `return (${presetsMatch[1]});`,
+    )(hatsObj, skinArr);
+    return presetsObj && typeof presetsObj === 'object' ? presetsObj : {};
+  } catch (err) {
+    console.warn(`Failed to load CHARACTER_PRESETS from catalog.ts: ${err?.message || err}`);
+    return {};
+  }
+}
+
+const CHARACTER_PRESETS = loadCharacterPresetsFromCatalog();
+const CHARACTER_PRESET_IDS = Object.keys(CHARACTER_PRESETS);
 
 const VALID_OUTFITS = [
   'Mayor_Tuxedo',
@@ -67,16 +96,63 @@ const VALID_HATS = [
   'assets/accessories/hats/Hat_1396351_02.glb',
 ];
 
-const VALID_ARCHETYPES = [
-  'human',
-  'angel',
-  'superhero',
-  'demon',
-  'robot',
-  'shadow_entity',
-  'beast',
-  'scp_anomaly',
-  'cyborg',
+const VALID_ARCHETYPES = ['human'];
+
+const VALID_STORY_TONES = [
+  'funny_savage',
+  'dramatic_twist',
+  'wholesome_karma',
+  'creepy_mystery',
+  'chaotic_school',
+];
+
+const VALID_DURATION_PRESETS = {
+  short_30s: {
+    id: 'short_30s',
+    label: '30 seconds',
+    minBeatsPrompt: 8,
+    maxBeatsPrompt: 10,
+    minWordsPrompt: 75,
+    maxWordsPrompt: 110,
+    minBeatsHard: 6,
+    maxBeatsHard: 12,
+    minWordsHard: 55,
+    maxWordsHard: 140,
+  },
+  medium_45s: {
+    id: 'medium_45s',
+    label: '45 seconds',
+    minBeatsPrompt: 12,
+    maxBeatsPrompt: 14,
+    minWordsPrompt: 125,
+    maxWordsPrompt: 165,
+    minBeatsHard: 10,
+    maxBeatsHard: 16,
+    minWordsHard: 95,
+    maxWordsHard: 200,
+  },
+  long_60s: {
+    id: 'long_60s',
+    label: '60 seconds',
+    minBeatsPrompt: 16,
+    maxBeatsPrompt: 18,
+    minWordsPrompt: 175,
+    maxWordsPrompt: 225,
+    minBeatsHard: 13,
+    maxBeatsHard: 21,
+    minWordsHard: 140,
+    maxWordsHard: 270,
+  },
+};
+
+const VALID_CAPTION_STYLES = ['classic_pop', 'bold_yellow', 'neon_cyan', 'minimal_clean'];
+const VALID_TIME_OF_DAY = ['auto', 'day', 'sunset', 'night', 'neon_night'];
+const VALID_VOICE_STYLES = [
+  'am_adam_helium',
+  'am_adam_normal',
+  'af_heart_fast',
+  'bm_george_deep',
+  'bf_emma_crisp',
 ];
 
 const VALID_MODULAR_PROPS = [
@@ -88,6 +164,12 @@ const VALID_MODULAR_PROPS = [
   'holo_terminal',
   'ritual_circle',
   'crystal_cluster',
+  'street_lamp',
+  'neon_sign',
+  'trophy_pedestal',
+  'vending_machine',
+  'security_desk',
+  'party_arch',
 ];
 
 const VALID_FACES = [
@@ -149,76 +231,80 @@ const VALID_SFX = [
 
 const GENRE_CATALOG = [
   {
-    id: 'scp_containment',
-    label: 'SCP Anomaly Containment & Breach',
-    preferredLocations: ['SCPContainmentLab', 'SecretSleepBunker', 'SchoolBasement', 'MayorsVault'],
-    suggestedArchetypes: ['scp_anomaly', 'shadow_entity', 'cyborg', 'human'],
-    themes: [
-      'an SCP-style multi-eyed anomaly breaks out of Sector 9, until the calm lead researcher traps it inside its own mirror loop',
-      'a rogue containment guard tries to sell a Class-Keter shadow entity, not realizing the MC already reprogrammed the laser grid',
-      'a shapeshifting anomaly impersonates the facility director, until the MC exposes its extra shadow on the thermal holo-screen',
-      'a midnight lockdown traps three teens inside an underground SCP lab, and the MC outsmarts the stalker entity using decoy beacons',
-    ],
-  },
-  {
-    id: 'celestial_war',
-    label: 'Angels, Fallen Seraphs & Demon Trials',
-    preferredLocations: ['CelestialSanctuary', 'ShadowForest', 'CrystalAbyss', 'MansionInterior'],
-    suggestedArchetypes: ['angel', 'demon', 'shadow_entity', 'human'],
-    themes: [
-      'a fallen archangel tries to steal the Celestial Halo Crown, until a quiet six-winged guardian reveals the crown is a soul-lock',
-      'a demon general crashes the Sky Sanctuary trial to humiliate the MC, only to get banished by a hidden golden altar seal',
-      'an angel disguised as a high school transfer student gets challenged by a shadow demon in the forest, and unleashes true seraph wings',
-      'two rival angels bet their wings on a forbidden portal race, until the demon referee tries to rig the gate and gets outplayed',
-    ],
-  },
-  {
-    id: 'cyber_sci_fi',
-    label: 'Cyberpunk AI, Robots & Portal Heists',
-    preferredLocations: ['CyberNeonArena', 'VIPLounge', 'SecretAuraFarm', 'SCPContainmentLab'],
-    suggestedArchetypes: ['robot', 'cyborg', 'superhero', 'human'],
-    themes: [
-      'a rogue AI war-bot hijacks the Neon Rooftop Arena, until the cyborg MC uploads a backdoor patch mid-duel',
-      'a billionaire tech boss replaces human guards with killer robots, not knowing the MC built their master override chip',
-      'a cyber-thief steals a glowing portal core from the VIP arcade, only to walk straight into the MC’s holographic decoy room',
-      'a street-smart mechanic upgrades a scrapyard robot that outclasses the city’s top cyber-enforcer',
-    ],
-  },
-  {
-    id: 'abyss_fantasy',
-    label: 'Crystal Abyss, Beasts & Cursed Relics',
-    preferredLocations: ['CrystalAbyss', 'ShadowForest', 'SecretAuraFarm', 'SchoolBasement'],
-    suggestedArchetypes: ['beast', 'shadow_entity', 'demon', 'human'],
-    themes: [
-      'an armored beast-tamer unleashes a cavern monster to guard the Crystal Abyss, until the MC speaks the ancient beast command',
-      'a greedy treasure hunter shatters a runic monolith in the Shadow Forest, waking a guardian that only obeys the MC',
-      'a cursed artifact drains everyone’s aura in the secret underground farm, until the MC reverses the ritual circle',
-      'a shadow entity offers a rigged deal for infinite power, and the MC flips the contract fine print against it',
-    ],
-  },
-  {
-    id: 'superhero_clash',
-    label: 'Superheroes, Villains & Secret Identities',
-    preferredLocations: ['RobloxTown', 'CyberNeonArena', 'MansionNeighborhood', 'MayorsVault'],
-    suggestedArchetypes: ['superhero', 'cyborg', 'demon', 'human'],
-    themes: [
-      'a fake celebrity superhero stages robberies for clout, until the unmasked MC stops the real mech-villain in one move',
-      'a supervillain freezes the mayor’s gold vault with a laser grid, not realizing the MC already swapped the vault core',
-      'a cocky cape-wearing rival mocks the MC’s zero-power suit, until the MC triggers hidden kinetic wings',
-      'a villain infiltrates the mansion gala with a shadow cloak, and gets exposed by the MC’s UV spotlight trap',
-    ],
-  },
-  {
     id: 'teen_outsmart',
     label: 'Clever Teen Reversals & Viral Setups',
     preferredLocations: ['SchoolHallway', 'SchoolClassroom', 'SchoolExterior', 'DanielBedroom', 'BakeryInterior', 'MansionInterior'],
-    suggestedArchetypes: ['human', 'robot', 'angel'],
     themes: [
       'a rich bully locks the MC out of the midnight bakery VIP room, until the MC reveals the deed is in their name',
       'a strict principal bans phones, so the MC puts the principal’s own secret gaming livestream on the classroom smartboard',
       'a fake friend leaks a cropped midnight text, until the MC plays the full unedited voice note over the hallway speakers',
       'a shady mayor raises town taxes to 99 percent, until the MC unlocks the mayor’s secret gold vault on livestream',
-      'everyone wakes up with a glowing number above their head showing how many lies they have left, and the rival hits 0 on stage',
+    ],
+  },
+  {
+    id: 'cyber_sci_fi',
+    label: 'High-Tech Hackers, Vaults & Neon Arenas',
+    preferredLocations: ['CyberNeonArena', 'VIPLounge', 'SCPContainmentLab', 'MayorsVault'],
+    themes: [
+      'a cocky esports rival rigs the Neon Arena tournament PCs, until the MC switches to the backup server and sweeps 10-0',
+      'a billionaire tech boss locks the MC out of their own invention, not knowing the MC kept the master admin key',
+      'a cyber-thief tries to frame the MC for a data breach in the VIP lounge, until the security logs expose the thief live',
+      'a rival coder steals the MC’s game launch demo, only for the MC to trigger the watermarked debug screen on stage',
+    ],
+  },
+  {
+    id: 'mystery_thriller',
+    label: 'Late-Night Mysteries & Secret Rooms',
+    preferredLocations: ['SecretSleepBunker', 'SchoolBasement', 'ShadowForest', 'MansionInterior'],
+    themes: [
+      'three teens get locked in the school basement after curfew, and the MC spots the hidden keypad behind the trophy case',
+      'a sneaky hall monitor plants contraband in the MC’s locker, until the MC checks the reflection on the hallway security cam',
+      'someone steals the golden trophy before midnight, and the MC traces the muddy footprints straight to the team captain',
+      'a mysterious note lures the MC to an underground bunker, where the MC flips the trap on the mastermind',
+    ],
+  },
+  {
+    id: 'luxury_flex',
+    label: 'VIP Mansions, Millionaire Flex & Karma',
+    preferredLocations: ['MansionNeighborhood', 'MansionInterior', 'VIPLounge', 'MayorsVault'],
+    themes: [
+      'a snobby mansion host kicks the MC out for wearing a hoodie, until the valet hands the MC the keys to the rarest hypercar',
+      'a fake influencer claims they own the VIP penthouse, until the MC walks in as the actual building owner',
+      'a spoiled rival tries to outbid the MC at a charity auction, not realizing the MC’s card has no limit',
+      'a strict country club manager bans the MC’s friend, so the MC buys the club’s lease before dinner ends',
+    ],
+  },
+  {
+    id: 'school_drama',
+    label: 'High School Rivalries & Classroom Payoffs',
+    preferredLocations: ['SchoolHallway', 'SchoolClassroom', 'SchoolExterior', 'BakeryInterior'],
+    themes: [
+      'a mean class president deletes the MC’s project file, not knowing the MC synced a live cloud backup to the projector',
+      'a varsity captain steals the MC’s seat at lunch, until the coach announces the MC is the new starting captain',
+      'a rumor spreads across the school hallway before first period, and the MC shuts it down with one receipt',
+      'a strict substitute teacher gives everyone detention for no reason, until the principal walks in during the MC’s recording',
+    ],
+  },
+  {
+    id: 'action_heist',
+    label: 'Vault Heists, Undercover Stings & Escapes',
+    preferredLocations: ['MayorsVault', 'SCPContainmentLab', 'RobloxTown', 'SecretSleepBunker'],
+    themes: [
+      'a corrupt official hides stolen town funds inside a laser-guarded vault, and the MC swaps the briefcase in 15 seconds',
+      'a rival crew tries to double-cross the MC after a museum recovery, only to find their getaway car has no keys',
+      'an undercover detective poses as a delivery driver to catch the town’s slickest scammer red-handed',
+      'the MC breaks into a locked office to recover a stolen scholarship check before the midnight deadline',
+    ],
+  },
+  {
+    id: 'comedy_chaos',
+    label: 'Absurd Chaos, Pranks & Unhinged Karma',
+    preferredLocations: ['BakeryInterior', 'RobloxTown', 'DanielBedroom', 'SchoolClassroom'],
+    themes: [
+      'a petty neighbor calls the cops over a lemonade stand, until the MC’s dad turns out to be the mayor’s boss',
+      'a clout-chasing prankster dumps flour on the MC’s shoes, not realizing the MC is recording a live sponsor video',
+      'a bakery rival swaps sugar for salt in the MC’s cake, so the MC swaps the judges’ plates at the last second',
+      'a strict HOA president fines the MC for a skateboard, then trips on their own illegal lawn ornament on camera',
     ],
   },
 ];
@@ -255,43 +341,6 @@ function sanitizeHex(v, fallback) {
   return typeof v === 'string' && /^#[0-9a-fA-F]{6}$/.test(v.trim()) ? v.trim() : fallback;
 }
 
-function sanitizeVec3Clamped(v, min, max, fallback) {
-  if (Array.isArray(v) && v.length === 3 && v.every((n) => Number.isFinite(Number(n)))) {
-    return [
-      clampNum(v[0], min, max, fallback[0]),
-      clampNum(v[1], min, max, fallback[1]),
-      clampNum(v[2], min, max, fallback[2]),
-    ];
-  }
-  return fallback;
-}
-
-function sanitizeCustomAnatomy(raw) {
-  if (!raw || typeof raw !== 'object') return undefined;
-  const out = {};
-  if (raw.torsoSize) out.torsoSize = sanitizeVec3Clamped(raw.torsoSize, 0.8, 2.5, [1.5, 2.1, 0.9]);
-  if (raw.headSize) out.headSize = sanitizeVec3Clamped(raw.headSize, 0.65, 1.7, [0.95, 1.1, 0.95]);
-  if (raw.armSize) out.armSize = sanitizeVec3Clamped(raw.armSize, 0.35, 3.6, [0.6, 2.4, 0.6]);
-  if (raw.legSize) out.legSize = sanitizeVec3Clamped(raw.legSize, 0.35, 3.5, [0.65, 2.4, 0.65]);
-  if (raw.skinColor) out.skinColor = sanitizeHex(raw.skinColor, '#e2e8f0');
-  if (raw.accentColor) out.accentColor = sanitizeHex(raw.accentColor, '#334155');
-  if (raw.glowColor) out.glowColor = sanitizeHex(raw.glowColor, '#38bdf8');
-  if (typeof raw.horns === 'boolean') out.horns = raw.horns;
-  if (typeof raw.claws === 'boolean') out.claws = raw.claws;
-  if (typeof raw.spines === 'boolean') out.spines = raw.spines;
-  if (typeof raw.visor === 'boolean') out.visor = raw.visor;
-  if (typeof raw.halo === 'boolean') out.halo = raw.halo;
-  if (typeof raw.tail === 'boolean') out.tail = raw.tail;
-  if (typeof raw.cape === 'boolean') out.cape = raw.cape;
-  if (typeof raw.auraRing === 'boolean') out.auraRing = raw.auraRing;
-  if (typeof raw.containmentCollar === 'boolean') out.containmentCollar = raw.containmentCollar;
-  if (['angel', 'demon', 'cyber', 'none'].includes(raw.wings)) out.wings = raw.wings;
-  if (raw.multiEyes !== undefined) out.multiEyes = Math.round(clampNum(raw.multiEyes, 2, 6, 2));
-  if (raw.tentacles !== undefined) out.tentacles = Math.round(clampNum(raw.tentacles, 0, 4, 0));
-  if (raw.heightScale !== undefined) out.heightScale = clampNum(raw.heightScale, 0.85, 1.32, 1.08);
-  return Object.keys(out).length > 0 ? out : undefined;
-}
-
 function sanitizeSceneProps(rawProps) {
   if (!Array.isArray(rawProps)) return [];
   return rawProps
@@ -303,7 +352,6 @@ function sanitizeSceneProps(rawProps) {
       let px = clampNum(rawPos[0], -7.5, 7.5, defaultPos[0]);
       const py = clampNum(rawPos[1], 0, 2.5, 0);
       let pz = clampNum(rawPos[2], -8.5, 3.0, defaultPos[2]);
-      // Keep center actor stage clear
       if (Math.abs(px) < 2.4 && pz > -4.2) {
         px = px < 0 ? -4.5 : 4.5;
         pz = -5.2;
@@ -317,19 +365,80 @@ function sanitizeSceneProps(rawProps) {
     });
 }
 
+function repairJsonText(text) {
+  let normalized = String(text ?? '')
+    .replace(/[\u201C\u201D]/g, '"')
+    .replace(/[\u2018\u2019]/g, "'");
+
+  // Escape unescaped control characters inside JSON string literals
+  let out = '';
+  let inString = false;
+  let escaped = false;
+  for (let i = 0; i < normalized.length; i++) {
+    const ch = normalized[i];
+    if (escaped) {
+      out += ch;
+      escaped = false;
+      continue;
+    }
+    if (ch === '\\' && inString) {
+      out += ch;
+      escaped = true;
+      continue;
+    }
+    if (ch === '"') {
+      inString = !inString;
+      out += ch;
+      continue;
+    }
+    if (inString) {
+      const code = ch.charCodeAt(0);
+      if (ch === '\n') {
+        out += '\\n';
+        continue;
+      }
+      if (ch === '\r') {
+        out += '\\r';
+        continue;
+      }
+      if (ch === '\t') {
+        out += '\\t';
+        continue;
+      }
+      if (code < 0x20) {
+        out += `\\u${code.toString(16).padStart(4, '0')}`;
+        continue;
+      }
+    }
+    out += ch;
+  }
+
+  // Strip trailing commas before } or ]
+  return out.replace(/,\s*([}\]])/g, '$1');
+}
+
 function parseGeminiJson(rawText) {
   const withoutFences = String(rawText ?? '')
     .replace(/^```(?:json)?\s*/i, '')
     .replace(/```\s*$/i, '')
     .trim();
+
+  const tryParse = (str) => {
+    try {
+      return JSON.parse(str);
+    } catch {
+      return JSON.parse(repairJsonText(str));
+    }
+  };
+
   let parsed;
   try {
-    parsed = JSON.parse(withoutFences);
+    parsed = tryParse(withoutFences);
   } catch {
     const start = withoutFences.indexOf('{');
     const end = withoutFences.lastIndexOf('}');
     if (start !== -1 && end > start) {
-      parsed = JSON.parse(withoutFences.slice(start, end + 1));
+      parsed = tryParse(withoutFences.slice(start, end + 1));
     } else {
       throw new Error('Gemini returned invalid JSON');
     }
@@ -369,7 +478,8 @@ function selectGenreAndStart(history) {
   const forceGenre = process.env.FORCE_GENRE?.trim();
   const forceLocation = process.env.FORCE_LOCATION?.trim();
   const recentGenres = new Set(history.slice(-3).map((h) => h.genre));
-  const recentStarts = new Set(history.slice(-4).map((h) => h.startLocation));
+  const recentStarts = new Set(history.slice(-6).map((h) => h.startLocation));
+  const recentLocs = new Set(history.slice(-4).flatMap((h) => h.locationsUsed || []));
 
   const genrePool =
     forceGenre && GENRE_CATALOG.some((g) => g.id === forceGenre)
@@ -380,85 +490,229 @@ function selectGenreAndStart(history) {
   let startLocation;
   if (forceLocation && LOCATION_IDS.includes(forceLocation)) {
     startLocation = forceLocation;
+  } else if (forceLocation && BASE_LOCATION_IDS.includes(forceLocation)) {
+    const matchingVariants = LOCATION_IDS.filter((id) => id.startsWith(`${forceLocation}_`));
+    const freshVariants = matchingVariants.filter((id) => !recentStarts.has(id));
+    startLocation = pickRandom(freshVariants.length > 0 ? freshVariants : matchingVariants);
   } else {
-    const locPool = genre.preferredLocations.filter((l) => !recentStarts.has(l));
-    startLocation = pickRandom(
-      locPool.length > 0 ? locPool : genre.preferredLocations.filter((l) => LOCATION_IDS.includes(l)),
+    const preferredVariants = LOCATION_IDS.filter((id) =>
+      genre.preferredLocations.some((base) => id === base || id.startsWith(`${base}_`)),
     );
+    const freshPreferred = preferredVariants.filter(
+      (id) => !recentStarts.has(id) && !recentLocs.has(id),
+    );
+    const freshAll = LOCATION_IDS.filter((id) => !recentStarts.has(id) && !recentLocs.has(id));
+    const pool =
+      freshPreferred.length > 0
+        ? freshPreferred
+        : preferredVariants.length > 0
+          ? preferredVariants
+          : freshAll.length > 0
+            ? freshAll
+            : LOCATION_IDS;
+    startLocation = pickRandom(pool);
   }
-  if (!LOCATION_IDS.includes(startLocation)) {
+  if (!LOCATION_PRESETS[startLocation]) {
     startLocation = pickRandom(LOCATION_IDS);
   }
 
   return {genre, startLocation};
 }
 
-async function callGemini(apiKey, topicHint, genre, startLocation, history) {
-  const startCamera = pickRandom(['centerMedium', 'leftMedium', 'rightMedium', 'establishingWide']);
-  const charMode = (process.env.CHARACTER_MODELS || 'auto').trim().toLowerCase();
-  const charModeRule =
-    charMode === 'no'
-      ? 'STRICT HUMAN-ONLY CAST: Every character MUST use archetype "human" (do NOT use angel, scp_anomaly, demon, robot, shadow_entity, beast, or cyborg). Vary humans with different outfits, hats, hair, and heightScale!'
-      : charMode === 'yes'
-        ? 'MANDATORY NON-HUMAN CAST: At least 2 main characters MUST be non-human archetypes (e.g., angel, scp_anomaly, demon, robot, shadow_entity, beast, cyborg) with creative customAnatomy!'
-        : 'Include creative non-human characters (angels, SCP anomalies, demons, robots, shadow entities, beasts, cyborgs) OR distinct humans with varied hats, heights, and outfits fitting this genre!';
+function selectCharacterPresets(history, count) {
+  if (CHARACTER_PRESET_IDS.length === 0) return [];
+  const recentPresets = new Set(history.slice(-10).flatMap((h) => h.presetsUsed || []));
+  let pool = CHARACTER_PRESET_IDS.filter((id) => !recentPresets.has(id));
+  if (pool.length < count) {
+    pool = [...CHARACTER_PRESET_IDS];
+  }
+  const chosen = [];
+  const used = new Set();
+  while (chosen.length < count && used.size < pool.length) {
+    const id = pickRandom(pool);
+    if (used.has(id)) continue;
+    used.add(id);
+    const cfg = CHARACTER_PRESETS[id];
+    const parts = id.split('_');
+    const defaultName = parts[parts.length - 1] || id;
+    chosen.push({
+      id,
+      defaultName,
+      ...cfg,
+    });
+  }
+  return chosen;
+}
+
+function resolveRuntimeOptions() {
+  let parsedOpts = {};
+  const rawOpts = process.env.OPTIONS_JSON?.trim();
+  if (rawOpts) {
+    try {
+      const parsed = JSON.parse(rawOpts);
+      if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+        parsedOpts = parsed;
+      }
+    } catch (err) {
+      console.warn(`Invalid OPTIONS_JSON ignored: ${err?.message || err}`);
+    }
+  }
+
+  const rawTone = (process.env.STORY_TONE || 'auto').trim().toLowerCase();
+  const storyTone = VALID_STORY_TONES.includes(rawTone)
+    ? rawTone
+    : pickRandom(VALID_STORY_TONES);
+
+  const rawDuration = (process.env.DURATION_PRESET || 'auto').trim().toLowerCase();
+  const durationKey = VALID_DURATION_PRESETS[rawDuration]
+    ? rawDuration
+    : 'medium_45s';
+  const durationConfig = VALID_DURATION_PRESETS[durationKey];
+
+  const rawCaption = (process.env.CAPTION_STYLE || 'classic_pop').trim().toLowerCase();
+  const captionStyle = VALID_CAPTION_STYLES.includes(rawCaption)
+    ? rawCaption
+    : 'classic_pop';
+
+  const rawTime = (process.env.TIME_OF_DAY || 'auto').trim().toLowerCase();
+  const timeOfDay = VALID_TIME_OF_DAY.includes(rawTime) ? rawTime : 'auto';
+
+  const rawVoice = (process.env.VOICE_STYLE || 'am_adam_helium').trim().toLowerCase();
+  const voiceStyle = VALID_VOICE_STYLES.includes(rawVoice)
+    ? rawVoice
+    : 'am_adam_helium';
+
+  const rawCharCount = Number(parsedOpts.character_count);
+  const characterCount = Number.isFinite(rawCharCount)
+    ? Math.min(4, Math.max(2, Math.round(rawCharCount)))
+    : 3;
+
+  const rawCameraStyle = typeof parsedOpts.camera_style === 'string'
+    ? parsedOpts.camera_style.trim().toLowerCase()
+    : 'dynamic';
+  const cameraStyle = rawCameraStyle || 'dynamic';
+
+  const rawEndingStyle = typeof parsedOpts.ending_style === 'string'
+    ? parsedOpts.ending_style.trim().toLowerCase()
+    : 'twist';
+  const endingStyle = rawEndingStyle || 'twist';
+
+  return {
+    storyTone,
+    durationPreset: durationKey,
+    durationConfig,
+    captionStyle,
+    timeOfDay,
+    voiceStyle,
+    characterCount,
+    cameraStyle,
+    endingStyle,
+  };
+}
+
+async function callGemini(apiKey, topicHint, genre, startLocation, history, options) {
+  const {
+    storyTone,
+    durationConfig,
+    timeOfDay,
+    characterCount,
+    cameraStyle,
+    endingStyle,
+    chosenPresets = [],
+  } = options;
+  const startCamera =
+    cameraStyle === 'wide'
+      ? 'establishingWide'
+      : pickRandom(['centerMedium', 'leftMedium', 'rightMedium', 'establishingWide']);
   const recentSummary = history
     .slice(-5)
-    .map((h) => `- "${h.title}" (genre: ${h.genre}, start: ${h.startLocation}, archetypes: ${(h.archetypesUsed || []).join('/')})`)
+    .map((h) => `- "${h.title}" (genre: ${h.genre}, start: ${h.startLocation}, presets: ${(h.presetsUsed || []).join('/')})`)
     .join('\n');
+
+  const charIdsDesc =
+    characterCount === 2
+      ? '2 named human characters: "mc" and "rival"'
+      : characterCount === 4
+        ? '4 named human characters: "mc", "rival", "ally", and "extra"'
+        : '3 named human characters: "mc", "rival", and "ally"';
+
+  const castPresetHint = chosenPresets.length > 0
+    ? `Suggested character presets (keep archetype "human" and these distinct styles/names):\n` +
+      chosenPresets
+        .map((p, idx) => {
+          const role = ['mc', 'rival', 'ally', 'extra'][idx] || 'extra';
+          return `- ${role}: presetId="${p.id}", name="${p.defaultName}", outfit="${p.outfit}", hair="${p.hair}"`;
+        })
+        .join('\n')
+    : '';
+
+  const preferredVariants = LOCATION_IDS.filter(
+    (id) =>
+      id === startLocation ||
+      genre.preferredLocations.some((base) => id.startsWith(`${base}_`)),
+  );
+  const extraVariants = LOCATION_IDS.filter((id) => !preferredVariants.includes(id)).slice(0, 15);
+  const availableLocations = [...new Set([startLocation, ...preferredVariants.slice(0, 20), ...extraVariants])];
+
+  const moodRule =
+    timeOfDay === 'auto'
+      ? 'Choose beat "mood" from "day", "sunset", "night", or "alert" to match the scene.'
+      : `Keep beat "mood" aligned with "${timeOfDay === 'neon_night' ? 'night' : timeOfDay}" (unless a brief "alert" moment fits).`;
 
   const prompt = `You are a creative viral 9:16 Roblox Shorts director for ages 13-18.
 Genre: ${genre.label} (${genre.id})
+Story tone: ${storyTone}
+Ending style: ${endingStyle}
+Camera style: ${cameraStyle}
 Story premise: ${topicHint}
-${charModeRule}
+STRICT HUMAN-ONLY R6 CAST: Every character MUST be human (archetype: "human"). Never include robots, demons, angels, monsters, SCP anomalies, or non-human anatomy.
+${castPresetHint}
 
 DO NOT REPEAT THESE RECENT VIDEOS (make the plot, characters, locations, and visual vibe completely different):
 ${recentSummary || '(none yet)'}
 
 STRICT RULES:
 1. Beat 1 ("hook_1") MUST be < 12 words, dropping straight into action/conflict or a cheeky PG-13 Instagram-safe hook. Start Beat 1 in "${startLocation}" with cameraPreset "${startCamera}". NO slow "In this town..." setups.
-2. Main Character ("mc") MUST be confident, composed, clever, or overpowered (smug, crossedArms, yeah, calmSmile) who outsmarts or dominates the rival/villain/entity.
+2. Main Character ("mc") MUST be confident, composed, clever, or overpowered (smug, crossedArms, yeah, calmSmile) who outsmarts or dominates the rival/villain.
 3. SIMPLE, EASY ENGLISH ONLY: Short, punchy words teens say out loud. NO complex formal vocabulary.
-4. CREATIVE CHARACTER & MODEL DESIGN:
-   - You can define 3 or 4 named characters: "mc", "rival", "ally", and optional "entity" (e.g. an SCP anomaly, angel boss, demon, mech).
-   - For each character, choose "archetype" from: ${VALID_ARCHETYPES.join(', ')}.
-   - For "human" characters: choose varied "outfit" (${VALID_OUTFITS.join(', ')}), "hair" (${VALID_HAIRS.join(', ')}), optional "hatPath" (${VALID_HATS.slice(0, 14).join(', ')}), and "heightScale" (0.92 to 1.08).
-   - For non-human OR custom-built characters: invent a custom 3D look using "customAnatomy" with any of:
-     { "torsoSize": [w,h,d], "headSize": [w,h,d], "armSize": [w,h,d], "legSize": [w,h,d], "skinColor": "#hex", "accentColor": "#hex", "glowColor": "#hex", "wings": "angel|demon|cyber|none", "halo": bool, "horns": bool, "claws": bool, "spines": bool, "visor": bool, "multiEyes": 2-6, "tentacles": 0-4, "tail": bool, "cape": bool, "auraRing": bool, "containmentCollar": bool, "heightScale": 0.9-1.3 }.
+4. HUMAN CHARACTER DESIGN:
+   - Define ${charIdsDesc}.
+   - Every character MUST have "archetype": "human", varied "outfit" (${VALID_OUTFITS.join(', ')}), "hair" (${VALID_HAIRS.join(', ')}), optional "hatPath" (${VALID_HATS.slice(0, 14).join(', ')}), and "heightScale" (0.92 to 1.08).
 5. MODULAR 3D SCENE PROPS & FLOATING HEAD NUMBERS:
    - You may include "sceneProps" at the top level or per beat (1 to 3 props) from: ${VALID_MODULAR_PROPS.join(', ')}, placed on the sides/background (e.g. [-4.8, 0, -5.4] or [4.8, 0, -5.4]) with a hex "color".
-   - If the story involves a counter, lies remaining, lives, timer, or score above characters' heads, include optional per-beat "mcHeadNumber", "rivalHeadNumber", "allyHeadNumber", "entityHeadNumber" (short string/number <= 8 chars like "3", "2", "1", "0", or "99%") and optional "mcHeadNumberColor" / "rivalHeadNumberColor" (hex color like "#ef4444" or "#22c55e").
+   - If the story involves a counter, score, or timer above characters' heads, include optional per-beat "mcHeadNumber", "rivalHeadNumber", "allyHeadNumber" (short string/number <= 8 chars) and optional hex color.
 6. NO Unicode emojis anywhere. Clean English dialogue & narration only.
-7. Keep each beat text punchy (9 to 16 words) and generate 20 to 24 beats (80 to 88 seconds total).
-8. Build a 5-part arc across 2 to 4 different locations: Hook (beats 1-3) -> Escalation (4-9) -> Twist/Trap (10-15) -> Confrontation (16-20) -> Payoff (21-24).
-9. Use ONLY these location IDs: ${LOCATION_IDS.join(', ')}.
-10. Use ONLY these camera presets per beat: "establishingWide", "centerMedium", "leftMedium", "rightMedium". (Whenever a character speaks, frame that character's slot!)
-11. Use ONLY these character slots: "center", "left", "right", "back". Each actor in a beat MUST have a DIFFERENT slot!
-12. Use ONLY these poses: ${VALID_POSES.join(', ')}.
-13. Use ONLY these faces: ${VALID_FACES.join(', ')}.
-14. Use ONLY these sfx: ${VALID_SFX.join(', ')}.
+7. DURATION & PACING (${durationConfig.label}): Generate ${durationConfig.minBeatsPrompt} to ${durationConfig.maxBeatsPrompt} beats totaling roughly ${durationConfig.minWordsPrompt} to ${durationConfig.maxWordsPrompt} words across all beats!
+8. Build a crisp 5-part arc across 2 to 4 different locations: Hook -> Escalation -> Twist -> Confrontation -> Payoff (${endingStyle} ending).
+9. ${moodRule}
+10. Use ONLY these location IDs: ${availableLocations.join(', ')}.
+11. Use ONLY these camera presets per beat: "establishingWide", "centerMedium", "leftMedium", "rightMedium". (Whenever a character speaks, frame that character's slot!)
+12. Use ONLY these character slots: "center", "left", "right", "back". Each actor in a beat MUST have a DIFFERENT slot!
+13. Use ONLY these poses: ${VALID_POSES.join(', ')}.
+14. Use ONLY these faces: ${VALID_FACES.join(', ')}.
+15. Use ONLY these sfx: ${VALID_SFX.join(', ')}.
 
 Return ONLY valid JSON matching this structure (no markdown fences):
 {
   "title": "Short punchy title under 70 chars",
   "description": "1-2 sentence caption with #roblox #robloxstory #shorts",
   "sceneProps": [
-    {"type": "containment_pod", "position": [-4.8, 0, -5.4], "scale": 1.0, "color": "#ef4444"}
+    {"type": "neon_sign", "position": [-4.8, 0, -5.4], "scale": 1.0, "color": "#38bdf8"}
   ],
   "characters": [
-    {"id": "mc", "name": "Kael", "archetype": "angel", "customAnatomy": {"wings": "angel", "halo": true, "auraRing": true, "glowColor": "#fde047", "skinColor": "#f8fafc", "accentColor": "#eab308", "heightScale": 1.1}},
-    {"id": "rival", "name": "SCP-409", "archetype": "scp_anomaly", "customAnatomy": {"multiEyes": 6, "tentacles": 3, "containmentCollar": true, "claws": true, "skinColor": "#d6d3d1", "accentColor": "#7f1d1d", "glowColor": "#ef4444", "heightScale": 1.25}},
-    {"id": "ally", "name": "Nora", "archetype": "human", "outfit": "Doctor_LabCoat", "hair": "Blonde_Bob", "hatPath": "assets/accessories/hats/The_All_See_rs_Glasses_30.glb", "heightScale": 0.96, "wearingShades": false}
+    {"id": "mc", "name": "Kael", "archetype": "human", "outfit": "Street_Hoodie_Green", "hair": "Black_Messy_Anime", "hatPath": null, "heightScale": 1.0, "wearingShades": true},
+    {"id": "rival", "name": "Vex", "archetype": "human", "outfit": "Mayor_Tuxedo", "hair": "Bacon_Brown", "hatPath": null, "heightScale": 1.04, "wearingShades": false},
+    {"id": "ally", "name": "Nora", "archetype": "human", "outfit": "School_Blazer_Girl", "hair": "Blonde_Bob", "hatPath": null, "heightScale": 0.96, "wearingShades": false}
   ],
   "beats": [
     {
       "id": "hook_1",
       "scene": "hook",
       "speaker": "narrator",
-      "text": "The containment alarm blared as six glowing eyes opened in the dark.",
-      "sfx": "alarm",
+      "text": "He locked the VIP door, not knowing I owned the building.",
+      "sfx": "boom",
       "location": "${startLocation}",
-      "mood": "night",
+      "mood": "${timeOfDay === 'auto' ? 'day' : timeOfDay === 'neon_night' ? 'night' : timeOfDay}",
       "cameraPreset": "${startCamera}",
       "mcSlot": "center", "mcPose": "crossedArms", "mcFace": "smug",
       "rivalSlot": "right", "rivalPose": "angry", "rivalFace": "angry",
@@ -470,14 +724,14 @@ Return ONLY valid JSON matching this structure (no markdown fences):
   const modelsToTry = process.env.GEMINI_MODEL?.trim()
     ? [process.env.GEMINI_MODEL.trim()]
     : [
-        'gemini-4-hydrogen',
-        'gemini-3.8-flash',
+        'gemini-2.5-flash',
         'gemini-3.6-flash',
         'gemini-3.5-flash-lite',
         'gemini-3.1-flash-lite',
+        'gemini-3.8-flash',
       ];
 
-  const maxAttemptsPerModel = 3;
+  const maxAttemptsPerModel = 2;
   let lastErr = '';
 
   for (const model of modelsToTry) {
@@ -489,7 +743,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
         const res = await fetch(url, {
           method: 'POST',
           headers: {'Content-Type': 'application/json'},
-          signal: AbortSignal.timeout(120000),
+          signal: AbortSignal.timeout(45000),
           body: JSON.stringify({
             contents: [{parts: [{text: prompt}]}],
             generationConfig: {
@@ -504,16 +758,18 @@ Return ONLY valid JSON matching this structure (no markdown fences):
           const errBody = await res.text();
           lastErr = `Gemini API failed for ${model} (${res.status}): ${errBody.slice(0, 400)}`;
           console.warn(lastErr);
-          if (res.status === 400 || res.status === 401 || res.status === 403 || res.status === 404) {
+          if (
+            res.status === 400 ||
+            res.status === 401 ||
+            res.status === 403 ||
+            res.status === 404 ||
+            res.status === 429 ||
+            res.status === 503
+          ) {
             break;
           }
           if (attempt < maxAttemptsPerModel - 1) {
-            const retryAfterSec = Number(res.headers.get('retry-after'));
-            const delayMs =
-              Number.isFinite(retryAfterSec) && retryAfterSec > 0
-                ? Math.min(retryAfterSec * 1000, 30000)
-                : 2000 * 2 ** attempt + Math.floor(Math.random() * 500);
-            await sleep(delayMs);
+            await sleep(1200);
           }
           continue;
         }
@@ -533,18 +789,22 @@ Return ONLY valid JSON matching this structure (no markdown fences):
           lastErr = `Gemini returned empty response for ${model}`;
           console.warn(lastErr);
           if (attempt < maxAttemptsPerModel - 1) {
-            await sleep(1500 * 2 ** attempt);
+            await sleep(1000);
           }
           continue;
         }
 
         const parsed = parseGeminiJson(rawText);
-        return buildFilesFromGenerated(parsed, genre, startLocation);
+        return buildFilesFromGenerated(parsed, genre, startLocation, options);
       } catch (err) {
         lastErr = `Gemini request/validation error for ${model}: ${err?.message || err}`;
         console.warn(lastErr);
+        const isTimeout = err?.name === 'TimeoutError' || err?.name === 'AbortError' || /timeout|aborted/i.test(String(err?.message || ''));
+        if (isTimeout) {
+          break;
+        }
         if (attempt < maxAttemptsPerModel - 1) {
-          await sleep(2000 * 2 ** attempt);
+          await sleep(1200);
         }
       }
     }
@@ -553,42 +813,76 @@ Return ONLY valid JSON matching this structure (no markdown fences):
   throw new Error(lastErr || 'Gemini API failed');
 }
 
-function sanitizeCharacterDef(raw, fallbackId, fallbackName, defaultShades = false) {
-  const charMode = (process.env.CHARACTER_MODELS || 'auto').trim().toLowerCase();
-  const archetype = charMode === 'no' ? 'human' : pick(raw?.archetype, VALID_ARCHETYPES, 'human');
-  const customAnatomy = charMode === 'no' ? undefined : sanitizeCustomAnatomy(raw?.customAnatomy);
-  const hatPath = typeof raw?.hatPath === 'string' && VALID_HATS.includes(raw.hatPath)
-    ? raw.hatPath
-    : null;
+function sanitizeCharacterDef(raw, fallbackId, fallbackName, defaultShades = false, presetConfig = null) {
+  const hatPath =
+    typeof raw?.hatPath === 'string' && VALID_HATS.includes(raw.hatPath)
+      ? raw.hatPath
+      : presetConfig?.hatPath && VALID_HATS.includes(presetConfig.hatPath)
+        ? presetConfig.hatPath
+        : null;
+
+  const outfit = pick(
+    raw?.outfit,
+    VALID_OUTFITS,
+    presetConfig?.outfit && VALID_OUTFITS.includes(presetConfig.outfit)
+      ? presetConfig.outfit
+      : pickRandom(VALID_OUTFITS),
+  );
+  const hair = pick(
+    raw?.hair,
+    VALID_HAIRS,
+    presetConfig?.hair && VALID_HAIRS.includes(presetConfig.hair)
+      ? presetConfig.hair
+      : pickRandom(VALID_HAIRS),
+  );
 
   return {
     id: fallbackId,
-    name: sanitizeText(raw?.name, fallbackName),
-    outfit: pick(raw?.outfit, VALID_OUTFITS, pickRandom(VALID_OUTFITS)),
-    hair: pick(raw?.hair, VALID_HAIRS, pickRandom(VALID_HAIRS)),
+    name: sanitizeText(raw?.name, presetConfig?.defaultName || fallbackName),
+    presetId: presetConfig?.id || undefined,
+    outfit,
+    hair,
     hatPath,
-    skinColor: sanitizeHex(raw?.skinColor, pickRandom(SKIN_TONES)),
-    archetype,
-    customAnatomy,
+    skinColor: sanitizeHex(raw?.skinColor, presetConfig?.skinColor || pickRandom(SKIN_TONES)),
+    archetype: 'human',
     heightScale: clampNum(raw?.heightScale, 0.92, 1.12, 1.0),
     wearingShades: typeof raw?.wearingShades === 'boolean' ? raw.wearingShades : defaultShades,
-    outfitTrim: {
-      collar: true,
-      belt: true,
-      cuffs: fallbackId === 'mc',
-      accentColor: sanitizeHex(raw?.outfitTrim?.accentColor, '#1e293b'),
-    },
-    details: fallbackId === 'mc' ? {watch: true} : undefined,
-    emissiveEyes: raw?.emissiveEyes ? sanitizeHex(raw.emissiveEyes, '#38bdf8') : undefined,
+    accentColor: presetConfig?.accentColor ? sanitizeHex(presetConfig.accentColor, '#1e293b') : undefined,
+    outfitTrim: presetConfig?.outfitTrim
+      ? typeof presetConfig.outfitTrim === 'string' || Array.isArray(presetConfig.outfitTrim)
+        ? presetConfig.outfitTrim
+        : {
+            ...presetConfig.outfitTrim,
+            accentColor: sanitizeHex(
+              raw?.outfitTrim?.accentColor || presetConfig.accentColor,
+              '#1e293b',
+            ),
+          }
+      : {
+          collar: true,
+          belt: true,
+          cuffs: fallbackId === 'mc',
+          accentColor: sanitizeHex(raw?.outfitTrim?.accentColor, '#1e293b'),
+        },
+    details: presetConfig?.details || (fallbackId === 'mc' ? {watch: true} : undefined),
   };
 }
 
-export function buildFilesFromGenerated(gen, genre, startLocation) {
+export function buildFilesFromGenerated(gen, genre, startLocation, options = {}) {
   if (!gen || typeof gen !== 'object' || Array.isArray(gen)) {
     throw new Error('Generated story payload is not a JSON object');
   }
 
-  const title = sanitizeText(gen.title, 'He Broke Containment... Big Mistake').slice(0, 90);
+  const durationConfig =
+    options.durationConfig || VALID_DURATION_PRESETS.medium_45s;
+  const captionStyle = options.captionStyle || 'classic_pop';
+  const timeOfDay = options.timeOfDay || 'auto';
+  const voiceStyle = options.voiceStyle || 'am_adam_helium';
+  const storyTone = options.storyTone || 'funny_savage';
+  const cameraStyle = options.cameraStyle || 'dynamic';
+  const characterCount = clampNum(options.characterCount, 2, 4, 3);
+
+  const title = sanitizeText(gen.title, 'He Locked the Door... Big Mistake').slice(0, 90);
   const description = sanitizeText(
     gen.description,
     `${title} #roblox #robloxstory #shorts #reels`,
@@ -597,27 +891,34 @@ export function buildFilesFromGenerated(gen, genre, startLocation) {
   let mcDef = {};
   let rivalDef = {};
   let allyDef = {};
-  let entityDef = null;
+  let extraDef = null;
   if (Array.isArray(gen.characters)) {
     const rawChars = gen.characters.filter((c) => c && typeof c === 'object');
     mcDef = rawChars.find((c) => c.id === 'mc') || rawChars[0] || {};
     rivalDef = rawChars.find((c) => c.id === 'rival') || rawChars[1] || {};
     allyDef = rawChars.find((c) => c.id === 'ally') || rawChars[2] || {};
-    entityDef = rawChars.find((c) => c.id === 'entity') || rawChars[3] || null;
+    extraDef = rawChars.find((c) => c.id === 'extra') || rawChars[3] || null;
   } else if (gen.characters && typeof gen.characters === 'object') {
     mcDef = gen.characters.mc || {};
     rivalDef = gen.characters.rival || {};
     allyDef = gen.characters.ally || {};
-    entityDef = gen.characters.entity || null;
+    extraDef = gen.characters.extra || null;
   }
 
+  const chosenPresets = options.chosenPresets || [];
   const characters = [
-    sanitizeCharacterDef(mcDef, 'mc', 'Kael', false),
-    sanitizeCharacterDef(rivalDef, 'rival', 'Vex', false),
-    sanitizeCharacterDef(allyDef, 'ally', 'Nora', false),
+    sanitizeCharacterDef(mcDef, 'mc', 'Kael', false, chosenPresets[0] || null),
+    sanitizeCharacterDef(rivalDef, 'rival', 'Vex', false, chosenPresets[1] || null),
   ];
-  if (entityDef) {
-    characters.push(sanitizeCharacterDef(entityDef, 'entity', 'Anomaly', false));
+  if (characterCount >= 3) {
+    characters.push(
+      sanitizeCharacterDef(allyDef, 'ally', 'Nora', false, chosenPresets[2] || null),
+    );
+  }
+  if (characterCount >= 4) {
+    characters.push(
+      sanitizeCharacterDef(extraDef || {}, 'extra', 'Zane', false, chosenPresets[3] || null),
+    );
   }
 
   const ttsBeats = [];
@@ -626,9 +927,11 @@ export function buildFilesFromGenerated(gen, genre, startLocation) {
   const validBeats = Array.isArray(gen.beats)
     ? gen.beats.filter((b) => b && typeof b === 'object')
     : [];
-  const rawBeats = validBeats.slice(0, 26);
-  if (rawBeats.length < 12) {
-    throw new Error(`Too few beats generated: ${rawBeats.length} (need 12-26 for 45-88s)`);
+  const rawBeats = validBeats.slice(0, durationConfig.maxBeatsHard);
+  if (rawBeats.length < durationConfig.minBeatsHard) {
+    throw new Error(
+      `Too few beats generated: ${rawBeats.length} (need >= ${durationConfig.minBeatsHard} for ${durationConfig.id})`,
+    );
   }
 
   let runningWords = 0;
@@ -636,22 +939,29 @@ export function buildFilesFromGenerated(gen, genre, startLocation) {
   for (const b of rawBeats) {
     const text = sanitizeText(b.text, 'Wait until you see what happened next.');
     const wc = countWords(text);
-    if (boundedBeats.length >= 16 && runningWords + wc > 370) {
+    if (
+      boundedBeats.length >= durationConfig.minBeatsHard &&
+      runningWords + wc > durationConfig.maxWordsHard
+    ) {
       break;
     }
     boundedBeats.push({...b, _sanitizedText: text});
     runningWords += wc;
   }
-  if (runningWords < 95) {
-    throw new Error(`Story too short (${runningWords} words; need >= 95 words for 30-60s)`);
+  if (runningWords < durationConfig.minWordsHard) {
+    throw new Error(
+      `Story too short (${runningWords} words; need >= ${durationConfig.minWordsHard} words for ${durationConfig.id})`,
+    );
   }
 
   const topSceneProps = sanitizeSceneProps(gen.sceneProps);
   const locationsUsed = new Set();
+  const hasAlly = characterCount >= 3;
+  const hasExtra = characterCount >= 4;
 
   boundedBeats.forEach((b, idx) => {
     const id = `beat_${idx + 1}`;
-    const locId = LOCATION_IDS.includes(b.location) ? b.location : startLocation;
+    const locId = LOCATION_PRESETS[b.location] ? b.location : startLocation;
     locationsUsed.add(locId);
     const preset = LOCATION_PRESETS[locId];
 
@@ -668,15 +978,17 @@ export function buildFilesFromGenerated(gen, genre, startLocation) {
 
     const mcSlot = claimSlot(b.mcSlot, ['center', 'left', 'right', 'back']);
     const rivalSlot = claimSlot(b.rivalSlot, ['right', 'left', 'center', 'back']);
-    const allySlot = claimSlot(b.allySlot, ['left', 'back', 'right', 'center']);
-    const entitySlot = entityDef ? claimSlot(b.entitySlot, ['back', 'right', 'left', 'center']) : null;
+    const allySlot = hasAlly ? claimSlot(b.allySlot, ['left', 'back', 'right', 'center']) : null;
+    const extraSlot = hasExtra ? claimSlot(b.extraSlot, ['back', 'right', 'left', 'center']) : null;
 
     const camKey = preset.cameras[b.cameraPreset] ? b.cameraPreset : 'establishingWide';
     const cam = preset.cameras[camKey];
 
-    const validSpeakers = entityDef ? ['narrator', 'mc', 'rival', 'ally', 'entity'] : ['narrator', 'mc', 'rival', 'ally'];
+    const validSpeakers = ['narrator', 'mc', 'rival'];
+    if (hasAlly) validSpeakers.push('ally');
+    if (hasExtra) validSpeakers.push('extra');
     const speaker = validSpeakers.includes(b.speaker) ? b.speaker : 'narrator';
-    const pitchBoost = speaker === 'rival' || speaker === 'entity' ? 0.96 : speaker === 'mc' ? 1.04 : 1.0;
+    const pitchBoost = speaker === 'rival' ? 0.96 : speaker === 'mc' ? 1.04 : 1.0;
 
     ttsBeats.push({
       id,
@@ -708,29 +1020,41 @@ export function buildFilesFromGenerated(gen, genre, startLocation) {
         face: pick(b.rivalFace, VALID_FACES, 'angry'),
         ...(sanitizeHeadNum(b.rivalHeadNumber) ? {headNumber: sanitizeHeadNum(b.rivalHeadNumber), headNumberColor: sanitizeHex(b.rivalHeadNumberColor, '#ef4444')} : {}),
       },
-      ally: {
+    };
+    if (hasAlly && allySlot) {
+      actors.ally = {
         pos: preset.slots[allySlot].pos,
         rotY: preset.slots[allySlot].rotY,
         pose: pick(b.allyPose, VALID_POSES, 'idle'),
         face: pick(b.allyFace, VALID_FACES, 'neutral'),
         ...(sanitizeHeadNum(b.allyHeadNumber) ? {headNumber: sanitizeHeadNum(b.allyHeadNumber), headNumberColor: sanitizeHex(b.allyHeadNumberColor, '#38bdf8')} : {}),
-      },
-    };
-    if (entityDef && entitySlot) {
-      actors.entity = {
-        pos: preset.slots[entitySlot].pos,
-        rotY: preset.slots[entitySlot].rotY,
-        pose: pick(b.entityPose, VALID_POSES, 'idle'),
-        face: pick(b.entityFace, VALID_FACES, 'angry'),
-        ...(sanitizeHeadNum(b.entityHeadNumber) ? {headNumber: sanitizeHeadNum(b.entityHeadNumber), headNumberColor: sanitizeHex(b.entityHeadNumberColor, '#a855f7')} : {}),
+      };
+    }
+    if (hasExtra && extraSlot) {
+      actors.extra = {
+        pos: preset.slots[extraSlot].pos,
+        rotY: preset.slots[extraSlot].rotY,
+        pose: pick(b.extraPose, VALID_POSES, 'idle'),
+        face: pick(b.extraFace, VALID_FACES, 'neutral'),
+        ...(sanitizeHeadNum(b.extraHeadNumber) ? {headNumber: sanitizeHeadNum(b.extraHeadNumber), headNumberColor: sanitizeHex(b.extraHeadNumberColor, '#a855f7')} : {}),
       };
     }
 
+    const defaultMood =
+      timeOfDay === 'auto'
+        ? 'day'
+        : timeOfDay === 'neon_night'
+          ? 'night'
+          : timeOfDay;
     const beatProps = sanitizeSceneProps(b.sceneProps);
     storyboardBeats.push({
       id,
       location: locId,
-      mood: ['day', 'night', 'sunset', 'alert'].includes(b.mood) ? b.mood : 'day',
+      mood: ['day', 'night', 'sunset', 'alert'].includes(b.mood)
+        ? timeOfDay !== 'auto' && b.mood !== 'alert'
+          ? defaultMood
+          : b.mood
+        : defaultMood,
       camera: cam,
       sceneProps: beatProps.length > 0 ? beatProps : topSceneProps,
       actors,
@@ -738,13 +1062,27 @@ export function buildFilesFromGenerated(gen, genre, startLocation) {
   });
 
   const bgSeedBase = Math.floor(10000 + Math.random() * 89000);
+  const presetsUsed = characters.map((c) => c.presetId).filter(Boolean);
 
   return {
-    ttsScript: {title, beats: ttsBeats},
+    ttsScript: {
+      title,
+      captionStyle,
+      timeOfDay,
+      voiceStyle,
+      storyTone,
+      cameraStyle,
+      beats: ttsBeats,
+    },
     storyboard: {
       title,
       description,
       genre: genre?.id || 'custom',
+      captionStyle,
+      timeOfDay,
+      voiceStyle,
+      storyTone,
+      cameraStyle,
       bgSeedBase,
       sceneProps: topSceneProps,
       characters,
@@ -755,7 +1093,8 @@ export function buildFilesFromGenerated(gen, genre, startLocation) {
       genre: genre?.id || 'custom',
       startLocation: storyboardBeats[0]?.location || startLocation,
       locationsUsed: [...locationsUsed],
-      archetypesUsed: [...new Set(characters.map((c) => c.archetype))],
+      presetsUsed,
+      archetypesUsed: ['human'],
       title,
     },
   };
@@ -769,12 +1108,14 @@ async function main() {
   }
 
   const history = await loadHistory();
+  const options = resolveRuntimeOptions();
+  options.chosenPresets = selectCharacterPresets(history, options.characterCount);
   const {genre, startLocation} = selectGenreAndStart(history);
   const customTopic = process.env.CUSTOM_TOPIC?.trim();
   const topic = customTopic || pickRandom(genre.themes);
 
   console.log(
-    `Generating Roblox Short [genre=${genre.id}, start=${startLocation}] for topic: "${topic}"`,
+    `Generating Roblox Short [genre=${genre.id}, tone=${options.storyTone}, duration=${options.durationPreset}, start=${startLocation}, presets=${options.chosenPresets.map((p) => p.id).join(',')}] for topic: "${topic}"`,
   );
   const {ttsScript, storyboard, historyEntry} = await callGemini(
     apiKey,
@@ -782,6 +1123,7 @@ async function main() {
     genre,
     startLocation,
     history,
+    options,
   );
 
   await fs.mkdir(path.join(ROOT, 'stories'), {recursive: true});

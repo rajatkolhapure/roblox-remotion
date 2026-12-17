@@ -1,6 +1,7 @@
 import React, {useMemo} from 'react';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import {useCurrentFrame} from 'remotion';
+import {NoiseMaterial} from '../materials/robloxMaterials';
 
 export type ModularPropType =
   | 'containment_pod'
@@ -10,7 +11,13 @@ export type ModularPropType =
   | 'golden_altar'
   | 'holo_terminal'
   | 'ritual_circle'
-  | 'crystal_cluster';
+  | 'crystal_cluster'
+  | 'street_lamp'
+  | 'neon_sign'
+  | 'trophy_pedestal'
+  | 'vending_machine'
+  | 'security_desk'
+  | 'party_arch';
 
 export interface ModularPropSpec {
   type: ModularPropType;
@@ -29,6 +36,12 @@ export const VALID_MODULAR_PROPS: ModularPropType[] = [
   'holo_terminal',
   'ritual_circle',
   'crystal_cluster',
+  'street_lamp',
+  'neon_sign',
+  'trophy_pedestal',
+  'vending_machine',
+  'security_desk',
+  'party_arch',
 ];
 
 const SingleModularProp: React.FC<{spec: ModularPropSpec; idx: number}> = ({spec, idx}) => {
@@ -41,6 +54,29 @@ const SingleModularProp: React.FC<{spec: ModularPropSpec; idx: number}> = ({spec
   const monolithGeo = useMemo(() => new RoundedBoxGeometry(1.1, 3.2, 0.7, 4, 0.12), []);
   const altarGeo = useMemo(() => new RoundedBoxGeometry(1.8, 1.1, 1.4, 4, 0.1), []);
   const terminalGeo = useMemo(() => new RoundedBoxGeometry(1.4, 1.2, 0.8, 4, 0.08), []);
+
+  // Shared rounded geometries for architectural & street/interior props
+  const lampBaseGeo = useMemo(() => new RoundedBoxGeometry(0.65, 0.35, 0.65, 4, 0.07), []);
+  const lampArmGeo = useMemo(() => new RoundedBoxGeometry(0.85, 0.14, 0.16, 4, 0.04), []);
+  const lampHeadGeo = useMemo(() => new RoundedBoxGeometry(0.55, 0.24, 0.42, 4, 0.06), []);
+
+  const signBackGeo = useMemo(() => new RoundedBoxGeometry(2.6, 1.15, 0.18, 4, 0.06), []);
+  const signBarHGeo = useMemo(() => new RoundedBoxGeometry(2.35, 0.1, 0.12, 3, 0.03), []);
+  const signBarVGeo = useMemo(() => new RoundedBoxGeometry(0.1, 0.9, 0.12, 3, 0.03), []);
+
+  const pedBaseGeo = useMemo(() => new RoundedBoxGeometry(1.5, 0.35, 1.5, 4, 0.08), []);
+  const pedColGeo = useMemo(() => new RoundedBoxGeometry(1.0, 1.1, 1.0, 4, 0.08), []);
+  const pedTrimGeo = useMemo(() => new RoundedBoxGeometry(1.15, 0.14, 1.15, 4, 0.04), []);
+
+  const vendBodyGeo = useMemo(() => new RoundedBoxGeometry(1.55, 2.7, 1.05, 4, 0.1), []);
+  const vendGlassGeo = useMemo(() => new RoundedBoxGeometry(1.15, 1.35, 0.12, 4, 0.04), []);
+  const vendChuteGeo = useMemo(() => new RoundedBoxGeometry(0.95, 0.38, 0.14, 3, 0.04), []);
+
+  const deskMainGeo = useMemo(() => new RoundedBoxGeometry(2.9, 1.1, 1.05, 4, 0.08), []);
+  const deskTopGeo = useMemo(() => new RoundedBoxGeometry(3.05, 0.12, 1.18, 4, 0.04), []);
+  const deskMonitorGeo = useMemo(() => new RoundedBoxGeometry(0.75, 0.5, 0.08, 3, 0.02), []);
+
+  const archBaseGeo = useMemo(() => new RoundedBoxGeometry(0.65, 0.45, 0.65, 4, 0.08), []);
 
   return (
     <group position={spec.position} rotation={spec.rotation ?? [0, 0, 0]} scale={sc}>
@@ -182,6 +218,178 @@ const SingleModularProp: React.FC<{spec: ModularPropSpec; idx: number}> = ({spec
             <coneGeometry args={[0.28, 1.5, 6]} />
             <meshStandardMaterial color={col} emissive={col} emissiveIntensity={1.4} roughness={0.18} />
           </mesh>
+        </group>
+      )}
+
+      {spec.type === 'street_lamp' && (
+        <group>
+          <mesh geometry={lampBaseGeo} position={[0, 0.175, 0]} castShadow receiveShadow>
+            <NoiseMaterial kind="concrete" color="#334155" roughness={0.75} metalness={0.25} />
+          </mesh>
+          <mesh position={[0, 2.1, 0]} castShadow>
+            <cylinderGeometry args={[0.09, 0.13, 3.6, 12]} />
+            <NoiseMaterial kind="metal" color="#1e293b" roughness={0.42} metalness={0.72} />
+          </mesh>
+          <mesh geometry={lampArmGeo} position={[0.36, 3.85, 0]} castShadow>
+            <NoiseMaterial kind="metal" color="#1e293b" roughness={0.42} metalness={0.72} />
+          </mesh>
+          <mesh geometry={lampHeadGeo} position={[0.72, 3.74, 0]} castShadow>
+            <NoiseMaterial kind="metal" color="#0f172a" roughness={0.38} metalness={0.78} />
+          </mesh>
+          <mesh position={[0.72, 3.58, 0]}>
+            <sphereGeometry args={[0.18, 12, 12]} />
+            <meshStandardMaterial
+              color={col}
+              emissive={col}
+              emissiveIntensity={2.6}
+              toneMapped={false}
+            />
+          </mesh>
+        </group>
+      )}
+
+      {spec.type === 'neon_sign' && (
+        <group position={[0, 2.3, 0]}>
+          <mesh geometry={signBackGeo} castShadow receiveShadow>
+            <NoiseMaterial kind="metal" color="#0f172a" roughness={0.45} metalness={0.65} />
+          </mesh>
+          <mesh geometry={signBarHGeo} position={[0, 0.46, 0.08]}>
+            <meshStandardMaterial color={col} emissive={col} emissiveIntensity={2.5} toneMapped={false} />
+          </mesh>
+          <mesh geometry={signBarHGeo} position={[0, -0.46, 0.08]}>
+            <meshStandardMaterial color={col} emissive={col} emissiveIntensity={2.5} toneMapped={false} />
+          </mesh>
+          <mesh geometry={signBarVGeo} position={[-1.12, 0, 0.08]}>
+            <meshStandardMaterial color={col} emissive={col} emissiveIntensity={2.5} toneMapped={false} />
+          </mesh>
+          <mesh geometry={signBarVGeo} position={[1.12, 0, 0.08]}>
+            <meshStandardMaterial color={col} emissive={col} emissiveIntensity={2.5} toneMapped={false} />
+          </mesh>
+          <mesh position={[0, 0, 0.1]} rotation={[0, 0, spin * 0.5]}>
+            <octahedronGeometry args={[0.26, 0]} />
+            <meshStandardMaterial color={col} emissive={col} emissiveIntensity={2.8} toneMapped={false} />
+          </mesh>
+          {[-0.8, 0.8].map((px) => (
+            <mesh key={px} position={[px, -1.4, 0]} castShadow>
+              <cylinderGeometry args={[0.06, 0.07, 1.8, 10]} />
+              <NoiseMaterial kind="metal" color="#1e293b" roughness={0.45} metalness={0.7} />
+            </mesh>
+          ))}
+        </group>
+      )}
+
+      {spec.type === 'trophy_pedestal' && (
+        <group>
+          <mesh geometry={pedBaseGeo} position={[0, 0.175, 0]} castShadow receiveShadow>
+            <NoiseMaterial kind="stucco" color="#e2e8f0" roughness={0.35} metalness={0.08} />
+          </mesh>
+          <mesh geometry={pedColGeo} position={[0, 0.9, 0]} castShadow receiveShadow>
+            <NoiseMaterial kind="stucco" color="#cbd5e1" roughness={0.38} metalness={0.08} />
+          </mesh>
+          <mesh geometry={pedTrimGeo} position={[0, 1.48, 0]} castShadow>
+            <meshStandardMaterial color="#eab308" roughness={0.28} metalness={0.82} />
+          </mesh>
+          <group position={[0, 2.02 + hover * 0.45, 0]} rotation={[0, spin, 0]}>
+            <mesh position={[0, -0.22, 0]} castShadow>
+              <cylinderGeometry args={[0.16, 0.24, 0.2, 14]} />
+              <meshStandardMaterial color="#facc15" roughness={0.24} metalness={0.85} />
+            </mesh>
+            <mesh position={[0, 0.08, 0]} castShadow>
+              <cylinderGeometry args={[0.34, 0.18, 0.44, 16]} />
+              <meshStandardMaterial color="#fde047" roughness={0.22} metalness={0.86} />
+            </mesh>
+            <mesh position={[0, 0.34, 0]}>
+              <octahedronGeometry args={[0.16, 0]} />
+              <meshStandardMaterial color={col} emissive={col} emissiveIntensity={2.2} toneMapped={false} />
+            </mesh>
+          </group>
+        </group>
+      )}
+
+      {spec.type === 'vending_machine' && (
+        <group>
+          <mesh geometry={vendBodyGeo} position={[0, 1.35, 0]} castShadow receiveShadow>
+            <NoiseMaterial kind="metal" color="#1e293b" roughness={0.4} metalness={0.62} />
+          </mesh>
+          <mesh geometry={vendGlassGeo} position={[-0.1, 1.65, 0.5]}>
+            <meshStandardMaterial
+              color={col}
+              emissive={col}
+              emissiveIntensity={1.2}
+              roughness={0.2}
+              toneMapped={false}
+            />
+          </mesh>
+          {[-0.25, 0.0, 0.25].map((sy, i) => (
+            <mesh key={i} position={[-0.1, 1.65 + sy * 1.4, 0.56]}>
+              <boxGeometry args={[0.92, 0.08, 0.04]} />
+              <meshStandardMaterial color="#0f172a" roughness={0.4} />
+            </mesh>
+          ))}
+          <mesh geometry={vendChuteGeo} position={[-0.1, 0.52, 0.5]}>
+            <meshStandardMaterial color="#090d16" roughness={0.5} metalness={0.4} />
+          </mesh>
+          <mesh position={[0.58, 1.55, 0.53]}>
+            <boxGeometry args={[0.16, 0.42, 0.04]} />
+            <meshStandardMaterial color="#facc15" emissive="#facc15" emissiveIntensity={1.4} />
+          </mesh>
+        </group>
+      )}
+
+      {spec.type === 'security_desk' && (
+        <group>
+          <mesh geometry={deskMainGeo} position={[0, 0.55, 0]} castShadow receiveShadow>
+            <NoiseMaterial kind="wood" color="#334155" roughness={0.68} metalness={0.18} />
+          </mesh>
+          <mesh geometry={deskTopGeo} position={[0, 1.14, 0]} castShadow receiveShadow>
+            <NoiseMaterial kind="stucco" color="#0f172a" roughness={0.35} metalness={0.25} />
+          </mesh>
+          {[-0.55, 0.55].map((mx, i) => (
+            <group key={i} position={[mx, 1.5, -0.15]} rotation={[0, i === 0 ? 0.16 : -0.16, 0]}>
+              <mesh geometry={deskMonitorGeo} castShadow>
+                <meshStandardMaterial color="#1e293b" roughness={0.4} metalness={0.65} />
+              </mesh>
+              <mesh position={[0, 0, 0.045]}>
+                <planeGeometry args={[0.64, 0.38]} />
+                <meshStandardMaterial
+                  color={col}
+                  emissive={col}
+                  emissiveIntensity={1.8}
+                  toneMapped={false}
+                />
+              </mesh>
+            </group>
+          ))}
+          <mesh position={[1.25, 1.28, 0.35]}>
+            <cylinderGeometry args={[0.09, 0.11, 0.16, 12]} />
+            <meshStandardMaterial color={col} emissive={col} emissiveIntensity={2.4} toneMapped={false} />
+          </mesh>
+        </group>
+      )}
+
+      {spec.type === 'party_arch' && (
+        <group>
+          {[-1.75, 1.75].map((bx) => (
+            <mesh key={bx} geometry={archBaseGeo} position={[bx, 0.225, 0]} castShadow receiveShadow>
+              <NoiseMaterial kind="studs" color="#f8fafc" roughness={0.42} metalness={0.05} />
+            </mesh>
+          ))}
+          <mesh position={[0, 1.85, 0]} castShadow>
+            <torusGeometry args={[1.75, 0.16, 12, 32, Math.PI]} />
+            <meshStandardMaterial color={col} emissive={col} emissiveIntensity={1.35} roughness={0.3} />
+          </mesh>
+          {[0.25, 0.75, 1.25, 1.57, 1.9, 2.4, 2.89].map((angle, i) => {
+            const x = Math.cos(angle) * 1.75;
+            const y = 1.85 + Math.sin(angle) * 1.75;
+            const palette = ['#f43f5e', '#facc15', '#38bdf8', '#a855f7'];
+            const bCol = palette[i % palette.length];
+            return (
+              <mesh key={i} position={[x, y, 0]} castShadow>
+                <sphereGeometry args={[0.24, 12, 12]} />
+                <meshStandardMaterial color={bCol} roughness={0.25} metalness={0.1} />
+              </mesh>
+            );
+          })}
         </group>
       )}
     </group>

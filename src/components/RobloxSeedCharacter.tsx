@@ -306,11 +306,15 @@ export interface PoseKeyframe {
   blendFrames?: number;
 }
 
+export type OutfitTrimKey = 'collar' | 'belt' | 'scarf' | 'cuffs' | 'tie';
+export type CharacterDetailKey = 'watch' | 'pocketSquare' | 'headphones' | 'glasses';
+
 export interface OutfitTrimConfig {
   collar?: boolean;
   belt?: boolean;
   cuffs?: boolean;
   scarf?: boolean;
+  tie?: boolean;
   accentColor?: string;
 }
 
@@ -318,6 +322,48 @@ export interface CharacterDetailsConfig {
   watch?: boolean;
   pocketSquare?: boolean;
   headphones?: boolean;
+  glasses?: boolean;
+}
+
+export type OutfitTrimProp = OutfitTrimConfig | OutfitTrimKey | OutfitTrimKey[];
+export type CharacterDetailsProp = CharacterDetailsConfig | CharacterDetailKey | CharacterDetailKey[];
+
+function normalizeOutfitTrim(
+  trim: OutfitTrimProp | undefined,
+  accentColor?: string,
+): OutfitTrimConfig | undefined {
+  if (!trim) return undefined;
+  if (typeof trim === 'string') {
+    return {[trim]: true, accentColor};
+  }
+  if (Array.isArray(trim)) {
+    const cfg: OutfitTrimConfig = {accentColor};
+    for (const key of trim) {
+      cfg[key] = true;
+    }
+    return cfg;
+  }
+  return {
+    ...trim,
+    accentColor: trim.accentColor ?? accentColor,
+  };
+}
+
+function normalizeCharacterDetails(
+  details: CharacterDetailsProp | undefined,
+): CharacterDetailsConfig | undefined {
+  if (!details) return undefined;
+  if (typeof details === 'string') {
+    return {[details]: true};
+  }
+  if (Array.isArray(details)) {
+    const cfg: CharacterDetailsConfig = {};
+    for (const key of details) {
+      cfg[key] = true;
+    }
+    return cfg;
+  }
+  return details;
 }
 
 export type CharacterArchetype =
@@ -359,10 +405,12 @@ export interface RobloxSeedCharacterProps {
   rimLight?: boolean;
   /** Optional emissive eye glow color (e.g. '#38bdf8', '#facc15') picked up by Bloom */
   emissiveEyes?: string;
-  /** Optional 3D layered outfit trim (collar, belt, cuffs, scarf) parented to torso/arms */
-  outfitTrim?: OutfitTrimConfig;
-  /** Optional tasteful 3D character details (watch, pocket square, headphones) */
-  details?: CharacterDetailsConfig;
+  /** Optional 3D layered outfit trim (collar, belt, cuffs, scarf, tie) parented to torso/arms */
+  outfitTrim?: OutfitTrimProp;
+  /** Optional tasteful 3D character details (watch, pocket square, headphones, glasses) */
+  details?: CharacterDetailsProp;
+  /** Optional hex accent color applied to outfitTrim and coordinated details */
+  accentColor?: string;
   /** Optional character archetype transforming geometry/materials while keeping R6 poses */
   archetype?: CharacterArchetype;
   /** Optional lightweight raised 3D seam/piping lines on torso, sleeves, and trousers (default true) */
@@ -425,12 +473,23 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
   emissiveEyes,
   outfitTrim,
   details,
+  accentColor,
   archetype = 'human',
   surfaceLines = !IS_FAST_RENDER,
   customAnatomy,
   heightScale = 1.0,
 }) => {
-  const useCustomRig = CUSTOM_RIG_ARCHETYPES.has(archetype) || Boolean(customAnatomy);
+  // Never route 'human' (or omitted default) to non-human CustomCharacterRig models
+  const useCustomRig =
+    archetype !== 'human' && (CUSTOM_RIG_ARCHETYPES.has(archetype) || Boolean(customAnatomy));
+  const resolvedOutfitTrim = useMemo(
+    () => normalizeOutfitTrim(outfitTrim, accentColor),
+    [outfitTrim, accentColor],
+  );
+  const resolvedDetails = useMemo(
+    () => normalizeCharacterDetails(details),
+    [details],
+  );
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const {gl, scene, camera} = useThree();
@@ -461,9 +520,9 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
   }>({url: null, tex: null});
 
   // Body GLB key excludes faceUrl so mid-scene facial acting swaps textures without reloading the whole rig
-  const outfitTrimKey = outfitTrim ? JSON.stringify(outfitTrim) : '';
-  const detailsKey = details ? JSON.stringify(details) : '';
-  const bodyAssetKey = `${outfitUrl}|${hairUrl ?? ''}|${hatUrl ?? ''}|${skinColor}|${hairOffset.join(',')}|${wearingShades}|${outfitTrimKey}|${detailsKey}|${archetype}|${surfaceLines}`;
+  const outfitTrimKey = resolvedOutfitTrim ? JSON.stringify(resolvedOutfitTrim) : '';
+  const detailsKey = resolvedDetails ? JSON.stringify(resolvedDetails) : '';
+  const bodyAssetKey = `${outfitUrl}|${hairUrl ?? ''}|${hatUrl ?? ''}|${skinColor}|${hairOffset.join(',')}|${wearingShades}|${outfitTrimKey}|${detailsKey}|${accentColor ?? ''}|${archetype}|${surfaceLines}`;
 
   useEffect(() => {
     if (useCustomRig) return;
@@ -607,9 +666,9 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
           }
         }
 
-        if (outfitTrim) {
+        if (resolvedOutfitTrim) {
           const trimFabricMat = new THREE.MeshStandardMaterial({
-            color: outfitTrim.accentColor ?? '#1e293b',
+            color: resolvedOutfitTrim.accentColor ?? accentColor ?? '#1e293b',
             roughness: 0.52,
             metalness: 0.05,
           });
@@ -649,7 +708,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
               tb.getSize(tSize);
               tb.getCenter(tCenter);
 
-              if (outfitTrim.collar) {
+              if (resolvedOutfitTrim.collar) {
                 const collarRim = new RoundedBoxGeometry(
                   tSize.x * 0.56,
                   0.14,
@@ -679,7 +738,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
                 );
               }
 
-              if (outfitTrim.belt) {
+              if (resolvedOutfitTrim.belt) {
                 const beltGeo = new RoundedBoxGeometry(
                   tSize.x + 0.08,
                   0.18,
@@ -700,7 +759,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
                 ]);
               }
 
-              if (outfitTrim.scarf) {
+              if (resolvedOutfitTrim.scarf) {
                 const scarfWrapGeo = new RoundedBoxGeometry(
                   tSize.x * 0.72,
                   0.26,
@@ -722,10 +781,33 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
                   [0.06, 0, -0.08],
                 );
               }
+
+              if (resolvedOutfitTrim.tie) {
+                const tieKnotGeo = new RoundedBoxGeometry(0.18, 0.16, 0.07, 2, 0.025);
+                addTrimMesh(torsoMesh, tieKnotGeo, trimFabricMat, [
+                  tCenter.x,
+                  tCenter.y + tSize.y * 0.34,
+                  tCenter.z + tSize.z * 0.5 + 0.03,
+                ]);
+                const tieBladeGeo = new RoundedBoxGeometry(0.16, 0.58, 0.05, 2, 0.02);
+                addTrimMesh(torsoMesh, tieBladeGeo, trimFabricMat, [
+                  tCenter.x,
+                  tCenter.y + tSize.y * 0.04,
+                  tCenter.z + tSize.z * 0.5 + 0.025,
+                ]);
+                const tieTipGeo = new RoundedBoxGeometry(0.12, 0.12, 0.05, 2, 0.015);
+                addTrimMesh(
+                  torsoMesh,
+                  tieTipGeo,
+                  trimFabricMat,
+                  [tCenter.x, tCenter.y - tSize.y * 0.25, tCenter.z + tSize.z * 0.5 + 0.025],
+                  [0, 0, Math.PI * 0.25],
+                );
+              }
             }
           }
 
-          if (outfitTrim.cuffs) {
+          if (resolvedOutfitTrim.cuffs) {
             for (const armName of ['Left Arm', 'LeftArm', 'Right Arm', 'RightArm']) {
               const armMesh = body.getObjectByName(armName);
               if (armMesh instanceof THREE.Mesh) {
@@ -769,7 +851,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
           parent.add(m);
         };
 
-        if (details) {
+        if (resolvedDetails) {
           const metalDetailMat = new THREE.MeshStandardMaterial({
             color: '#cbd5e1',
             metalness: 0.85,
@@ -781,12 +863,12 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
             metalness: 0.08,
           });
           const clothAccentMat = new THREE.MeshStandardMaterial({
-            color: '#f8fafc',
+            color: accentColor ?? '#f8fafc',
             roughness: 0.82,
             metalness: 0.0,
           });
 
-          if (details.watch) {
+          if (resolvedDetails.watch) {
             const leftArm = body.getObjectByName('Left Arm') ?? body.getObjectByName('LeftArm');
             if (leftArm instanceof THREE.Mesh) {
               leftArm.geometry.computeBoundingBox();
@@ -813,7 +895,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
             }
           }
 
-          if (details.pocketSquare) {
+          if (resolvedDetails.pocketSquare) {
             const torsoMesh = body.getObjectByName('Torso');
             if (torsoMesh instanceof THREE.Mesh) {
               torsoMesh.geometry.computeBoundingBox();
@@ -834,7 +916,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
             }
           }
 
-          if (details.headphones) {
+          if (resolvedDetails.headphones) {
             const headMesh = body.getObjectByName('Head');
             if (headMesh) {
               addDetailMesh(
@@ -843,6 +925,13 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
                 darkStrapMat,
                 [0, 0.08, 0],
               );
+              const earcupAccentMat = accentColor
+                ? new THREE.MeshStandardMaterial({
+                    color: accentColor,
+                    metalness: 0.45,
+                    roughness: 0.35,
+                  })
+                : metalDetailMat;
               for (const side of [-1, 1]) {
                 addDetailMesh(
                   headMesh,
@@ -853,11 +942,51 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
                 addDetailMesh(
                   headMesh,
                   new RoundedBoxGeometry(0.06, 0.26, 0.22, 2, 0.03),
-                  metalDetailMat,
+                  earcupAccentMat,
                   [side * 0.68, 0.05, 0],
                 );
               }
             }
+          }
+
+          if (resolvedDetails.glasses && faceMount && !wearingShades) {
+            const glassesGroup = new THREE.Group();
+            glassesGroup.name = 'AttachedGlasses';
+            glassesGroup.position.set(0, 0.14, 0.075);
+            const frameMat = new THREE.MeshStandardMaterial({
+              color: accentColor ?? '#1e293b',
+              metalness: 0.65,
+              roughness: 0.28,
+            });
+            const clearLensMat = new THREE.MeshStandardMaterial({
+              color: '#e0f2fe',
+              metalness: 0.15,
+              roughness: 0.08,
+              transparent: true,
+              opacity: 0.22,
+              depthWrite: false,
+            });
+            for (const side of [-1, 1]) {
+              const xOff = side * 0.23;
+              // Top, bottom, inner, outer rim bars
+              const topBar = new THREE.Mesh(new RoundedBoxGeometry(0.32, 0.04, 0.04, 2, 0.01), frameMat);
+              topBar.position.set(xOff, 0.095, 0);
+              const bottomBar = new THREE.Mesh(new RoundedBoxGeometry(0.32, 0.035, 0.04, 2, 0.01), frameMat);
+              bottomBar.position.set(xOff, -0.095, 0);
+              const outerBar = new THREE.Mesh(new RoundedBoxGeometry(0.04, 0.21, 0.04, 2, 0.01), frameMat);
+              outerBar.position.set(xOff + side * 0.15, 0, 0);
+              const innerBar = new THREE.Mesh(new RoundedBoxGeometry(0.035, 0.21, 0.04, 2, 0.01), frameMat);
+              innerBar.position.set(xOff - side * 0.15, 0, 0);
+              const lens = new THREE.Mesh(new RoundedBoxGeometry(0.28, 0.17, 0.015, 1, 0.005), clearLensMat);
+              lens.position.set(xOff, 0, -0.005);
+              const temple = new THREE.Mesh(new RoundedBoxGeometry(0.035, 0.035, 0.56, 2, 0.01), frameMat);
+              temple.position.set(xOff + side * 0.15, 0.04, -0.28);
+              glassesGroup.add(topBar, bottomBar, outerBar, innerBar, lens, temple);
+            }
+            const bridge = new THREE.Mesh(new RoundedBoxGeometry(0.16, 0.035, 0.04, 2, 0.01), frameMat);
+            bridge.position.set(0, 0.045, 0);
+            glassesGroup.add(bridge);
+            faceMount.add(glassesGroup);
           }
         }
 
@@ -1601,8 +1730,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
   ]);
 
   if (useCustomRig) {
-    const customArchetype: CustomArchetype =
-      archetype !== 'human' ? (archetype as CustomArchetype) : 'demon';
+    const customArchetype: CustomArchetype = archetype as CustomArchetype;
     const mergedAnatomy: Partial<CustomAnatomySpec> = {
       surfaceLines,
       ...customAnatomy,

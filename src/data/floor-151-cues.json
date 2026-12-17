@@ -1,0 +1,661 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 40.982,
+  "durationInFrames": 1230,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "ethan",
+      "text": "Every sin adds a floor\u2014yet my family's house has zero.",
+      "startFrame": 5,
+      "endFrame": 78,
+      "startSec": 0.16,
+      "endSec": 2.603
+    },
+    {
+      "id": "setup_1",
+      "scene": "setup",
+      "speaker": "ethan",
+      "text": "The mayor's eighty-story skyscraper disappears into the clouds above us.",
+      "startFrame": 80,
+      "endFrame": 167,
+      "startSec": 2.678,
+      "endSec": 5.569
+    },
+    {
+      "id": "setup_2",
+      "scene": "setup",
+      "speaker": "ethan",
+      "text": "Everyone treats us like saints in our flat one-story home.",
+      "startFrame": 169,
+      "endFrame": 239,
+      "startSec": 5.644,
+      "endSec": 7.959
+    },
+    {
+      "id": "clue_1",
+      "scene": "clue",
+      "speaker": "ethan",
+      "text": "Until yesterday, when I caught my dad leaving our neighbor's garage.",
+      "startFrame": 241,
+      "endFrame": 323,
+      "startSec": 8.034,
+      "endSec": 10.781
+    },
+    {
+      "id": "clue_2",
+      "scene": "clue",
+      "speaker": "ethan",
+      "text": "He was wiping wire cutters clean beside leaking brake fluid.",
+      "startFrame": 326,
+      "endFrame": 399,
+      "startSec": 10.856,
+      "endSec": 13.284
+    },
+    {
+      "id": "quake_1",
+      "scene": "quake",
+      "speaker": "ethan",
+      "text": "That night, the whole house shook like bending steel.",
+      "startFrame": 401,
+      "endFrame": 451,
+      "startSec": 13.359,
+      "endSec": 15.018
+    },
+    {
+      "id": "quake_2",
+      "scene": "quake",
+      "speaker": "ethan",
+      "text": "I ran outside to watch a second floor crush our reputation.",
+      "startFrame": 453,
+      "endFrame": 523,
+      "startSec": 15.093,
+      "endSec": 17.42
+    },
+    {
+      "id": "quake_3",
+      "scene": "quake",
+      "speaker": "ethan",
+      "text": "Nothing grew on top. The shaking came from beneath my feet.",
+      "startFrame": 525,
+      "endFrame": 597,
+      "startSec": 17.495,
+      "endSec": 19.91
+    },
+    {
+      "id": "hatch_1",
+      "scene": "hatch",
+      "speaker": "ethan",
+      "text": "At midnight, I pulled back the rug and pried open a steel hatch.",
+      "startFrame": 600,
+      "endFrame": 671,
+      "startSec": 19.985,
+      "endSec": 22.357
+    },
+    {
+      "id": "descent_1",
+      "scene": "descent",
+      "speaker": "ethan",
+      "text": "An endless concrete stairwell plunged straight down into freezing darkness.",
+      "startFrame": 673,
+      "endFrame": 759,
+      "startSec": 22.432,
+      "endSec": 25.315
+    },
+    {
+      "id": "descent_2",
+      "scene": "descent",
+      "speaker": "ethan",
+      "text": "Floor minus forty. Floor minus eighty\u2014deeper than the mayor's tower.",
+      "startFrame": 762,
+      "endFrame": 846,
+      "startSec": 25.39,
+      "endSec": 28.214
+    },
+    {
+      "id": "descent_3",
+      "scene": "descent",
+      "speaker": "ethan",
+      "text": "Every hallway was lined with locked iron doors and things watching me.",
+      "startFrame": 849,
+      "endFrame": 936,
+      "startSec": 28.289,
+      "endSec": 31.196
+    },
+    {
+      "id": "bottom_1",
+      "scene": "bottom",
+      "speaker": "ethan",
+      "text": "I hit Floor minus one-fifty\u2014and froze when I spun around.",
+      "startFrame": 938,
+      "endFrame": 1018,
+      "startSec": 31.271,
+      "endSec": 33.945
+    },
+    {
+      "id": "dad_1",
+      "scene": "climax",
+      "speaker": "dad",
+      "text": "Petty sins grow toward the sky, Ethan. Unforgivable ones grow toward hell.",
+      "startFrame": 1021,
+      "endFrame": 1129,
+      "startSec": 34.02,
+      "endSec": 37.632
+    },
+    {
+      "id": "dad_2",
+      "scene": "finale",
+      "speaker": "dad",
+      "text": "And I really didn't want to build floor one-fifty-one tonight.",
+      "startFrame": 1131,
+      "endFrame": 1203,
+      "startSec": 37.707,
+      "endSec": 40.107
+    }
+  ],
+  "captions": [
+    {
+      "text": "Every sin",
+      "startFrame": 5,
+      "endFrame": 18,
+      "highlight": false
+    },
+    {
+      "text": "adds a",
+      "startFrame": 18,
+      "endFrame": 26,
+      "highlight": false
+    },
+    {
+      "text": "floor yet",
+      "startFrame": 26,
+      "endFrame": 40,
+      "highlight": false
+    },
+    {
+      "text": "my family's house",
+      "startFrame": 40,
+      "endFrame": 65,
+      "highlight": false
+    },
+    {
+      "text": "has zero.",
+      "startFrame": 65,
+      "endFrame": 78,
+      "highlight": false
+    },
+    {
+      "text": "The mayor's",
+      "startFrame": 80,
+      "endFrame": 94,
+      "highlight": false
+    },
+    {
+      "text": "eighty-story",
+      "startFrame": 94,
+      "endFrame": 111,
+      "highlight": false
+    },
+    {
+      "text": "skyscraper",
+      "startFrame": 111,
+      "endFrame": 124,
+      "highlight": false
+    },
+    {
+      "text": "disappears into",
+      "startFrame": 124,
+      "endFrame": 144,
+      "highlight": false
+    },
+    {
+      "text": "the clouds above",
+      "startFrame": 144,
+      "endFrame": 163,
+      "highlight": false
+    },
+    {
+      "text": "us.",
+      "startFrame": 163,
+      "endFrame": 167,
+      "highlight": false
+    },
+    {
+      "text": "Everyone treats",
+      "startFrame": 169,
+      "endFrame": 189,
+      "highlight": false
+    },
+    {
+      "text": "us like",
+      "startFrame": 189,
+      "endFrame": 198,
+      "highlight": false
+    },
+    {
+      "text": "saints in",
+      "startFrame": 198,
+      "endFrame": 209,
+      "highlight": false
+    },
+    {
+      "text": "our flat",
+      "startFrame": 209,
+      "endFrame": 219,
+      "highlight": false
+    },
+    {
+      "text": "one-story home.",
+      "startFrame": 219,
+      "endFrame": 239,
+      "highlight": false
+    },
+    {
+      "text": "Until",
+      "startFrame": 241,
+      "endFrame": 248,
+      "highlight": false
+    },
+    {
+      "text": "yesterday, when",
+      "startFrame": 248,
+      "endFrame": 268,
+      "highlight": false
+    },
+    {
+      "text": "I caught",
+      "startFrame": 268,
+      "endFrame": 278,
+      "highlight": false
+    },
+    {
+      "text": "my dad leaving",
+      "startFrame": 278,
+      "endFrame": 295,
+      "highlight": false
+    },
+    {
+      "text": "our neighbor's",
+      "startFrame": 295,
+      "endFrame": 313,
+      "highlight": false
+    },
+    {
+      "text": "garage.",
+      "startFrame": 313,
+      "endFrame": 323,
+      "highlight": false
+    },
+    {
+      "text": "He was",
+      "startFrame": 326,
+      "endFrame": 333,
+      "highlight": false
+    },
+    {
+      "text": "wiping wire",
+      "startFrame": 333,
+      "endFrame": 347,
+      "highlight": false
+    },
+    {
+      "text": "cutters clean",
+      "startFrame": 347,
+      "endFrame": 364,
+      "highlight": false
+    },
+    {
+      "text": "beside leaking",
+      "startFrame": 364,
+      "endFrame": 383,
+      "highlight": false
+    },
+    {
+      "text": "brake fluid.",
+      "startFrame": 383,
+      "endFrame": 399,
+      "highlight": false
+    },
+    {
+      "text": "That night,",
+      "startFrame": 401,
+      "endFrame": 412,
+      "highlight": false
+    },
+    {
+      "text": "the whole house",
+      "startFrame": 412,
+      "endFrame": 426,
+      "highlight": false
+    },
+    {
+      "text": "shook like",
+      "startFrame": 426,
+      "endFrame": 436,
+      "highlight": false
+    },
+    {
+      "text": "bending steel.",
+      "startFrame": 436,
+      "endFrame": 451,
+      "highlight": false
+    },
+    {
+      "text": "I ran",
+      "startFrame": 453,
+      "endFrame": 458,
+      "highlight": false
+    },
+    {
+      "text": "outside to",
+      "startFrame": 458,
+      "endFrame": 471,
+      "highlight": false
+    },
+    {
+      "text": "watch a",
+      "startFrame": 471,
+      "endFrame": 480,
+      "highlight": false
+    },
+    {
+      "text": "second floor",
+      "startFrame": 480,
+      "endFrame": 496,
+      "highlight": false
+    },
+    {
+      "text": "crush our",
+      "startFrame": 496,
+      "endFrame": 507,
+      "highlight": false
+    },
+    {
+      "text": "reputation.",
+      "startFrame": 507,
+      "endFrame": 523,
+      "highlight": false
+    },
+    {
+      "text": "Nothing grew",
+      "startFrame": 525,
+      "endFrame": 541,
+      "highlight": false
+    },
+    {
+      "text": "on top. The",
+      "startFrame": 541,
+      "endFrame": 554,
+      "highlight": false
+    },
+    {
+      "text": "shaking came",
+      "startFrame": 554,
+      "endFrame": 571,
+      "highlight": false
+    },
+    {
+      "text": "from beneath",
+      "startFrame": 571,
+      "endFrame": 587,
+      "highlight": false
+    },
+    {
+      "text": "my feet.",
+      "startFrame": 587,
+      "endFrame": 597,
+      "highlight": false
+    },
+    {
+      "text": "At midnight, I",
+      "startFrame": 600,
+      "endFrame": 616,
+      "highlight": false
+    },
+    {
+      "text": "pulled back",
+      "startFrame": 616,
+      "endFrame": 630,
+      "highlight": false
+    },
+    {
+      "text": "the rug and",
+      "startFrame": 630,
+      "endFrame": 642,
+      "highlight": false
+    },
+    {
+      "text": "pried open",
+      "startFrame": 642,
+      "endFrame": 654,
+      "highlight": false
+    },
+    {
+      "text": "a steel hatch.",
+      "startFrame": 654,
+      "endFrame": 671,
+      "highlight": false
+    },
+    {
+      "text": "An endless",
+      "startFrame": 673,
+      "endFrame": 685,
+      "highlight": false
+    },
+    {
+      "text": "concrete",
+      "startFrame": 685,
+      "endFrame": 695,
+      "highlight": false
+    },
+    {
+      "text": "stairwell",
+      "startFrame": 695,
+      "endFrame": 707,
+      "highlight": false
+    },
+    {
+      "text": "plunged",
+      "startFrame": 707,
+      "endFrame": 716,
+      "highlight": false
+    },
+    {
+      "text": "straight down",
+      "startFrame": 716,
+      "endFrame": 732,
+      "highlight": false
+    },
+    {
+      "text": "into freezing",
+      "startFrame": 732,
+      "endFrame": 748,
+      "highlight": false
+    },
+    {
+      "text": "darkness.",
+      "startFrame": 748,
+      "endFrame": 759,
+      "highlight": false
+    },
+    {
+      "text": "Floor minus",
+      "startFrame": 762,
+      "endFrame": 776,
+      "highlight": false
+    },
+    {
+      "text": "forty. Floor",
+      "startFrame": 776,
+      "endFrame": 792,
+      "highlight": false
+    },
+    {
+      "text": "minus eighty",
+      "startFrame": 792,
+      "endFrame": 808,
+      "highlight": false
+    },
+    {
+      "text": "deeper than",
+      "startFrame": 808,
+      "endFrame": 823,
+      "highlight": false
+    },
+    {
+      "text": "the mayor's",
+      "startFrame": 823,
+      "endFrame": 838,
+      "highlight": false
+    },
+    {
+      "text": "tower.",
+      "startFrame": 838,
+      "endFrame": 846,
+      "highlight": false
+    },
+    {
+      "text": "Every hallway",
+      "startFrame": 849,
+      "endFrame": 866,
+      "highlight": false
+    },
+    {
+      "text": "was lined with",
+      "startFrame": 866,
+      "endFrame": 884,
+      "highlight": false
+    },
+    {
+      "text": "locked iron",
+      "startFrame": 884,
+      "endFrame": 899,
+      "highlight": false
+    },
+    {
+      "text": "doors and",
+      "startFrame": 899,
+      "endFrame": 911,
+      "highlight": false
+    },
+    {
+      "text": "things watching",
+      "startFrame": 911,
+      "endFrame": 931,
+      "highlight": false
+    },
+    {
+      "text": "me.",
+      "startFrame": 931,
+      "endFrame": 936,
+      "highlight": false
+    },
+    {
+      "text": "I hit",
+      "startFrame": 938,
+      "endFrame": 945,
+      "highlight": false
+    },
+    {
+      "text": "Floor minus",
+      "startFrame": 945,
+      "endFrame": 962,
+      "highlight": false
+    },
+    {
+      "text": "one-fifty and",
+      "startFrame": 962,
+      "endFrame": 983,
+      "highlight": false
+    },
+    {
+      "text": "froze when",
+      "startFrame": 983,
+      "endFrame": 998,
+      "highlight": false
+    },
+    {
+      "text": "I spun",
+      "startFrame": 998,
+      "endFrame": 1006,
+      "highlight": false
+    },
+    {
+      "text": "around.",
+      "startFrame": 1006,
+      "endFrame": 1018,
+      "highlight": false
+    },
+    {
+      "text": "Petty sins",
+      "startFrame": 1021,
+      "endFrame": 1036,
+      "highlight": false
+    },
+    {
+      "text": "grow toward",
+      "startFrame": 1036,
+      "endFrame": 1053,
+      "highlight": false
+    },
+    {
+      "text": "the sky, Ethan.",
+      "startFrame": 1053,
+      "endFrame": 1076,
+      "highlight": false
+    },
+    {
+      "text": "Unforgivable",
+      "startFrame": 1076,
+      "endFrame": 1096,
+      "highlight": false
+    },
+    {
+      "text": "ones grow",
+      "startFrame": 1096,
+      "endFrame": 1110,
+      "highlight": false
+    },
+    {
+      "text": "toward hell.",
+      "startFrame": 1110,
+      "endFrame": 1129,
+      "highlight": false
+    },
+    {
+      "text": "And I really",
+      "startFrame": 1131,
+      "endFrame": 1145,
+      "highlight": false
+    },
+    {
+      "text": "didn't want",
+      "startFrame": 1145,
+      "endFrame": 1158,
+      "highlight": false
+    },
+    {
+      "text": "to build floor",
+      "startFrame": 1158,
+      "endFrame": 1175,
+      "highlight": false
+    },
+    {
+      "text": "one-fifty-one",
+      "startFrame": 1175,
+      "endFrame": 1192,
+      "highlight": false
+    },
+    {
+      "text": "tonight.",
+      "startFrame": 1192,
+      "endFrame": 1203,
+      "highlight": false
+    }
+  ]
+}
