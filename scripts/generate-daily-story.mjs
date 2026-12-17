@@ -147,13 +147,7 @@ const VALID_DURATION_PRESETS = {
 
 const VALID_CAPTION_STYLES = ['classic_pop', 'bold_yellow', 'crimson_punch', 'minimal_clean'];
 const VALID_TIME_OF_DAY = ['auto', 'day', 'sunset', 'night', 'morning'];
-const VALID_VOICE_STYLES = [
-  'am_adam_helium',
-  'am_adam_normal',
-  'af_heart_fast',
-  'bm_george_deep',
-  'bf_emma_crisp',
-];
+const VALID_VOICE_STYLES = ['am_adam_helium'];
 
 const VALID_MODULAR_PROPS = [
   'street_lamp',

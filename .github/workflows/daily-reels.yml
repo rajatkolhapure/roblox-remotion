@@ -50,16 +50,12 @@ on:
           - extended_75s
           - max_88s
       voice_style:
-        description: 'Kokoro TTS voice style'
+        description: 'Kokoro TTS voice style (locked to OG am_adam_helium)'
         type: choice
         required: false
         default: 'am_adam_helium'
         options:
           - am_adam_helium
-          - am_adam_normal
-          - af_heart_fast
-          - bm_george_deep
-          - bf_emma_crisp
       caption_style:
         description: 'On-screen caption style'
         type: choice

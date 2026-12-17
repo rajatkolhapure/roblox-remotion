@@ -24,10 +24,6 @@ FPS = 30
 DEFAULT_VOICE_STYLE = "am_adam_helium"
 VOICE_PRESETS = {
     "am_adam_helium": {"voice": "am_adam", "base_speed": 1.02, "pitch_factor": 1.35},
-    "am_adam_normal": {"voice": "am_adam", "base_speed": 1.02, "pitch_factor": 1.0},
-    "af_heart_fast": {"voice": "af_heart", "base_speed": 1.08, "pitch_factor": 1.08},
-    "bm_george_deep": {"voice": "bm_george", "base_speed": 1.0, "pitch_factor": 0.95},
-    "bf_emma_crisp": {"voice": "bf_emma", "base_speed": 1.04, "pitch_factor": 1.02},
 }
 
 DEFAULT_VOICE = VOICE_PRESETS[DEFAULT_VOICE_STYLE]["voice"]
