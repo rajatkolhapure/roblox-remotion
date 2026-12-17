@@ -41,5 +41,22 @@
       "human"
     ],
     "title": "Villain Froze The Vault But Forgot The Core"
+  },
+  {
+    "timestamp": "2026-12-17T20:44:28.283Z",
+    "genre": "luxury_flex",
+    "startLocation": "BakeryInterior_Day",
+    "locationsUsed": [
+      "BakeryInterior_Day",
+      "MansionInterior_Day"
+    ],
+    "presetsUsed": [
+      "Mad_Chemist_Igor",
+      "Indie_Guitarist_Finn"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "I Already Bought Her Favorite Pastry"
   }
 ]
