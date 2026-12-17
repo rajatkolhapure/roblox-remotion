@@ -562,12 +562,14 @@ function resolveRuntimeOptions() {
   const durationConfig = VALID_DURATION_PRESETS[durationKey];
 
   const rawCaption = (process.env.CAPTION_STYLE || 'classic_pop').trim().toLowerCase();
-  const captionStyle = VALID_CAPTION_STYLES.includes(rawCaption)
-    ? rawCaption
+  const normalizedCaption = rawCaption === 'neon_cyan' ? 'crimson_punch' : rawCaption;
+  const captionStyle = VALID_CAPTION_STYLES.includes(normalizedCaption)
+    ? normalizedCaption
     : 'classic_pop';
 
   const rawTime = (process.env.TIME_OF_DAY || 'auto').trim().toLowerCase();
-  const timeOfDay = VALID_TIME_OF_DAY.includes(rawTime) ? rawTime : 'auto';
+  const normalizedTime = rawTime === 'neon_night' ? 'night' : rawTime;
+  const timeOfDay = VALID_TIME_OF_DAY.includes(normalizedTime) ? normalizedTime : 'auto';
 
   const rawVoice = (process.env.VOICE_STYLE || 'am_adam_helium').trim().toLowerCase();
   const voiceStyle = VALID_VOICE_STYLES.includes(rawVoice)
