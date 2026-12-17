@@ -9,75 +9,40 @@ on:
         required: false
         default: ''
       genre:
-        description: 'Optional genre override (auto-rotates away from recent reels if blank)'
-        type: choice
+        description: 'Optional genre override (auto, teen_outsmart, workplace_drama, mystery_thriller, luxury_flex, school_drama, action_heist, comedy_chaos)'
+        type: string
         required: false
         default: ''
-        options:
-          - ''
-          - teen_outsmart
-          - workplace_drama
-          - mystery_thriller
-          - luxury_flex
-          - school_drama
-          - action_heist
-          - comedy_chaos
       start_location:
-        description: 'Optional starting 3D location ID (any of 120+ scene IDs or 21 base locations; leave blank for auto)'
+        description: 'Optional starting 3D location ID (any of 126 realistic scene IDs or 14 base locations; leave blank for auto)'
         type: string
         required: false
         default: ''
       story_tone:
-        description: 'Story tone override'
-        type: choice
+        description: 'Story tone override (auto, funny_savage, dramatic_twist, wholesome_karma, creepy_mystery, chaotic_school)'
+        type: string
         required: false
         default: 'auto'
-        options:
-          - auto
-          - funny_savage
-          - dramatic_twist
-          - wholesome_karma
-          - creepy_mystery
-          - chaotic_school
       duration_preset:
-        description: 'Target video duration preset (minimum 60s)'
-        type: choice
+        description: 'Target video duration preset (auto, standard_60s, extended_75s, max_88s — minimum 60s)'
+        type: string
         required: false
         default: 'auto'
-        options:
-          - auto
-          - standard_60s
-          - long_60s
-          - extended_75s
-          - max_88s
       voice_style:
-        description: 'Kokoro TTS voice style (locked to OG am_adam_helium)'
-        type: choice
+        description: 'Kokoro TTS voice style (always uses OG am_adam_helium)'
+        type: string
         required: false
         default: 'am_adam_helium'
-        options:
-          - am_adam_helium
       caption_style:
-        description: 'On-screen caption style'
-        type: choice
+        description: 'On-screen caption style (classic_pop, bold_yellow, crimson_punch, minimal_clean)'
+        type: string
         required: false
         default: 'classic_pop'
-        options:
-          - classic_pop
-          - bold_yellow
-          - crimson_punch
-          - minimal_clean
       time_of_day:
-        description: 'Lighting and skybox time of day'
-        type: choice
+        description: 'Lighting and skybox time of day (auto, day, sunset, night, morning)'
+        type: string
         required: false
         default: 'auto'
-        options:
-          - auto
-          - day
-          - sunset
-          - night
-          - morning
       skip_upload:
         description: 'Skip YouTube & Instagram uploads (benchmark/test mode)'
         type: boolean
