@@ -40,15 +40,15 @@ on:
           - creepy_mystery
           - chaotic_school
       duration_preset:
-        description: 'Target video duration preset'
+        description: 'Target video duration preset (minimum 60s)'
         type: choice
         required: false
         default: 'auto'
         options:
           - auto
-          - short_30s
-          - medium_45s
-          - long_60s
+          - standard_60s
+          - extended_75s
+          - max_88s
       voice_style:
         description: 'Kokoro TTS voice style'
         type: choice

@@ -107,41 +107,41 @@ const VALID_STORY_TONES = [
 ];
 
 const VALID_DURATION_PRESETS = {
-  short_30s: {
-    id: 'short_30s',
-    label: '30 seconds',
-    minBeatsPrompt: 8,
-    maxBeatsPrompt: 10,
-    minWordsPrompt: 75,
-    maxWordsPrompt: 110,
-    minBeatsHard: 6,
-    maxBeatsHard: 12,
-    minWordsHard: 55,
-    maxWordsHard: 140,
-  },
-  medium_45s: {
-    id: 'medium_45s',
-    label: '45 seconds',
-    minBeatsPrompt: 12,
-    maxBeatsPrompt: 14,
-    minWordsPrompt: 125,
-    maxWordsPrompt: 165,
-    minBeatsHard: 10,
-    maxBeatsHard: 16,
-    minWordsHard: 95,
-    maxWordsHard: 200,
-  },
-  long_60s: {
-    id: 'long_60s',
-    label: '60 seconds',
+  standard_60s: {
+    id: 'standard_60s',
+    label: '60-72 seconds (minimum 60s)',
     minBeatsPrompt: 16,
-    maxBeatsPrompt: 18,
-    minWordsPrompt: 175,
-    maxWordsPrompt: 225,
-    minBeatsHard: 13,
-    maxBeatsHard: 21,
-    minWordsHard: 140,
-    maxWordsHard: 270,
+    maxBeatsPrompt: 19,
+    minWordsPrompt: 240,
+    maxWordsPrompt: 290,
+    minBeatsHard: 14,
+    maxBeatsHard: 22,
+    minWordsHard: 200,
+    maxWordsHard: 320,
+  },
+  extended_75s: {
+    id: 'extended_75s',
+    label: '72-84 seconds',
+    minBeatsPrompt: 18,
+    maxBeatsPrompt: 21,
+    minWordsPrompt: 285,
+    maxWordsPrompt: 335,
+    minBeatsHard: 16,
+    maxBeatsHard: 24,
+    minWordsHard: 240,
+    maxWordsHard: 360,
+  },
+  max_88s: {
+    id: 'max_88s',
+    label: '80-88 seconds',
+    minBeatsPrompt: 20,
+    maxBeatsPrompt: 23,
+    minWordsPrompt: 320,
+    maxWordsPrompt: 370,
+    minBeatsHard: 18,
+    maxBeatsHard: 25,
+    minWordsHard: 260,
+    maxWordsHard: 390,
   },
 };
 
@@ -563,7 +563,7 @@ function resolveRuntimeOptions() {
   const rawDuration = (process.env.DURATION_PRESET || 'auto').trim().toLowerCase();
   const durationKey = VALID_DURATION_PRESETS[rawDuration]
     ? rawDuration
-    : 'medium_45s';
+    : 'standard_60s';
   const durationConfig = VALID_DURATION_PRESETS[durationKey];
 
   const rawCaption = (process.env.CAPTION_STYLE || 'classic_pop').trim().toLowerCase();

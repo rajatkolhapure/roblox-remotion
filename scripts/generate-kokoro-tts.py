@@ -327,6 +327,10 @@ def main():
 
     voice_segments.append(np.zeros(tail_samples, dtype=np.float32))
     voice_track = np.concatenate(voice_segments)
+    min_samples = int(round(60.0 * SR))
+    if len(voice_track) < min_samples:
+        pad_samples = min_samples - len(voice_track)
+        voice_track = np.concatenate([voice_track, np.zeros(pad_samples, dtype=np.float32)])
     total_samples = len(voice_track)
     total_sec = total_samples / SR
     duration_in_frames = int(math.ceil(total_sec * FPS))
