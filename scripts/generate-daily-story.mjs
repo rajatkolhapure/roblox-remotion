@@ -145,8 +145,8 @@ const VALID_DURATION_PRESETS = {
   },
 };
 
-const VALID_CAPTION_STYLES = ['classic_pop', 'bold_yellow', 'neon_cyan', 'minimal_clean'];
-const VALID_TIME_OF_DAY = ['auto', 'day', 'sunset', 'night', 'neon_night'];
+const VALID_CAPTION_STYLES = ['classic_pop', 'bold_yellow', 'crimson_punch', 'minimal_clean'];
+const VALID_TIME_OF_DAY = ['auto', 'day', 'sunset', 'night', 'morning'];
 const VALID_VOICE_STYLES = [
   'am_adam_helium',
   'am_adam_normal',
@@ -156,20 +156,17 @@ const VALID_VOICE_STYLES = [
 ];
 
 const VALID_MODULAR_PROPS = [
-  'containment_pod',
-  'glowing_portal',
-  'floating_monolith',
-  'laser_grid',
-  'golden_altar',
-  'holo_terminal',
-  'ritual_circle',
-  'crystal_cluster',
   'street_lamp',
-  'neon_sign',
   'trophy_pedestal',
   'vending_machine',
   'security_desk',
   'party_arch',
+  'park_bench',
+  'potted_plant',
+  'cafe_table',
+  'bulletin_board',
+  'locker_bank',
+  'trash_bin',
 ];
 
 const VALID_FACES = [
@@ -242,14 +239,14 @@ const GENRE_CATALOG = [
     ],
   },
   {
-    id: 'cyber_sci_fi',
-    label: 'High-Tech Hackers, Vaults & Neon Arenas',
-    preferredLocations: ['CyberNeonArena', 'VIPLounge', 'SCPContainmentLab', 'MayorsVault'],
+    id: 'workplace_drama',
+    label: 'Workplace Rivalries, Startups & Office Politics',
+    preferredLocations: ['VIPLounge', 'MayorsVault', 'BakeryInterior', 'MansionInterior'],
     themes: [
-      'a cocky esports rival rigs the Neon Arena tournament PCs, until the MC switches to the backup server and sweeps 10-0',
+      'a smug coworker takes credit for the MC’s pitch in front of the boss, until the live demo reveals the MC’s watermark',
+      'a manager tries to frame the MC for a missing bakery register deposit, until the security cam logs expose the manager',
       'a billionaire tech boss locks the MC out of their own invention, not knowing the MC kept the master admin key',
-      'a cyber-thief tries to frame the MC for a data breach in the VIP lounge, until the security logs expose the thief live',
-      'a rival coder steals the MC’s game launch demo, only for the MC to trigger the watermarked debug screen on stage',
+      'a rival employee steals the MC’s presentation slides, only for the MC to trigger the hidden live proof on the big screen',
     ],
   },
   {
@@ -657,7 +654,7 @@ async function callGemini(apiKey, topicHint, genre, startLocation, history, opti
   const moodRule =
     timeOfDay === 'auto'
       ? 'Choose beat "mood" from "day", "sunset", "night", or "alert" to match the scene.'
-      : `Keep beat "mood" aligned with "${timeOfDay === 'neon_night' ? 'night' : timeOfDay}" (unless a brief "alert" moment fits).`;
+      : `Keep beat "mood" aligned with "${timeOfDay === 'morning' ? 'day' : timeOfDay}" (unless a brief "alert" moment fits).`;
 
   const prompt = `You are a creative viral 9:16 Roblox Shorts director for ages 13-18.
 Genre: ${genre.label} (${genre.id})
@@ -697,7 +694,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
   "title": "Short punchy title under 70 chars",
   "description": "1-2 sentence caption with #roblox #robloxstory #shorts",
   "sceneProps": [
-    {"type": "neon_sign", "position": [-4.8, 0, -5.4], "scale": 1.0, "color": "#38bdf8"}
+    {"type": "park_bench", "position": [-4.8, 0, -5.4], "scale": 1.0, "color": "#92400e"}
   ],
   "characters": [
     {"id": "mc", "name": "Kael", "archetype": "human", "outfit": "Street_Hoodie_Green", "hair": "Black_Messy_Anime", "hatPath": null, "heightScale": 1.0, "wearingShades": true},
@@ -712,7 +709,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
       "text": "He locked the VIP door, not knowing I owned the building.",
       "sfx": "boom",
       "location": "${startLocation}",
-      "mood": "${timeOfDay === 'auto' ? 'day' : timeOfDay === 'neon_night' ? 'night' : timeOfDay}",
+      "mood": "${timeOfDay === 'auto' ? 'day' : timeOfDay === 'morning' ? 'day' : timeOfDay}",
       "cameraPreset": "${startCamera}",
       "mcSlot": "center", "mcPose": "crossedArms", "mcFace": "smug",
       "rivalSlot": "right", "rivalPose": "angry", "rivalFace": "angry",
@@ -1043,8 +1040,8 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {})
     const defaultMood =
       timeOfDay === 'auto'
         ? 'day'
-        : timeOfDay === 'neon_night'
-          ? 'night'
+        : timeOfDay === 'morning'
+          ? 'day'
           : timeOfDay;
     const beatProps = sanitizeSceneProps(b.sceneProps);
     storyboardBeats.push({

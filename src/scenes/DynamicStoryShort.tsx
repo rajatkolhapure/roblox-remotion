@@ -11,25 +11,18 @@ import storyboardData from '../data/dynamic-storyboard.json';
 import cuesData from '../data/dynamic-cues.json';
 import {
   BakeryInterior,
-  CelestialSanctuary,
-  CrystalAbyss,
-  CyberNeonArena,
   DanielBedroom,
   IndoorLoungeCorner,
-  InvertedAbyssBasement,
   MansionInterior,
   MansionNeighborhood,
   MayorsVault,
   RobloxTown,
-  SCPContainmentLab,
   SchoolBasement,
   SchoolClassroom,
   SchoolExterior,
   SchoolHallway,
-  SecretAuraFarm,
   SecretSleepBunker,
   ShadowForest,
-  SinTowerStreet,
   VIPLounge,
   SCENE_VARIANTS,
   resolveSceneVariant,
@@ -79,7 +72,6 @@ const TIMINGS = Array.isArray(cuesData?.beatTimings) ? cuesData.beatTimings : []
 function toSkyMode(mood: string, fallback: SkyMode = 'day'): SkyMode {
   switch (mood) {
     case 'night':
-    case 'neon':
       return 'night';
     case 'sunset':
     case 'golden_hour':
@@ -87,6 +79,7 @@ function toSkyMode(mood: string, fallback: SkyMode = 'day'): SkyMode {
     case 'alert':
     case 'stormy':
       return 'alert';
+    case 'morning':
     case 'day':
       return 'day';
     default:
@@ -97,7 +90,6 @@ function toSkyMode(mood: string, fallback: SkyMode = 'day'): SkyMode {
 function toTownMood(mood: string): TownMood {
   switch (mood) {
     case 'night':
-    case 'neon':
       return 'night';
     case 'sunset':
     case 'golden_hour':
@@ -372,14 +364,10 @@ const INTERIOR_BOUNDS_KEYS: Partial<Record<BaseLocationId, RoomCameraId>> = {
   MansionInterior: 'MansionInterior',
   VIPLounge: 'VIPLounge',
   MayorsVault: 'MayorsVault',
-  CrystalAbyss: 'CrystalAbyss',
-  SCPContainmentLab: 'SCPContainmentLab',
   SchoolBasement: 'SchoolBasement',
   BakeryInterior: 'BakeryInterior',
-  SecretAuraFarm: 'SecretAuraFarm',
   SecretSleepBunker: 'SecretSleepBunker',
   IndoorLoungeCorner: 'IndoorLoungeCorner',
-  InvertedAbyssBasement: 'InvertedAbyssBasement',
 };
 
 export const DynamicStoryShort: React.FC = () => {
@@ -494,19 +482,12 @@ export const DynamicStoryShort: React.FC = () => {
         {location === 'MansionInterior' && <MansionInterior lightsOn={mood !== 'stormy'} showNoteOnTable />}
         {location === 'VIPLounge' && <VIPLounge alertLights={isAlert} />}
         {location === 'MayorsVault' && <MayorsVault alertLights={isAlert} />}
-        {location === 'CelestialSanctuary' && <CelestialSanctuary skyMode={skyMode} hideBackgroundChars />}
-        {location === 'CrystalAbyss' && <CrystalAbyss skyMode={skyMode} hideBackgroundChars />}
-        {location === 'SchoolBasement' && <SchoolBasement uvFloodlights={mood === 'neon' || isAlert} />}
+        {location === 'SchoolBasement' && <SchoolBasement uvFloodlights={isAlert} />}
         {location === 'BakeryInterior' && <BakeryInterior />}
         {location === 'MansionNeighborhood' && <MansionNeighborhood gateOpen mansionLightsOn={skyMode !== 'day'} />}
-        {location === 'SecretAuraFarm' && <SecretAuraFarm alertLights={isAlert} />}
         {location === 'SecretSleepBunker' && <SecretSleepBunker alertLights={isAlert} />}
-        {location === 'SCPContainmentLab' && <SCPContainmentLab alertMode={isAlert} accentColor={variant.accentColor} />}
-        {location === 'CyberNeonArena' && <CyberNeonArena mood={toSkyMode(mood, 'night')} neonColor={variant.accentColor} />}
         {location === 'ShadowForest' && <ShadowForest mood={toSkyMode(mood, 'night')} runeColor={variant.accentColor} />}
         {location === 'IndoorLoungeCorner' && <IndoorLoungeCorner alertLights={isAlert} />}
-        {location === 'SinTowerStreet' && <SinTowerStreet skyMode={skyMode} shaking={isAlert} />}
-        {location === 'InvertedAbyssBasement' && <InvertedAbyssBasement />}
 
         {/* === AI MODULAR SCENE PROPS === */}
         <ModularSceneProps props={mergedProps} />

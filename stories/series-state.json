@@ -1,0 +1,119 @@
+{
+  "seriesTitle": "The Shattered Halo Protocol",
+  "totalParts": 6,
+  "currentPart": 1,
+  "status": "completed",
+  "characterRoster": {
+    "kael": {
+      "id": "kael",
+      "name": "Kael",
+      "role": "Main Character (Superhero-in-the-Making)",
+      "archetype": "human",
+      "outfit": "Street_Hoodie_Green",
+      "hair": "Black_Messy_Anime",
+      "skinColor": "#F2CCA8",
+      "wearingShades": false,
+      "emissiveEyes": "#38bdf8",
+      "outfitTrim": { "collar": true, "belt": true, "cuffs": true },
+      "details": { "watch": true },
+      "defaultPose": "crossedArms",
+      "defaultFace": "smug"
+    },
+    "seraphina": {
+      "id": "seraphina",
+      "name": "Seraphina",
+      "role": "Angel Skywarden",
+      "archetype": "angel",
+      "outfit": "School_Blazer_Girl",
+      "hair": "Blonde",
+      "skinColor": "#F5DEC9",
+      "wearingShades": false,
+      "emissiveEyes": "#fde047",
+      "outfitTrim": { "collar": true, "scarf": true, "cuffs": true },
+      "defaultPose": "idle",
+      "defaultFace": "calmSmile"
+    },
+    "vanguard": {
+      "id": "vanguard",
+      "name": "Commander Vanguard",
+      "role": "Superhero Commander",
+      "archetype": "superhero",
+      "outfit": "Pilot_Captain",
+      "hair": "Bacon_Brown",
+      "skinColor": "#E6B891",
+      "wearingShades": false,
+      "emissiveEyes": "#facc15",
+      "outfitTrim": { "collar": true, "belt": true, "cuffs": true },
+      "defaultPose": "crossedArms",
+      "defaultFace": "hmph"
+    },
+    "abyss_stalker": {
+      "id": "abyss_stalker",
+      "name": "Abyss Stalker",
+      "role": "Cursed Abyssal Monster",
+      "archetype": "beast",
+      "outfit": "Security_Guard",
+      "hair": null,
+      "skinColor": "#2d1b4e",
+      "wearingShades": false,
+      "emissiveEyes": "#f43f5e",
+      "defaultPose": "angry",
+      "defaultFace": "angry"
+    },
+    "malakor": {
+      "id": "malakor",
+      "name": "Malakor",
+      "role": "Demon Lieutenant",
+      "archetype": "demon",
+      "outfit": "Dark_Suit_Jacket",
+      "hair": null,
+      "skinColor": "#4a1525",
+      "wearingShades": false,
+      "emissiveEyes": "#ef4444",
+      "outfitTrim": { "collar": true, "belt": true },
+      "defaultPose": "point",
+      "defaultFace": "smug"
+    },
+    "lyra": {
+      "id": "lyra",
+      "name": "Lyra",
+      "role": "Human Recon Ally",
+      "archetype": "human",
+      "outfit": "School_Cardigan",
+      "hair": "Cute_Girl",
+      "skinColor": "#D9A173",
+      "wearingShades": false,
+      "outfitTrim": { "collar": true },
+      "defaultPose": "talk",
+      "defaultFace": "happy"
+    },
+    "dax": {
+      "id": "dax",
+      "name": "Dax",
+      "role": "Human Sanctuary Cadet Ally",
+      "archetype": "human",
+      "outfit": "Worker_HiVis",
+      "hair": "Brown_Floof",
+      "skinColor": "#C68659",
+      "wearingShades": false,
+      "outfitTrim": { "belt": true },
+      "defaultPose": "idle",
+      "defaultFace": "calmSmile"
+    }
+  },
+  "plotTwist": {
+    "revealParts": [5, 6],
+    "summary": "The Abyssal Monsters are actually cursed former Skywardens trying to stop Commander Vanguard from secretly draining the Celestial Sanctuary Core for absolute power.",
+    "part1Clue": "The defeated Abyss Stalker drops a Vanguard Commander crest stamped with Commander Vanguard's personal seal."
+  },
+  "episodeHistory": [
+    {
+      "part": 1,
+      "slug": "shattered-halo-p1",
+      "title": "The Shattered Halo Protocol - Part 1: The Fallen Crest",
+      "status": "completed",
+      "locations": ["CelestialSanctuary", "CrystalAbyss"],
+      "cliffhanger": "Defeated Abyss Stalker dissolves and drops a Vanguard Commander crest."
+    }
+  ]
+}

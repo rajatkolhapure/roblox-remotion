@@ -769,186 +769,42 @@ const BASE_LOCATION_PRESETS = {
   },
 };
 
-export const BASE_LOCATION_IDS = Object.keys(BASE_LOCATION_PRESETS);
+export const BASE_LOCATION_IDS = [
+  'RobloxTown',
+  'SchoolExterior',
+  'SchoolHallway',
+  'SchoolClassroom',
+  'SchoolBasement',
+  'DanielBedroom',
+  'MansionNeighborhood',
+  'MansionInterior',
+  'MayorsVault',
+  'VIPLounge',
+  'BakeryInterior',
+  'SecretSleepBunker',
+  'IndoorLoungeCorner',
+  'ShadowForest',
+];
 
-const SCENE_VARIANT_TABLE = {
-  RobloxTown: [
-    ['Day', 'Sunny Afternoon Street', 'day', '#38bdf8'],
-    ['SunsetBlockParty', 'Sunset Block Party', 'sunset', '#fb7185'],
-    ['MidnightPatrol', 'Midnight Patrol', 'night', '#3b82f6'],
-    ['NeonFestival', 'Neon Street Festival', 'neon', '#e879f9'],
-    ['GoldenHourCruise', 'Golden Hour Cruise', 'golden_hour', '#f59e0b'],
-    ['StormyShowdown', 'Stormy Showdown', 'stormy', '#6366f1'],
-  ],
-  SchoolExterior: [
-    ['MorningRush', 'Morning Bell Rush', 'day', '#38bdf8'],
-    ['PepRally', 'Golden Pep Rally', 'golden_hour', '#facc15'],
-    ['SunsetDismissal', 'Sunset Dismissal', 'sunset', '#f97316'],
-    ['AfterHoursLockdown', 'After-Hours Lockdown', 'night', '#ef4444'],
-    ['NeonPromNight', 'Neon Prom Night', 'neon', '#ec4899'],
-    ['StormyDetention', 'Stormy Detention', 'stormy', '#64748b'],
-  ],
-  SchoolHallway: [
-    ['MorningRush', 'Morning Locker Rush', 'day', '#38bdf8'],
-    ['AfterHours', 'After-Hours Detention', 'night', '#60a5fa'],
-    ['GoldenTrophyDay', 'Championship Trophy Day', 'golden_hour', '#eab308'],
-    ['NeonPepWalk', 'Neon Pep Walk', 'neon', '#a855f7'],
-    ['SunsetPractice', 'Sunset Club Practice', 'sunset', '#fb7185'],
-    ['StormyBlackout', 'Stormy Power Flicker', 'stormy', '#ef4444'],
-  ],
-  SchoolClassroom: [
-    ['PopQuiz', 'Pop Quiz Morning', 'day', '#38bdf8'],
-    ['GoldenHonorRoll', 'Honor Roll Ceremony', 'golden_hour', '#f59e0b'],
-    ['SunsetStudyHall', 'Sunset Study Hall', 'sunset', '#fb923c'],
-    ['MidnightHackLab', 'Midnight Hacker Club', 'night', '#22d3ee'],
-    ['NeonEsportsClass', 'Neon Esports Tryouts', 'neon', '#c084fc'],
-    ['StormyLockdown', 'Stormy Lockdown Drill', 'stormy', '#ef4444'],
-  ],
-  SchoolBasement: [
-    ['JanitorStash', 'Secret Janitor Stash', 'night', '#f59e0b'],
-    ['NeonUnderground', 'Underground Club', 'neon', '#e879f9'],
-    ['ContainmentBreach', 'Containment Breach', 'stormy', '#ef4444'],
-    ['DaylightInspection', 'Principal Inspection', 'day', '#38bdf8'],
-    ['SunsetRitual', 'Secret Society Meeting', 'sunset', '#f97316'],
-    ['GoldenVaultRoom', 'Hidden Trophy Vault', 'golden_hour', '#facc15'],
-  ],
-  DanielBedroom: [
-    ['NightGaming', 'Late-Night Gaming', 'night', '#38bdf8'],
-    ['MorningWakeup', 'Sunny Morning Wakeup', 'day', '#facc15'],
-    ['SunsetChill', 'Sunset Chill Session', 'sunset', '#fb7185'],
-    ['NeonStreamer', 'Neon Streamer Setup', 'neon', '#c084fc'],
-    ['GoldenVictory', 'Golden Victory Flex', 'golden_hour', '#f59e0b'],
-    ['StormyMidnight', 'Stormy Midnight Mystery', 'stormy', '#6366f1'],
-  ],
-  IndoorLoungeCorner: [
-    ['WarmCafe', 'Warm Afternoon Cafe', 'day', '#f59e0b'],
-    ['SunsetJazz', 'Sunset Lounge Vibe', 'sunset', '#fb7185'],
-    ['MidnightBistro', 'Midnight Bistro', 'night', '#38bdf8'],
-    ['NeonSpeakeasy', 'Neon Speakeasy', 'neon', '#e879f9'],
-    ['GoldenVIPBrunch', 'Golden VIP Brunch', 'golden_hour', '#facc15'],
-    ['StormyHideout', 'Rainy Night Hideout', 'stormy', '#64748b'],
-  ],
-  BakeryInterior: [
-    ['MorningBake', 'Fresh Morning Bake', 'day', '#f59e0b'],
-    ['MidnightSecret', 'Midnight Secret Recipe', 'night', '#60a5fa'],
-    ['SunsetPastryRush', 'Sunset Pastry Rush', 'sunset', '#fb7185'],
-    ['NeonDessertBar', 'Neon Dessert Bar', 'neon', '#ec4899'],
-    ['GoldenGrandOpening', 'Golden Grand Opening', 'golden_hour', '#facc15'],
-    ['StormyHeist', 'Stormy Bun Heist', 'stormy', '#ef4444'],
-  ],
-  MansionNeighborhood: [
-    ['SunnyEstate', 'Sunny Billionaire Estate', 'day', '#38bdf8'],
-    ['GoldenFlex', 'Golden Hour Supercar Flex', 'golden_hour', '#facc15'],
-    ['SunsetGala', 'Sunset Red-Carpet Gala', 'sunset', '#fb7185'],
-    ['MidnightSecurity', 'Midnight Gate Security', 'night', '#3b82f6'],
-    ['NeonVIPArrival', 'Neon VIP Arrival', 'neon', '#a855f7'],
-    ['StormyIntruder', 'Stormy Gate Intruder', 'stormy', '#ef4444'],
-  ],
-  MansionInterior: [
-    ['DaytimeTour', 'Daytime Mansion Tour', 'day', '#f59e0b'],
-    ['GoldenAuction', 'Golden VIP Auction', 'golden_hour', '#facc15'],
-    ['SunsetBall', 'Sunset Masquerade', 'sunset', '#fb7185'],
-    ['MidnightHeist', 'Midnight Mansion Heist', 'night', '#ef4444'],
-    ['NeonAfterparty', 'Neon Penthouse Afterparty', 'neon', '#e879f9'],
-    ['StormyBetrayal', 'Stormy Manor Betrayal', 'stormy', '#6366f1'],
-  ],
-  VIPLounge: [
-    ['NeonParty', 'Neon VIP Party', 'neon', '#e879f9'],
-    ['GoldenHighRoller', 'Golden High-Roller Room', 'golden_hour', '#facc15'],
-    ['MidnightBouncer', 'Midnight Velvet Rope', 'night', '#3b82f6'],
-    ['DaytimeSetup', 'Daytime VIP Prep', 'day', '#38bdf8'],
-    ['SunsetRooftopVibe', 'Sunset Cocktail Vibe', 'sunset', '#fb7185'],
-    ['StormyLockout', 'Stormy VIP Lockout', 'stormy', '#ef4444'],
-  ],
-  MayorsVault: [
-    ['GoldenJackpot', 'Golden Jackpot Vault', 'golden_hour', '#facc15'],
-    ['LaserHeist', 'High-Security Laser Heist', 'night', '#ef4444'],
-    ['NeonCryptoVault', 'Neon Cyber Vault', 'neon', '#22d3ee'],
-    ['DayAudit', 'Daytime Treasury Audit', 'day', '#38bdf8'],
-    ['SunsetBreakIn', 'Sunset Vault Break-In', 'sunset', '#f97316'],
-    ['StormyLockdown', 'Stormy Emergency Seal', 'stormy', '#dc2626'],
-  ],
-  CelestialSanctuary: [
-    ['RadiantDay', 'Radiant Sky Sanctuary', 'day', '#38bdf8'],
-    ['GoldenAscension', 'Golden Hour Ascension', 'golden_hour', '#facc15'],
-    ['SunsetOlympus', 'Sunset Sky Temple', 'sunset', '#fb7185'],
-    ['StarlightNight', 'Starlight Astral Court', 'night', '#818cf8'],
-    ['NeonPrism', 'Neon Prism Citadel', 'neon', '#22d3ee'],
-    ['StormyTempest', 'Stormy Sky Tempest', 'stormy', '#6366f1'],
-  ],
-  CrystalAbyss: [
-    ['NeonCrystal', 'Neon Crystal Cavern', 'neon', '#22d3ee'],
-    ['MidnightRift', 'Midnight Abyssal Rift', 'night', '#818cf8'],
-    ['GoldenGeode', 'Golden Geode Chamber', 'golden_hour', '#facc15'],
-    ['DaylightEcho', 'Daylight Echo Grotto', 'day', '#38bdf8'],
-    ['SunsetMagma', 'Sunset Magma Vein', 'sunset', '#fb7185'],
-    ['StormySurge', 'Stormy Void Surge', 'stormy', '#c084fc'],
-  ],
-  SCPContainmentLab: [
-    ['AlertRed', 'Code Red Containment', 'stormy', '#ef4444'],
-    ['NeonBioLab', 'Neon Bio-Research', 'neon', '#22d3ee'],
-    ['MidnightBlackout', 'Midnight Facility Blackout', 'night', '#3b82f6'],
-    ['DayInspection', 'Daytime Sector Inspection', 'day', '#38bdf8'],
-    ['SunsetLockdown', 'Sunset Sector Lockdown', 'sunset', '#f97316'],
-    ['GoldenCoreTest', 'Golden Core Experiment', 'golden_hour', '#facc15'],
-  ],
-  CyberNeonArena: [
-    ['NeonShowdown', 'Neon Cyber Showdown', 'neon', '#e879f9'],
-    ['MidnightGrid', 'Midnight Laser Grid', 'night', '#38bdf8'],
-    ['SunsetSynthwave', 'Sunset Synthwave', 'sunset', '#fb7185'],
-    ['GoldenChampionship', 'Golden Esports Finals', 'golden_hour', '#facc15'],
-    ['DaylightSkyline', 'Daylight Rooftop Deck', 'day', '#38bdf8'],
-    ['StormyOverdrive', 'Stormy Overdrive', 'stormy', '#6366f1'],
-  ],
-  ShadowForest: [
-    ['MidnightFog', 'Midnight Runic Fog', 'night', '#818cf8'],
-    ['StormyHaunt', 'Stormy Haunted Woods', 'stormy', '#ef4444'],
-    ['NeonFireflies', 'Neon Biolume Clearing', 'neon', '#22d3ee'],
-    ['DaylightTrail', 'Daylight Forest Trail', 'day', '#10b981'],
-    ['SunsetCampfire', 'Sunset Clearing', 'sunset', '#f97316'],
-    ['GoldenGrove', 'Golden Autumn Grove', 'golden_hour', '#facc15'],
-  ],
-  SecretAuraFarm: [
-    ['NeonAura', 'Neon Aura Chamber', 'neon', '#a855f7'],
-    ['GoldenOverload', 'Golden Aura Overload', 'golden_hour', '#facc15'],
-    ['MidnightGrind', 'Midnight Aura Grind', 'night', '#38bdf8'],
-    ['DaylightLab', 'Daylight Aura Lab', 'day', '#10b981'],
-    ['SunsetRitual', 'Sunset Aura Ritual', 'sunset', '#fb7185'],
-    ['StormySurge', 'Stormy Aura Surge', 'stormy', '#ef4444'],
-  ],
-  SecretSleepBunker: [
-    ['MidnightLockdown', 'Midnight Bunker Lockdown', 'night', '#38bdf8'],
-    ['StormyAlert', 'Stormy Red Alert', 'stormy', '#ef4444'],
-    ['NeonHideout', 'Neon Gamer Bunker', 'neon', '#c084fc'],
-    ['DaylightSupplies', 'Daylight Supply Check', 'day', '#10b981'],
-    ['SunsetChill', 'Sunset Bunker Chill', 'sunset', '#f59e0b'],
-    ['GoldenStash', 'Golden Emergency Stash', 'golden_hour', '#facc15'],
-  ],
-  SinTowerStreet: [
-    ['Day', 'Daytime Tower Shadow', 'day', '#38bdf8'],
-    ['Night', 'Midnight Tower Glow', 'night', '#60a5fa'],
-    ['Sunset', 'Sunset Skyline', 'sunset', '#fb7185'],
-    ['NeonDistrict', 'Neon Tower District', 'neon', '#e879f9'],
-    ['GoldenHour', 'Golden Hour Penthouse View', 'golden_hour', '#facc15'],
-    ['StormyQuake', 'Stormy Tremor Alert', 'stormy', '#ef4444'],
-  ],
-  InvertedAbyssBasement: [
-    ['Floor150', 'Floor -150 Abyssal Cell', 'night', '#ef4444'],
-    ['StormyFlicker', 'Stormy Stairwell Flicker', 'stormy', '#dc2626'],
-    ['NeonAnomaly', 'Neon Anomaly Chamber', 'neon', '#22d3ee'],
-    ['DaylightBreach', 'Floodlit Hatch Breach', 'day', '#38bdf8'],
-    ['SunsetRitual', 'Crimson Ritual Depth', 'sunset', '#f97316'],
-    ['GoldenRelic', 'Golden Relic Vault -150', 'golden_hour', '#facc15'],
-  ],
-};
+const REALISTIC_MOOD_PACKS = [
+  ['Morning', 'Crisp Morning', 'morning', '#38bdf8'],
+  ['Day', 'Sunny Afternoon', 'day', '#0ea5e9'],
+  ['GoldenHour', 'Golden Hour', 'golden_hour', '#f59e0b'],
+  ['Sunset', 'Warm Sunset', 'sunset', '#f97316'],
+  ['EveningRush', 'Busy Evening', 'sunset', '#eab308'],
+  ['Night', 'Late Night', 'night', '#94a3b8'],
+  ['RainyStorm', 'Overcast & Stormy', 'stormy', '#64748b'],
+  ['CampusEvent', 'Award & Event Setup', 'day', '#dc2626'],
+  ['WeekendHangout', 'Weekend Hangout', 'golden_hour', '#16a34a'],
+];
 
 const VARIANT_PRESETS = {};
 const VARIANT_IDS = [];
 
-for (const [baseLocation, variants] of Object.entries(SCENE_VARIANT_TABLE)) {
+for (const baseLocation of BASE_LOCATION_IDS) {
   const base = BASE_LOCATION_PRESETS[baseLocation];
   if (!base) continue;
-  for (const [suffix, labelSuffix, mood, accentColor] of variants) {
+  for (const [suffix, labelSuffix, mood, accentColor] of REALISTIC_MOOD_PACKS) {
     const id = `${baseLocation}_${suffix}`;
     VARIANT_IDS.push(id);
     VARIANT_PRESETS[id] = {

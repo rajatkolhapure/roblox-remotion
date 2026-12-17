@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 
-export type CaptionStyle = 'classic_pop' | 'bold_yellow' | 'neon_cyan' | 'minimal_clean';
+export type CaptionStyle = 'classic_pop' | 'bold_yellow' | 'crimson_punch' | 'minimal_clean';
 
 export interface CaptionCue {
   text: string;
@@ -30,20 +30,18 @@ const getCaptionTypography = (
         textShadow: '0 10px 26px rgba(0, 0, 0, 0.9)',
         userSelect: 'none',
       };
-    case 'neon_cyan':
+    case 'crimson_punch':
       return {
         fontFamily: '"Inter", "Segoe UI", "Arial Black", sans-serif',
-        fontSize: highlight ? 86 : 74,
+        fontSize: highlight ? 88 : 76,
         fontWeight: 900,
-        lineHeight: 1.08,
+        lineHeight: 1.06,
         textAlign: 'center',
-        letterSpacing: '0.01em',
-        color: highlight ? '#F472B6' : '#22D3EE',
-        WebkitTextStroke: '14px #040B16',
+        letterSpacing: '-0.01em',
+        color: highlight ? '#FEF08A' : '#FFFFFF',
+        WebkitTextStroke: '15px #991B1B',
         paintOrder: 'stroke fill',
-        textShadow: highlight
-          ? '0 0 18px rgba(244, 114, 182, 0.6), 0 8px 22px rgba(0, 0, 0, 0.9)'
-          : '0 0 18px rgba(34, 211, 238, 0.55), 0 8px 22px rgba(0, 0, 0, 0.9)',
+        textShadow: '0 8px 22px rgba(0, 0, 0, 0.85)',
         userSelect: 'none',
       };
     case 'minimal_clean':

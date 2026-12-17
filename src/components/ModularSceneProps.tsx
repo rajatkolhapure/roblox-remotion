@@ -17,7 +17,13 @@ export type ModularPropType =
   | 'trophy_pedestal'
   | 'vending_machine'
   | 'security_desk'
-  | 'party_arch';
+  | 'party_arch'
+  | 'park_bench'
+  | 'potted_plant'
+  | 'cafe_table'
+  | 'bulletin_board'
+  | 'locker_bank'
+  | 'trash_bin';
 
 export interface ModularPropSpec {
   type: ModularPropType;
@@ -42,6 +48,12 @@ export const VALID_MODULAR_PROPS: ModularPropType[] = [
   'vending_machine',
   'security_desk',
   'party_arch',
+  'park_bench',
+  'potted_plant',
+  'cafe_table',
+  'bulletin_board',
+  'locker_bank',
+  'trash_bin',
 ];
 
 const SingleModularProp: React.FC<{spec: ModularPropSpec; idx: number}> = ({spec, idx}) => {
@@ -77,6 +89,16 @@ const SingleModularProp: React.FC<{spec: ModularPropSpec; idx: number}> = ({spec
   const deskMonitorGeo = useMemo(() => new RoundedBoxGeometry(0.75, 0.5, 0.08, 3, 0.02), []);
 
   const archBaseGeo = useMemo(() => new RoundedBoxGeometry(0.65, 0.45, 0.65, 4, 0.08), []);
+
+  // Realistic everyday props
+  const benchSeatGeo = useMemo(() => new RoundedBoxGeometry(2.2, 0.14, 0.65, 4, 0.04), []);
+  const benchBackGeo = useMemo(() => new RoundedBoxGeometry(2.2, 0.52, 0.12, 4, 0.04), []);
+  const benchLegGeo = useMemo(() => new RoundedBoxGeometry(0.14, 0.55, 0.58, 3, 0.03), []);
+  const plantPotGeo = useMemo(() => new RoundedBoxGeometry(0.75, 0.68, 0.75, 4, 0.08), []);
+  const tableTopGeo = useMemo(() => new RoundedBoxGeometry(1.35, 0.1, 1.35, 4, 0.04), []);
+  const boardFrameGeo = useMemo(() => new RoundedBoxGeometry(2.3, 1.45, 0.16, 4, 0.05), []);
+  const lockerBodyGeo = useMemo(() => new RoundedBoxGeometry(1.85, 2.75, 0.75, 4, 0.06), []);
+  const trashBodyGeo = useMemo(() => new RoundedBoxGeometry(0.78, 1.15, 0.78, 4, 0.08), []);
 
   return (
     <group position={spec.position} rotation={spec.rotation ?? [0, 0, 0]} scale={sc}>
@@ -390,6 +412,108 @@ const SingleModularProp: React.FC<{spec: ModularPropSpec; idx: number}> = ({spec
               </mesh>
             );
           })}
+        </group>
+      )}
+
+      {spec.type === 'park_bench' && (
+        <group>
+          <mesh geometry={benchSeatGeo} position={[0, 0.56, 0.04]} castShadow receiveShadow>
+            <NoiseMaterial kind="wood" color={col || '#92400e'} roughness={0.78} metalness={0.05} />
+          </mesh>
+          <mesh geometry={benchBackGeo} position={[0, 0.96, -0.24]} rotation={[-0.14, 0, 0]} castShadow receiveShadow>
+            <NoiseMaterial kind="wood" color={col || '#92400e'} roughness={0.78} metalness={0.05} />
+          </mesh>
+          {[-0.85, 0.85].map((lx) => (
+            <mesh key={lx} geometry={benchLegGeo} position={[lx, 0.275, 0]} castShadow receiveShadow>
+              <NoiseMaterial kind="metal" color="#1e293b" roughness={0.5} metalness={0.65} />
+            </mesh>
+          ))}
+        </group>
+      )}
+
+      {spec.type === 'potted_plant' && (
+        <group>
+          <mesh geometry={plantPotGeo} position={[0, 0.34, 0]} castShadow receiveShadow>
+            <NoiseMaterial kind="stucco" color="#b45309" roughness={0.72} metalness={0.04} />
+          </mesh>
+          <mesh position={[0, 0.95, 0]} castShadow>
+            <cylinderGeometry args={[0.09, 0.12, 0.65, 10]} />
+            <NoiseMaterial kind="wood" color="#78350f" roughness={0.85} metalness={0.02} />
+          </mesh>
+          <mesh position={[0, 1.48, 0]} castShadow>
+            <sphereGeometry args={[0.56, 14, 14]} />
+            <NoiseMaterial kind="foliage" color={col || '#15803d'} roughness={0.84} metalness={0.02} />
+          </mesh>
+          <mesh position={[-0.28, 1.32, 0.18]} castShadow>
+            <sphereGeometry args={[0.34, 12, 12]} />
+            <NoiseMaterial kind="foliage" color="#16a34a" roughness={0.84} metalness={0.02} />
+          </mesh>
+        </group>
+      )}
+
+      {spec.type === 'cafe_table' && (
+        <group>
+          <mesh position={[0, 0.08, 0]} castShadow receiveShadow>
+            <cylinderGeometry args={[0.45, 0.5, 0.16, 14]} />
+            <NoiseMaterial kind="metal" color="#1e293b" roughness={0.45} metalness={0.6} />
+          </mesh>
+          <mesh position={[0, 0.6, 0]} castShadow>
+            <cylinderGeometry args={[0.08, 0.09, 0.95, 12]} />
+            <NoiseMaterial kind="metal" color="#334155" roughness={0.45} metalness={0.65} />
+          </mesh>
+          <mesh geometry={tableTopGeo} position={[0, 1.12, 0]} castShadow receiveShadow>
+            <NoiseMaterial kind="wood" color={col || '#d97706'} roughness={0.55} metalness={0.06} />
+          </mesh>
+        </group>
+      )}
+
+      {spec.type === 'bulletin_board' && (
+        <group position={[0, 1.9, 0]}>
+          <mesh geometry={boardFrameGeo} castShadow receiveShadow>
+            <NoiseMaterial kind="wood" color="#78350f" roughness={0.72} metalness={0.05} />
+          </mesh>
+          <mesh position={[0, 0, 0.06]}>
+            <boxGeometry args={[2.05, 1.2, 0.06]} />
+            <NoiseMaterial kind="stucco" color="#d97706" roughness={0.88} metalness={0.02} />
+          </mesh>
+          {[-0.6, 0, 0.6].map((px, i) => (
+            <mesh key={px} position={[px, i === 1 ? -0.15 : 0.2, 0.1]}>
+              <boxGeometry args={[0.42, 0.52, 0.02]} />
+              <meshStandardMaterial color={i === 0 ? '#fef3c7' : i === 1 ? col || '#dbeafe' : '#fee2e2'} roughness={0.8} />
+            </mesh>
+          ))}
+          {[-0.85, 0.85].map((px) => (
+            <mesh key={px} position={[px, -1.15, 0]} castShadow>
+              <cylinderGeometry args={[0.06, 0.07, 1.5, 10]} />
+              <NoiseMaterial kind="metal" color="#334155" roughness={0.45} metalness={0.65} />
+            </mesh>
+          ))}
+        </group>
+      )}
+
+      {spec.type === 'locker_bank' && (
+        <group>
+          <mesh geometry={lockerBodyGeo} position={[0, 1.375, 0]} castShadow receiveShadow>
+            <NoiseMaterial kind="metal" color={col || '#475569'} roughness={0.5} metalness={0.45} />
+          </mesh>
+          {[-0.6, 0, 0.6].map((lx) => (
+            <mesh key={lx} position={[lx, 1.4, 0.39]}>
+              <boxGeometry args={[0.04, 0.38, 0.03]} />
+              <meshStandardMaterial color="#cbd5e1" roughness={0.35} metalness={0.8} />
+            </mesh>
+          ))}
+        </group>
+      )}
+
+      {spec.type === 'trash_bin' && (
+        <group>
+          <mesh geometry={trashBodyGeo} position={[0, 0.575, 0]} castShadow receiveShadow>
+            <NoiseMaterial kind="metal" color={col || '#334155'} roughness={0.55} metalness={0.55} />
+          </mesh>
+          <mesh position={[0, 1.2, 0]} castShadow>
+            <cylinderGeometry args={[0.42, 0.46, 0.14, 14]} />
+            <NoiseMaterial kind="metal" color="#1e293b" roughness={0.45} metalness={0.65} />
+          </mesh>
         </group>
       )}
     </group>

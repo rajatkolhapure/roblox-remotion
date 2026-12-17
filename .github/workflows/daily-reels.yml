@@ -16,7 +16,7 @@ on:
         options:
           - ''
           - teen_outsmart
-          - cyber_sci_fi
+          - workplace_drama
           - mystery_thriller
           - luxury_flex
           - school_drama
@@ -68,7 +68,7 @@ on:
         options:
           - classic_pop
           - bold_yellow
-          - neon_cyan
+          - crimson_punch
           - minimal_clean
       time_of_day:
         description: 'Lighting and skybox time of day'
@@ -80,7 +80,7 @@ on:
           - day
           - sunset
           - night
-          - neon_night
+          - morning
       skip_upload:
         description: 'Skip YouTube & Instagram uploads (benchmark/test mode)'
         type: boolean
@@ -407,7 +407,7 @@ jobs:
           TAG="temp-reel-${{ github.run_id }}-${{ github.run_attempt }}"
           gh release delete "$TAG" --yes --cleanup-tag || true
 
-      - name: Persist reel history for anti-repetition & keep schedule active
+      - name: Persist reel history for anti-repetition
         if: steps.parse-options.outputs.reuse_run_id == '' && github.event.inputs.skip_upload != 'true'
         run: |
           TARGET_RUN_ID="${{ github.run_id }}"
