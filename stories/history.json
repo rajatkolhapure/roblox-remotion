@@ -12,5 +12,19 @@
       "shadow_entity"
     ],
     "title": "The One Lie I Actually Believed"
+  },
+  {
+    "timestamp": "2026-12-17T05:53:44.845Z",
+    "genre": "teen_outsmart",
+    "startLocation": "SchoolHallway",
+    "locationsUsed": [
+      "SchoolHallway",
+      "SchoolBasement",
+      "SchoolClassroom"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "He Banned Phones Until I Exposed His Stream"
   }
 ]
