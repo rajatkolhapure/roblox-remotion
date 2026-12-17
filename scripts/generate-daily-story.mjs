@@ -555,8 +555,9 @@ function resolveRuntimeOptions() {
     : pickRandom(VALID_STORY_TONES);
 
   const rawDuration = (process.env.DURATION_PRESET || 'auto').trim().toLowerCase();
-  const durationKey = VALID_DURATION_PRESETS[rawDuration]
-    ? rawDuration
+  const normalizedDuration = rawDuration === 'long_60s' ? 'standard_60s' : rawDuration;
+  const durationKey = VALID_DURATION_PRESETS[normalizedDuration]
+    ? normalizedDuration
     : 'standard_60s';
   const durationConfig = VALID_DURATION_PRESETS[durationKey];
 

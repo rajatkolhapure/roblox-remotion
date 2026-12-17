@@ -47,6 +47,7 @@ on:
         options:
           - auto
           - standard_60s
+          - long_60s
           - extended_75s
           - max_88s
       voice_style:
