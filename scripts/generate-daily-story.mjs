@@ -114,9 +114,9 @@ const VALID_DURATION_PRESETS = {
     maxBeatsPrompt: 19,
     minWordsPrompt: 240,
     maxWordsPrompt: 290,
-    minBeatsHard: 14,
+    minBeatsHard: 11,
     maxBeatsHard: 22,
-    minWordsHard: 200,
+    minWordsHard: 115,
     maxWordsHard: 320,
   },
   extended_75s: {
@@ -126,9 +126,9 @@ const VALID_DURATION_PRESETS = {
     maxBeatsPrompt: 21,
     minWordsPrompt: 285,
     maxWordsPrompt: 335,
-    minBeatsHard: 16,
+    minBeatsHard: 12,
     maxBeatsHard: 24,
-    minWordsHard: 240,
+    minWordsHard: 130,
     maxWordsHard: 360,
   },
   max_88s: {
@@ -138,9 +138,9 @@ const VALID_DURATION_PRESETS = {
     maxBeatsPrompt: 23,
     minWordsPrompt: 320,
     maxWordsPrompt: 370,
-    minBeatsHard: 18,
+    minBeatsHard: 14,
     maxBeatsHard: 25,
-    minWordsHard: 260,
+    minWordsHard: 150,
     maxWordsHard: 390,
   },
 };
@@ -737,7 +737,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
         const res = await fetch(url, {
           method: 'POST',
           headers: {'Content-Type': 'application/json'},
-          signal: AbortSignal.timeout(45000),
+          signal: AbortSignal.timeout(65000),
           body: JSON.stringify({
             contents: [{parts: [{text: prompt}]}],
             generationConfig: {
