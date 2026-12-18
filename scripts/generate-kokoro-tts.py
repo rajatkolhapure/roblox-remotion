@@ -23,7 +23,7 @@ FPS = 30
 # Kokoro am_adam + strong tasteful helium/Alvin pitch shift (+5.2 semitones) & snappy pacing!
 DEFAULT_VOICE_STYLE = "am_adam_helium"
 VOICE_PRESETS = {
-    "am_adam_helium": {"voice": "am_adam", "base_speed": 1.02, "pitch_factor": 1.35},
+    "am_adam_helium": {"voice": "am_adam", "base_speed": 0.94, "pitch_factor": 1.24},
 }
 
 DEFAULT_VOICE = VOICE_PRESETS[DEFAULT_VOICE_STYLE]["voice"]
@@ -252,9 +252,9 @@ def main():
     print(f"Loading Kokoro ONNX (style={voice_style}, voice={voice_name}, base_speed={base_speed}, pitch_factor={pitch_factor})...")
     kokoro = Kokoro(str(MODEL_PATH), str(VOICES_PATH))
 
-    pause_samples = int(SR * 0.075)
-    lead_in_samples = int(SR * 0.16)
-    tail_samples = int(SR * 0.80)
+    pause_samples = int(SR * 0.16)
+    lead_in_samples = int(SR * 0.20)
+    tail_samples = int(SR * 0.85)
 
     voice_segments = [np.zeros(lead_in_samples, dtype=np.float32)]
     beat_timings = []

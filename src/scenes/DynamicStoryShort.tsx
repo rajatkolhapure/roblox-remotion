@@ -483,10 +483,10 @@ export const DynamicStoryShort: React.FC = () => {
 
   const cssGrade =
     mood === 'sunset'
-      ? 'contrast(1.07) saturate(1.16) sepia(0.08)'
+      ? 'contrast(1.1) saturate(1.18) sepia(0.08)'
       : mood === 'night' || isAlert
-        ? 'contrast(1.1) saturate(1.12) brightness(0.98)'
-        : 'contrast(1.06) saturate(1.12)';
+        ? 'contrast(1.12) saturate(1.14) brightness(0.97)'
+        : 'contrast(1.09) saturate(1.14)';
 
   return (
     <AbsoluteFill style={{backgroundColor: '#000000'}}>
@@ -580,8 +580,8 @@ export const DynamicStoryShort: React.FC = () => {
                 heightScale={charHeightMult}
                 emissiveEyes={char.emissiveEyes}
                 wearingShades={char.wearingShades ?? false}
-                outfitTrim={char.outfitTrim ?? preset?.outfitTrim}
-                details={char.details ?? preset?.details}
+                outfitTrim={undefined}
+                details={undefined}
                 accentColor={char.accentColor ?? preset?.accentColor}
                 poses={poseTimelines[char.id]}
                 face={resolvedFace}
@@ -598,14 +598,14 @@ export const DynamicStoryShort: React.FC = () => {
       </ThreeCanvas>
       </div>
 
-      {/* Zero-cost cinematic radial vignette framing the subject */}
+      {/* Clearly visible zero-cost cinematic radial vignette */}
       <div
         style={{
           position: 'absolute',
           inset: 0,
           pointerEvents: 'none',
           background:
-            'radial-gradient(ellipse at 50% 44%, rgba(0,0,0,0) 54%, rgba(0,0,0,0.42) 100%)',
+            'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 42%, rgba(0,0,0,0.68) 100%)',
         }}
       />
 

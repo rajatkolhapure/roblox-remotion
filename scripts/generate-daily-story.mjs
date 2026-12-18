@@ -748,7 +748,9 @@ ${recentSummary || '(none yet)'}
 
 STRICT RULES:
 1. Beat 1 ("hook_1") MUST be < 12 words, dropping straight into action/conflict or a cheeky PG-13 Instagram-safe hook. Start Beat 1 in "${startLocation}" with cameraPreset "${startCamera}". NO slow "In this town..." setups.
-2. Main Character ("mc") MUST be confident, composed, clever, or overpowered (smug, crossedArms, yeah, calmSmile) who outsmarts or dominates the rival/villain.
+2. Main Character ("mc") MUST be confident, happy, clever, and expressive (smug, bigSmile, yeah, calmSmile, closedSmile, laugh). For funny/love/wholesome stories, use upbeat, warm, expressive faces — AVOID sad, crying, tired, or squinting faces unless the scene literally calls for tears.
+   - ALWAYS alternate speakers cleanly between "mc" and "rival" (or "ally") so viewers know who is talking, and include at least 3-4 "establishingWide" 2-shots so BOTH characters are clearly seen together!
+   - Keep "wearingShades": false unless the story explicitly needs sunglasses so eyes stay expressive and readable.
 3. SIMPLE, EASY ENGLISH ONLY: Short, punchy words teens say out loud. NO complex formal vocabulary.
 4. HUMAN CHARACTER DESIGN:
    - Define ${charIdsDesc}.
@@ -777,7 +779,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
     {"type": "park_bench", "position": [-4.8, 0, -5.4], "scale": 1.0, "color": "#92400e"}
   ],
   "characters": [
-    {"id": "mc", "name": "Kael", "archetype": "human", "outfit": "Dark_Suit_Jacket", "hair": "Black_Messy_Anime", "hatPath": null, "heightScale": 1.0, "wearingShades": true},
+    {"id": "mc", "name": "Kael", "archetype": "human", "outfit": "Dark_Suit_Jacket", "hair": "Black_Messy_Anime", "hatPath": null, "heightScale": 1.0, "wearingShades": false},
     {"id": "rival", "name": "Vex", "archetype": "human", "outfit": "Mayor_Tuxedo", "hair": "Bacon_Brown", "hatPath": null, "heightScale": 1.04, "wearingShades": false},
     {"id": "ally", "name": "Nora", "archetype": "human", "outfit": "School_Blazer_Girl", "hair": "Blonde_Bob", "hatPath": null, "heightScale": 0.96, "wearingShades": false}
   ],
