@@ -161,6 +161,25 @@ const VALID_MODULAR_PROPS = [
   'bulletin_board',
   'locker_bank',
   'trash_bin',
+  'bicycle',
+  'skateboard',
+  'scooter',
+  'traffic_cone',
+  'sword',
+  'katana',
+  'shield',
+  'crown',
+  'magic_staff',
+  'treasure_chest',
+  'briefcase',
+  'diamond',
+  'trophy_cup',
+  'gold_key',
+  'boombox',
+  'megaphone',
+  'camera',
+  'gift_box',
+  'basketball',
 ];
 
 const VALID_FACES = [
@@ -332,13 +351,75 @@ function sanitizeHex(v, fallback) {
   return typeof v === 'string' && /^#[0-9a-fA-F]{6}$/.test(v.trim()) ? v.trim() : fallback;
 }
 
+const PROP_COLORS = {
+  red: '#ef4444',
+  crimson: '#dc2626',
+  blue: '#3b82f6',
+  navy: '#1e3a8a',
+  cyan: '#06b6d4',
+  sky: '#38bdf8',
+  green: '#22c55e',
+  emerald: '#10b981',
+  lime: '#84cc16',
+  gold: '#facc15',
+  yellow: '#fde047',
+  amber: '#f59e0b',
+  orange: '#f97316',
+  purple: '#a855f7',
+  violet: '#7c3aed',
+  pink: '#ec4899',
+  white: '#f8fafc',
+  silver: '#cbd5e1',
+  gray: '#64748b',
+  black: '#18181b',
+  brown: '#7c4a26',
+};
+
+const PROP_SIZES = {
+  tiny: 0.5,
+  small: 0.75,
+  normal: 1.0,
+  medium: 1.0,
+  big: 1.35,
+  large: 1.35,
+  huge: 1.75,
+  giant: 2.2,
+};
+
+function resolvePropColor(v, fallback = '#38bdf8') {
+  if (typeof v !== 'string') return fallback;
+  const trimmed = v.trim();
+  const named = PROP_COLORS[trimmed.toLowerCase()];
+  if (named) return named;
+  return sanitizeHex(trimmed, fallback);
+}
+
+function resolvePropScale(scale, size, fallback = 1.0) {
+  if (scale !== undefined && scale !== null && Number.isFinite(Number(scale))) {
+    return clampNum(scale, 0.4, 2.5, fallback);
+  }
+  if (typeof size === 'string') {
+    const named = PROP_SIZES[size.trim().toLowerCase()];
+    if (named) return named;
+  }
+  return fallback;
+}
+
 function sanitizeSceneProps(rawProps) {
   if (!Array.isArray(rawProps)) return [];
   return rawProps
     .filter((p) => p && typeof p === 'object' && VALID_MODULAR_PROPS.includes(p.type))
-    .slice(0, 3)
+    .slice(0, 6)
     .map((p, idx) => {
-      const defaultPos = idx === 0 ? [-4.8, 0, -5.4] : idx === 1 ? [4.8, 0, -5.4] : [0, 0, -7.2];
+      const defaults = [
+        [-4.8, 0, -5.4],
+        [4.8, 0, -5.4],
+        [0, 0, -7.2],
+        [-3.2, 0, -6.8],
+        [3.2, 0, -6.8],
+        [0, 0, -5.6],
+      ];
+      const defaultPos = defaults[idx % defaults.length];
       const rawPos = Array.isArray(p.position) && p.position.length === 3 ? p.position : defaultPos;
       let px = clampNum(rawPos[0], -7.5, 7.5, defaultPos[0]);
       const py = clampNum(rawPos[1], 0, 2.5, 0);
@@ -350,8 +431,8 @@ function sanitizeSceneProps(rawProps) {
       return {
         type: p.type,
         position: [px, py, pz],
-        scale: clampNum(p.scale, 0.6, 1.4, 1.0),
-        color: sanitizeHex(p.color, '#38bdf8'),
+        scale: resolvePropScale(p.scale, p.size, 1.0),
+        color: resolvePropColor(p.color, '#38bdf8'),
       };
     });
 }
@@ -468,9 +549,9 @@ async function saveHistory(history, entry) {
 function selectGenreAndStart(history) {
   const forceGenre = process.env.FORCE_GENRE?.trim();
   const forceLocation = process.env.FORCE_LOCATION?.trim();
-  const recentGenres = new Set(history.slice(-3).map((h) => h.genre));
-  const recentStarts = new Set(history.slice(-6).map((h) => h.startLocation));
-  const recentLocs = new Set(history.slice(-4).flatMap((h) => h.locationsUsed || []));
+  const recentGenres = new Set(history.slice(-5).map((h) => h.genre));
+  const recentStarts = new Set(history.slice(-16).map((h) => h.startLocation));
+  const recentLocs = new Set(history.slice(-8).flatMap((h) => h.locationsUsed || []));
 
   const genrePool =
     forceGenre && GENRE_CATALOG.some((g) => g.id === forceGenre)
@@ -672,9 +753,11 @@ STRICT RULES:
 4. HUMAN CHARACTER DESIGN:
    - Define ${charIdsDesc}.
    - Every character MUST have "archetype": "human", varied "outfit" (${VALID_OUTFITS.join(', ')}), "hair" (${VALID_HAIRS.join(', ')}), optional "hatPath" (${VALID_HATS.slice(0, 14).join(', ')}), and "heightScale" (0.92 to 1.08).
-5. MODULAR 3D SCENE PROPS & FLOATING HEAD NUMBERS:
-   - You may include "sceneProps" at the top level or per beat (1 to 3 props) from: ${VALID_MODULAR_PROPS.join(', ')}, placed on the sides/background (e.g. [-4.8, 0, -5.4] or [4.8, 0, -5.4]) with a hex "color".
-   - If the story involves a counter, score, or timer above characters' heads, include optional per-beat "mcHeadNumber", "rivalHeadNumber", "allyHeadNumber" (short string/number <= 8 chars) and optional hex color.
+5. CALLABLE 3D STORY PROPS (color + size customizable — NO floating numbers/cards/badges):
+   - Include 2 to 5 grounded "sceneProps" at the top level or per beat from: ${VALID_MODULAR_PROPS.join(', ')}.
+   - Every prop MUST match what happens in the story! You can customize "color" (named colors like "red", "gold", "emerald", "cyan", "purple", "crimson", "pink", "silver", "black", "white", or any "#RRGGBB" hex) and "size" ("tiny", "small", "normal", "big", "huge", "giant", or numeric "scale" 0.4–2.5).
+   - Keep props outside the center walking corridor (e.g. [-4.6, 0, -5.0], [4.6, 0, -5.0], [-3.2, 0, -6.8], [3.2, 0, -6.8]) and flush on the floor (y = 0).
+   - NEVER add floating head numbers, status cards, badges, or popups.
 6. NO Unicode emojis anywhere. Clean English dialogue & narration only.
 7. DURATION & PACING (${durationConfig.label}): Generate ${durationConfig.minBeatsPrompt} to ${durationConfig.maxBeatsPrompt} beats totaling roughly ${durationConfig.minWordsPrompt} to ${durationConfig.maxWordsPrompt} words across all beats!
 8. Build a crisp 5-part arc across 2 to 4 different locations: Hook -> Escalation -> Twist -> Confrontation -> Payoff (${endingStyle} ending).
@@ -947,6 +1030,27 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {})
     );
   }
 
+  // Strict GitHub Actions capability gate: reject stories that require
+  // non-human rigs, vehicles, or stunts DynamicStoryShort cannot render cleanly.
+  const UNSUPPORTED_CI_PATTERNS = [
+    /\b(car chase|highway chase|motorcycle|helicopter|airplane|spaceship|rocket ship|submarine|shipwreck)\b/i,
+    /\b(dragon|alien|monster|demon|zombie|werewolf|vampire|dinosaur|giant spider|mech suit)\b/i,
+    /\b(swimming|underwater|skydiving|flying through|explosion|burning building|earthquake collapse)\b/i,
+  ];
+  const fullScriptText = boundedBeats.map((b) => b._sanitizedText).join(' ');
+  const hitUnsupported = UNSUPPORTED_CI_PATTERNS.find((re) => re.test(fullScriptText));
+  if (hitUnsupported) {
+    throw new Error(
+      `Story rejected by CI capability gate (requires unsupported asset/stunt matching ${hitUnsupported}). Aborting instead of posting a low-quality reel.`,
+    );
+  }
+  const knownLocCount = boundedBeats.filter((b) => Boolean(LOCATION_PRESETS[b.location])).length;
+  if (knownLocCount / Math.max(1, boundedBeats.length) < 0.8) {
+    throw new Error(
+      `Story rejected by CI capability gate (only ${knownLocCount}/${boundedBeats.length} beats use verified 3D locations).`,
+    );
+  }
+
   const topSceneProps = sanitizeSceneProps(gen.sceneProps);
   const locationsUsed = new Set();
   const hasAlly = characterCount >= 3;
@@ -974,14 +1078,31 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {})
     const allySlot = hasAlly ? claimSlot(b.allySlot, ['left', 'back', 'right', 'center']) : null;
     const extraSlot = hasExtra ? claimSlot(b.extraSlot, ['back', 'right', 'left', 'center']) : null;
 
-    const camKey = preset.cameras[b.cameraPreset] ? b.cameraPreset : 'establishingWide';
-    const cam = preset.cameras[camKey];
-
     const validSpeakers = ['narrator', 'mc', 'rival'];
     if (hasAlly) validSpeakers.push('ally');
     if (hasExtra) validSpeakers.push('extra');
     const speaker = validSpeakers.includes(b.speaker) ? b.speaker : 'narrator';
     const pitchBoost = speaker === 'rival' ? 0.96 : speaker === 'mc' ? 1.04 : 1.0;
+
+    // Auto-lock camera to the active speaker's actual claimed slot so
+    // speaking characters (especially ally/extra) are never hidden or mismatched.
+    const slotBySpeaker = {
+      mc: mcSlot,
+      rival: rivalSlot,
+      ally: allySlot,
+      extra: extraSlot,
+    };
+    const slotToCam = {
+      center: 'centerMedium',
+      left: 'leftMedium',
+      right: 'rightMedium',
+      back: 'establishingWide',
+    };
+    const requestedCam = preset.cameras[b.cameraPreset] ? b.cameraPreset : 'establishingWide';
+    const speakerSlot = speaker !== 'narrator' ? slotBySpeaker[speaker] : null;
+    const lockedCamKey = speakerSlot ? slotToCam[speakerSlot] || 'establishingWide' : requestedCam;
+    const camKey = preset.cameras[lockedCamKey] ? lockedCamKey : requestedCam;
+    const cam = preset.cameras[camKey];
 
     ttsBeats.push({
       id,

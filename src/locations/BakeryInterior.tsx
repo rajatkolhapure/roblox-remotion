@@ -16,8 +16,8 @@ const RBox: React.FC<{
   children?: React.ReactNode;
 }> = ({
   args,
-  radius = 0.06,
-  segments = 2,
+  radius = 0.09,
+  segments = 3,
   position,
   rotation,
   castShadow = true,
@@ -25,7 +25,7 @@ const RBox: React.FC<{
   children,
 }) => {
   const geo = useMemo(() => {
-    const r = Math.min(radius, args[0] * 0.28, args[1] * 0.28, args[2] * 0.28);
+    const r = Math.min(radius, args[0] * 0.36, args[1] * 0.36, args[2] * 0.36);
     return new RoundedBoxGeometry(args[0], args[1], args[2], segments, r);
   }, [args[0], args[1], args[2], radius, segments]);
   return (
@@ -229,19 +229,16 @@ export const BakeryInterior: React.FC<BakeryInteriorProps> = ({
         <NoiseMaterial kind="brick" color="#8c3b2b" repeat={[5, 3]} bumpScale={0.12} roughness={0.85} />
       </mesh>
 
-      {/* Wall Baseboards */}
-      <mesh position={[-8.06, 0.22, 0]}>
-        <boxGeometry args={[0.08, 0.44, 19.8]} />
+      {/* Wall Baseboards (rounded) */}
+      <RBox args={[0.14, 0.44, 19.8]} radius={0.04} position={[-8.06, 0.22, 0]}>
         <NoiseMaterial kind="wood" color="#3b2313" roughness={0.8} />
-      </mesh>
-      <mesh position={[8.06, 0.22, 0]}>
-        <boxGeometry args={[0.08, 0.44, 19.8]} />
+      </RBox>
+      <RBox args={[0.14, 0.44, 19.8]} radius={0.04} position={[8.06, 0.22, 0]}>
         <NoiseMaterial kind="wood" color="#3b2313" roughness={0.8} />
-      </mesh>
-      <mesh position={[2.6, 0.22, -8.62]}>
-        <boxGeometry args={[11.8, 0.44, 0.08]} />
+      </RBox>
+      <RBox args={[11.8, 0.44, 0.14]} radius={0.04} position={[2.6, 0.22, -8.62]}>
         <NoiseMaterial kind="wood" color="#3b2313" roughness={0.8} />
-      </mesh>
+      </RBox>
 
       {/* Back Door Frame + Swinging Wooden Door */}
       <RBox args={[0.22, 5.7, 0.82]} radius={0.04} position={[-6.25, 2.85, -9.0]}>

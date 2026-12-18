@@ -14,6 +14,8 @@ import {
   DanielBedroom,
   IndoorLoungeCorner,
   MansionInterior,
+  RooftopSunset,
+  CafeteriaInterior,
   MansionNeighborhood,
   MayorsVault,
   RobloxTown,
@@ -36,7 +38,6 @@ import {
   type RobloxSeedCharacterProps,
 } from '../components/RobloxSeedCharacter';
 import {ModularSceneProps, type ModularPropSpec} from '../components/ModularSceneProps';
-import {FloatingHeadNumber} from '../components/FloatingHeadNumber';
 import {ShortsHUD, type CaptionCue, type CaptionStyle} from '../components/ShortsHUD';
 import {IS_FAST_RENDER} from '../config/renderMode';
 import {
@@ -332,6 +333,18 @@ const BG_SLOTS_BY_LOCATION: Record<
     {pos: [6.0, 0.02, -3.5], rotY: -0.5, pose: 'crossedArms', face: 'closedSmile'},
     {pos: [-5.6, 0.02, 2.8], rotY: 0.9, pose: 'idle', face: 'neutral'},
   ],
+  RooftopSunset: [
+    {pos: [-6.2, 0.08, -5.6], rotY: 0.5, pose: 'crossedArms', face: 'smug'},
+    {pos: [6.2, 0.08, -5.6], rotY: -0.5, pose: 'talk', face: 'happy'},
+    {pos: [-3.8, 0.08, -8.8], rotY: 0.25, pose: 'idle', face: 'calmSmile'},
+    {pos: [3.8, 0.08, -8.8], rotY: -0.25, pose: 'wave', face: 'closedSmile'},
+  ],
+  CafeteriaInterior: [
+    {pos: [-6.8, 0.0, -4.6], rotY: 0.5, pose: 'talk', face: 'happy'},
+    {pos: [6.8, 0.0, -4.6], rotY: -0.5, pose: 'crossedArms', face: 'neutral'},
+    {pos: [-6.8, 0.0, 1.4], rotY: 0.4, pose: 'idle', face: 'ohMy'},
+    {pos: [6.8, 0.0, 1.4], rotY: -0.4, pose: 'wave', face: 'closedSmile'},
+  ],
   SinTowerStreet: [
     {pos: [-6.4, 0.02, -2.0], rotY: 0.5, pose: 'crossedArms', face: 'neutral'},
     {pos: [6.4, 0.02, -2.2], rotY: -0.6, pose: 'talk', face: 'happy'},
@@ -368,6 +381,7 @@ const INTERIOR_BOUNDS_KEYS: Partial<Record<BaseLocationId, RoomCameraId>> = {
   BakeryInterior: 'BakeryInterior',
   SecretSleepBunker: 'SecretSleepBunker',
   IndoorLoungeCorner: 'IndoorLoungeCorner',
+  CafeteriaInterior: 'CafeteriaInterior',
 };
 
 export const DynamicStoryShort: React.FC = () => {
@@ -488,6 +502,8 @@ export const DynamicStoryShort: React.FC = () => {
         {location === 'SecretSleepBunker' && <SecretSleepBunker alertLights={isAlert} />}
         {location === 'ShadowForest' && <ShadowForest mood={toSkyMode(mood, 'night')} runeColor={variant.accentColor} />}
         {location === 'IndoorLoungeCorner' && <IndoorLoungeCorner alertLights={isAlert} />}
+        {location === 'RooftopSunset' && <RooftopSunset mood={skyMode === 'night' ? 'night' : skyMode === 'day' ? 'day' : 'sunset'} />}
+        {location === 'CafeteriaInterior' && <CafeteriaInterior dimmed={skyMode === 'night' || isAlert} />}
 
         {/* === AI MODULAR SCENE PROPS === */}
         <ModularSceneProps props={mergedProps} />
@@ -505,7 +521,8 @@ export const DynamicStoryShort: React.FC = () => {
               face={slot.face}
               position={slot.pos}
               rotation={[0, slot.rotY, 0]}
-              rimLight
+              bevelSegments={IS_FAST_RENDER ? 2 : 5}
+              rimLight={false}
             />
           );
         })}
@@ -555,15 +572,9 @@ export const DynamicStoryShort: React.FC = () => {
                 face={resolvedFace}
                 position={safePos}
                 rotation={[0, safeRotY, 0]}
-                rimLight
+                bevelSegments={IS_FAST_RENDER ? 5 : 6}
+                rimLight={false}
               />
-              {actor.headNumber !== undefined && actor.headNumber !== null && String(actor.headNumber).trim() !== '' && (
-                <FloatingHeadNumber
-                  value={actor.headNumber}
-                  color={actor.headNumberColor ?? '#facc15'}
-                  position={[safePos[0], safePos[1] + 3.45 * charHeightMult, safePos[2]]}
-                />
-              )}
             </React.Fragment>
           );
         })}

@@ -767,6 +767,78 @@ const BASE_LOCATION_PRESETS = {
       },
     },
   },
+
+  RooftopSunset: {
+    id: 'RooftopSunset',
+    label: 'Golden-Hour City Rooftop Terrace (Exterior)',
+    isInterior: false,
+    slots: {
+      center: {pos: [0, 0.08, -1.2], rotY: 0.08},
+      left: {pos: [-3.1, 0.08, -2.0], rotY: 0.52},
+      right: {pos: [3.1, 0.08, -2.0], rotY: -0.52},
+      back: {pos: [0, 0.08, -5.6], rotY: 0.0},
+    },
+    bgSlots: [
+      {pos: [-6.2, 0.08, -5.6], rotY: 0.5, pose: 'crossedArms', face: 'smug'},
+      {pos: [6.2, 0.08, -5.6], rotY: -0.5, pose: 'talk', face: 'happy'},
+      {pos: [-3.8, 0.08, -8.8], rotY: 0.25, pose: 'idle', face: 'calmSmile'},
+      {pos: [3.8, 0.08, -8.8], rotY: -0.25, pose: 'wave', face: 'closedSmile'},
+    ],
+    cameras: {
+      establishingWide: {
+        start: {pos: [1.2, 4.2, 7.6], lookAt: [0, 2.1, -3.2], fov: 55},
+        end: {pos: [-1.0, 3.9, 6.8], lookAt: [0, 2.1, -3.2], fov: 53},
+      },
+      centerMedium: {
+        start: {pos: [1.2, 3.0, 4.4], lookAt: [0, 2.0, -1.2], fov: 48},
+        end: {pos: [-0.8, 2.9, 3.9], lookAt: [0, 2.0, -1.2], fov: 47},
+      },
+      leftMedium: {
+        start: {pos: [-0.9, 2.9, 3.4], lookAt: [-3.1, 2.0, -2.0], fov: 48},
+        end: {pos: [-1.4, 2.8, 3.0], lookAt: [-3.1, 2.0, -2.0], fov: 47},
+      },
+      rightMedium: {
+        start: {pos: [0.9, 2.9, 3.4], lookAt: [3.1, 2.0, -2.0], fov: 48},
+        end: {pos: [1.4, 2.8, 3.0], lookAt: [3.1, 2.0, -2.0], fov: 47},
+      },
+    },
+  },
+
+  CafeteriaInterior: {
+    id: 'CafeteriaInterior',
+    label: 'Oakwood High School Cafeteria (Interior)',
+    isInterior: true,
+    slots: {
+      center: {pos: [0, 0.04, -1.0], rotY: 0.08},
+      left: {pos: [-3.0, 0.04, -2.0], rotY: 0.52},
+      right: {pos: [3.0, 0.04, -2.0], rotY: -0.52},
+      back: {pos: [0, 0.04, -5.6], rotY: 0.0},
+    },
+    bgSlots: [
+      {pos: [-6.8, 0.0, -4.6], rotY: 0.5, pose: 'talk', face: 'happy'},
+      {pos: [6.8, 0.0, -4.6], rotY: -0.5, pose: 'crossedArms', face: 'neutral'},
+      {pos: [-6.8, 0.0, 1.4], rotY: 0.4, pose: 'idle', face: 'ohMy'},
+      {pos: [6.8, 0.0, 1.4], rotY: -0.4, pose: 'wave', face: 'closedSmile'},
+    ],
+    cameras: {
+      establishingWide: {
+        start: {pos: [1.2, 4.1, 8.2], lookAt: [0, 2.1, -3.5], fov: 56},
+        end: {pos: [-1.0, 3.8, 7.4], lookAt: [0, 2.1, -3.5], fov: 54},
+      },
+      centerMedium: {
+        start: {pos: [1.2, 3.0, 4.6], lookAt: [0, 2.0, -1.0], fov: 48},
+        end: {pos: [-0.8, 2.9, 4.1], lookAt: [0, 2.0, -1.0], fov: 47},
+      },
+      leftMedium: {
+        start: {pos: [-0.9, 2.9, 3.6], lookAt: [-3.0, 2.0, -2.0], fov: 48},
+        end: {pos: [-1.4, 2.8, 3.2], lookAt: [-3.0, 2.0, -2.0], fov: 47},
+      },
+      rightMedium: {
+        start: {pos: [0.9, 2.9, 3.6], lookAt: [3.0, 2.0, -2.0], fov: 48},
+        end: {pos: [1.4, 2.8, 3.2], lookAt: [3.0, 2.0, -2.0], fov: 47},
+      },
+    },
+  },
 };
 
 export const BASE_LOCATION_IDS = [
@@ -784,6 +856,8 @@ export const BASE_LOCATION_IDS = [
   'SecretSleepBunker',
   'IndoorLoungeCorner',
   'ShadowForest',
+  'RooftopSunset',
+  'CafeteriaInterior',
 ];
 
 const REALISTIC_MOOD_PACKS = [

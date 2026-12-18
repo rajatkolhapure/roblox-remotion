@@ -67,6 +67,7 @@ import {
   CheatRobotShort,
   CHEAT_ROBOT_DURATION,
 } from './scenes/CheatRobotShort';
+import {StoryPropsShowcase} from './scenes/StoryPropsShowcase';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -254,6 +255,14 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1080}
         height={1920}
+      />
+      <Composition
+        id="StoryPropsShowcase"
+        component={StoryPropsShowcase}
+        durationInFrames={4}
+        fps={30}
+        width={1920}
+        height={1080}
       />
     </>
   );

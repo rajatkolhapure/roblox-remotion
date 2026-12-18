@@ -86,6 +86,7 @@ Always use the local **Kokoro v1.0 ONNX** model (`models/kokoro-v1.0.onnx` + `mo
 - **Base Speed**: `1.02`
 - **Helium / Alvin Pitch + Speed Factor**: **`1.35`** (`+5.2` semitones — bright, energetic helium/chipmunk tone, faster and snappy while staying 100% intelligible; default in `scripts/generate-kokoro-tts.py`).
 - **Zero Dead Air**: Leading/trailing silence is trimmed (`|amp| > 0.012`), with `75ms` crisp breath pauses between beats.
+- **Never Silence-Pad to a Minimum Duration**: Do NOT pad `voice_track` with trailing zeros (e.g., to 60s). Always let the reel end cleanly right after `tail_samples` (`0.80s`) + `HOLD_END_FRAMES` (`15` frames). If you need a longer reel, generate more story words/beats instead of silence.
 
 Run (use story-specific output files when building multiple Shorts so previous Shorts remain intact):
 ```powershell
@@ -98,15 +99,18 @@ Always inspect the generated cues JSON afterwards to verify:
 
 ---
 
-## 3. Character Constructor (Smooth Rounded R6, Scale `0.68`)
+## 3. Character Constructor (Smooth Rounded R6, Scale `0.544`)
 
 Reference **`src/assets/catalog.ts`** and **`public/assets/catalog-index.json`**.
 
 Always spawn characters via **`<RobloxSeedCharacter />`** (`src/components/RobloxSeedCharacter.tsx`):
-- Uses `DEFAULT_CHARACTER_SCALE = 0.68` (~3.7 units tall) so characters fit believably inside buildings, doors, cars, and streets.
-- Automatically converts sharp R6 box limbs, torso, and box heads into smoothly rounded UV-preserving `RoundedBoxGeometry` (`radius ~0.15`, `segments = 5`) with **matte woven-cloth PBR** (`roughness: 0.84`, `metalness: 0.0`, `envMapIntensity: 0.25`, woven `bumpMap` — no plastic sheen), **lit faces** (`MeshStandardMaterial` receiving scene lighting/shadows), optional **`emissiveEyes`** (`'#38bdf8'`, `'#facc15'`, etc.), modular **3D layered outfit trim** via **`outfitTrim`** (`{collar, belt, cuffs, scarf, accentColor}`), and tasteful **`details`** (`{watch, pocketSquare, headphones}`).
+- Uses `DEFAULT_CHARACTER_SCALE = 0.544` (~2.96 units tall, 20% smaller than `0.68`) so environments feel grand and characters fit believably inside buildings, doors, cars, and streets.
+- Automatically converts sharp R6 box limbs, torso, and box heads into smoothly rounded UV-preserving `RoundedBoxGeometry` (`radius ~0.20`, `segments = 6`) with **rounded 3D hand and shoe/foot caps**, lightweight **raised 3D `surfaceLines`** (seam/piping relief on clothes & bodies, enabled by default), **matte woven-cloth PBR** (`roughness: 0.84`, `metalness: 0.0`, `envMapIntensity: 0.25`, woven `bumpMap` — no plastic sheen), **lit faces** (`MeshStandardMaterial` receiving scene lighting/shadows), optional **`emissiveEyes`** (`'#38bdf8'`, `'#facc15'`, etc.), modular **3D layered outfit trim** via **`outfitTrim`** (`{collar, belt, cuffs, scarf, accentColor}`), and tasteful **`details`** (`{watch, pocketSquare, headphones}`).
 - **Clean Outfits**: Avoid `Casual_GreyHoodie` (stretched sleeve gibberish text); `createCharacterFromSeed` automatically excludes it from seeded background pools.
-- **Distinct Non-Human Models (`archetype`)**: Whenever a story mentions non-human characters, ALWAYS pass `archetype="demon" | "robot" | "shadow_entity" | "beast"` (default `'human'`) so they render with distinct 3D horns/visors/shards/ears, materials, and proportions while preserving R6 pose animation.
+- **GLTFLoader Underscore Gotcha (CRITICAL)**: Three.js `GLTFLoader` sanitizes spaces to underscores (`Right Arm` -> `Right_Arm`, `Left Arm` -> `Left_Arm`, `Right Leg` -> `Right_Leg`, `Left Leg` -> `Left_Leg`). Always match spaced, underscored, AND CamelCase limb names when beveling geometry or attaching hand/shoe caps, cuffs, watches, or `surfaceLines`—otherwise limbs silently render as razor-sharp 90° boxes.
+- **Squircle Limbs & Hero Bevel Budget**: Limbs use `radius = 0.36`, torso `0.28`, box head `0.30` for true curved squircle silhouettes. In CI fast mode (`REMOTION_FAST_RENDER=1`), pass `bevelSegments={IS_FAST_RENDER ? 5 : 6}` on hero characters and keep background peers leaner (`FAST_ROUNDED_SEGMENTS = 3`).
+- **CI-Safe Grounding & Lighting**: Keep `contactShadow={true}` (default — cached soft radial decal, ~0ms CPU cost) and `rimLight={false}` in `DynamicStoryShort` / GitHub Actions. **Never** put per-character `<pointLight>`s in `swangle` CI scenes.
+- **Distinct Non-Human & Custom Models (`archetype` & `customAnatomy` via `src/components/CustomCharacterRig.tsx`)**: Whenever a story mentions non-human or unique custom characters, ALWAYS pass `archetype="demon" | "robot" | "shadow_entity" | "beast"` (default `'human'`) and/or `customAnatomy: Partial<CustomAnatomySpec>` (`torsoSize`, `headSize`, `armSize`, `legSize`, `horns`, `claws`, `spines`, `visor`, `surfaceLines`, `heightScale`, etc.). Non-human and custom characters route directly to `<CustomCharacterRig />` with genuinely distinct proportions (e.g. tall gaunt demon with slender limbs, claws, horns, rib ridges, and glowing slit eyes) while preserving full R6 pose animation.
 - Supports **`poses={[{atFrame, pose, blendFrames}]}`** for smooth ease-in-out pose transitions (`blendPose`) and **`evaluateWalkPath`** (`src/animation/poses.ts`) for natural eased walking and walk-to-idle settling without sliding or abrupt pose snaps. Always prefer a `poses` timeline with `blendFrames` (`10–14` frames) over abrupt per-beat pose swaps.
 - **Strong MC Defaults**: Give the protagonist confident, composed, or clever defaults (`face="smug" | "yeah" | "calmSmile"`, `pose="crossedArms"`, optional `wearingShades={true}`) unless a brief twist demands otherwise.
 
@@ -124,7 +128,9 @@ Always spawn characters via **`<RobloxSeedCharacter />`** (`src/components/Roblo
   ]}
   outfitTrim={{collar: true, belt: true, cuffs: true}}
   details={{watch: true, pocketSquare: true}}
+  surfaceLines={true}
   archetype="human"      // or 'demon' | 'robot' | 'shadow_entity' | 'beast'
+  customAnatomy={undefined} // optional Partial<CustomAnatomySpec> for custom 3D models
   emissiveEyes="#38bdf8" // optional glowing eyes picked up by Bloom
   position={[0, 0.2, -6]}
   rotation={[0, 0.2, 0]}
@@ -156,7 +162,22 @@ Always spawn characters via **`<RobloxSeedCharacter />`** (`src/components/Roblo
    - Existing exterior town: **`src/scene/RobloxTown.tsx`** (pass `hideSigns={true}` or `showLawBillboard={false}` for pure clean 3D shots without cluttered signage; south houses sit at `z = +10.2 .. +16.8`, so keep north-looking street cameras at `z <= 8.2`!).
    - **If a script needs a new location** (e.g., Secret Vault, Courtroom, Classroom, Prison Cell, Bedroom, Rooftop, Laboratory, Mall), **create a new reusable module in `src/locations/<LocationName>.tsx`** using `<NoiseMaterial />` (and `<RobloxSkybox />` for exteriors), and export it for future Shorts!
 - **Physical 3D Props & Rounded Geometry — Zero Sharp `<boxGeometry>`**:
-   - Use `RoundedBoxGeometry` (`radius >= 0.08–0.10`, `segments = 4`) on all buildings, furniture, and props—never sharp `<boxGeometry>`. Visualize rules, twists, and world depth through grounded **foreground and midground 3D props** in **every major exterior and interior scene** (e.g., desks, lockers, backpacks, phones, trays, crates, benches, potted plants, gold coins, megaphones, red carpets, glowing vault doors, street furniture, spotlights) — NEVER floating cards/badges over heads. Sparse/empty rooms or streets fail quality review.
+   - Use `RoundedBoxGeometry` (`radius >= 0.08–0.12`, `segments = 3+`) on all buildings, furniture, and props—never sharp `<boxGeometry>`. Visualize rules, twists, and world depth through grounded **foreground and midground 3D props** in **every major exterior and interior scene** (never floating cards/badges/numbers over heads). Sparse/empty rooms or streets fail quality review.
+4. **Callable Standalone Props (`src/components/StoryProps.tsx`)**:
+   - **19 detailed multi-part props** usable as functions in any scene OR dynamically via `sceneProps` (30 total with `ModularSceneProps`):
+     - *Rides & Street*: `bicycle`, `skateboard`, `scooter`, `traffic_cone`
+     - *Action & Fantasy*: `sword`, `katana`, `shield`, `crown`, `magic_staff`
+     - *Heist / Vault / Flex*: `treasure_chest`, `briefcase`, `diamond`, `trophy_cup`, `gold_key`
+     - *School / Everyday / Prank*: `boombox`, `megaphone`, `camera`, `gift_box`, `basketball`
+   - **Named colors & size presets**: Pass `color` as a name (`red`, `crimson`, `blue`, `navy`, `cyan`, `sky`, `green`, `emerald`, `lime`, `gold`, `yellow`, `amber`, `orange`, `purple`, `violet`, `pink`, `white`, `silver`, `gray`, `black`, `brown`) or `#RRGGBB` hex, and `size` (`tiny`, `small`, `normal`, `big`, `huge`, `giant`) or numeric `scale` (`0.35–2.5`).
+   - **LangChain / Telegram -> GitHub Actions**: Mention prop + color + size in `custom_topic` (e.g., `"a big red bicycle"`, `"a huge gold sword"`). `VALID_MODULAR_PROPS` injects all 30 callable names into Gemini's prompt (2–5 props per beat, up to 6 sanitized).
+   - **Prop Placement & Face-Glow Guardrails**:
+     - Lay flat tablets/phones flush on tabletops (`y = tableTopY + thickness / 2`, `rotation={[-Math.PI / 2, 0, yaw]}`) — never tilt vertically through a table.
+     - Anchor held phones to the character's hand cap (`+cos(rotY)*0.82 + sin(rotY)*0.32`, `y ≈ 1.18`), and keep `PhoneProp` glow `intensity <= 1.4` so faces never blow out to white.
+   - **Showcase**: Render `StoryPropsShowcase` (frames `0–3`, `--scale=0.6`) to inspect upgraded props, `RooftopSunset`, and `CafeteriaInterior`.
+5. **Upgraded & New Reusable Locations (`src/locations/`)**:
+   - **Overhauled**: `SchoolClassroom` (slate-green chalkboard, oak wainscoting, clock, posters, plants), `SchoolHallway` (warm plaster + oak wainscoting, rounded lockers/doors), `IndoorLoungeCorner` (chalk menu, brick, oak counter, coffee cups), `MayorsVault` (rounded gold ingots, Reserve plaque, arches), `SecretSleepBunker` (plush rounded bed, puffy pillows, acoustic panels).
+   - **New**: `RooftopSunset` (golden-hour terrace, string lights, skyline, skylight, bench, planters) and `CafeteriaInterior` (timber beams, pendants, oak wainscoting, lunch tables, serving counter, banner).
 
 ---
 
@@ -184,6 +205,11 @@ Use **`src/camera/shotSystem.ts`** (`composeCharacterShot`, `composeGroupShot`, 
 - **Keep Sightlines Clear**: Place street lamps, trees, props, and walls outside the camera-to-subject corridor. Keep north-looking street cameras at `z <= 8.2` in `RobloxTown`.
 - **Post-Processing (`src/components/CinematicPostProcessing.tsx`)**: Mount `<CinematicPostProcessing focusTarget={cam.lookAt} enabled={!fastMode} />` as the **last child** inside `<ThreeCanvas>` to enable SSAO crevice darkening, `UnrealBloomPass` glow on emissives/`emissiveEyes`, auto-focused `BokehPass` Depth of Field, and subtle multiplicative Vignette (pass `enabled={false}` when `fastMode` is enabled for quick still checks).
 - **Clean Captions Only (`src/components/ShortsHUD.tsx`)**: Render ONLY centered word-by-word captions at `top: '68%'`, `fontSize: 76px` (`88px` yellow highlight on ALL-CAPS shouts), `15px` black stroke, spring pop-in. **ZERO** floating cards, badges, name tags, or Unicode emojis.
+- **Automated Story Generation & GitHub Actions Guardrails (`scripts/generate-daily-story.mjs`, `daily-reels.yml`)**:
+  - **Auto-Lock Camera to Active Speaker Slot**: After `claimSlot()` resolves collisions, always override `camKey` to match `speaker`'s *actual* claimed slot (`center` -> `centerMedium`, `left` -> `leftMedium`, `right` -> `rightMedium`, `back` -> `establishingWide`). Never trust the AI's raw `cameraPreset` for speaking beats.
+  - **Anti-Repetition Window**: Keep history lookback wide (`16` start locations, `5` genres, `8` locations used) so consecutive reels stay visually and narratively fresh.
+  - **Strict CI Capability Gate**: Reject/throw before rendering if a generated script requires unsupported assets/stunts (vehicles/chases, dragons/monsters/demons/robots/aliens, explosions, swimming, flying) or if `< 80%` of beats use verified `LOCATION_PRESETS`. Never post a broken or cheap fallback reel.
+  - **GitHub Actions 30-Minute Budget (`daily-reels.yml`)**: Render with `REMOTION_FAST_RENDER=1`, `--gl=swangle`, `--scale=0.5`, `--concurrency=2`, 16 parallel chunks, `FAST_ROUNDED_SEGMENTS = 3`, `FAST_PROP_SEGMENTS = 3`, and **no** multi-pass `EffectComposer` / `SSAOPass` / `BokehPass` or per-character `<pointLight>`s.
 
 ---
 

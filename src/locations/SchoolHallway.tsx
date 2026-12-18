@@ -14,8 +14,8 @@ const RBox: React.FC<{
   children?: React.ReactNode;
 }> = ({
   args,
-  radius = 0.05,
-  segments = 2,
+  radius = 0.08,
+  segments = 3,
   position,
   rotation,
   castShadow = true,
@@ -23,7 +23,7 @@ const RBox: React.FC<{
   children,
 }) => {
   const geo = useMemo(() => {
-    const r = Math.min(radius, args[0] * 0.28, args[1] * 0.28, args[2] * 0.28);
+    const r = Math.min(radius, args[0] * 0.36, args[1] * 0.36, args[2] * 0.36);
     return new RoundedBoxGeometry(args[0], args[1], args[2], segments, r);
   }, [args[0], args[1], args[2], radius, segments]);
   return (
@@ -46,22 +46,21 @@ const LockerUnit: React.FC<{
 }> = ({position, rotationY = 0, color = '#3b82f6'}) => (
   <group position={position} rotation={[0, rotationY, 0]}>
     {/* Locker body */}
-    <RBox args={[1.15, 4.3, 0.92]} radius={0.04} position={[0, 2.15, 0]}>
-      <NoiseMaterial kind="metal" color={color} repeat={[1, 2]} metalness={0.35} roughness={0.42} />
+    <RBox args={[1.15, 4.3, 0.92]} radius={0.09} position={[0, 2.15, 0]}>
+      <NoiseMaterial kind="metal" color={color} repeat={[1, 2]} metalness={0.35} roughness={0.44} />
     </RBox>
     {/* Door recessed panel */}
-    <RBox args={[1.02, 4.05, 0.06]} radius={0.02} position={[0, 2.15, 0.46]}>
-      <NoiseMaterial kind="metal" color={color} repeat={[1, 2]} metalness={0.35} roughness={0.38} />
+    <RBox args={[1.02, 4.05, 0.08]} radius={0.04} position={[0, 2.15, 0.46]}>
+      <NoiseMaterial kind="metal" color={color} repeat={[1, 2]} metalness={0.35} roughness={0.4} />
     </RBox>
-    {/* Top vent louvers */}
+    {/* Rounded top vent louvers */}
     {[3.75, 3.6, 3.45].map((y, idx) => (
-      <mesh key={idx} position={[0, y, 0.5]}>
-        <boxGeometry args={[0.58, 0.05, 0.02]} />
+      <RBox key={idx} args={[0.58, 0.055, 0.03]} radius={0.015} position={[0, y, 0.5]} castShadow={false}>
         <meshStandardMaterial color="#1e293b" roughness={0.5} />
-      </mesh>
+      </RBox>
     ))}
     {/* Handle */}
-    <RBox args={[0.08, 0.36, 0.08]} radius={0.02} position={[0.36, 2.2, 0.51]}>
+    <RBox args={[0.1, 0.38, 0.09]} radius={0.035} position={[0.36, 2.2, 0.51]}>
       <NoiseMaterial kind="metal" color="#cbd5e1" repeat={[1, 1]} metalness={0.7} roughness={0.25} />
     </RBox>
   </group>
@@ -73,20 +72,19 @@ const ClassroomDoor: React.FC<{
 }> = ({position, rotationY = 0}) => (
   <group position={position} rotation={[0, rotationY, 0]}>
     {/* Door frame */}
-    <RBox args={[2.5, 4.6, 0.24]} radius={0.04} position={[0, 2.3, 0]}>
-      <NoiseMaterial kind="wood" color="#475569" repeat={[1, 2]} bumpScale={0.08} />
+    <RBox args={[2.5, 4.6, 0.24]} radius={0.07} position={[0, 2.3, 0]}>
+      <NoiseMaterial kind="wood" color="#4a3728" repeat={[1, 2]} bumpScale={0.08} />
     </RBox>
     {/* Wood door leaf */}
-    <RBox args={[2.18, 4.35, 0.14]} radius={0.03} position={[0, 2.2, 0.04]}>
+    <RBox args={[2.18, 4.35, 0.14]} radius={0.05} position={[0, 2.2, 0.04]}>
       <NoiseMaterial kind="wood" color="#8c5830" repeat={[1, 2]} bumpScale={0.1} />
     </RBox>
-    {/* Narrow glass vision panel */}
-    <mesh position={[0.45, 2.85, 0.12]}>
-      <boxGeometry args={[0.42, 1.45, 0.04]} />
+    {/* Rounded glass vision panel */}
+    <RBox args={[0.42, 1.45, 0.05]} radius={0.025} position={[0.45, 2.85, 0.12]} castShadow={false}>
       <meshStandardMaterial color="#93c5fd" roughness={0.2} metalness={0.3} />
-    </mesh>
+    </RBox>
     {/* Lever handle */}
-    <RBox args={[0.32, 0.08, 0.12]} radius={0.02} position={[-0.78, 2.0, 0.16]}>
+    <RBox args={[0.34, 0.09, 0.13]} radius={0.035} position={[-0.78, 2.0, 0.16]}>
       <NoiseMaterial kind="metal" color="#e2e8f0" repeat={[1, 1]} metalness={0.8} roughness={0.2} />
     </RBox>
   </group>
@@ -97,26 +95,22 @@ const NoticeBoard: React.FC<{
   rotationY?: number;
 }> = ({position, rotationY = 0}) => (
   <group position={position} rotation={[0, rotationY, 0]}>
-    <RBox args={[3.2, 2.0, 0.14]} radius={0.04} position={[0, 0, 0]}>
-      <NoiseMaterial kind="wood" color="#78350f" repeat={[2, 1]} bumpScale={0.08} />
+    <RBox args={[3.2, 2.0, 0.18]} radius={0.07} position={[0, 0, 0]}>
+      <NoiseMaterial kind="wood" color="#6b3d1e" repeat={[2, 1]} bumpScale={0.08} />
     </RBox>
-    <mesh position={[0, 0, 0.06]}>
-      <boxGeometry args={[2.9, 1.72, 0.06]} />
-      <NoiseMaterial kind="fabric" color="#b48a5a" repeat={[2, 2]} bumpScale={0.12} />
-    </mesh>
-    {/* Pinned flyers */}
-    <mesh position={[-0.85, 0.25, 0.1]} rotation={[0, 0, 0.06]}>
-      <boxGeometry args={[0.68, 0.85, 0.02]} />
-      <meshStandardMaterial color="#fef08a" roughness={0.7} />
-    </mesh>
-    <mesh position={[0.05, -0.1, 0.1]} rotation={[0, 0, -0.05]}>
-      <boxGeometry args={[0.78, 0.95, 0.02]} />
-      <meshStandardMaterial color="#f8fafc" roughness={0.7} />
-    </mesh>
-    <mesh position={[0.92, 0.18, 0.1]} rotation={[0, 0, 0.04]}>
-      <boxGeometry args={[0.64, 0.78, 0.02]} />
-      <meshStandardMaterial color="#bae6fd" roughness={0.7} />
-    </mesh>
+    <RBox args={[2.9, 1.72, 0.08]} radius={0.03} position={[0, 0, 0.06]} castShadow={false}>
+      <NoiseMaterial kind="fabric" color="#a67c52" repeat={[2, 2]} bumpScale={0.12} />
+    </RBox>
+    {/* Rounded pinned flyers */}
+    <RBox args={[0.68, 0.85, 0.03]} radius={0.015} position={[-0.85, 0.25, 0.1]} rotation={[0, 0, 0.06]} castShadow={false}>
+      <meshStandardMaterial color="#fef08a" roughness={0.75} />
+    </RBox>
+    <RBox args={[0.78, 0.95, 0.03]} radius={0.015} position={[0.05, -0.1, 0.1]} rotation={[0, 0, -0.05]} castShadow={false}>
+      <meshStandardMaterial color="#f8fafc" roughness={0.75} />
+    </RBox>
+    <RBox args={[0.64, 0.78, 0.03]} radius={0.015} position={[0.92, 0.18, 0.1]} rotation={[0, 0, 0.04]} castShadow={false}>
+      <meshStandardMaterial color="#bae6fd" roughness={0.75} />
+    </RBox>
   </group>
 );
 
@@ -185,33 +179,37 @@ export const SchoolHallway: React.FC<SchoolHallwayProps> = ({tense = false}) => 
       {/* Ceiling Recessed Light Panels */}
       {[-20, -13, -6, 1, 8, 15].map((z, i) => (
         <group key={i} position={[0, 7.12, z]}>
-          <RBox args={[3.4, 0.14, 1.5]} radius={0.03} position={[0, 0, 0]}>
-            <NoiseMaterial kind="metal" color="#94a3b8" repeat={[1, 1]} />
+          <RBox args={[3.4, 0.16, 1.5]} radius={0.06} position={[0, 0, 0]}>
+            <NoiseMaterial kind="metal" color="#7f8ea3" repeat={[1, 1]} />
           </RBox>
-          <mesh position={[0, -0.08, 0]}>
-            <boxGeometry args={[3.1, 0.04, 1.25]} />
-            <meshStandardMaterial color="#ffffff" emissive="#fef9c3" emissiveIntensity={1.6} />
-          </mesh>
+          <RBox args={[3.1, 0.06, 1.25]} radius={0.025} position={[0, -0.08, 0]} castShadow={false}>
+            <meshStandardMaterial color="#fffdf5" emissive="#fef3c7" emissiveIntensity={1.45} />
+          </RBox>
         </group>
       ))}
 
-      {/* Left Wall (X = -5.4) with wainscoting & lockers */}
+      {/* Left Wall (X = -5.4) with warm plaster + oak wainscoting */}
       <mesh position={[-5.4, 3.6, -3]} rotation={[0, Math.PI / 2, 0]} receiveShadow>
         <planeGeometry args={[46, 7.2]} />
-        <NoiseMaterial kind="stucco" color="#f1f5f9" repeat={[18, 3]} bumpScale={0.06} />
+        <NoiseMaterial kind="stucco" color="#e8e1d3" repeat={[18, 3]} bumpScale={0.07} />
       </mesh>
-      {/* Left Wall Baseboard & Lower Wainscoting */}
-      <RBox args={[0.18, 1.4, 46]} radius={0.02} position={[-5.32, 0.7, -3]}>
-        <NoiseMaterial kind="concrete" color="#64748b" repeat={[1, 18]} bumpScale={0.06} />
+      <RBox args={[0.18, 1.8, 46]} radius={0.04} position={[-5.32, 0.9, -3]}>
+        <NoiseMaterial kind="wood" color="#7c5634" repeat={[1, 18]} bumpScale={0.08} />
+      </RBox>
+      <RBox args={[0.24, 0.16, 46]} radius={0.05} position={[-5.3, 1.82, -3]}>
+        <NoiseMaterial kind="wood" color="#573a20" repeat={[1, 18]} />
       </RBox>
 
-      {/* Right Wall (X = +5.4) with wainscoting */}
+      {/* Right Wall (X = +5.4) with warm plaster + oak wainscoting */}
       <mesh position={[5.4, 3.6, -3]} rotation={[0, -Math.PI / 2, 0]} receiveShadow>
         <planeGeometry args={[46, 7.2]} />
-        <NoiseMaterial kind="stucco" color="#f1f5f9" repeat={[18, 3]} bumpScale={0.06} />
+        <NoiseMaterial kind="stucco" color="#e8e1d3" repeat={[18, 3]} bumpScale={0.07} />
       </mesh>
-      <RBox args={[0.18, 1.4, 46]} radius={0.02} position={[5.32, 0.7, -3]}>
-        <NoiseMaterial kind="concrete" color="#64748b" repeat={[1, 18]} bumpScale={0.06} />
+      <RBox args={[0.18, 1.8, 46]} radius={0.04} position={[5.32, 0.9, -3]}>
+        <NoiseMaterial kind="wood" color="#7c5634" repeat={[1, 18]} bumpScale={0.08} />
+      </RBox>
+      <RBox args={[0.24, 0.16, 46]} radius={0.05} position={[5.3, 1.82, -3]}>
+        <NoiseMaterial kind="wood" color="#573a20" repeat={[1, 18]} />
       </RBox>
 
       {/* Far End Glass Double Doors looking outside to trees & skybox (Z = -26) */}

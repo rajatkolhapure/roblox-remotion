@@ -1,0 +1,113 @@
+{
+  "title": "My Crush Locked Me In The Dark Lounge",
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "lounge",
+      "speaker": "narrator",
+      "text": "My crush dragged me into the dark lounge—and locked the door.",
+      "sfx": "boom"
+    },
+    {
+      "id": "setup_1",
+      "scene": "lounge",
+      "speaker": "maya",
+      "text": "Shh. Jax thinks we're sneaking around—watch his locker on my tablet.",
+      "sfx": "pop",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "setup_2",
+      "scene": "lounge",
+      "speaker": "kai",
+      "text": "Let him brag. The locker mic is already wired to the hallway.",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "hall_1",
+      "scene": "hallway",
+      "speaker": "jax",
+      "text": "PRINCIPAL VANCE! KAI STOLE THE TROPHY—CHECK HIS LOCKER!",
+      "sfx": "warn_beep",
+      "pitchBoost": 0.98
+    },
+    {
+      "id": "hall_2",
+      "scene": "hallway",
+      "speaker": "principal",
+      "text": "Unlock it right now. Expulsion is one click away.",
+      "sfx": "gavel",
+      "pitchBoost": 0.94
+    },
+    {
+      "id": "hall_2b",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "Everyone in the hallway leaned in, waiting for Kai to get busted.",
+      "sfx": "tick"
+    },
+    {
+      "id": "hall_3",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "They swung Kai's locker open—and found nothing but a juice box.",
+      "sfx": "pop"
+    },
+    {
+      "id": "hall_4",
+      "scene": "hallway",
+      "speaker": "jax",
+      "text": "Wait—WHAT?! I literally put the trophy in there myself!",
+      "sfx": "thud",
+      "pitchBoost": 1.0
+    },
+    {
+      "id": "twist_1",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "The whole hallway froze—and the lounge door clicked open.",
+      "sfx": "chime"
+    },
+    {
+      "id": "twist_2",
+      "scene": "hallway",
+      "speaker": "kai",
+      "text": "Thanks for confessing on live mic, Jax. Maya's dad heard everything.",
+      "sfx": "scan",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "climax_1",
+      "scene": "hallway",
+      "speaker": "principal",
+      "text": "YOU FRAMED HIM?! JAX, MY OFFICE. RIGHT NOW!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.94
+    },
+    {
+      "id": "climax_2",
+      "scene": "hallway",
+      "speaker": "jax",
+      "text": "NO! IT WAS JUST A PRANK! PLEASE!",
+      "sfx": "soft_drop",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "finale_1",
+      "scene": "hallway",
+      "speaker": "maya",
+      "text": "Next time, don't mess with the Principal's favorite student.",
+      "sfx": "chime",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "finale_2",
+      "scene": "hallway",
+      "speaker": "kai",
+      "text": "Case closed—and yes, Maya, I'll take that coffee now.",
+      "sfx": "finale_swell",
+      "pitchBoost": 1.04
+    }
+  ]
+}

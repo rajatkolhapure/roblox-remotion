@@ -6,10 +6,10 @@ export const IS_FAST_RENDER =
   typeof process !== 'undefined' && process.env?.REMOTION_FAST_RENDER === '1';
 
 /** RoundedBoxGeometry segments for character limbs/torso */
-export const FAST_ROUNDED_SEGMENTS = IS_FAST_RENDER ? 2 : 6;
+export const FAST_ROUNDED_SEGMENTS = IS_FAST_RENDER ? 3 : 6;
 
 /** RoundedBoxGeometry segments for environment props/architecture */
-export const FAST_PROP_SEGMENTS = IS_FAST_RENDER ? 1 : 4;
+export const FAST_PROP_SEGMENTS = IS_FAST_RENDER ? 3 : 4;
 
 /** Directional sun shadow map resolution */
 export const FAST_SHADOW_MAP_SIZE: [number, number] = IS_FAST_RENDER

@@ -30,6 +30,7 @@ export type RoomCameraId =
   | 'DanielBedroom'
   | 'SchoolClassroom'
   | 'SchoolHallway'
+  | 'CafeteriaInterior'
   | 'BakeryInterior'
   | 'MansionInterior'
   | 'MansionWestHallway'
@@ -66,6 +67,15 @@ export const ROOM_CAMERA_BOUNDS: Record<RoomCameraId, CameraBounds> = {
     maxY: 6.7,
     minZ: -10.1,
     maxZ: 10.1,
+  },
+  // CafeteriaInterior: walls at x=+-11.8, z=-11.5..+11.5, ceiling y=8.2
+  CafeteriaInterior: {
+    minX: -10.8,
+    maxX: 10.8,
+    minY: 0.8,
+    maxY: 7.4,
+    minZ: -10.6,
+    maxZ: 10.6,
   },
   // SchoolHallway: walls at x=+-5.4 (wainscoting +-5.23), far glass doors z=-25.6, ends at z=+20.0, ceiling y=7.2
   SchoolHallway: {

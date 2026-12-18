@@ -15,8 +15,8 @@ const RoundedMesh: React.FC<{
   children?: React.ReactNode;
 }> = ({
   args,
-  radius = 0.06,
-  segments = 2,
+  radius = 0.09,
+  segments = 3,
   position,
   rotation,
   castShadow = false,

@@ -51,6 +51,10 @@ const BEVEL_MESH_NAMES = new Set([
   'Left Arm',
   'Right Leg',
   'Left Leg',
+  'Right_Arm',
+  'Left_Arm',
+  'Right_Leg',
+  'Left_Leg',
   'RightArm',
   'LeftArm',
   'RightLeg',
@@ -220,6 +224,35 @@ function bevelizeBoxGeometryWithUVs(
   }
   rUv.needsUpdate = true;
   return rounded;
+}
+
+let cachedContactShadowTex: THREE.CanvasTexture | null = null;
+function getContactShadowTexture(): THREE.CanvasTexture | null {
+  if (cachedContactShadowTex) return cachedContactShadowTex;
+  if (typeof document === 'undefined') return null;
+  const size = 64;
+  const canvas = document.createElement('canvas');
+  canvas.width = size;
+  canvas.height = size;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return null;
+  const grad = ctx.createRadialGradient(
+    size * 0.5,
+    size * 0.5,
+    size * 0.08,
+    size * 0.5,
+    size * 0.5,
+    size * 0.5,
+  );
+  grad.addColorStop(0, 'rgba(0, 0, 0, 0.52)');
+  grad.addColorStop(0.55, 'rgba(0, 0, 0, 0.24)');
+  grad.addColorStop(1, 'rgba(0, 0, 0, 0)');
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, size, size);
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.needsUpdate = true;
+  cachedContactShadowTex = tex;
+  return tex;
 }
 
 const gltfLoader = new GLTFLoader();
@@ -419,6 +452,10 @@ export interface RobloxSeedCharacterProps {
   customAnatomy?: Partial<CustomAnatomySpec>;
   /** Optional vertical/overall height multiplier for human characters (default 1.0) */
   heightScale?: number;
+  /** Optional soft grounded contact shadow decal under feet (default true; near-zero CPU cost) */
+  contactShadow?: boolean;
+  /** Optional override for RoundedBoxGeometry bevel segments (e.g. 3 for hero cast in fast mode) */
+  bevelSegments?: number;
 }
 
 function resolveActiveFace(
@@ -478,6 +515,8 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
   surfaceLines = !IS_FAST_RENDER,
   customAnatomy,
   heightScale = 1.0,
+  contactShadow = true,
+  bevelSegments,
 }) => {
   // Never route 'human' (or omitted default) to non-human CustomCharacterRig models
   const useCustomRig =
@@ -522,7 +561,12 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
   // Body GLB key excludes faceUrl so mid-scene facial acting swaps textures without reloading the whole rig
   const outfitTrimKey = resolvedOutfitTrim ? JSON.stringify(resolvedOutfitTrim) : '';
   const detailsKey = resolvedDetails ? JSON.stringify(resolvedDetails) : '';
-  const bodyAssetKey = `${outfitUrl}|${hairUrl ?? ''}|${hatUrl ?? ''}|${skinColor}|${hairOffset.join(',')}|${wearingShades}|${outfitTrimKey}|${detailsKey}|${accentColor ?? ''}|${archetype}|${surfaceLines}`;
+  const resolvedSegments = bevelSegments ?? FAST_ROUNDED_SEGMENTS;
+  const contactShadowTex = useMemo(
+    () => (contactShadow ? getContactShadowTexture() : null),
+    [contactShadow],
+  );
+  const bodyAssetKey = `${outfitUrl}|${hairUrl ?? ''}|${hatUrl ?? ''}|${skinColor}|${hairOffset.join(',')}|${wearingShades}|${outfitTrimKey}|${detailsKey}|${accentColor ?? ''}|${archetype}|${surfaceLines}|${resolvedSegments}`;
 
   useEffect(() => {
     if (useCustomRig) return;
@@ -547,11 +591,13 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
             obj.castShadow = true;
             obj.receiveShadow = true;
             if (BEVEL_MESH_NAMES.has(obj.name) && obj.geometry instanceof THREE.BufferGeometry) {
-              obj.geometry = bevelizeBoxGeometryWithUVs(obj.geometry, 0.20, FAST_ROUNDED_SEGMENTS);
+              const isTorso = obj.name === 'Torso';
+              const limbRadius = isTorso ? 0.28 : 0.36;
+              obj.geometry = bevelizeBoxGeometryWithUVs(obj.geometry, limbRadius, resolvedSegments);
             } else if (obj.name === 'Head' && obj.geometry instanceof THREE.BufferGeometry) {
               const posAttr = obj.geometry.getAttribute('position');
               if (posAttr && posAttr.count <= 36) {
-                obj.geometry = bevelizeBoxGeometryWithUVs(obj.geometry, 0.16, Math.min(5, FAST_ROUNDED_SEGMENTS));
+                obj.geometry = bevelizeBoxGeometryWithUVs(obj.geometry, 0.30, Math.min(6, resolvedSegments));
               } else {
                 obj.geometry = obj.geometry.clone();
                 obj.geometry.computeVertexNormals();
@@ -808,7 +854,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
           }
 
           if (resolvedOutfitTrim.cuffs) {
-            for (const armName of ['Left Arm', 'LeftArm', 'Right Arm', 'RightArm']) {
+            for (const armName of ['Left Arm', 'Left_Arm', 'LeftArm', 'Right Arm', 'Right_Arm', 'RightArm']) {
               const armMesh = body.getObjectByName(armName);
               if (armMesh instanceof THREE.Mesh) {
                 armMesh.geometry.computeBoundingBox();
@@ -869,7 +915,10 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
           });
 
           if (resolvedDetails.watch) {
-            const leftArm = body.getObjectByName('Left Arm') ?? body.getObjectByName('LeftArm');
+            const leftArm =
+              body.getObjectByName('Left Arm') ??
+              body.getObjectByName('Left_Arm') ??
+              body.getObjectByName('LeftArm');
             if (leftArm instanceof THREE.Mesh) {
               leftArm.geometry.computeBoundingBox();
               const ab = leftArm.geometry.boundingBox;
@@ -993,8 +1042,14 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
         if (archetype !== 'human') {
           const headMesh = body.getObjectByName('Head');
           const torsoMesh = body.getObjectByName('Torso');
-          const leftArm = body.getObjectByName('Left Arm') ?? body.getObjectByName('LeftArm');
-          const rightArm = body.getObjectByName('Right Arm') ?? body.getObjectByName('RightArm');
+          const leftArm =
+            body.getObjectByName('Left Arm') ??
+            body.getObjectByName('Left_Arm') ??
+            body.getObjectByName('LeftArm');
+          const rightArm =
+            body.getObjectByName('Right Arm') ??
+            body.getObjectByName('Right_Arm') ??
+            body.getObjectByName('RightArm');
 
           if (archetype === 'angel') {
             const wingFeatherMat = new THREE.MeshStandardMaterial({
@@ -1393,8 +1448,10 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
 
         for (const [armName, side] of [
           ['Left Arm', -1],
+          ['Left_Arm', -1],
           ['LeftArm', -1],
           ['Right Arm', 1],
+          ['Right_Arm', 1],
           ['RightArm', 1],
         ] as const) {
           const armMesh = body.getObjectByName(armName);
@@ -1430,8 +1487,10 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
 
         for (const [legName, side] of [
           ['Left Leg', -1],
+          ['Left_Leg', -1],
           ['LeftLeg', -1],
           ['Right Leg', 1],
+          ['Right_Leg', 1],
           ['RightLeg', 1],
         ] as const) {
           const legMesh = body.getObjectByName(legName);
@@ -1760,8 +1819,17 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
   return (
     <group position={position} rotation={rotation} scale={scale * heightScale}>
       <primitive object={loaded.body} />
-      {rimLight && (
-        <pointLight position={[0, 4.6, -2.2]} color="#dbeafe" intensity={6.5} distance={6.5} />
+      {contactShadowTex && (
+        <mesh position={[0, 0.03, 0]} rotation={[-Math.PI / 2, 0, 0]} renderOrder={1}>
+          <circleGeometry args={[1.45, 20]} />
+          <meshBasicMaterial
+            map={contactShadowTex}
+            transparent
+            depthWrite={false}
+            polygonOffset
+            polygonOffsetFactor={-1}
+          />
+        </mesh>
       )}
     </group>
   );

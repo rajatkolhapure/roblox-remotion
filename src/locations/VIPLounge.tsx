@@ -18,8 +18,8 @@ const RBox: React.FC<{
   children?: React.ReactNode;
 }> = ({
   args,
-  radius = 0.05,
-  segments = 2,
+  radius = 0.09,
+  segments = 3,
   position,
   rotation,
   castShadow = true,

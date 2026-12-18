@@ -2,8 +2,15 @@ import React, {useMemo} from 'react';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import {useCurrentFrame} from 'remotion';
 import {NoiseMaterial} from '../materials/robloxMaterials';
+import {
+  STORY_PROP_REGISTRY,
+  STORY_PROP_TYPES,
+  StoryProp,
+  type StoryPropType,
+} from './StoryProps';
 
 export type ModularPropType =
+  | StoryPropType
   | 'containment_pod'
   | 'glowing_portal'
   | 'floating_monolith'
@@ -30,10 +37,12 @@ export interface ModularPropSpec {
   position: [number, number, number];
   rotation?: [number, number, number];
   scale?: number;
+  size?: string;
   color?: string;
 }
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
+  ...STORY_PROP_TYPES,
   'containment_pod',
   'glowing_portal',
   'floating_monolith',
@@ -524,9 +533,21 @@ export const ModularSceneProps: React.FC<{props?: ModularPropSpec[]}> = ({props}
   if (!Array.isArray(props) || props.length === 0) return null;
   return (
     <group>
-      {props.map((spec, idx) => (
-        <SingleModularProp key={`${spec.type}-${idx}`} spec={spec} idx={idx} />
-      ))}
+      {props.map((spec, idx) =>
+        spec.type in STORY_PROP_REGISTRY ? (
+          <StoryProp
+            key={`${spec.type}-${idx}`}
+            type={spec.type as StoryPropType}
+            position={spec.position}
+            rotation={spec.rotation}
+            scale={spec.scale}
+            size={spec.size}
+            color={spec.color}
+          />
+        ) : (
+          <SingleModularProp key={`${spec.type}-${idx}`} spec={spec} idx={idx} />
+        ),
+      )}
     </group>
   );
 };

@@ -27,6 +27,8 @@ export {CyberNeonArena, type CyberNeonArenaProps} from './CyberNeonArena';
 export {ShadowForest, type ShadowForestProps} from './ShadowForest';
 export {SinTowerStreet, type SinTowerStreetProps} from './SinTowerStreet';
 export {InvertedAbyssBasement, type InvertedAbyssBasementProps} from './InvertedAbyssBasement';
+export {RooftopSunset, type RooftopSunsetProps} from './RooftopSunset';
+export {CafeteriaInterior, type CafeteriaInteriorProps} from './CafeteriaInterior';
 export {
   SCENE_VARIANTS,
   SCENE_VARIANT_IDS,

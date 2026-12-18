@@ -16,7 +16,9 @@ export type BaseLocationId =
   | 'BakeryInterior'
   | 'SecretSleepBunker'
   | 'IndoorLoungeCorner'
-  | 'ShadowForest';
+  | 'ShadowForest'
+  | 'RooftopSunset'
+  | 'CafeteriaInterior';
 
 export interface SceneVariant {
   id: string;
@@ -54,6 +56,8 @@ const REALISTIC_BASE_LOCATIONS: Record<
   SecretSleepBunker: {title: 'Underground Storm Shelter', isExterior: false, primaryColor: '#475569'},
   IndoorLoungeCorner: {title: 'Cozy Living Room Corner', isExterior: false, primaryColor: '#0f766e'},
   ShadowForest: {title: 'Pinewood Trail & Clearing', isExterior: true, primaryColor: '#15803d'},
+  RooftopSunset: {title: 'Golden-Hour City Rooftop', isExterior: true, primaryColor: '#f59e0b'},
+  CafeteriaInterior: {title: 'Oakwood High Cafeteria', isExterior: false, primaryColor: '#1d4ed8'},
 };
 
 interface MoodPack {

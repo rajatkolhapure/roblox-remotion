@@ -1,0 +1,125 @@
+{
+  "title": "Why My Family's House Has Zero Upper Floors",
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "ethan",
+      "text": "Every sin adds a floor—yet my family's house has zero.",
+      "sfx": "boom",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "setup_1",
+      "scene": "setup",
+      "speaker": "ethan",
+      "text": "The mayor's eighty-story skyscraper disappears into the clouds above us.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "setup_2",
+      "scene": "setup",
+      "speaker": "ethan",
+      "text": "Everyone treats us like saints in our flat one-story home.",
+      "sfx": "pop",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "clue_1",
+      "scene": "clue",
+      "speaker": "ethan",
+      "text": "Until yesterday, when I caught my dad leaving our neighbor's garage.",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.01
+    },
+    {
+      "id": "clue_2",
+      "scene": "clue",
+      "speaker": "ethan",
+      "text": "He was wiping wire cutters clean beside leaking brake fluid.",
+      "sfx": "scan",
+      "pitchBoost": 1.0
+    },
+    {
+      "id": "quake_1",
+      "scene": "quake",
+      "speaker": "ethan",
+      "text": "That night, the whole house shook like bending steel.",
+      "sfx": "boom",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "quake_2",
+      "scene": "quake",
+      "speaker": "ethan",
+      "text": "I ran outside to watch a second floor crush our reputation.",
+      "sfx": "thud",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "quake_3",
+      "scene": "quake",
+      "speaker": "ethan",
+      "text": "Nothing grew on top. The shaking came from beneath my feet.",
+      "sfx": "soft_drop",
+      "pitchBoost": 0.99
+    },
+    {
+      "id": "hatch_1",
+      "scene": "hatch",
+      "speaker": "ethan",
+      "text": "At midnight, I pulled back the rug and pried open a steel hatch.",
+      "sfx": "tick",
+      "pitchBoost": 1.0
+    },
+    {
+      "id": "descent_1",
+      "scene": "descent",
+      "speaker": "ethan",
+      "text": "An endless concrete stairwell plunged straight down into freezing darkness.",
+      "sfx": "scan",
+      "pitchBoost": 0.99
+    },
+    {
+      "id": "descent_2",
+      "scene": "descent",
+      "speaker": "ethan",
+      "text": "Floor minus forty. Floor minus eighty—deeper than the mayor's tower.",
+      "sfx": "warn_beep",
+      "pitchBoost": 0.98
+    },
+    {
+      "id": "descent_3",
+      "scene": "descent",
+      "speaker": "ethan",
+      "text": "Every hallway was lined with locked iron doors and things watching me.",
+      "sfx": "alarm",
+      "pitchBoost": 0.98
+    },
+    {
+      "id": "bottom_1",
+      "scene": "bottom",
+      "speaker": "ethan",
+      "text": "I hit Floor minus one-fifty—and froze when I spun around.",
+      "sfx": "boom",
+      "pitchBoost": 0.99
+    },
+    {
+      "id": "dad_1",
+      "scene": "climax",
+      "speaker": "dad",
+      "text": "Petty sins grow toward the sky, Ethan. Unforgivable ones grow toward hell.",
+      "sfx": "soft_drop",
+      "pitchBoost": 0.92
+    },
+    {
+      "id": "dad_2",
+      "scene": "finale",
+      "speaker": "dad",
+      "text": "And I really didn't want to build floor one-fifty-one tonight.",
+      "sfx": "finale_swell",
+      "pitchBoost": 0.91
+    }
+  ]
+}

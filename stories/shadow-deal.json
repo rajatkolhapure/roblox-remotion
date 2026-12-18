@@ -1,0 +1,298 @@
+{
+  "title": "He Stole My Bike, So I Sold His Shadow",
+  "description": "He stole my bike at school, so I made a midnight deal to sell his shadow. #roblox #robloxstory #shorts",
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "The school bully stole my bike, so I sold his shadow.",
+      "sfx": "boom"
+    },
+    {
+      "id": "setup_1",
+      "scene": "school_ext",
+      "speaker": "jax",
+      "text": "Nice bike, loser. You can walk home today.",
+      "sfx": "thud",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "setup_2",
+      "scene": "school_ext",
+      "speaker": "leo",
+      "text": "Keep it, Jax. You will pay me back tonight.",
+      "sfx": "tick",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "setup_3",
+      "scene": "school_ext",
+      "speaker": "narrator",
+      "text": "Jax just laughed and rode away. He did not know my plan.",
+      "sfx": "pop"
+    },
+    {
+      "id": "setup_4",
+      "scene": "school_ext",
+      "speaker": "maya",
+      "text": "Leo, are you okay? Jax takes things from everyone here!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "setup_5",
+      "scene": "school_ext",
+      "speaker": "leo",
+      "text": "Do not worry, Maya. Watch what happens to him tomorrow.",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "town_1",
+      "scene": "town_night",
+      "speaker": "narrator",
+      "text": "At midnight, I walked down to the dark town square.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "town_2",
+      "scene": "town_night",
+      "speaker": "narrator",
+      "text": "A tall shadow demon was waiting by the street lamp.",
+      "sfx": "boom"
+    },
+    {
+      "id": "demon_1",
+      "scene": "town_night",
+      "speaker": "demon",
+      "text": "You called me, kid. What do you want to trade?",
+      "sfx": "scan",
+      "pitchBoost": 0.86
+    },
+    {
+      "id": "leo_deal",
+      "scene": "town_night",
+      "speaker": "leo",
+      "text": "Take Jax's shadow. Just give me my bike back, plus his gold.",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "demon_2",
+      "scene": "town_night",
+      "speaker": "demon",
+      "text": "Tell me one thing. Why do you hate this boy so much?",
+      "sfx": "tick",
+      "pitchBoost": 0.86
+    },
+    {
+      "id": "leo_deal_2",
+      "scene": "town_night",
+      "speaker": "leo",
+      "text": "Because he hurts weak kids. And his dad hides gold at home.",
+      "sfx": "pop",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "demon_3",
+      "scene": "town_night",
+      "speaker": "demon",
+      "text": "Deal. When the sun comes up, his shadow is mine.",
+      "sfx": "gavel",
+      "pitchBoost": 0.86
+    },
+    {
+      "id": "hall_1",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "The next morning, Jax walked into the busy school hall.",
+      "sfx": "pop"
+    },
+    {
+      "id": "hall_2",
+      "scene": "hallway",
+      "speaker": "maya",
+      "text": "Wait, Jax! Why is there no shadow under your feet?",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "hall_3",
+      "scene": "hallway",
+      "speaker": "jax",
+      "text": "What? Stop lying! It is just a dumb trick of the light!",
+      "sfx": "thud",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "hall_3b",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "Every kid in the hall stopped and stared at the floor.",
+      "sfx": "tick"
+    },
+    {
+      "id": "hall_4",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "Then the hall lights went dim, and the air turned freezing cold.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "hall_4b",
+      "scene": "hallway",
+      "speaker": "demon",
+      "text": "Jax. Your time is up. You belong to me now.",
+      "sfx": "boom",
+      "pitchBoost": 0.86
+    },
+    {
+      "id": "hall_5",
+      "scene": "hallway",
+      "speaker": "jax",
+      "text": "NO WAY! Why is my own shadow standing in front of me?!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.98
+    },
+    {
+      "id": "hall_6",
+      "scene": "hallway",
+      "speaker": "leo",
+      "text": "He wants what you owe him, Jax. Better start running.",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "mansion_1",
+      "scene": "mansion",
+      "speaker": "narrator",
+      "text": "Jax ran all the way home to his dad's big mansion.",
+      "sfx": "thud"
+    },
+    {
+      "id": "mansion_1b",
+      "scene": "mansion",
+      "speaker": "narrator",
+      "text": "The guards tried to stop him, but Jax pushed right past.",
+      "sfx": "pop"
+    },
+    {
+      "id": "mansion_2",
+      "scene": "mansion",
+      "speaker": "jax",
+      "text": "LOCK THE DOORS! Something from school is chasing me!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.98
+    },
+    {
+      "id": "mansion_2b",
+      "scene": "mansion",
+      "speaker": "mayor",
+      "text": "Who is chasing you? I own this whole town!",
+      "sfx": "thud",
+      "pitchBoost": 0.9
+    },
+    {
+      "id": "mansion_3",
+      "scene": "mansion",
+      "speaker": "jax",
+      "text": "It is a real monster! It came straight out of the floor!",
+      "sfx": "warn_beep",
+      "pitchBoost": 0.98
+    },
+    {
+      "id": "mansion_3b",
+      "scene": "mansion",
+      "speaker": "mayor",
+      "text": "Calm down, son. Nothing can get inside my steel vault.",
+      "sfx": "gavel",
+      "pitchBoost": 0.9
+    },
+    {
+      "id": "vault_1",
+      "scene": "vault",
+      "speaker": "narrator",
+      "text": "They ran into the gold vault and slammed the heavy door shut.",
+      "sfx": "boom"
+    },
+    {
+      "id": "vault_2",
+      "scene": "vault",
+      "speaker": "jax",
+      "text": "Haha! We are safe now. That shadow can never touch me here.",
+      "sfx": "pop",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "vault_2b",
+      "scene": "vault",
+      "speaker": "mayor",
+      "text": "See? Thick steel walls. Nobody knows how to get in.",
+      "sfx": "tick",
+      "pitchBoost": 0.9
+    },
+    {
+      "id": "vault_3",
+      "scene": "vault",
+      "speaker": "narrator",
+      "text": "Then they looked at the gold pile, and both of them froze.",
+      "sfx": "scan"
+    },
+    {
+      "id": "vault_4",
+      "scene": "vault",
+      "speaker": "leo",
+      "text": "Surprise, Jax. I was already waiting inside.",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "vault_4b",
+      "scene": "vault",
+      "speaker": "mayor",
+      "text": "WAIT! How did a kid break into my secret vault?!",
+      "sfx": "alarm",
+      "pitchBoost": 0.9
+    },
+    {
+      "id": "vault_5",
+      "scene": "vault",
+      "speaker": "leo",
+      "text": "You left the back window open, Mayor. And I brought a friend.",
+      "sfx": "tick",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "vault_5b",
+      "scene": "vault",
+      "speaker": "demon",
+      "text": "And you led me straight to your dad's gold.",
+      "sfx": "boom",
+      "pitchBoost": 0.86
+    },
+    {
+      "id": "vault_6",
+      "scene": "vault",
+      "speaker": "jax",
+      "text": "PLEASE! Take the bike! Take all my money! Just leave!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.0
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "leo",
+      "text": "Keep the change, Jax. I only came for my bike.",
+      "sfx": "finale_swell",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Leo walked out on top, and Jax never stole from anyone again.",
+      "sfx": "chime"
+    }
+  ]
+}

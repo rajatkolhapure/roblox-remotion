@@ -486,9 +486,9 @@ export const CrushClosetTrapShort: React.FC = () => {
             {/* Foreground & Midground Props */}
             <CoffeeTableProp position={[0, 0, -1.4]} />
             <TabletDeviceProp
-              position={[-0.2, 1.0, -1.4]}
-              rotation={[-0.45, 0.25, 0]}
-              scale={1.1}
+              position={[-0.2, 0.985, -1.4]}
+              rotation={[-Math.PI / 2, 0, 0.22]}
+              scale={0.95}
             />
             <PottedPlantProp position={[-6.8, 0, -6.8]} />
             <PottedPlantProp position={[6.8, 0, -2.5]} />

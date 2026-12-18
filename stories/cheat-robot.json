@@ -1,0 +1,291 @@
+{
+  "title": "The Rich Kid Stole My Project, So My Robot Ruined Him",
+  "description": "He stole my science project at school, so I built a smart robot to expose him live. #roblox #robloxstory #shorts",
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "classroom",
+      "speaker": "narrator",
+      "text": "The rich kid stole my project, so my robot ruined him.",
+      "sfx": "boom"
+    },
+    {
+      "id": "class_1",
+      "scene": "classroom",
+      "speaker": "trent",
+      "text": "Nice box, nerd. My dad bought me first place already.",
+      "sfx": "thud",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "class_2",
+      "scene": "classroom",
+      "speaker": "leo",
+      "text": "Keep the plastic trophy, Trent. You will need it tonight.",
+      "sfx": "tick",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "class_3",
+      "scene": "classroom",
+      "speaker": "narrator",
+      "text": "Trent grabbed my notes and kicked my table to the floor.",
+      "sfx": "pop"
+    },
+    {
+      "id": "class_4",
+      "scene": "classroom",
+      "speaker": "maya",
+      "text": "Leo, he took your whole science project! Tell the teacher!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "class_5",
+      "scene": "classroom",
+      "speaker": "leo",
+      "text": "No need, Maya. I have a better helper waiting at home.",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "room_1",
+      "scene": "bedroom",
+      "speaker": "narrator",
+      "text": "That night, I opened my secret desk in my bedroom.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "room_2",
+      "scene": "bedroom",
+      "speaker": "narrator",
+      "text": "I powered up Beep Nine, a smart robot I built myself.",
+      "sfx": "scan"
+    },
+    {
+      "id": "robot_1",
+      "scene": "bedroom",
+      "speaker": "robot",
+      "text": "Power online, Leo. Who are we teaching a lesson today?",
+      "sfx": "chime",
+      "pitchBoost": 1.15
+    },
+    {
+      "id": "leo_plan_1",
+      "scene": "bedroom",
+      "speaker": "leo",
+      "text": "Trent stole my work. I want you to scan his phone.",
+      "sfx": "tick",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "robot_2",
+      "scene": "bedroom",
+      "speaker": "robot",
+      "text": "Easy job. Where will he be hiding tomorrow morning?",
+      "sfx": "pop",
+      "pitchBoost": 1.15
+    },
+    {
+      "id": "robot_3",
+      "scene": "bedroom",
+      "speaker": "robot",
+      "text": "Loading voice scanner and big screen hack right now.",
+      "sfx": "scan",
+      "pitchBoost": 1.15
+    },
+    {
+      "id": "leo_plan_2",
+      "scene": "bedroom",
+      "speaker": "leo",
+      "text": "In the school hall, bragging to every kid he sees.",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "hall_1",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "The next morning, Trent walked down the school hall like a king.",
+      "sfx": "pop"
+    },
+    {
+      "id": "hall_2",
+      "scene": "hallway",
+      "speaker": "trent",
+      "text": "Look at this gold cup! I am the smartest kid here!",
+      "sfx": "thud",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "hall_3",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "Then heavy metal steps echoed from the end of the hall.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hall_4",
+      "scene": "hallway",
+      "speaker": "maya",
+      "text": "Whoa! What is that blue robot walking right toward us?!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "hall_5",
+      "scene": "hallway",
+      "speaker": "robot",
+      "text": "Target found. Scanning Trent's backpack and phone now.",
+      "sfx": "scan",
+      "pitchBoost": 1.15
+    },
+    {
+      "id": "hall_6",
+      "scene": "hallway",
+      "speaker": "trent",
+      "text": "HEY! Get this tin can away from me right now!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "hall_6b",
+      "scene": "hallway",
+      "speaker": "narrator",
+      "text": "Every kid pulled out their phone and started filming Trent.",
+      "sfx": "pop"
+    },
+    {
+      "id": "hall_7",
+      "scene": "hallway",
+      "speaker": "leo",
+      "text": "Careful, Trent. My robot is live on every school screen.",
+      "sfx": "chime",
+      "pitchBoost": 1.03
+    },
+    {
+      "id": "vip_1",
+      "scene": "vip",
+      "speaker": "narrator",
+      "text": "Trent panicked and ran inside the Principal's VIP room.",
+      "sfx": "thud"
+    },
+    {
+      "id": "vip_2",
+      "scene": "vip",
+      "speaker": "trent",
+      "text": "Lock the door! That crazy robot is trying to ruin me!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.98
+    },
+    {
+      "id": "vip_3",
+      "scene": "vip",
+      "speaker": "principal",
+      "text": "Relax, Trent. Nobody without a VIP pass gets in here.",
+      "sfx": "gavel",
+      "pitchBoost": 0.9
+    },
+    {
+      "id": "vip_4",
+      "scene": "vip",
+      "speaker": "narrator",
+      "text": "Suddenly, the big VIP screen behind them flashed bright blue.",
+      "sfx": "alarm"
+    },
+    {
+      "id": "vip_5",
+      "scene": "vip",
+      "speaker": "robot",
+      "text": "Access granted. Playing Trent's voice note from last night.",
+      "sfx": "scan",
+      "pitchBoost": 1.15
+    },
+    {
+      "id": "vip_5b",
+      "scene": "vip",
+      "speaker": "narrator",
+      "text": "Trent's own voice came out of the giant VIP speakers.",
+      "sfx": "thud"
+    },
+    {
+      "id": "vip_6",
+      "scene": "vip",
+      "speaker": "trent",
+      "text": "Wait, turn it off! Do not play that in front of him!",
+      "sfx": "warn_beep",
+      "pitchBoost": 0.98
+    },
+    {
+      "id": "vip_7",
+      "scene": "vip",
+      "speaker": "principal",
+      "text": "You stole Leo's project AND lied to my face?!",
+      "sfx": "boom",
+      "pitchBoost": 0.9
+    },
+    {
+      "id": "vip_8",
+      "scene": "vip",
+      "speaker": "leo",
+      "text": "Even your VIP scanner knows who built the real robot.",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "vip_9",
+      "scene": "vip",
+      "speaker": "trent",
+      "text": "Please! Do not kick me out! My dad will be so mad!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.0
+    },
+    {
+      "id": "vip_10",
+      "scene": "vip",
+      "speaker": "principal",
+      "text": "Give Leo his trophy back, and pack your bags right now.",
+      "sfx": "gavel",
+      "pitchBoost": 0.9
+    },
+    {
+      "id": "ext_1",
+      "scene": "school_ext",
+      "speaker": "narrator",
+      "text": "Minutes later, Trent walked out the front doors in shame.",
+      "sfx": "pop"
+    },
+    {
+      "id": "ext_1b",
+      "scene": "school_ext",
+      "speaker": "trent",
+      "text": "Wait until my dad hears about this stupid robot!",
+      "sfx": "thud",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "ext_2",
+      "scene": "school_ext",
+      "speaker": "maya",
+      "text": "You actually beat him with a robot! That was awesome!",
+      "sfx": "chime",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "ext_3",
+      "scene": "school_ext",
+      "speaker": "robot",
+      "text": "Mission complete, Leo. First place belongs to you now.",
+      "sfx": "finale_swell",
+      "pitchBoost": 1.15
+    },
+    {
+      "id": "ext_4",
+      "scene": "school_ext",
+      "speaker": "leo",
+      "text": "Good work, buddy. Never mess with the quiet kid.",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    }
+  ]
+}

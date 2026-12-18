@@ -1,0 +1,207 @@
+{
+  "title": "The Shattered Halo Protocol - Part 1: The Fallen Crest",
+  "beats": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "I caught an angel's falling halo right before the abyss exploded.",
+      "sfx": "boom"
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "seraphina",
+      "text": "Kael, drop that broken shard right now! The Sanctuary gate is tearing wide open!",
+      "sfx": "alarm",
+      "pitchBoost": 1.07
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "speaker": "kael",
+      "text": "Relax, Seraphina. If it's glowing this bright, someone broke it on purpose.",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "esc_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Sirens echoed across Celestial Sanctuary as an Abyss Stalker clawed onto the plaza.",
+      "sfx": "siren_short"
+    },
+    {
+      "id": "esc_2",
+      "scene": "stakes",
+      "speaker": "vanguard",
+      "text": "CADETS, FALL BACK! NO ROOKIE TOUCHES THIS BREACH UNDER MY COMMAND!",
+      "sfx": "gavel",
+      "pitchBoost": 0.94
+    },
+    {
+      "id": "esc_3",
+      "scene": "stakes",
+      "speaker": "lyra",
+      "text": "Kael, Commander Vanguard's shield squad is locking down the outer bridge right now!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "esc_4",
+      "scene": "stakes",
+      "speaker": "kael",
+      "text": "Look closer, Lyra. That beast isn't hunting us at all, it's aiming at the core.",
+      "sfx": "scan",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "esc_5",
+      "scene": "stakes",
+      "speaker": "abyss_stalker",
+      "text": "THE CORE... MUST NOT... BE DRAINED! STAY BACK, YOU FOOLISH SKYWARDENS!",
+      "sfx": "boom",
+      "pitchBoost": 0.88
+    },
+    {
+      "id": "act_1",
+      "scene": "action",
+      "speaker": "dax",
+      "text": "Wait, did that monster just speak?! It's charging straight for the core conduit!",
+      "sfx": "tick",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "act_2",
+      "scene": "action",
+      "speaker": "vanguard",
+      "text": "IGNORE ITS LIES! BLAST IT BACK INTO THE CRYSTAL ABYSS NOW!",
+      "sfx": "alarm_mayor",
+      "pitchBoost": 0.94
+    },
+    {
+      "id": "act_3",
+      "scene": "action",
+      "speaker": "kael",
+      "text": "Too slow, Commander. Watch how you actually redirect a beast's momentum.",
+      "sfx": "pop",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "act_4",
+      "scene": "action",
+      "speaker": "narrator",
+      "text": "I sidestepped the glowing claws, tapped my gauntlet, and launched it straight through the rift.",
+      "sfx": "thud"
+    },
+    {
+      "id": "abyss_1",
+      "scene": "abyss",
+      "speaker": "seraphina",
+      "text": "Kael, wait! You cannot jump into the Crystal Abyss without Vanguard's clearance!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.07
+    },
+    {
+      "id": "abyss_2",
+      "scene": "abyss",
+      "speaker": "kael",
+      "text": "If Vanguard wanted answers, he wouldn't try to vaporize the only witness.",
+      "sfx": "tick",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "abyss_3",
+      "scene": "abyss",
+      "speaker": "narrator",
+      "text": "Seraphina and Lyra dropped beside me onto the jagged purple crystal floor.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "abyss_4",
+      "scene": "abyss",
+      "speaker": "malakor",
+      "text": "WELL, WELL! VANGUARD'S LITTLE PETS FINALLY CRAWLED DOWN INTO MY DOMAIN!",
+      "sfx": "boom",
+      "pitchBoost": 0.9
+    },
+    {
+      "id": "confront_1",
+      "scene": "confront",
+      "speaker": "lyra",
+      "text": "That's Malakor, a Demon Lieutenant! His crystal pillars are charging an ambush!",
+      "sfx": "scan",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "confront_2",
+      "scene": "confront",
+      "speaker": "malakor",
+      "text": "BOW BEFORE THE ABYSS, HUMAN! YOU HAVE ZERO REAL POWER DOWN HERE!",
+      "sfx": "alarm",
+      "pitchBoost": 0.9
+    },
+    {
+      "id": "confront_3",
+      "scene": "confront",
+      "speaker": "kael",
+      "text": "Funny. Your glowing pillars vibrate at the exact frequency of this halo shard.",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "confront_4",
+      "scene": "confront",
+      "speaker": "narrator",
+      "text": "I tossed the halo shard at the base crystal, shattering Malakor's whole trap.",
+      "sfx": "boom"
+    },
+    {
+      "id": "turn_1",
+      "scene": "turn",
+      "speaker": "malakor",
+      "text": "IMPOSSIBLE! HOW DID A ROOKIE CRACK MY RESONANCE IN THREE SECONDS?!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.92
+    },
+    {
+      "id": "turn_2",
+      "scene": "turn",
+      "speaker": "seraphina",
+      "text": "He's pinned the Stalker! Malakor's retreating—keep your eyes locked on the ridge!",
+      "sfx": "pop",
+      "pitchBoost": 1.07
+    },
+    {
+      "id": "turn_3",
+      "scene": "turn",
+      "speaker": "malakor",
+      "text": "LAUGH WHILE YOU CAN, BOY! YOUR PRECIOUS COMMANDER IS THE ONE DRAINING THE SKY!",
+      "sfx": "boom",
+      "pitchBoost": 0.91
+    },
+    {
+      "id": "cliff_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The defeated Stalker dissolved into mist, dropping something heavy on the stone.",
+      "sfx": "soft_drop"
+    },
+    {
+      "id": "cliff_2",
+      "scene": "finale",
+      "speaker": "kael",
+      "text": "Gold and crimson... That's not an abyssal relic. That's a Vanguard Commander crest.",
+      "sfx": "gavel",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "cliff_3",
+      "scene": "finale",
+      "speaker": "seraphina",
+      "text": "No way... Why would a cursed abyss monster carry Commander Vanguard's personal seal?!",
+      "sfx": "finale_swell",
+      "pitchBoost": 1.07
+    }
+  ]
+}

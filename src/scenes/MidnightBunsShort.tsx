@@ -515,11 +515,15 @@ export const MidnightBunsShort: React.FC = () => {
           <BakeryInterior backDoorOpen={true} showTableTray={true} />
         )}
 
-        {/* Glowing Phone held in front of Maya during Beat 0 */}
+        {/* Glowing Phone held directly in Maya's left hand cap during Beat 0 */}
         {location === 'bedroom' && showMayaPhone && (
           <PhoneProp
-            position={[mayaPos[0] + 0.68, 2.05, mayaPos[2] - 0.18]}
-            rotation={[0.45, mayaRotY, 0]}
+            position={[
+              mayaPos[0] + Math.cos(mayaRotY) * 0.82 + Math.sin(mayaRotY) * 0.32,
+              1.18,
+              mayaPos[2] - Math.sin(mayaRotY) * 0.82 + Math.cos(mayaRotY) * 0.32,
+            ]}
+            rotation={[1.15, mayaRotY + 0.15, -0.15]}
             lit={true}
             vibrating={true}
           />

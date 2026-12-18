@@ -116,7 +116,7 @@ export const PhoneProp: React.FC<{
           roughness={0.18}
         />
       </RoundedMesh>
-      {lit && <pointLight position={[0, 0.35, 0]} color="#93c5fd" intensity={7} distance={4.5} />}
+      {lit && <pointLight position={[0, 0.32, 0]} color="#93c5fd" intensity={1.3} distance={2.6} />}
     </group>
   );
 };
