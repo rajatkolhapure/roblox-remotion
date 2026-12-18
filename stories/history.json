@@ -75,5 +75,22 @@
       "human"
     ],
     "title": "My Lie Count Is 1 But I Found A Sister"
+  },
+  {
+    "timestamp": "2026-12-18T13:10:21.066Z",
+    "genre": "teen_outsmart",
+    "startLocation": "RobloxTown_GoldenHour",
+    "locationsUsed": [
+      "RobloxTown_GoldenHour"
+    ],
+    "presetsUsed": [
+      "Dentist_Dr_Smiles",
+      "Beatboxer_Jay",
+      "Traffic_Warden_Pete"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "The Grand Gesture Fail"
   }
 ]
