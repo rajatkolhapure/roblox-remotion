@@ -777,7 +777,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
     {"type": "park_bench", "position": [-4.8, 0, -5.4], "scale": 1.0, "color": "#92400e"}
   ],
   "characters": [
-    {"id": "mc", "name": "Kael", "archetype": "human", "outfit": "Street_Hoodie_Green", "hair": "Black_Messy_Anime", "hatPath": null, "heightScale": 1.0, "wearingShades": true},
+    {"id": "mc", "name": "Kael", "archetype": "human", "outfit": "Dark_Suit_Jacket", "hair": "Black_Messy_Anime", "hatPath": null, "heightScale": 1.0, "wearingShades": true},
     {"id": "rival", "name": "Vex", "archetype": "human", "outfit": "Mayor_Tuxedo", "hair": "Bacon_Brown", "hatPath": null, "heightScale": 1.04, "wearingShades": false},
     {"id": "ally", "name": "Nora", "archetype": "human", "outfit": "School_Blazer_Girl", "hair": "Blonde_Bob", "hatPath": null, "heightScale": 0.96, "wearingShades": false}
   ],

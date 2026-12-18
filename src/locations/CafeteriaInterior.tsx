@@ -51,7 +51,7 @@ function makeBannerTexture(): THREE.CanvasTexture {
   ctx.lineWidth = 10;
   ctx.strokeRect(14, 14, 740, 164);
   ctx.fillStyle = '#fef3c7';
-  ctx.font = '800 50px "Segoe UI", Arial, sans-serif';
+  ctx.font = '800 42px "Segoe UI", Arial, sans-serif';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   ctx.fillText('OAKWOOD HIGH  •  CAFETERIA', 384, 96);

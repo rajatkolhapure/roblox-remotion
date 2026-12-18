@@ -453,6 +453,13 @@ export const DynamicStoryShort: React.FC = () => {
   let cam = interpolateShot(camStart, camEnd, progress, {
     easing: 'smootherstep',
   });
+  // Subtle handheld micro-drift (0ms CPU cost — gives organic cinematic camera life)
+  const driftX = Math.sin(frame * 0.042) * 0.055;
+  const driftY = Math.cos(frame * 0.031) * 0.035;
+  cam = {
+    ...cam,
+    pos: [cam.pos[0] + driftX, cam.pos[1] + driftY, cam.pos[2]],
+  };
   const variant = SCENE_VARIANTS[beat.location] ?? resolveSceneVariant(beat.location);
   const location: BaseLocationId = variant.baseLocation;
   const boundsKey = INTERIOR_BOUNDS_KEYS[location];
@@ -474,10 +481,18 @@ export const DynamicStoryShort: React.FC = () => {
     ...(beat.props ?? beat.sceneProps ?? STORYBOARD?.sceneProps ?? []),
   ];
 
+  const cssGrade =
+    mood === 'sunset'
+      ? 'contrast(1.07) saturate(1.16) sepia(0.08)'
+      : mood === 'night' || isAlert
+        ? 'contrast(1.1) saturate(1.12) brightness(0.98)'
+        : 'contrast(1.06) saturate(1.12)';
+
   return (
     <AbsoluteFill style={{backgroundColor: '#000000'}}>
       <Audio src={staticFile('audio/dynamic-story.wav')} />
 
+      <div style={{width: '100%', height: '100%', filter: cssGrade}}>
       <ThreeCanvas
         width={width}
         height={height}
@@ -573,12 +588,26 @@ export const DynamicStoryShort: React.FC = () => {
                 position={safePos}
                 rotation={[0, safeRotY, 0]}
                 bevelSegments={IS_FAST_RENDER ? 5 : 6}
+                curlyHair={char.id === 'mc'}
+                curlyHairColor="#231815"
                 rimLight={false}
               />
             </React.Fragment>
           );
         })}
       </ThreeCanvas>
+      </div>
+
+      {/* Zero-cost cinematic radial vignette framing the subject */}
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          pointerEvents: 'none',
+          background:
+            'radial-gradient(ellipse at 50% 44%, rgba(0,0,0,0) 54%, rgba(0,0,0,0.42) 100%)',
+        }}
+      />
 
       <ShortsHUD captions={CAPTIONS} captionStyle={captionStyle} />
     </AbsoluteFill>

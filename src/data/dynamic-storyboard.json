@@ -5,12 +5,11 @@
     {
       "id": "mc",
       "name": "Leo",
-      "outfit": "Street_Hoodie_Green",
+      "outfit": "Dark_Suit_Jacket",
       "hair": "Black_Messy_Anime",
       "skinColor": "#F2CCA8",
       "archetype": "human",
       "wearingShades": true,
-      "outfitTrim": {"collar": true, "belt": true, "cuffs": true},
       "details": {"watch": true}
     },
     {

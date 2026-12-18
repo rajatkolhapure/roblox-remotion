@@ -456,6 +456,10 @@ export interface RobloxSeedCharacterProps {
   contactShadow?: boolean;
   /** Optional override for RoundedBoxGeometry bevel segments (e.g. 3 for hero cast in fast mode) */
   bevelSegments?: number;
+  /** Optional lush 3D curly hair crown mounted on HairMount (replaces hair GLB; zero extra load cost) */
+  curlyHair?: boolean;
+  /** Optional hex color for curly hair (default '#201715' deep espresso-black) */
+  curlyHairColor?: string;
 }
 
 function resolveActiveFace(
@@ -517,6 +521,8 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
   heightScale = 1.0,
   contactShadow = true,
   bevelSegments,
+  curlyHair = false,
+  curlyHairColor = '#201715',
 }) => {
   // Never route 'human' (or omitted default) to non-human CustomCharacterRig models
   const useCustomRig =
@@ -566,7 +572,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
     () => (contactShadow ? getContactShadowTexture() : null),
     [contactShadow],
   );
-  const bodyAssetKey = `${outfitUrl}|${hairUrl ?? ''}|${hatUrl ?? ''}|${skinColor}|${hairOffset.join(',')}|${wearingShades}|${outfitTrimKey}|${detailsKey}|${accentColor ?? ''}|${archetype}|${surfaceLines}|${resolvedSegments}`;
+  const bodyAssetKey = `${outfitUrl}|${hairUrl ?? ''}|${hatUrl ?? ''}|${skinColor}|${hairOffset.join(',')}|${wearingShades}|${outfitTrimKey}|${detailsKey}|${accentColor ?? ''}|${archetype}|${surfaceLines}|${resolvedSegments}|${curlyHair ? curlyHairColor : ''}`;
 
   useEffect(() => {
     if (useCustomRig) return;
@@ -702,7 +708,64 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
 
         const hairMount = body.getObjectByName('HairMount');
         if (hairMount) {
-          if (hairObj) {
+          if (curlyHair) {
+            const curlsGroup = new THREE.Group();
+            curlsGroup.name = 'CurlyHairCrown';
+            const curlGeo = new THREE.SphereGeometry(1, 10, 8);
+            const curlMat = new THREE.MeshStandardMaterial({
+              color: curlyHairColor,
+              roughness: 0.72,
+              metalness: 0.04,
+            });
+            // Base inner dome seated tightly inside the head
+            const baseCap = new THREE.Mesh(curlGeo, curlMat);
+            baseCap.position.set(0, 0.14, -0.04);
+            baseCap.scale.set(0.7, 0.44, 0.68);
+            curlsGroup.add(baseCap);
+
+            // Tight, cropped curly-fade cluster puffs (shortened height, snug to head)
+            const curls: Array<[number, number, number, number]> = [
+              // Low tight crown curls
+              [0, 0.46, 0.0, 0.24],
+              [-0.28, 0.43, 0.02, 0.21],
+              [0.28, 0.43, 0.02, 0.21],
+              [-0.15, 0.5, -0.18, 0.22],
+              [0.15, 0.5, -0.18, 0.22],
+              [0, 0.42, -0.34, 0.23],
+              [-0.34, 0.4, -0.26, 0.21],
+              [0.34, 0.4, -0.26, 0.21],
+              // Short front fringe hugging forehead
+              [0, 0.36, 0.34, 0.2],
+              [-0.24, 0.35, 0.32, 0.19],
+              [0.24, 0.35, 0.32, 0.19],
+              [-0.44, 0.32, 0.22, 0.18],
+              [0.44, 0.32, 0.22, 0.18],
+              [-0.12, 0.3, 0.42, 0.15],
+              [0.13, 0.3, 0.42, 0.15],
+              // Snug cropped sides
+              [-0.54, 0.24, 0.02, 0.19],
+              [0.54, 0.24, 0.02, 0.19],
+              [-0.56, 0.08, -0.06, 0.18],
+              [0.56, 0.08, -0.06, 0.18],
+              [-0.52, 0.22, -0.26, 0.19],
+              [0.52, 0.22, -0.26, 0.19],
+              // Snug back curls
+              [0, 0.24, -0.5, 0.22],
+              [-0.3, 0.2, -0.46, 0.2],
+              [0.3, 0.2, -0.46, 0.2],
+              [0, 0.04, -0.52, 0.2],
+              [-0.28, 0.04, -0.46, 0.19],
+              [0.28, 0.04, -0.46, 0.19],
+            ];
+            for (const [cx, cy, cz, cr] of curls) {
+              const puff = new THREE.Mesh(curlGeo, curlMat);
+              puff.position.set(cx, cy, cz);
+              puff.scale.set(cr * 1.04, cr * 0.78, cr * 1.0);
+              curlsGroup.add(puff);
+            }
+            curlsGroup.position.set(hairOffset[0], hairOffset[1] - 0.38, hairOffset[2]);
+            hairMount.add(curlsGroup);
+          } else if (hairObj) {
             hairObj.position.set(hairOffset[0], hairOffset[1], hairOffset[2]);
             hairMount.add(hairObj);
           }
