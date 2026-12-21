@@ -69,7 +69,7 @@ characters = [
         "presetId": "Police_Dark",
         "outfit": "Police_Dark",
         "hair": "Bacon_Brown",
-        "hatPath": "assets/accessories/hats/Security_Cap_30.glb",
+        "hatPath": "assets/accessories/hats/Police_Hat_14.glb",
         "skinColor": "#C68659",
         "archetype": "human",
         "heightScale": 1.04,
