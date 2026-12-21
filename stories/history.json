@@ -92,5 +92,23 @@
       "human"
     ],
     "title": "The Grand Gesture Fail"
+  },
+  {
+    "timestamp": "2026-12-21T06:30:11.753Z",
+    "genre": "school_drama",
+    "startLocation": "SchoolClassroom_Day",
+    "locationsUsed": [
+      "SchoolClassroom_Day",
+      "SchoolHallway_Day"
+    ],
+    "presetsUsed": [
+      "Cafeteria_Kid_Gus",
+      "LoFi_Beats_Sora",
+      "Mystery_Stranger_Shade"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "My Best Friend Tried To Sabotage My Reputation"
   }
 ]
