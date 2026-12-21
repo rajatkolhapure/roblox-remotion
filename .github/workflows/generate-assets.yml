@@ -111,11 +111,11 @@ jobs:
 
       - name: Commit & push generated assets
         run: |
-          git pull --rebase origin main
           git add public/audio/dynamic-story.wav src/data/dynamic-cues.json preview_stills/ 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
             git commit -m "chore(assets): update audio, cues, and preview stills [skip ci]"
-            git push origin main
+            git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/rajatkolhapure/roblox-remotion.git
+            git push origin HEAD:main
           fi
