@@ -110,12 +110,10 @@ jobs:
           ls -lh preview_stills/
 
       - name: Commit & push generated assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          git add public/audio/dynamic-story.wav src/data/dynamic-cues.json preview_stills/ 2>/dev/null || true
-          if git diff --staged --quiet; then
-            echo "No changes to commit."
-          else
-            git commit -m "chore(assets): update audio, cues, and preview stills [skip ci]"
-            git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/rajatkolhapure/roblox-remotion.git
-            git push origin HEAD:main
-          fi
+          python3 scripts/gh_push_to_main.py "chore(assets): update audio, cues, and preview stills [skip ci]" \
+            public/audio/dynamic-story.wav \
+            src/data/dynamic-cues.json \
+            preview_stills/*.png

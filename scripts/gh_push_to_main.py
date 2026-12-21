@@ -17,7 +17,22 @@ def run_gh(args, json_data=None):
     return json.loads(res.stdout) if res.stdout.strip() else {}
 
 def push_files(file_paths, commit_message, branch='main'):
-    print(f"Pushing {len(file_paths)} files to {branch} with message: {commit_message}")
+    import glob
+    expanded = []
+    for p in file_paths:
+        matched = glob.glob(p)
+        if matched:
+            expanded.extend(matched)
+        elif os.path.exists(p):
+            expanded.append(p)
+        else:
+            print(f"Skipping non-existent path: {p}")
+    
+    if not expanded:
+        print("No files to push!")
+        return
+
+    print(f"Pushing {len(expanded)} files to {branch} with message: {commit_message}")
     
     # 1. Get current ref
     ref_data = run_gh([f"/repos/rajatkolhapure/roblox-remotion/git/ref/heads/{branch}"])
@@ -28,7 +43,7 @@ def push_files(file_paths, commit_message, branch='main'):
     base_tree_sha = commit_data['tree']['sha']
     
     tree_items = []
-    for fpath in file_paths:
+    for fpath in expanded:
         if not os.path.exists(fpath):
             print(f"Skipping missing file: {fpath}")
             continue
