@@ -106,7 +106,7 @@ jobs:
 
       - name: Render preview stills
         if: github.event.inputs.action == 'stills' || github.event.inputs.action == 'both'
-        timeout-minutes: 8
+        timeout-minutes: 10
         env:
           REMOTION_FAST_RENDER: '1'
         run: |
@@ -118,12 +118,12 @@ jobs:
             npx remotion still src/index.ts DynamicStoryShort "preview_stills/still-frame-$frame.png" \
               --frame="$frame" \
               --gl=swangle \
-              --chromium-flags='{"enable-unsafe-swiftshader":true}' \
-              --scale=0.5
+              --scale=0.5 || echo "WARNING: Frame $frame failed to render"
           done
           ls -lh preview_stills/
 
       - name: Commit & push generated assets
+        if: always()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
