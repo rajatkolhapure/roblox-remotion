@@ -16,7 +16,7 @@ def run_gh(args, json_data=None):
         raise RuntimeError(f"gh api error: {res.stderr.strip()}")
     return json.loads(res.stdout) if res.stdout.strip() else {}
 
-def push_files(file_paths, commit_message, branch='main'):
+def push_files(file_paths, commit_message, branch='main', delete_paths=None):
     import glob
     expanded = []
     for p in file_paths:
@@ -28,8 +28,8 @@ def push_files(file_paths, commit_message, branch='main'):
         else:
             print(f"Skipping non-existent path: {p}")
     
-    if not expanded:
-        print("No files to push!")
+    if not expanded and not delete_paths:
+        print("No files to push or delete!")
         return
 
     print(f"Pushing {len(expanded)} files to {branch} with message: {commit_message}")
@@ -43,6 +43,28 @@ def push_files(file_paths, commit_message, branch='main'):
     base_tree_sha = commit_data['tree']['sha']
     
     tree_items = []
+
+    # Handle deletions
+    if delete_paths:
+        for dp in delete_paths:
+            dp_clean = dp.rstrip('/')
+            print(f"  Marking for deletion: {dp_clean}")
+            # Try as tree first if no extension, or blob
+            if '.' in os.path.basename(dp_clean):
+                tree_items.append({
+                    'path': dp_clean,
+                    'mode': '100644',
+                    'type': 'blob',
+                    'sha': None
+                })
+            else:
+                tree_items.append({
+                    'path': dp_clean,
+                    'mode': '040000',
+                    'type': 'tree',
+                    'sha': None
+                })
+
     for fpath in expanded:
         if not os.path.exists(fpath):
             print(f"Skipping missing file: {fpath}")
@@ -106,9 +128,12 @@ def push_files(file_paths, commit_message, branch='main'):
     print("Local working directory cleanly synced!")
 
 if __name__ == '__main__':
-    if len(sys.argv) < 3:
-        print("Usage: python3 scripts/gh_push_to_main.py <commit_message> <file1> [file2...]")
-        sys.exit(1)
-    msg = sys.argv[1]
-    files = sys.argv[2:]
-    push_files(files, msg)
+    import argparse
+    parser = argparse.ArgumentParser(description="Push files to GitHub repo via Git Data API")
+    parser.add_argument("message", help="Commit message")
+    parser.add_argument("files", nargs="*", default=[], help="Files or globs to push")
+    parser.add_argument("--delete", nargs="*", default=[], help="Paths to delete from tree")
+    parser.add_argument("--branch", default="main", help="Target branch")
+    
+    args = parser.parse_args()
+    push_files(args.files, args.message, branch=args.branch, delete_paths=args.delete)
