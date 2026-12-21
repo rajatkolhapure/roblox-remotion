@@ -1,193 +1,201 @@
 {
-  "title": "The Cafeteria Blush Bet",
-  "description": "I turned the tables on the school rival and won the ultimate prize. #roblox #robloxstory #schoolrivalry",
-  "genre": "school_drama",
-  "captionStyle": "bold_yellow",
-  "timeOfDay": "day",
+  "title": "Guildmaster Kane Trapped Me Inside The Molten Colosseum",
+  "description": "Guildmaster Kane locked me inside the Molten Colosseum with a Calamity Titan. He forgot I built the core. #roblox #robloxstory #epic",
+  "genre": "action_heist",
+  "captionStyle": "classic_pop",
+  "timeOfDay": "sunset",
   "voiceStyle": "am_adam_helium",
-  "storyTone": "funny_savage",
+  "storyTone": "dramatic_twist",
   "cameraStyle": "dynamic",
-  "bgSeedBase": 30002,
+  "bgSeedBase": 40592,
   "sceneProps": [
     {
-      "type": "trophy_cup",
+      "type": "molten_anvil_core",
       "position": [
         0,
-        2.16,
-        -9.2
+        0,
+        -11.0
       ],
-      "scale": 1.35,
+      "scale": 1.25,
+      "color": "#ff4500",
+      "label": "#facc15"
+    },
+    {
+      "type": "containment_pod",
+      "position": [
+        -7.5,
+        0,
+        -5.0
+      ],
+      "scale": 1.2,
+      "color": "#38bdf8"
+    },
+    {
+      "type": "containment_pod",
+      "position": [
+        7.5,
+        0,
+        -5.0
+      ],
+      "scale": 1.2,
+      "color": "#38bdf8"
+    },
+    {
+      "type": "holo_terminal",
+      "position": [
+        -5.2,
+        0,
+        -3.2
+      ],
+      "scale": 1.0,
+      "color": "#38bdf8"
+    },
+    {
+      "type": "crown",
+      "position": [
+        0,
+        1.2,
+        -2.0
+      ],
+      "scale": 1.1,
       "color": "#facc15"
-    },
-    {
-      "type": "megaphone",
-      "position": [
-        -3.4,
-        2.16,
-        -9.2
-      ],
-      "scale": 0.9,
-      "color": "#ef4444"
-    },
-    {
-      "type": "camera",
-      "position": [
-        3.4,
-        2.16,
-        -9.2
-      ],
-      "scale": 1,
-      "color": "#18181b"
     }
   ],
   "characters": [
     {
-      "id": "mc",
-      "name": "Elena",
-      "presetId": "Tech_Founder_Elena",
-      "outfit": "Street_Hoodie_Green",
-      "hair": "Blonde_Bob",
-      "hatPath": null,
-      "skinColor": "#F5DEC9",
-      "archetype": "human",
-      "heightScale": 1,
-      "wearingShades": false,
-      "accentColor": "#0ea5e9",
-      "outfitTrim": "collar",
-      "details": [
-        "glasses",
-        "watch"
-      ]
-    },
-    {
-      "id": "rival",
-      "name": "Pierre",
-      "presetId": "Fancy_Waiter_Pierre",
-      "outfit": "Waiter_Vest",
+      "id": "kaelen",
+      "name": "Kaelen",
+      "presetId": "Hero_GoldEye_Prodigy",
+      "outfit": "Dark_Suit_Jacket",
       "hair": "Black_Messy_Anime",
-      "hatPath": null,
       "skinColor": "#F5DEC9",
       "archetype": "human",
-      "heightScale": 1.02,
+      "heightScale": 1.0,
       "wearingShades": false,
-      "accentColor": "#be123c",
-      "outfitTrim": [
-        "collar",
-        "tie"
-      ],
-      "details": [
-        "watch",
-        "pocketSquare"
-      ]
+      "bevelStyle": "crisp",
+      "heroUniform": "shadow_trench",
+      "eyeColorPower": "#facc15",
+      "heroAccessory": {
+        "scarf": true,
+        "cuffColor": "#facc15",
+        "emblem": "eye"
+      },
+      "details": {
+        "watch": true
+      }
     },
     {
-      "id": "ally",
-      "name": "Zoe",
-      "presetId": "Drama_Star_Zoe",
+      "id": "kane",
+      "name": "Guildmaster Kane",
+      "presetId": "Mayor_Tuxedo",
+      "outfit": "Mayor_Tuxedo",
+      "hair": "Business_Comb",
+      "skinColor": "#F5DEC9",
+      "archetype": "human",
+      "heightScale": 1.05,
+      "wearingShades": false,
+      "bevelStyle": "rounded",
+      "accentColor": "#dc2626",
+      "outfitTrim": {
+        "collar": true,
+        "belt": true
+      }
+    },
+    {
+      "id": "rhea",
+      "name": "Rhea",
+      "presetId": "Hero_BlueEye_Academy",
       "outfit": "School_Blazer_Girl",
       "hair": "Cute_Girl",
-      "hatPath": "assets/accessories/hats/Fedora_Of_A_Peacock_s_Tail_27.glb",
-      "skinColor": "#C68659",
+      "skinColor": "#F5DEC9",
       "archetype": "human",
       "heightScale": 0.98,
       "wearingShades": false,
-      "accentColor": "#9333ea",
-      "outfitTrim": "scarf"
+      "bevelStyle": "rounded",
+      "eyeColorPower": "#38bdf8",
+      "accentColor": "#0284c7",
+      "heroAccessory": {
+        "scarf": true
+      }
+    },
+    {
+      "id": "guard",
+      "name": "Captain Vane",
+      "presetId": "Police_Dark",
+      "outfit": "Police_Dark",
+      "hair": "Bacon_Brown",
+      "hatPath": "assets/accessories/hats/Security_Cap_30.glb",
+      "skinColor": "#C68659",
+      "archetype": "human",
+      "heightScale": 1.04,
+      "bevelStyle": "rounded",
+      "accentColor": "#1e3a8a"
     }
   ],
   "beats": [
     {
       "id": "beat_1",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.62,
-            3.25,
-            7.29
+            0,
+            3.6,
+            6.2
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            2.2,
+            -6.0
           ],
           "fov": 52
         },
         "end": {
           "pos": [
-            -1.08,
-            3.15,
-            6.55
+            0.3,
+            3.5,
+            5.8
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            2.2,
+            -6.0
           ],
           "fov": 52
         }
       },
-      "sceneProps": [
-        {
-          "type": "trophy_cup",
-          "position": [
-            -4.6,
-            0,
-            -5
-          ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
-        {
-          "type": "megaphone",
-          "position": [
-            4.6,
-            0,
-            -5
-          ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
-        {
-          "type": "camera",
-          "position": [
-            3.2,
-            0,
-            -6.8
-          ],
-          "scale": 1.2,
-          "color": "#18181b"
-        }
-      ],
+      "sceneProps": [],
+      "monsters": [],
+      "vfx": [],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
+          "rotY": 0.12,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "laugh",
-          "face": "laugh"
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
+          "rotY": 0.58,
           "pose": "idle",
           "face": "neutral"
         }
@@ -195,96 +203,67 @@
     },
     {
       "id": "beat_2",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.22,
-            3.15,
-            6.29
+            2.2,
+            2.6,
+            0.8
           ],
           "lookAt": [
-            3,
-            2.15,
-            -2
+            3.6,
+            1.6,
+            -4.5
           ],
-          "fov": 52
+          "fov": 46
         },
         "end": {
           "pos": [
-            1.89,
-            3.05,
-            5.7
+            2.5,
+            2.5,
+            0.4
           ],
           "lookAt": [
-            3,
-            2.15,
-            -2
+            3.6,
+            1.6,
+            -4.5
           ],
-          "fov": 52
+          "fov": 45
         }
       },
-      "sceneProps": [
-        {
-          "type": "trophy_cup",
-          "position": [
-            -4.6,
-            0,
-            -5
-          ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
-        {
-          "type": "megaphone",
-          "position": [
-            4.6,
-            0,
-            -5
-          ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
-        {
-          "type": "camera",
-          "position": [
-            3.2,
-            0,
-            -6.8
-          ],
-          "scale": 1.2,
-          "color": "#18181b"
-        }
-      ],
+      "sceneProps": [],
+      "monsters": [],
+      "vfx": [],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
-          "pose": "think",
+          "rotY": 0.12,
+          "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "talk",
-          "face": "smug"
+          "rotY": -0.62,
+          "pose": "point",
+          "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            0,
+            -3.6,
             0.04,
-            -5.6
+            -4.0
           ],
-          "rotY": 0,
+          "rotY": 0.58,
           "pose": "idle",
           "face": "neutral"
         }
@@ -292,775 +271,705 @@
     },
     {
       "id": "beat_3",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            -1.22,
-            3.15,
-            6.29
+            -2.2,
+            2.5,
+            1.0
           ],
           "lookAt": [
-            -3,
-            2.15,
-            -2
+            -3.6,
+            1.5,
+            -4.0
           ],
-          "fov": 52
+          "fov": 46
         },
         "end": {
           "pos": [
-            -1.89,
-            3.05,
-            5.7
+            -2.0,
+            2.5,
+            0.6
           ],
           "lookAt": [
-            -3,
-            2.15,
-            -2
+            -3.6,
+            1.5,
+            -4.0
           ],
-          "fov": 52
+          "fov": 45
         }
       },
-      "sceneProps": [
-        {
-          "type": "trophy_cup",
-          "position": [
-            -4.6,
-            0,
-            -5
-          ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
-        {
-          "type": "megaphone",
-          "position": [
-            4.6,
-            0,
-            -5
-          ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
-        {
-          "type": "camera",
-          "position": [
-            3.2,
-            0,
-            -6.8
-          ],
-          "scale": 1.2,
-          "color": "#18181b"
-        }
-      ],
+      "sceneProps": [],
+      "monsters": [],
+      "vfx": [],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -5.6
+            -2.5
           ],
-          "rotY": 0,
-          "pose": "idle",
-          "face": "neutral"
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "laugh",
-          "face": "laugh"
-        },
-        "ally": {
-          "pos": [
-            -3,
-            0.04,
-            -2
-          ],
-          "rotY": 0.52,
+          "rotY": -0.62,
           "pose": "talk",
-          "face": "simple"
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "talk",
+          "face": "shocked"
         }
       }
     },
     {
       "id": "beat_4",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.62,
-            3.25,
-            7.29
+            -0.5,
+            2.5,
+            2.8
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 46
         },
         "end": {
           "pos": [
-            -1.08,
-            3.15,
-            6.55
+            -0.2,
+            2.5,
+            2.4
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 45
         }
       },
-      "sceneProps": [
-        {
-          "type": "trophy_cup",
-          "position": [
-            -4.6,
-            0,
-            -5
-          ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
-        {
-          "type": "megaphone",
-          "position": [
-            4.6,
-            0,
-            -5
-          ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
-        {
-          "type": "camera",
-          "position": [
-            3.2,
-            0,
-            -6.8
-          ],
-          "scale": 1.2,
-          "color": "#18181b"
-        }
-      ],
+      "sceneProps": [],
+      "monsters": [],
+      "vfx": [],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
-          "pose": "point",
+          "rotY": 0.12,
+          "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
+          "rotY": -0.62,
           "pose": "talk",
-          "face": "confused"
+          "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
-          "pose": "nod",
-          "face": "happy"
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_5",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.62,
-            3.25,
-            7.29
+            2.2,
+            2.6,
+            0.8
           ],
           "lookAt": [
-            0,
-            2.15,
-            -1
+            3.6,
+            1.6,
+            -4.5
           ],
-          "fov": 52
+          "fov": 46
         },
         "end": {
           "pos": [
-            -1.08,
-            3.15,
-            6.55
+            2.5,
+            2.5,
+            0.4
           ],
           "lookAt": [
-            0,
-            2.15,
-            -1
+            3.6,
+            1.6,
+            -4.5
           ],
-          "fov": 52
+          "fov": 45
         }
       },
-      "sceneProps": [
-        {
-          "type": "trophy_cup",
-          "position": [
-            -4.6,
-            0,
-            -5
-          ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
-        {
-          "type": "megaphone",
-          "position": [
-            4.6,
-            0,
-            -5
-          ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
-        {
-          "type": "camera",
-          "position": [
-            3.2,
-            0,
-            -6.8
-          ],
-          "scale": 1.2,
-          "color": "#18181b"
-        }
-      ],
+      "sceneProps": [],
+      "monsters": [],
+      "vfx": [],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
-          "pose": "talk",
+          "rotY": 0.12,
+          "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "angry",
-          "face": "hmph"
+          "rotY": -0.62,
+          "pose": "point",
+          "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
+          "rotY": 0.58,
           "pose": "idle",
-          "face": "ohMy"
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_6",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.62,
-            3.25,
-            7.29
+            0,
+            3.6,
+            6.2
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            2.2,
+            -6.0
           ],
           "fov": 52
         },
         "end": {
           "pos": [
-            -1.08,
-            3.15,
-            6.55
+            0.3,
+            3.5,
+            5.8
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            2.2,
+            -6.0
           ],
           "fov": 52
         }
       },
       "sceneProps": [
         {
-          "type": "trophy_cup",
+          "type": "lava_cracks",
           "position": [
-            -4.6,
             0,
-            -5
+            0.04,
+            -5.5
           ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [],
+      "vfx": [
         {
-          "type": "megaphone",
+          "type": "floating_embers",
           "position": [
-            4.6,
             0,
-            -5
+            2.5,
+            -5.0
           ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
-        {
-          "type": "camera",
-          "position": [
-            3.2,
-            0,
-            -6.8
-          ],
-          "scale": 1.2,
-          "color": "#18181b"
+          "count": 45,
+          "color": "#f97316"
         }
       ],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
-          "pose": "talk",
+          "rotY": 0.12,
+          "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "scared",
-          "face": "shocked"
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
-          "pose": "laugh",
-          "face": "laugh"
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_7",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.62,
-            3.25,
-            7.29
+            -0.8,
+            1.6,
+            0.8
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            5.2,
+            -8.5
           ],
-          "fov": 52
+          "fov": 55
         },
         "end": {
           "pos": [
-            -1.08,
-            3.15,
-            6.55
+            -0.5,
+            1.8,
+            0.5
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            5.2,
+            -8.5
           ],
-          "fov": 52
+          "fov": 54
         }
       },
       "sceneProps": [
         {
-          "type": "trophy_cup",
+          "type": "lava_cracks",
           "position": [
-            -4.6,
             0,
-            -5
+            0.04,
+            -5.5
           ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
         {
-          "type": "megaphone",
+          "type": "calamity_titan",
           "position": [
-            4.6,
             0,
-            -5
+            0,
+            -8.5
           ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
+          "scale": 1.4,
+          "coreColor": "#ff4500",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
         {
-          "type": "camera",
+          "type": "floating_embers",
           "position": [
-            3.2,
             0,
-            -6.8
+            2.5,
+            -5.0
           ],
-          "scale": 1.2,
-          "color": "#18181b"
+          "count": 45,
+          "color": "#f97316"
         }
       ],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
+          "rotY": 0.12,
           "pose": "talk",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "shocked",
-          "face": "shocked"
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
-          "pose": "laugh",
-          "face": "laugh"
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_8",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.22,
-            3.15,
-            6.29
+            -2.2,
+            2.5,
+            1.0
           ],
           "lookAt": [
-            3,
-            2.15,
-            -2
+            -3.6,
+            1.5,
+            -4.0
           ],
-          "fov": 52
+          "fov": 46
         },
         "end": {
           "pos": [
-            1.89,
-            3.05,
-            5.7
+            -2.0,
+            2.5,
+            0.6
           ],
           "lookAt": [
-            3,
-            2.15,
-            -2
+            -3.6,
+            1.5,
+            -4.0
           ],
-          "fov": 52
+          "fov": 45
         }
       },
       "sceneProps": [
         {
-          "type": "trophy_cup",
+          "type": "lava_cracks",
           "position": [
-            -4.6,
             0,
-            -5
+            0.04,
+            -5.5
           ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
         {
-          "type": "megaphone",
+          "type": "calamity_titan",
           "position": [
-            4.6,
             0,
-            -5
+            0,
+            -8.5
           ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
+          "scale": 1.4,
+          "coreColor": "#ff4500",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
         {
-          "type": "camera",
+          "type": "floating_embers",
           "position": [
-            3.2,
             0,
-            -6.8
+            2.5,
+            -5.0
           ],
-          "scale": 1.2,
-          "color": "#18181b"
+          "count": 45,
+          "color": "#f97316"
         }
       ],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
-          "pose": "laugh",
-          "face": "laugh"
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "angry",
+          "rotY": -0.62,
+          "pose": "talk",
           "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
-          "pose": "idle",
-          "face": "ohMy"
+          "rotY": 0.58,
+          "pose": "talk",
+          "face": "shocked"
         }
       }
     },
     {
       "id": "beat_9",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.62,
-            3.25,
-            7.29
+            2.2,
+            2.6,
+            0.8
           ],
           "lookAt": [
-            0,
-            2.15,
-            -1
+            3.6,
+            1.6,
+            -4.5
           ],
-          "fov": 52
+          "fov": 46
         },
         "end": {
           "pos": [
-            -1.08,
-            3.15,
-            6.55
+            2.5,
+            2.5,
+            0.4
           ],
           "lookAt": [
-            0,
-            2.15,
-            -1
+            3.6,
+            1.6,
+            -4.5
           ],
-          "fov": 52
+          "fov": 45
         }
       },
       "sceneProps": [
         {
-          "type": "trophy_cup",
+          "type": "lava_cracks",
           "position": [
-            -4.6,
             0,
-            -5
+            0.04,
+            -5.5
           ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
         {
-          "type": "megaphone",
+          "type": "calamity_titan",
           "position": [
-            4.6,
             0,
-            -5
+            0,
+            -8.5
           ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
+          "scale": 1.4,
+          "coreColor": "#ff4500",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
         {
-          "type": "camera",
+          "type": "floating_embers",
           "position": [
-            3.2,
             0,
-            -6.8
+            2.5,
+            -5.0
           ],
-          "scale": 1.2,
-          "color": "#18181b"
+          "count": 45,
+          "color": "#f97316"
         }
       ],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
-          "pose": "talk",
+          "rotY": 0.12,
+          "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "scared",
-          "face": "shocked"
+          "rotY": -0.62,
+          "pose": "point",
+          "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
-          "pose": "laugh",
-          "face": "laugh"
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_10",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.22,
-            3.15,
-            6.29
+            -0.5,
+            2.5,
+            2.8
           ],
           "lookAt": [
-            3,
-            2.15,
-            -2
+            0,
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 46
         },
         "end": {
           "pos": [
-            1.89,
-            3.05,
-            5.7
+            -0.2,
+            2.5,
+            2.4
           ],
           "lookAt": [
-            3,
-            2.15,
-            -2
+            0,
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 45
         }
       },
       "sceneProps": [
         {
-          "type": "trophy_cup",
+          "type": "lava_cracks",
           "position": [
-            -4.6,
             0,
-            -5
+            0.04,
+            -5.5
           ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
         {
-          "type": "megaphone",
+          "type": "calamity_titan",
           "position": [
-            4.6,
             0,
-            -5
+            0,
+            -8.5
           ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
+          "scale": 1.4,
+          "coreColor": "#ff4500",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
         {
-          "type": "camera",
+          "type": "floating_embers",
           "position": [
-            3.2,
             0,
-            -6.8
+            2.5,
+            -5.0
           ],
-          "scale": 1.2,
-          "color": "#18181b"
+          "count": 45,
+          "color": "#f97316"
         }
       ],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
+          "rotY": 0.12,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "angry",
+          "rotY": -0.62,
+          "pose": "talk",
           "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
+          "rotY": 0.58,
           "pose": "idle",
           "face": "neutral"
         }
@@ -1068,680 +977,2408 @@
     },
     {
       "id": "beat_11",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.62,
-            3.25,
-            7.29
+            -0.5,
+            2.5,
+            2.8
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 46
         },
         "end": {
           "pos": [
-            -1.08,
-            3.15,
-            6.55
+            -0.2,
+            2.5,
+            2.4
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 45
         }
       },
       "sceneProps": [
         {
-          "type": "trophy_cup",
+          "type": "lava_cracks",
           "position": [
-            -4.6,
             0,
-            -5
+            0.04,
+            -5.5
           ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
         {
-          "type": "megaphone",
+          "type": "calamity_titan",
           "position": [
-            4.6,
             0,
-            -5
+            0,
+            -8.5
           ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
+          "scale": 1.4,
+          "coreColor": "#ff4500",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
         {
-          "type": "camera",
+          "type": "floating_embers",
           "position": [
-            3.2,
             0,
-            -6.8
+            2.5,
+            -5.0
           ],
-          "scale": 1.2,
-          "color": "#18181b"
+          "count": 45,
+          "color": "#f97316"
         }
       ],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
+          "rotY": 0.12,
           "pose": "talk",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "ally": {
-          "pos": [
-            -3,
-            0.04,
-            -2
-          ],
-          "rotY": 0.52,
-          "pose": "laugh",
-          "face": "laugh"
-        }
-      }
-    },
-    {
-      "id": "beat_12",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
-      "camera": {
-        "start": {
-          "pos": [
-            -1.22,
-            3.15,
-            6.29
-          ],
-          "lookAt": [
-            -3,
-            2.15,
-            -2
-          ],
-          "fov": 52
-        },
-        "end": {
-          "pos": [
-            -1.89,
-            3.05,
-            5.7
-          ],
-          "lookAt": [
-            -3,
-            2.15,
-            -2
-          ],
-          "fov": 52
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "trophy_cup",
-          "position": [
-            -4.6,
-            0,
-            -5
-          ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
-        {
-          "type": "megaphone",
-          "position": [
-            4.6,
-            0,
-            -5
-          ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
-        {
-          "type": "camera",
-          "position": [
-            3.2,
-            0,
-            -6.8
-          ],
-          "scale": 1.2,
-          "color": "#18181b"
-        }
-      ],
-      "actors": {
-        "mc": {
-          "pos": [
-            0,
-            0.04,
-            -1
-          ],
-          "rotY": 0.08,
-          "pose": "nod",
-          "face": "calmSmile"
-        },
-        "rival": {
-          "pos": [
-            3,
-            0.04,
-            -2
-          ],
-          "rotY": -0.52,
-          "pose": "scared",
-          "face": "shocked"
-        },
-        "ally": {
-          "pos": [
-            -3,
-            0.04,
-            -2
-          ],
-          "rotY": 0.52,
+          "rotY": -0.62,
           "pose": "talk",
-          "face": "happy"
-        }
-      }
-    },
-    {
-      "id": "beat_13",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
-      "camera": {
-        "start": {
-          "pos": [
-            1.22,
-            3.15,
-            6.29
-          ],
-          "lookAt": [
-            3,
-            2.15,
-            -2
-          ],
-          "fov": 52
+          "face": "angry"
         },
-        "end": {
+        "rhea": {
           "pos": [
-            1.89,
-            3.05,
-            5.7
-          ],
-          "lookAt": [
-            3,
-            2.15,
-            -2
-          ],
-          "fov": 52
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "trophy_cup",
-          "position": [
-            -4.6,
-            0,
-            -5
-          ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
-        {
-          "type": "megaphone",
-          "position": [
-            4.6,
-            0,
-            -5
-          ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
-        {
-          "type": "camera",
-          "position": [
-            3.2,
-            0,
-            -6.8
-          ],
-          "scale": 1.2,
-          "color": "#18181b"
-        }
-      ],
-      "actors": {
-        "mc": {
-          "pos": [
-            0,
+            -3.6,
             0.04,
-            -1
+            -4.0
           ],
-          "rotY": 0.08,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "rival": {
-          "pos": [
-            3,
-            0.04,
-            -2
-          ],
-          "rotY": -0.52,
-          "pose": "sad",
-          "face": "tired"
-        },
-        "ally": {
-          "pos": [
-            -3,
-            0.04,
-            -2
-          ],
-          "rotY": 0.52,
+          "rotY": 0.58,
           "pose": "idle",
           "face": "neutral"
         }
       }
     },
     {
-      "id": "beat_14",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "id": "beat_12",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.62,
-            3.25,
-            7.29
+            -0.8,
+            1.6,
+            0.8
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            5.2,
+            -8.5
           ],
-          "fov": 52
+          "fov": 55
         },
         "end": {
           "pos": [
-            -1.08,
-            3.15,
-            6.55
+            -0.5,
+            1.8,
+            0.5
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            5.2,
+            -8.5
           ],
-          "fov": 52
+          "fov": 54
         }
       },
       "sceneProps": [
         {
-          "type": "trophy_cup",
+          "type": "lava_cracks",
           "position": [
-            -4.6,
             0,
-            -5
+            0.04,
+            -5.5
           ],
-          "scale": 1.5,
-          "color": "#facc15"
-        },
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
         {
-          "type": "megaphone",
+          "type": "calamity_titan",
           "position": [
-            4.6,
             0,
-            -5
+            0,
+            -8.5
           ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
+          "scale": 1.4,
+          "coreColor": "#ff4500",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
         {
-          "type": "camera",
+          "type": "floating_embers",
           "position": [
-            3.2,
             0,
-            -6.8
+            2.5,
+            -5.0
           ],
-          "scale": 1.2,
-          "color": "#18181b"
+          "count": 45,
+          "color": "#f97316"
         }
       ],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
-          "pose": "talk",
+          "rotY": 0.12,
+          "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
+          "rotY": -0.62,
           "pose": "talk",
-          "face": "confused"
+          "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
-          "pose": "shocked",
-          "face": "ohMy"
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_13",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -2.2,
+            2.5,
+            1.0
+          ],
+          "lookAt": [
+            -3.6,
+            1.5,
+            -4.0
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -2.0,
+            2.5,
+            0.6
+          ],
+          "lookAt": [
+            -3.6,
+            1.5,
+            -4.0
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "lava_cracks",
+          "position": [
+            0,
+            0.04,
+            -5.5
+          ],
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
+        {
+          "type": "calamity_titan",
+          "position": [
+            0,
+            0,
+            -8.5
+          ],
+          "scale": 1.4,
+          "coreColor": "#ff4500",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
+        }
+      ],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "talk",
+          "face": "shocked"
+        }
+      }
+    },
+    {
+      "id": "beat_14",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.5,
+            2.5,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.5,
+            2.4
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "lava_cracks",
+          "position": [
+            0,
+            0.04,
+            -5.5
+          ],
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
+        {
+          "type": "calamity_titan",
+          "position": [
+            0,
+            0,
+            -8.5
+          ],
+          "scale": 1.4,
+          "coreColor": "#ff4500",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
+        }
+      ],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_15",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.62,
-            3.25,
-            7.29
+            -0.5,
+            2.5,
+            2.8
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 46
         },
         "end": {
           "pos": [
-            -1.08,
-            3.15,
-            6.55
+            -0.2,
+            2.5,
+            2.4
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 45
         }
       },
       "sceneProps": [
         {
-          "type": "trophy_cup",
+          "type": "lava_cracks",
           "position": [
-            -4.6,
             0,
-            -5
+            0.04,
+            -5.5
           ],
-          "scale": 1.5,
-          "color": "#facc15"
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
+        {
+          "type": "calamity_titan",
+          "position": [
+            0,
+            0,
+            -8.5
+          ],
+          "scale": 1.4,
+          "coreColor": "#ff4500",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
         },
         {
-          "type": "megaphone",
+          "type": "magic_sigil",
           "position": [
-            4.6,
             0,
-            -5
+            0.1,
+            -8.5
           ],
-          "scale": 1,
-          "color": "#ef4444"
-        },
-        {
-          "type": "camera",
-          "position": [
-            3.2,
-            0,
-            -6.8
-          ],
-          "scale": 1.2,
-          "color": "#18181b"
+          "radius": 4.5,
+          "color": "#38bdf8"
         }
       ],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
+          "rotY": 0.12,
           "pose": "talk",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "scared",
-          "face": "shocked"
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
-          "pose": "laugh",
-          "face": "laugh"
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_16",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.22,
-            3.15,
-            6.29
+            -0.5,
+            2.5,
+            2.8
           ],
           "lookAt": [
-            3,
-            2.15,
-            -2
+            0,
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 46
         },
         "end": {
           "pos": [
-            1.89,
-            3.05,
-            5.7
+            -0.2,
+            2.5,
+            2.4
           ],
           "lookAt": [
-            3,
-            2.15,
-            -2
+            0,
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 45
         }
       },
       "sceneProps": [
         {
-          "type": "trophy_cup",
+          "type": "lava_cracks",
           "position": [
-            -4.6,
             0,
-            -5
+            0.04,
+            -5.5
           ],
-          "scale": 1.5,
-          "color": "#facc15"
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
+        {
+          "type": "calamity_titan",
+          "position": [
+            0,
+            0,
+            -8.5
+          ],
+          "scale": 1.4,
+          "coreColor": "#ff4500",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
         },
         {
-          "type": "megaphone",
+          "type": "magic_sigil",
           "position": [
-            4.6,
             0,
-            -5
+            0.1,
+            -8.5
           ],
-          "scale": 1,
-          "color": "#ef4444"
+          "radius": 4.5,
+          "color": "#38bdf8"
         },
         {
-          "type": "camera",
-          "position": [
+          "type": "lightning",
+          "start": [
+            0,
+            4.0,
+            -11.0
+          ],
+          "end": [
+            0,
             3.2,
-            0,
-            -6.8
+            -8.5
           ],
-          "scale": 1.2,
-          "color": "#18181b"
+          "color": "#38bdf8"
         }
       ],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
-          "pose": "laugh",
+          "rotY": 0.12,
+          "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
+          "rotY": -0.62,
           "pose": "talk",
-          "face": "confused"
+          "face": "angry"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
-          "pose": "laugh",
-          "face": "laugh"
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_17",
-      "location": "CafeteriaInterior_RainyStorm",
-      "mood": "day",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
-            1.62,
-            3.25,
-            7.29
+            -0.5,
+            2.5,
+            2.8
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 46
         },
         "end": {
           "pos": [
-            -1.08,
-            3.15,
-            6.55
+            -0.2,
+            2.5,
+            2.4
           ],
           "lookAt": [
             0,
-            2.15,
-            -1
+            1.6,
+            -2.5
           ],
-          "fov": 52
+          "fov": 45
         }
       },
       "sceneProps": [
         {
-          "type": "trophy_cup",
+          "type": "lava_cracks",
           "position": [
-            -4.6,
             0,
-            -5
+            0.04,
+            -5.5
           ],
-          "scale": 1.5,
-          "color": "#facc15"
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
+        {
+          "type": "calamity_titan",
+          "position": [
+            0,
+            0,
+            -8.5
+          ],
+          "scale": 1.4,
+          "coreColor": "#facc15",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
         },
         {
-          "type": "megaphone",
+          "type": "magic_sigil",
           "position": [
-            4.6,
             0,
-            -5
+            0.1,
+            -8.5
           ],
-          "scale": 1,
-          "color": "#ef4444"
+          "radius": 4.5,
+          "color": "#38bdf8"
         },
         {
-          "type": "camera",
-          "position": [
+          "type": "lightning",
+          "start": [
+            0,
+            4.0,
+            -11.0
+          ],
+          "end": [
+            0,
             3.2,
-            0,
-            -6.8
+            -8.5
           ],
-          "scale": 1.2,
-          "color": "#18181b"
+          "color": "#38bdf8"
         }
       ],
       "actors": {
-        "mc": {
+        "kaelen": {
           "pos": [
             0,
             0.04,
-            -1
+            -2.5
           ],
-          "rotY": 0.08,
-          "pose": "walk",
+          "rotY": 0.12,
+          "pose": "talk",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_18",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.5,
+            2.5,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.5,
+            2.4
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "lava_cracks",
+          "position": [
+            0,
+            0.04,
+            -5.5
+          ],
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
+        {
+          "type": "calamity_titan",
+          "position": [
+            0,
+            0,
+            -8.5
+          ],
+          "scale": 1.4,
+          "coreColor": "#facc15",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
+        }
+      ],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_19",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            2.2,
+            2.6,
+            0.8
+          ],
+          "lookAt": [
+            3.6,
+            1.6,
+            -4.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            2.5,
+            2.5,
+            0.4
+          ],
+          "lookAt": [
+            3.6,
+            1.6,
+            -4.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "lava_cracks",
+          "position": [
+            0,
+            0.04,
+            -5.5
+          ],
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
+        }
+      ],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rival": {
+        "kane": {
           "pos": [
-            3,
+            3.6,
             0.04,
-            -2
+            -4.5
           ],
-          "rotY": -0.52,
-          "pose": "idle",
-          "face": "simple"
+          "rotY": -0.62,
+          "pose": "point",
+          "face": "shocked"
         },
-        "ally": {
+        "rhea": {
           "pos": [
-            -3,
+            -3.6,
             0.04,
-            -2
+            -4.0
           ],
-          "rotY": 0.52,
-          "pose": "wave",
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_20",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.8,
+            1.6,
+            0.8
+          ],
+          "lookAt": [
+            0,
+            5.2,
+            -8.5
+          ],
+          "fov": 55
+        },
+        "end": {
+          "pos": [
+            -0.5,
+            1.8,
+            0.5
+          ],
+          "lookAt": [
+            0,
+            5.2,
+            -8.5
+          ],
+          "fov": 54
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "lava_cracks",
+          "position": [
+            0,
+            0.04,
+            -5.5
+          ],
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
+        {
+          "type": "calamity_titan",
+          "position": [
+            0,
+            0,
+            -8.5
+          ],
+          "scale": 1.4,
+          "coreColor": "#facc15",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
+        }
+      ],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_21",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.5,
+            2.5,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.5,
+            2.4
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "lava_cracks",
+          "position": [
+            0,
+            0.04,
+            -5.5
+          ],
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [
+        {
+          "type": "calamity_titan",
+          "position": [
+            0,
+            0,
+            -8.5
+          ],
+          "scale": 1.4,
+          "coreColor": "#facc15",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
+        }
+      ],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "talk",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_22",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.5,
+            2.5,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.5,
+            2.4
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "lava_cracks",
+          "position": [
+            0,
+            0.04,
+            -5.5
+          ],
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
+        }
+      ],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_23",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            2.2,
+            2.6,
+            0.8
+          ],
+          "lookAt": [
+            3.6,
+            1.6,
+            -4.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            2.5,
+            2.5,
+            0.4
+          ],
+          "lookAt": [
+            3.6,
+            1.6,
+            -4.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "lava_cracks",
+          "position": [
+            0,
+            0.04,
+            -5.5
+          ],
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
+        }
+      ],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "scared",
+          "face": "shocked"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_24",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.5,
+            2.5,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.5,
+            2.4
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "lava_cracks",
+          "position": [
+            0,
+            0.04,
+            -5.5
+          ],
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
+        }
+      ],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_25",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.5,
+            2.5,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.5,
+            2.4
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "lava_cracks",
+          "position": [
+            0,
+            0.04,
+            -5.5
+          ],
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
+        }
+      ],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "talk",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_26",
+      "location": "VIPLounge_Sunset",
+      "mood": "sunset",
+      "camera": {
+        "start": {
+          "pos": [
+            1.2,
+            2.6,
+            2.5
+          ],
+          "lookAt": [
+            3.2,
+            1.6,
+            -2.0
+          ],
+          "fov": 48
+        },
+        "end": {
+          "pos": [
+            1.5,
+            2.5,
+            2.0
+          ],
+          "lookAt": [
+            3.2,
+            1.6,
+            -2.0
+          ],
+          "fov": 48
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "lava_cracks",
+          "position": [
+            0,
+            0.04,
+            -5.5
+          ],
+          "scale": 2.2,
+          "color": "#ff4500"
+        }
+      ],
+      "monsters": [],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "position": [
+            0,
+            2.5,
+            -5.0
+          ],
+          "count": 45,
+          "color": "#f97316"
+        }
+      ],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "guard": {
+          "pos": [
+            3.6,
+            0.04,
+            -1.8
+          ],
+          "rotY": -0.15,
+          "pose": "point",
+          "face": "angry"
+        }
+      }
+    },
+    {
+      "id": "beat_27",
+      "location": "VIPLounge_Sunset",
+      "mood": "sunset",
+      "camera": {
+        "start": {
+          "pos": [
+            -2.2,
+            2.5,
+            1.0
+          ],
+          "lookAt": [
+            -3.6,
+            1.5,
+            -4.0
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -2.0,
+            2.5,
+            0.6
+          ],
+          "lookAt": [
+            -3.6,
+            1.5,
+            -4.0
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [],
+      "monsters": [],
+      "vfx": [],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "talk",
           "face": "happy"
+        }
+      }
+    },
+    {
+      "id": "beat_28",
+      "location": "VIPLounge_Sunset",
+      "mood": "sunset",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.5,
+            2.5,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.5,
+            2.4
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [],
+      "monsters": [],
+      "vfx": [],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_29",
+      "location": "VIPLounge_Sunset",
+      "mood": "sunset",
+      "camera": {
+        "start": {
+          "pos": [
+            1.2,
+            2.6,
+            2.5
+          ],
+          "lookAt": [
+            3.2,
+            1.6,
+            -2.0
+          ],
+          "fov": 48
+        },
+        "end": {
+          "pos": [
+            1.5,
+            2.5,
+            2.0
+          ],
+          "lookAt": [
+            3.2,
+            1.6,
+            -2.0
+          ],
+          "fov": 48
+        }
+      },
+      "sceneProps": [],
+      "monsters": [],
+      "vfx": [],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "guard": {
+          "pos": [
+            3.6,
+            0.04,
+            -1.8
+          ],
+          "rotY": -0.15,
+          "pose": "point",
+          "face": "angry"
+        }
+      }
+    },
+    {
+      "id": "beat_30",
+      "location": "VIPLounge_Sunset",
+      "mood": "sunset",
+      "camera": {
+        "start": {
+          "pos": [
+            1.2,
+            2.6,
+            2.5
+          ],
+          "lookAt": [
+            3.2,
+            1.6,
+            -2.0
+          ],
+          "fov": 48
+        },
+        "end": {
+          "pos": [
+            1.5,
+            2.5,
+            2.0
+          ],
+          "lookAt": [
+            3.2,
+            1.6,
+            -2.0
+          ],
+          "fov": 48
+        }
+      },
+      "sceneProps": [],
+      "monsters": [],
+      "vfx": [],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "sad",
+          "face": "crying"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "guard": {
+          "pos": [
+            3.6,
+            0.04,
+            -1.8
+          ],
+          "rotY": -0.15,
+          "pose": "point",
+          "face": "angry"
+        }
+      }
+    },
+    {
+      "id": "beat_31",
+      "location": "VIPLounge_Sunset",
+      "mood": "sunset",
+      "camera": {
+        "start": {
+          "pos": [
+            1.2,
+            2.6,
+            2.5
+          ],
+          "lookAt": [
+            3.2,
+            1.6,
+            -2.0
+          ],
+          "fov": 48
+        },
+        "end": {
+          "pos": [
+            1.5,
+            2.5,
+            2.0
+          ],
+          "lookAt": [
+            3.2,
+            1.6,
+            -2.0
+          ],
+          "fov": 48
+        }
+      },
+      "sceneProps": [],
+      "monsters": [],
+      "vfx": [],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "talk",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "sad",
+          "face": "crying"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "guard": {
+          "pos": [
+            3.6,
+            0.04,
+            -1.8
+          ],
+          "rotY": -0.15,
+          "pose": "point",
+          "face": "angry"
+        }
+      }
+    },
+    {
+      "id": "beat_32",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.5,
+            2.5,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.5,
+            2.4
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [],
+      "monsters": [
+        {
+          "type": "calamity_titan",
+          "position": [
+            0,
+            0,
+            -8.5
+          ],
+          "scale": 1.4,
+          "coreColor": "#facc15",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_33",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.5,
+            2.5,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.5,
+            2.4
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [],
+      "monsters": [
+        {
+          "type": "calamity_titan",
+          "position": [
+            0,
+            0,
+            -8.5
+          ],
+          "scale": 1.4,
+          "coreColor": "#facc15",
+          "armorColor": "#1c1917",
+          "crown": true
+        }
+      ],
+      "vfx": [],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "talk",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_34",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.5,
+            2.5,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.5,
+            2.4
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "crown",
+          "position": [
+            0,
+            2.3,
+            -2.5
+          ],
+          "scale": 0.85,
+          "color": "#facc15"
+        }
+      ],
+      "monsters": [],
+      "vfx": [],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "yeah",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "wave",
+          "face": "bigSmile"
+        }
+      }
+    },
+    {
+      "id": "beat_35",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            2.2,
+            2.6,
+            0.8
+          ],
+          "lookAt": [
+            3.6,
+            1.6,
+            -4.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            2.5,
+            2.5,
+            0.4
+          ],
+          "lookAt": [
+            3.6,
+            1.6,
+            -4.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "crown",
+          "position": [
+            0,
+            2.3,
+            -2.5
+          ],
+          "scale": 0.85,
+          "color": "#facc15"
+        }
+      ],
+      "monsters": [],
+      "vfx": [],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "scared",
+          "face": "shocked"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_36",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.5,
+            2.5,
+            2.8
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.5,
+            2.4
+          ],
+          "lookAt": [
+            0,
+            1.6,
+            -2.5
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "crown",
+          "position": [
+            0,
+            2.3,
+            -2.5
+          ],
+          "scale": 0.85,
+          "color": "#facc15"
+        }
+      ],
+      "monsters": [],
+      "vfx": [],
+      "actors": {
+        "kaelen": {
+          "pos": [
+            0,
+            0.04,
+            -2.5
+          ],
+          "rotY": 0.12,
+          "pose": "yeah",
+          "face": "smug"
+        },
+        "kane": {
+          "pos": [
+            3.6,
+            0.04,
+            -4.5
+          ],
+          "rotY": -0.62,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "rhea": {
+          "pos": [
+            -3.6,
+            0.04,
+            -4.0
+          ],
+          "rotY": 0.58,
+          "pose": "wave",
+          "face": "bigSmile"
         }
       }
     }
