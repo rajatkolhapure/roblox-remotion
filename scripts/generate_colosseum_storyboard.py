@@ -282,12 +282,12 @@ for idx, b in enumerate(beat_timings):
             "color": "#facc15"
         })
 
-    location = "VIPLounge_Sunset" if idx in range(25, 31) else "SchoolBasement_Night"
+    location = "SchoolBasement_Night"
 
     beat_spec = {
         "id": b_id,
         "location": location,
-        "mood": "sunset" if "Sunset" in location else "night",
+        "mood": "night",
         "camera": cam,
         "sceneProps": beat_props,
         "monsters": monsters,

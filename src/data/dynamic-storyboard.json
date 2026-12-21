@@ -2515,8 +2515,8 @@
     },
     {
       "id": "beat_26",
-      "location": "VIPLounge_Sunset",
-      "mood": "sunset",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
@@ -2615,8 +2615,8 @@
     },
     {
       "id": "beat_27",
-      "location": "VIPLounge_Sunset",
-      "mood": "sunset",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
@@ -2683,8 +2683,8 @@
     },
     {
       "id": "beat_28",
-      "location": "VIPLounge_Sunset",
-      "mood": "sunset",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
@@ -2751,8 +2751,8 @@
     },
     {
       "id": "beat_29",
-      "location": "VIPLounge_Sunset",
-      "mood": "sunset",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
@@ -2829,8 +2829,8 @@
     },
     {
       "id": "beat_30",
-      "location": "VIPLounge_Sunset",
-      "mood": "sunset",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
@@ -2907,8 +2907,8 @@
     },
     {
       "id": "beat_31",
-      "location": "VIPLounge_Sunset",
-      "mood": "sunset",
+      "location": "SchoolBasement_Night",
+      "mood": "night",
       "camera": {
         "start": {
           "pos": [
