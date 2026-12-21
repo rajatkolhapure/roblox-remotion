@@ -1,144 +1,296 @@
 {
-  "title": "The Cafeteria Blush Bet",
-  "captionStyle": "bold_yellow",
-  "timeOfDay": "day",
+  "title": "Guildmaster Kane Trapped Me Inside The Molten Colosseum",
+  "captionStyle": "classic_pop",
+  "timeOfDay": "sunset",
   "voiceStyle": "am_adam_helium",
-  "storyTone": "funny_savage",
+  "storyTone": "dramatic_twist",
   "cameraStyle": "dynamic",
   "beats": [
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "mc",
-      "text": "She bet me this trophy I could not make her blush.",
+      "speaker": "kaelen",
+      "text": "Guildmaster Kane locked me inside his Molten Colosseum for cheating.",
       "sfx": "boom",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_2",
-      "scene": "escalation",
-      "speaker": "rival",
-      "text": "Keep dreaming, Elena. That trophy stays in my locker forever.",
-      "sfx": "tick",
+      "scene": "hook",
+      "speaker": "kane",
+      "text": "Hand over your gold insignia, Kaelen, or get incinerated right now!",
+      "sfx": "alarm",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_3",
-      "scene": "escalation",
-      "speaker": "ally",
-      "text": "She is totally going to lose this one. She has no plan.",
-      "sfx": "pop",
-      "pitchBoost": 1
+      "scene": "hook",
+      "speaker": "rhea",
+      "text": "Kaelen, do not do it! He shut down all the emergency exits!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_4",
       "scene": "escalation",
-      "speaker": "mc",
-      "text": "Zoe, grab the camera. It is showtime for the cafeteria crowd.",
-      "sfx": "chime",
+      "speaker": "kaelen",
+      "text": "I did not even flinch. I just checked my wrist chronometer.",
+      "sfx": "tick",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "mc",
-      "text": "Pierre, you think you are smooth? Watch this.",
+      "speaker": "kane",
+      "text": "You think this is a joke? Release the Calamity Titan!",
       "sfx": "siren_short",
-      "pitchBoost": 1.04
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "mc",
-      "text": "I am lifting the megaphone to project the truth.",
-      "sfx": "siren_full",
+      "speaker": "kaelen",
+      "text": "The entire arena floor fractured into glowing molten lava cracks.",
+      "sfx": "thud",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_7",
-      "scene": "twist",
-      "speaker": "mc",
-      "text": "Everyone listen up! Pierre has a crush on the cafeteria lady!",
+      "scene": "escalation",
+      "speaker": "kaelen",
+      "text": "A forty foot armored Calamity Titan rose from the volcanic abyss.",
       "sfx": "boom",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_8",
-      "scene": "twist",
-      "speaker": "rival",
-      "text": "What? No! Stop that right now, Elena!",
-      "sfx": "alarm",
-      "pitchBoost": 0.96
+      "scene": "escalation",
+      "speaker": "rhea",
+      "text": "The spectators are running for their lives! Move, Kaelen, move!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_9",
-      "scene": "twist",
-      "speaker": "mc",
-      "text": "I have the photo right here, guys!",
-      "sfx": "pop",
-      "pitchBoost": 1.04
-    },
-    {
-      "id": "beat_10",
-      "scene": "confrontation",
-      "speaker": "rival",
-      "text": "My face is burning. Give me that camera!",
-      "sfx": "thud",
+      "scene": "escalation",
+      "speaker": "kane",
+      "text": "No one survives my beast! Your guild career ends today, boy!",
+      "sfx": "chime",
       "pitchBoost": 0.96
     },
     {
+      "id": "beat_10",
+      "scene": "escalation",
+      "speaker": "kaelen",
+      "text": "Kane forgot one fatal detail about this colosseum fortress.",
+      "sfx": "tick",
+      "pitchBoost": 1.04
+    },
+    {
       "id": "beat_11",
-      "scene": "confrontation",
-      "speaker": "mc",
-      "text": "You are blushing redder than this megaphone, Pierre.",
+      "scene": "escalation",
+      "speaker": "kaelen",
+      "text": "I engineered the Molten Anvil Core that powers its magnetic generators.",
       "sfx": "scan",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_12",
-      "scene": "confrontation",
-      "speaker": "ally",
-      "text": "He is totally bright red! Elena, you actually did it!",
-      "sfx": "chime",
-      "pitchBoost": 1
+      "scene": "stakes",
+      "speaker": "kaelen",
+      "text": "The Titan swung a mountain sized obsidian fist straight at my head.",
+      "sfx": "thud",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_13",
-      "scene": "payoff",
-      "speaker": "rival",
-      "text": "Fine, you win. Take the trophy and get out of here.",
-      "sfx": "soft_drop",
-      "pitchBoost": 0.96
+      "scene": "stakes",
+      "speaker": "rhea",
+      "text": "Dodge left! The thermal shockwave will vaporize the entire sector!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_14",
-      "scene": "payoff",
-      "speaker": "mc",
-      "text": "I do not want the trophy, Pierre.",
-      "sfx": "tick",
+      "scene": "stakes",
+      "speaker": "kaelen",
+      "text": "I stayed completely still and snapped my fingers at the core relay.",
+      "sfx": "pop",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_15",
-      "scene": "payoff",
-      "speaker": "mc",
-      "text": "I just wanted to see if you would ever smile at me.",
-      "sfx": "chime",
+      "scene": "stakes",
+      "speaker": "kaelen",
+      "text": "A massive glowing magic sigil ignited across the arena stone.",
+      "sfx": "boom",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_16",
-      "scene": "payoff",
-      "speaker": "rival",
-      "text": "Wait, were you flirting the whole time?",
-      "sfx": "pop",
-      "pitchBoost": 0.96
+      "scene": "stakes",
+      "speaker": "kaelen",
+      "text": "Twin bolts of azure lightning surged directly into the Titan's chest plate.",
+      "sfx": "siren_full",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_17",
-      "scene": "payoff",
-      "speaker": "mc",
-      "text": "Maybe. See you at prom, loser.",
+      "scene": "stakes",
+      "speaker": "kaelen",
+      "text": "Its burning red eyes turned brilliant gold, freezing completely in place.",
+      "sfx": "scan",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_18",
+      "scene": "twist",
+      "speaker": "kaelen",
+      "text": "Kane dropped his goblet over the VIP railing in utter shock.",
+      "sfx": "soft_drop",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_19",
+      "scene": "twist",
+      "speaker": "kane",
+      "text": "IMPOSSIBLE! Attack him, you brainless beast! SQUASH HIM!",
+      "sfx": "alarm_mayor",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_20",
+      "scene": "twist",
+      "speaker": "kaelen",
+      "text": "The Calamity Titan slowly bowed its horned head to my command.",
+      "sfx": "tick",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_21",
+      "scene": "twist",
+      "speaker": "kaelen",
+      "text": "You bought black market military tech, Kane. You never owned it.",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_22",
+      "scene": "twist",
+      "speaker": "kaelen",
+      "text": "And you never bothered to change the master administrator passcode.",
+      "sfx": "siren_short",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_23",
+      "scene": "twist",
+      "speaker": "kane",
+      "text": "Security override! Lockdown the arena! Kill all broadcast frequencies!",
+      "sfx": "warn_beep",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_24",
+      "scene": "climax",
+      "speaker": "kaelen",
+      "text": "The Molten Anvil Core spun into high velocity overdrive mode.",
+      "sfx": "boom",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_25",
+      "scene": "climax",
+      "speaker": "kaelen",
+      "text": "Heavy blast gates slammed down, sealing Kane inside his private balcony.",
+      "sfx": "scan",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_26",
+      "scene": "climax",
+      "speaker": "kane",
+      "text": "Open this door! I am the Guildmaster! You cannot lock me in!",
+      "sfx": "thud",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_27",
+      "scene": "climax",
+      "speaker": "rhea",
+      "text": "Too late, Kane! The High Council is watching your live feed right now!",
+      "sfx": "chime",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "beat_28",
+      "scene": "climax",
+      "speaker": "kaelen",
+      "text": "Every screen in the metropolis broadcast his illegal beast breeding logs.",
+      "sfx": "pop",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_29",
+      "scene": "climax",
+      "speaker": "guard",
+      "text": "Drop your master key, Kane! By Council decree, you are under arrest!",
+      "sfx": "siren_full",
+      "pitchBoost": 0.94
+    },
+    {
+      "id": "beat_30",
+      "scene": "climax",
+      "speaker": "kane",
+      "text": "You do not understand! This guild will crumble without my fortune!",
+      "sfx": "warn_beep",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_31",
+      "scene": "finale",
+      "speaker": "kaelen",
+      "text": "Heavy energy cuffs snapped shut, dragging Kane down the marble steps.",
+      "sfx": "cuffs",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_32",
+      "scene": "finale",
+      "speaker": "kaelen",
+      "text": "The Calamity Titan knelt down and offered me its armored hand.",
+      "sfx": "thud",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_33",
+      "scene": "finale",
+      "speaker": "kaelen",
+      "text": "I stepped onto its palm, ascending effortlessly to the upper pavilion.",
+      "sfx": "finale_swell",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_34",
+      "scene": "finale",
+      "speaker": "rhea",
+      "text": "Rhea held up the golden Guildmaster crown with a knowing grin.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "beat_35",
+      "scene": "finale",
+      "speaker": "kane",
+      "text": "Kane glared through the bars: You will never control this guild, rookie!",
+      "sfx": "soft_drop",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_36",
+      "scene": "finale",
+      "speaker": "kaelen",
+      "text": "I placed the crown on my head: I am not controlling it. I am replacing you.",
       "sfx": "finale_swell",
       "pitchBoost": 1.04
     }

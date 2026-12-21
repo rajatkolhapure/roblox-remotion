@@ -126,5 +126,22 @@
       "human"
     ],
     "title": "I Knew She Was Lying The Moment She Blinked"
+  },
+  {
+    "timestamp": "2026-12-21T20:45:00.000Z",
+    "genre": "action_heist",
+    "startLocation": "CyberNeonArena_Sunset",
+    "locationsUsed": [
+      "CyberNeonArena_Sunset",
+      "VIPLounge_Sunset"
+    ],
+    "presetsUsed": [
+      "Hero_GoldEye_Prodigy",
+      "Hero_BlueEye_Academy"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Guildmaster Kane Trapped Me Inside The Molten Colosseum"
   }
 ]

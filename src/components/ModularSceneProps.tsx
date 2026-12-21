@@ -18,6 +18,7 @@ import {
   SimplePiano,
   ShopStall,
 } from './HeroStoryObjects';
+import {MoltenAnvilCore} from './MoltenAnvilCore';
 
 export type HeroModularPropType =
   | 'haystack_mountain'
@@ -27,7 +28,8 @@ export type HeroModularPropType =
   | 'glowing_needle'
   | 'pitchfork'
   | 'simple_piano'
-  | 'shop_stall';
+  | 'shop_stall'
+  | 'molten_anvil_core';
 
 export type ModularPropType =
   | StoryPropType
@@ -76,6 +78,7 @@ export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
   'pitchfork',
   'simple_piano',
   'shop_stall',
+  'molten_anvil_core',
 ];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
@@ -656,6 +659,17 @@ const renderHeroModularProp = (spec: ModularPropSpec, key: string) => {
           scale={sc}
           title={spec.label || 'HAY SHOP'}
           accentColor={spec.color || '#f59e0b'}
+        />
+      );
+    case 'molten_anvil_core':
+      return (
+        <MoltenAnvilCore
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          coreColor={spec.color || '#ff4500'}
+          plasmaGlow={spec.label || '#facc15'}
         />
       );
     default:
