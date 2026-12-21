@@ -110,5 +110,21 @@
       "human"
     ],
     "title": "My Best Friend Tried To Sabotage My Reputation"
+  },
+  {
+    "timestamp": "2026-12-21T06:50:34.089Z",
+    "genre": "mystery_thriller",
+    "startLocation": "MansionInterior_Night",
+    "locationsUsed": [
+      "MansionInterior_Night"
+    ],
+    "presetsUsed": [
+      "Lab_Genius_Ada",
+      "Neon_Streamer_Zed"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "I Knew She Was Lying The Moment She Blinked"
   }
 ]
