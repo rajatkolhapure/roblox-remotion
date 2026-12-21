@@ -48,6 +48,11 @@ on:
         type: boolean
         required: false
         default: false
+      use_committed_story:
+        description: 'Skip Gemini story gen & Kokoro TTS; render/upload the story, storyboard, audio, and custom 3D code committed on the checked-out ref'
+        type: boolean
+        required: false
+        default: false
       options_json:
         description: 'Optional JSON for character_count, camera_style, ending_style, reuse_run_id'
         type: string
@@ -80,6 +85,7 @@ jobs:
           cache: 'npm'
 
       - name: Setup Python 3.12
+        if: github.event.inputs.use_committed_story != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -89,17 +95,19 @@ jobs:
         run: npm ci
 
       - name: Install Python TTS dependencies
+        if: github.event.inputs.use_committed_story != 'true'
         run: pip install -r requirements.txt
 
       - name: Cache Kokoro ONNX models
         id: cache-models
+        if: github.event.inputs.use_committed_story != 'true'
         uses: actions/cache@v4
         with:
           path: models
           key: kokoro-v1.0-models-v2
 
       - name: Download Kokoro ONNX models (if not cached)
-        if: steps.cache-models.outputs.cache-hit != 'true'
+        if: github.event.inputs.use_committed_story != 'true' && steps.cache-models.outputs.cache-hit != 'true'
         timeout-minutes: 10
         run: |
           mkdir -p models
@@ -117,6 +125,7 @@ jobs:
           fi
 
       - name: Generate daily story & storyboard (Gemini API)
+        if: github.event.inputs.use_committed_story != 'true'
         timeout-minutes: 10
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -132,6 +141,7 @@ jobs:
         run: node scripts/generate-daily-story.mjs
 
       - name: Generate Kokoro voiceover
+        if: github.event.inputs.use_committed_story != 'true'
         timeout-minutes: 5
         env:
           VOICE_STYLE: ${{ github.event.inputs.voice_style || 'am_adam_helium' }}
@@ -142,6 +152,17 @@ jobs:
             --out-wav public/audio/dynamic-story.wav \
             --out-json src/data/dynamic-cues.json \
             --voice-style "$VOICE_STYLE"
+
+      - name: Verify committed story, storyboard, cues, and audio
+        if: github.event.inputs.use_committed_story == 'true'
+        run: |
+          for f in stories/dynamic-story.json src/data/dynamic-storyboard.json src/data/dynamic-cues.json public/audio/dynamic-story.wav; do
+            if [ ! -s "$f" ]; then
+              echo "::error::Missing or empty required file: $f"
+              exit 1
+            fi
+          done
+          ls -lh stories/dynamic-story.json src/data/dynamic-storyboard.json src/data/dynamic-cues.json public/audio/dynamic-story.wav
 
       - name: Bundle Remotion project once (REMOTION_FAST_RENDER=1)
         timeout-minutes: 5
