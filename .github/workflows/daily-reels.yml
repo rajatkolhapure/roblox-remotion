@@ -321,6 +321,7 @@ jobs:
           fi
 
       - name: Upload to YouTube Shorts
+        id: youtube-upload
         if: github.event.inputs.skip_upload != 'true'
         continue-on-error: true
         timeout-minutes: 5
@@ -329,7 +330,11 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_PRIVACY_STATUS: ${{ vars.YOUTUBE_PRIVACY_STATUS || 'public' }}
-        run: node scripts/upload-youtube.mjs
+        run: |
+          set -o pipefail
+          node scripts/upload-youtube.mjs 2>&1 | tee /tmp/youtube-upload.log
+          YT_URL=$(grep -oE 'https://youtube\.com/shorts/[A-Za-z0-9_-]+' /tmp/youtube-upload.log | tail -n1 || true)
+          echo "youtube_url=${YT_URL}" >> "$GITHUB_OUTPUT"
 
       - name: Host temporary MP4 for Instagram Graph API
         if: github.event.inputs.skip_upload != 'true'
@@ -348,6 +353,7 @@ jobs:
           echo "VIDEO_PUBLIC_URL=https://github.com/${{ github.repository }}/releases/download/${TAG}/dynamic-story.mp4" >> "$GITHUB_ENV"
 
       - name: Upload to Instagram Reels
+        id: instagram-upload
         if: github.event.inputs.skip_upload != 'true'
         timeout-minutes: 5
         env:
@@ -385,3 +391,127 @@ jobs:
               git push origin "HEAD:${{ github.ref_name }}" || true
             fi
           fi
+
+      - name: Notify n8n webhook (completion)
+        if: always()
+        env:
+          N8N_WEBHOOK_URL: ${{ secrets.N8N_WEBHOOK_URL }}
+          N8N_WEBHOOK_SECRET: ${{ secrets.N8N_WEBHOOK_SECRET }}
+          JOB_STATUS: ${{ job.status }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          SKIP_UPLOAD: ${{ github.event.inputs.skip_upload }}
+          OPTIONS_JSON: ${{ github.event.inputs.options_json || '{}' }}
+          YOUTUBE_STATUS: ${{ steps.youtube-upload.outcome || 'skipped' }}
+          YOUTUBE_URL: ${{ steps.youtube-upload.outputs.youtube_url || '' }}
+          INSTAGRAM_STATUS: ${{ steps.instagram-upload.outcome || 'skipped' }}
+        run: |
+          if [ -z "$N8N_WEBHOOK_URL" ]; then
+            echo "N8N_WEBHOOK_URL secret not set — skipping n8n callback."
+            exit 0
+          fi
+          node -e '
+            const fs = require("fs");
+            let title = "";
+            let durationSeconds = null;
+            let chatId = "";
+            try {
+              const story = JSON.parse(fs.readFileSync("stories/dynamic-story.json", "utf8"));
+              title = story.title || "";
+            } catch {}
+            try {
+              const cues = JSON.parse(fs.readFileSync("src/data/dynamic-cues.json", "utf8"));
+              if (Number.isFinite(Number(cues.durationInSeconds))) {
+                durationSeconds = Number(cues.durationInSeconds);
+              }
+            } catch {}
+            try {
+              const opts = JSON.parse(process.env.OPTIONS_JSON || "{}");
+              if (opts && opts.chat_id !== undefined && opts.chat_id !== null) {
+                chatId = String(opts.chat_id);
+              }
+            } catch {}
+            const payload = {
+              status: process.env.JOB_STATUS === "success" ? "success" : "failure",
+              stage: "merge-and-publish",
+              run_id: process.env.RUN_ID,
+              run_url: process.env.RUN_URL,
+              title,
+              duration_seconds: durationSeconds,
+              skip_upload: process.env.SKIP_UPLOAD === "true",
+              chat_id: chatId,
+              youtube_status: process.env.YOUTUBE_STATUS,
+              youtube_url: process.env.YOUTUBE_URL,
+              instagram_status: process.env.INSTAGRAM_STATUS,
+            };
+            const headers = { "Content-Type": "application/json" };
+            if (process.env.N8N_WEBHOOK_SECRET) {
+              headers["x-webhook-secret"] = process.env.N8N_WEBHOOK_SECRET;
+            }
+            fetch(process.env.N8N_WEBHOOK_URL, {
+              method: "POST",
+              headers,
+              body: JSON.stringify(payload),
+            }).then(async (res) => {
+              console.log("n8n webhook status:", res.status);
+              if (!res.ok) {
+                console.warn("n8n webhook response:", await res.text().catch(() => ""));
+              }
+            }).catch((err) => {
+              console.warn("n8n webhook failed:", err.message);
+            });
+          '
+
+  notify-failure:
+    needs: [prepare, render-chunk]
+    if: always() && (needs.prepare.result == 'failure' || needs.render-chunk.result == 'failure')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Notify n8n webhook (early failure)
+        env:
+          N8N_WEBHOOK_URL: ${{ secrets.N8N_WEBHOOK_URL }}
+          N8N_WEBHOOK_SECRET: ${{ secrets.N8N_WEBHOOK_SECRET }}
+          PREPARE_RESULT: ${{ needs.prepare.result }}
+          RENDER_RESULT: ${{ needs.render-chunk.result }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OPTIONS_JSON: ${{ github.event.inputs.options_json || '{}' }}
+        run: |
+          if [ -z "$N8N_WEBHOOK_URL" ]; then
+            echo "N8N_WEBHOOK_URL secret not set — skipping failure callback."
+            exit 0
+          fi
+          node -e '
+            let chatId = "";
+            try {
+              const opts = JSON.parse(process.env.OPTIONS_JSON || "{}");
+              if (opts && opts.chat_id !== undefined && opts.chat_id !== null) {
+                chatId = String(opts.chat_id);
+              }
+            } catch {}
+            const stage = process.env.PREPARE_RESULT === "failure" ? "prepare" : "render-chunk";
+            const payload = {
+              status: "failure",
+              stage,
+              run_id: process.env.RUN_ID,
+              run_url: process.env.RUN_URL,
+              title: "",
+              duration_seconds: null,
+              skip_upload: false,
+              chat_id: chatId,
+              youtube_status: "skipped",
+              youtube_url: "",
+              instagram_status: "skipped",
+            };
+            const headers = { "Content-Type": "application/json" };
+            if (process.env.N8N_WEBHOOK_SECRET) {
+              headers["x-webhook-secret"] = process.env.N8N_WEBHOOK_SECRET;
+            }
+            fetch(process.env.N8N_WEBHOOK_URL, {
+              method: "POST",
+              headers,
+              body: JSON.stringify(payload),
+            }).then((res) => console.log("n8n failure webhook status:", res.status))
+              .catch((err) => console.warn("n8n failure webhook failed:", err.message));
+          '

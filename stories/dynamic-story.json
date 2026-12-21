@@ -1,11 +1,146 @@
 {
-  "title": "Principal Banned Phones, So I Hacked His Smartboard",
+  "title": "The Cafeteria Blush Bet",
+  "captionStyle": "bold_yellow",
+  "timeOfDay": "day",
+  "voiceStyle": "am_adam_helium",
+  "storyTone": "funny_savage",
+  "cameraStyle": "dynamic",
   "beats": [
-    {"id": "hook_1", "scene": "hook", "speaker": "narrator", "text": "Principal banned phones, so I hacked his smartboard instead.", "sfx": "boom"},
-    {"id": "esc_1", "scene": "escalation", "speaker": "rival", "text": "Hand over your phone right now, Leo. Zero exceptions.", "sfx": "gavel", "pitchBoost": 0.96},
-    {"id": "esc_2", "scene": "escalation", "speaker": "mc", "text": "Relax, Principal. Check your own desk drawer first.", "sfx": "pop", "pitchBoost": 1.03},
-    {"id": "conf_1", "scene": "confrontation", "speaker": "narrator", "text": "The whole class leaned forward as the smartboard flickered on.", "sfx": "scan"},
-    {"id": "conf_2", "scene": "confrontation", "speaker": "rival", "text": "WAIT—WHY IS MY SECRET GAMING ACCOUNT ON THE BIG SCREEN?!", "sfx": "alarm", "pitchBoost": 0.95},
-    {"id": "fin_1", "scene": "finale", "speaker": "mc", "text": "Looks like you broke your own rule at 2 AM, sir.", "sfx": "finale_swell", "pitchBoost": 1.05}
+    {
+      "id": "beat_1",
+      "scene": "hook",
+      "speaker": "mc",
+      "text": "She bet me this trophy I could not make her blush.",
+      "sfx": "boom",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_2",
+      "scene": "escalation",
+      "speaker": "rival",
+      "text": "Keep dreaming, Elena. That trophy stays in my locker forever.",
+      "sfx": "tick",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_3",
+      "scene": "escalation",
+      "speaker": "ally",
+      "text": "She is totally going to lose this one. She has no plan.",
+      "sfx": "pop",
+      "pitchBoost": 1
+    },
+    {
+      "id": "beat_4",
+      "scene": "escalation",
+      "speaker": "mc",
+      "text": "Zoe, grab the camera. It is showtime for the cafeteria crowd.",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_5",
+      "scene": "escalation",
+      "speaker": "mc",
+      "text": "Pierre, you think you are smooth? Watch this.",
+      "sfx": "siren_short",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_6",
+      "scene": "escalation",
+      "speaker": "mc",
+      "text": "I am lifting the megaphone to project the truth.",
+      "sfx": "siren_full",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_7",
+      "scene": "twist",
+      "speaker": "mc",
+      "text": "Everyone listen up! Pierre has a crush on the cafeteria lady!",
+      "sfx": "boom",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_8",
+      "scene": "twist",
+      "speaker": "rival",
+      "text": "What? No! Stop that right now, Elena!",
+      "sfx": "alarm",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_9",
+      "scene": "twist",
+      "speaker": "mc",
+      "text": "I have the photo right here, guys!",
+      "sfx": "pop",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_10",
+      "scene": "confrontation",
+      "speaker": "rival",
+      "text": "My face is burning. Give me that camera!",
+      "sfx": "thud",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_11",
+      "scene": "confrontation",
+      "speaker": "mc",
+      "text": "You are blushing redder than this megaphone, Pierre.",
+      "sfx": "scan",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_12",
+      "scene": "confrontation",
+      "speaker": "ally",
+      "text": "He is totally bright red! Elena, you actually did it!",
+      "sfx": "chime",
+      "pitchBoost": 1
+    },
+    {
+      "id": "beat_13",
+      "scene": "payoff",
+      "speaker": "rival",
+      "text": "Fine, you win. Take the trophy and get out of here.",
+      "sfx": "soft_drop",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_14",
+      "scene": "payoff",
+      "speaker": "mc",
+      "text": "I do not want the trophy, Pierre.",
+      "sfx": "tick",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_15",
+      "scene": "payoff",
+      "speaker": "mc",
+      "text": "I just wanted to see if you would ever smile at me.",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_16",
+      "scene": "payoff",
+      "speaker": "rival",
+      "text": "Wait, were you flirting the whole time?",
+      "sfx": "pop",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_17",
+      "scene": "payoff",
+      "speaker": "mc",
+      "text": "Maybe. See you at prom, loser.",
+      "sfx": "finale_swell",
+      "pitchBoost": 1.04
+    }
   ]
 }

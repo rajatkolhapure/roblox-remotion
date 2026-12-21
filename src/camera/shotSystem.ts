@@ -7,7 +7,19 @@ export type ShotType =
   | 'fullBody'
   | 'medium'
   | 'mediumCloseUp'
-  | 'closeUp';
+  | 'closeUp'
+  | 'overShoulder'
+  | 'lowAngleHero'
+  | 'toweringReveal'
+  | 'reactionPunch'
+  | 'wideCalamity';
+
+export type DynamicShotType =
+  | 'overShoulder'
+  | 'lowAngleHero'
+  | 'toweringReveal'
+  | 'reactionPunch'
+  | 'wideCalamity';
 
 export interface CameraShot {
   pos: [number, number, number];
@@ -43,7 +55,11 @@ export type RoomCameraId =
   | 'VIPLounge'
   | 'CrystalAbyss'
   | 'SCPContainmentLab'
-  | 'InvertedAbyssBasement';
+  | 'InvertedAbyssBasement'
+  | 'SubwayTrainCar'
+  | 'PrincipalsOffice'
+  | 'CourtroomInterior'
+  | 'RetroDiner';
 
 /**
  * Verified interior camera bounds derived directly from the wall, floor, and ceiling
@@ -203,6 +219,42 @@ export const ROOM_CAMERA_BOUNDS: Record<RoomCameraId, CameraBounds> = {
     minZ: -8.8,
     maxZ: 9.5,
   },
+  // SubwayTrainCar: side walls at x=+-5.2 (bench inner edge +-3.7), bulkheads z=+-13.6, ceiling y=6.95
+  SubwayTrainCar: {
+    minX: -3.6,
+    maxX: 3.6,
+    minY: 0.9,
+    maxY: 6.1,
+    minZ: -12.4,
+    maxZ: 12.4,
+  },
+  // PrincipalsOffice: walls at x=+-10.0, z=-9.5..+10.5, ceiling y=8.4
+  PrincipalsOffice: {
+    minX: -9.0,
+    maxX: 9.0,
+    minY: 0.9,
+    maxY: 7.4,
+    minZ: -8.6,
+    maxZ: 9.6,
+  },
+  // CourtroomInterior: walls at x=+-12.0 (columns +-10.85), z=-12.0..+12.5, ceiling y=10.6
+  CourtroomInterior: {
+    minX: -10.0,
+    maxX: 10.0,
+    minY: 0.9,
+    maxY: 9.0,
+    minZ: -10.8,
+    maxZ: 11.4,
+  },
+  // RetroDiner: walls at x=+-11.5, z=-10.5..+11.5, ceiling y=8.4
+  RetroDiner: {
+    minX: -10.2,
+    maxX: 10.2,
+    minY: 0.9,
+    maxY: 7.4,
+    minZ: -9.4,
+    maxZ: 10.4,
+  },
 };
 
 export type CameraEasing = 'linear' | 'smoothstep' | 'smootherstep';
@@ -279,6 +331,45 @@ export const SHOT_PRESETS: Record<ShotType, ShotPresetConfig> = {
     cameraYOffset: 2.9,
     fov: 38,
   },
+  // Dynamic 1.8-2.6s cinematic storytelling cut presets
+  overShoulder: {
+    distance: 8.4,
+    targetYOffset: 2.05,
+    cameraYOffset: 2.65,
+    fov: 42,
+  },
+  lowAngleHero: {
+    distance: 9.2,
+    targetYOffset: 2.25,
+    cameraYOffset: 0.95,
+    fov: 44,
+  },
+  toweringReveal: {
+    distance: 19.0,
+    targetYOffset: 5.2,
+    cameraYOffset: 1.4,
+    fov: 50,
+  },
+  reactionPunch: {
+    distance: 6.8,
+    targetYOffset: 2.25,
+    cameraYOffset: 2.45,
+    fov: 36,
+  },
+  wideCalamity: {
+    distance: 28.5,
+    targetYOffset: 4.0,
+    cameraYOffset: 5.4,
+    fov: 52,
+  },
+};
+
+export const DYNAMIC_SHOT_PRESETS: Record<DynamicShotType, ShotPresetConfig> = {
+  overShoulder: SHOT_PRESETS.overShoulder,
+  lowAngleHero: SHOT_PRESETS.lowAngleHero,
+  toweringReveal: SHOT_PRESETS.toweringReveal,
+  reactionPunch: SHOT_PRESETS.reactionPunch,
+  wideCalamity: SHOT_PRESETS.wideCalamity,
 };
 
 export function smoothstep(t: number): number {
@@ -618,6 +709,175 @@ export function composeTrackingShot(
     fov,
   };
   return bounds ? clampCameraShot(shot, bounds) : shot;
+}
+
+/**
+ * Over-the-shoulder shot framing `targetPos` past the shoulder of `anchorPos`.
+ * Ideal for tense dialogue, reveals, and 1.8-2.6s active-speaker cuts.
+ */
+export function composeOverShoulderShot(
+  anchorPos: [number, number, number],
+  targetPos: [number, number, number],
+  options?: {
+    side?: 'left' | 'right';
+    backDistance?: number;
+    shoulderOffset?: number;
+    cameraYOffset?: number;
+    targetYOffset?: number;
+    fov?: number;
+    bounds?: CameraBounds;
+  },
+): CameraShot {
+  const dx = targetPos[0] - anchorPos[0];
+  const dz = targetPos[2] - anchorPos[2];
+  const len = Math.max(1e-4, Math.hypot(dx, dz));
+  const fx = dx / len;
+  const fz = dz / len;
+  const rightX = -fz;
+  const rightZ = fx;
+  const sideSign = options?.side === 'left' ? -1 : 1;
+  const back = options?.backDistance ?? 3.6;
+  const lateral = (options?.shoulderOffset ?? 1.15) * sideSign;
+  const shot: CameraShot = {
+    pos: [
+      anchorPos[0] - fx * back + rightX * lateral,
+      anchorPos[1] + (options?.cameraYOffset ?? SHOT_PRESETS.overShoulder.cameraYOffset),
+      anchorPos[2] - fz * back + rightZ * lateral,
+    ],
+    lookAt: [
+      targetPos[0],
+      targetPos[1] + (options?.targetYOffset ?? SHOT_PRESETS.overShoulder.targetYOffset),
+      targetPos[2],
+    ],
+    fov: options?.fov ?? SHOT_PRESETS.overShoulder.fov,
+  };
+  return options?.bounds ? clampCameraShot(shot, options.bounds) : shot;
+}
+
+/**
+ * Low-angle hero shot looking slightly upward to make the MC feel powerful and iconic.
+ */
+export function composeLowAngleHeroShot(
+  charPos: [number, number, number],
+  charRotY: number,
+  options?: {
+    angleOffsetRad?: number;
+    distanceScale?: number;
+    cameraYOffset?: number;
+    targetYOffset?: number;
+    fov?: number;
+    bounds?: CameraBounds;
+  },
+): CameraShot {
+  const preset = SHOT_PRESETS.lowAngleHero;
+  const angle = charRotY + (options?.angleOffsetRad ?? 0.22);
+  const dist = preset.distance * (options?.distanceScale ?? 1);
+  const shot: CameraShot = {
+    pos: [
+      charPos[0] + Math.sin(angle) * dist,
+      charPos[1] + (options?.cameraYOffset ?? preset.cameraYOffset),
+      charPos[2] + Math.cos(angle) * dist,
+    ],
+    lookAt: [
+      charPos[0],
+      charPos[1] + (options?.targetYOffset ?? preset.targetYOffset),
+      charPos[2],
+    ],
+    fov: options?.fov ?? preset.fov,
+  };
+  return options?.bounds ? clampCameraShot(shot, options.bounds) : shot;
+}
+
+/**
+ * Dramatic upward-tilted reveal shot for towering monsters, titans, or giant hero props.
+ */
+export function composeToweringRevealShot(
+  subjectPos: [number, number, number],
+  cameraDirectionRad = 0.22,
+  options?: {
+    distance?: number;
+    cameraYOffset?: number;
+    targetYOffset?: number;
+    fov?: number;
+    bounds?: CameraBounds;
+  },
+): CameraShot {
+  const preset = SHOT_PRESETS.toweringReveal;
+  const dist = options?.distance ?? preset.distance;
+  const shot: CameraShot = {
+    pos: [
+      subjectPos[0] + Math.sin(cameraDirectionRad) * dist,
+      subjectPos[1] + (options?.cameraYOffset ?? preset.cameraYOffset),
+      subjectPos[2] + Math.cos(cameraDirectionRad) * dist,
+    ],
+    lookAt: [
+      subjectPos[0],
+      subjectPos[1] + (options?.targetYOffset ?? preset.targetYOffset),
+      subjectPos[2],
+    ],
+    fov: options?.fov ?? preset.fov,
+  };
+  return options?.bounds ? clampCameraShot(shot, options.bounds) : shot;
+}
+
+/**
+ * Tight punch-in reaction shot tuned for quick 1.8-2.6s twist/shock/smirk beats.
+ */
+export function composeReactionPunchShot(
+  charPos: [number, number, number],
+  charRotY: number,
+  options?: {
+    angleOffsetRad?: number;
+    distanceScale?: number;
+    fov?: number;
+    bounds?: CameraBounds;
+  },
+): CameraShot {
+  const preset = SHOT_PRESETS.reactionPunch;
+  const angle = charRotY + (options?.angleOffsetRad ?? 0.14);
+  const dist = preset.distance * (options?.distanceScale ?? 1);
+  const shot: CameraShot = {
+    pos: [
+      charPos[0] + Math.sin(angle) * dist,
+      charPos[1] + preset.cameraYOffset,
+      charPos[2] + Math.cos(angle) * dist,
+    ],
+    lookAt: [charPos[0], charPos[1] + preset.targetYOffset, charPos[2]],
+    fov: options?.fov ?? preset.fov,
+  };
+  return options?.bounds ? clampCameraShot(shot, options.bounds) : shot;
+}
+
+/**
+ * Sweeping wide calamity shot framing a massive monster/event with the hero in foreground scale.
+ */
+export function composeWideCalamityShot(
+  centerPos: [number, number, number],
+  cameraDirectionRad = 0.35,
+  options?: {
+    distance?: number;
+    cameraYOffset?: number;
+    targetYOffset?: number;
+    fov?: number;
+    bounds?: CameraBounds;
+  },
+): CameraShot {
+  const preset = SHOT_PRESETS.wideCalamity;
+  const dist = options?.distance ?? preset.distance;
+  const shot: CameraShot = {
+    pos: [
+      centerPos[0] + Math.sin(cameraDirectionRad) * dist,
+      centerPos[1] + (options?.cameraYOffset ?? preset.cameraYOffset),
+      centerPos[2] + Math.cos(cameraDirectionRad) * dist,
+    ],
+    lookAt: [
+      centerPos[0],
+      centerPos[1] + (options?.targetYOffset ?? preset.targetYOffset),
+      centerPos[2],
+    ],
+    fov: options?.fov ?? preset.fov,
+  };
+  return options?.bounds ? clampCameraShot(shot, options.bounds) : shot;
 }
 
 /**

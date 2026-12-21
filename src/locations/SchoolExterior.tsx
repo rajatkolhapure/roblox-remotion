@@ -171,19 +171,16 @@ const SchoolWindow: React.FC<{position: [number, number, number]}> = ({position}
       <NoiseMaterial kind="concrete" color="#e2e8f0" repeat={[1, 1]} bumpScale={0.06} />
     </RBox>
     {/* Dark glass */}
-    <mesh position={[0, 0, 0.06]}>
-      <boxGeometry args={[1.85, 2.15, 0.14]} />
+    <RBox args={[1.85, 2.15, 0.14]} radius={0.025} position={[0, 0, 0.06]} castShadow={false}>
       <meshStandardMaterial color="#1e3a5f" roughness={0.18} metalness={0.45} />
-    </mesh>
+    </RBox>
     {/* Mullion crossbars */}
-    <mesh position={[0, 0, 0.14]}>
-      <boxGeometry args={[0.08, 2.15, 0.04]} />
+    <RBox args={[0.08, 2.15, 0.04]} radius={0.012} position={[0, 0, 0.14]} castShadow={false}>
       <NoiseMaterial kind="concrete" color="#f8fafc" repeat={[1, 1]} />
-    </mesh>
-    <mesh position={[0, 0.1, 0.14]}>
-      <boxGeometry args={[1.85, 0.08, 0.04]} />
+    </RBox>
+    <RBox args={[1.85, 0.08, 0.04]} radius={0.012} position={[0, 0.1, 0.14]} castShadow={false}>
       <NoiseMaterial kind="concrete" color="#f8fafc" repeat={[1, 1]} />
-    </mesh>
+    </RBox>
     {/* Stone sill */}
     <RBox args={[2.45, 0.2, 0.36]} radius={0.04} position={[0, -1.32, 0.08]}>
       <NoiseMaterial kind="concrete" color="#cbd5e1" repeat={[1, 1]} bumpScale={0.08} />
@@ -314,10 +311,9 @@ export const SchoolExterior: React.FC<SchoolExteriorProps> = ({mood = 'day'}) =>
           <NoiseMaterial kind="metal" color="#1e293b" repeat={[1, 2]} metalness={0.5} roughness={0.35} />
         </RBox>
         {[-1.0, 1.0].map((x, i) => (
-          <mesh key={i} position={[x, 2.9, 7.42]}>
-            <boxGeometry args={[1.7, 3.95, 0.16]} />
+          <RBox key={i} args={[1.7, 3.95, 0.16]} radius={0.03} position={[x, 2.9, 7.42]} castShadow={false}>
             <meshStandardMaterial color="#38bdf8" roughness={0.15} metalness={0.4} opacity={0.85} transparent />
-          </mesh>
+          </RBox>
         ))}
 
         {/* School Sign Banner above Portico */}

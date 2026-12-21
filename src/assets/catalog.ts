@@ -149,6 +149,21 @@ export interface CharacterSeedConfig {
         glasses?: boolean;
       };
   accentColor?: string;
+  /** Optional hero limb bevel style ('crisp' micro-bevel for iconic MC silhouette) */
+  bevelStyle?: 'crisp' | 'rounded';
+  /** Optional 1024x1024 procedural Roblox R6 hero uniform */
+  heroUniform?: 'academy_navy' | 'academy_crimson' | 'shadow_trench' | 'knight_white';
+  /** Optional glowing neon circular iris eye color */
+  eyeColorPower?: string;
+  /** Optional layered hero accessories */
+  heroAccessory?: {
+    blindfold?: boolean;
+    blindfoldColor?: string;
+    scarf?: boolean;
+    scarfColor?: string;
+    cuffColor?: string;
+    emblem?: 'eye' | 'star' | 'crest' | 'none';
+  };
 }
 
 const OUTFIT_KEYS = Object.keys(OUTFITS) as OutfitId[];
@@ -1358,6 +1373,80 @@ export const CHARACTER_PRESETS: Record<string, CharacterSeedConfig> = {
     outfitTrim: ['collar', 'cuffs'],
     details: 'watch',
     accentColor: '#ef4444',
+  },
+
+  // === HERO MC PRESETS (EYE COLOR = POWER QUALITY STANDARD) ===
+  Hero_Blindfold_Academy: {
+    outfit: 'School_Blazer_Girl',
+    hair: 'Black_Messy_Anime',
+    face: 'smug',
+    hatPath: null,
+    skinColor: SKIN_TONES[0],
+    accentColor: '#facc15',
+    bevelStyle: 'crisp',
+    heroUniform: 'academy_navy',
+    heroAccessory: {
+      blindfold: true,
+      blindfoldColor: '#f1f5f9',
+      emblem: 'eye',
+      cuffColor: '#f8fafc',
+    },
+  },
+  Hero_BlueEye_Academy: {
+    outfit: 'School_Blazer_Girl',
+    hair: 'Black_Messy_Anime',
+    face: 'calmSmile',
+    hatPath: null,
+    skinColor: SKIN_TONES[0],
+    accentColor: '#38bdf8',
+    bevelStyle: 'crisp',
+    heroUniform: 'academy_navy',
+    eyeColorPower: '#38bdf8',
+    heroAccessory: {
+      emblem: 'eye',
+      cuffColor: '#f8fafc',
+    },
+  },
+  Hero_GoldEye_Prodigy: {
+    outfit: 'School_Blazer_Girl',
+    hair: 'Brown_Floof',
+    face: 'smug',
+    hatPath: null,
+    skinColor: SKIN_TONES[1],
+    accentColor: '#facc15',
+    bevelStyle: 'crisp',
+    heroUniform: 'academy_navy',
+    eyeColorPower: '#facc15',
+    heroAccessory: {
+      emblem: 'star',
+      cuffColor: '#f8fafc',
+    },
+  },
+  Hero_GreenEye_Ally: {
+    outfit: 'School_Cardigan',
+    hair: 'Cute_Girl',
+    face: 'happy',
+    hatPath: null,
+    skinColor: SKIN_TONES[1],
+    accentColor: '#4ade80',
+    bevelStyle: 'crisp',
+    eyeColorPower: '#4ade80',
+    outfitTrim: ['collar', 'cuffs'],
+  },
+  Hero_Crimson_Rival: {
+    outfit: 'School_Blazer_Girl',
+    hair: 'Black_Messy_Anime',
+    face: 'angry',
+    hatPath: null,
+    skinColor: SKIN_TONES[0],
+    accentColor: '#ef4444',
+    bevelStyle: 'crisp',
+    heroUniform: 'academy_crimson',
+    eyeColorPower: '#ef4444',
+    heroAccessory: {
+      emblem: 'crest',
+      cuffColor: '#f8fafc',
+    },
   },
 };
 

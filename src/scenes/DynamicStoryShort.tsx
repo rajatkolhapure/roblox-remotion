@@ -16,6 +16,10 @@ import {
   MansionInterior,
   RooftopSunset,
   CafeteriaInterior,
+  SubwayTrainCar,
+  PrincipalsOffice,
+  CourtroomInterior,
+  RetroDiner,
   MansionNeighborhood,
   MayorsVault,
   RobloxTown,
@@ -35,9 +39,22 @@ import {
 import {type SkyMode} from '../components/RobloxSkybox';
 import {
   RobloxSeedCharacter,
+  type FaceKeyframe,
   type RobloxSeedCharacterProps,
 } from '../components/RobloxSeedCharacter';
 import {ModularSceneProps, type ModularPropSpec} from '../components/ModularSceneProps';
+import {CinderWorm, CalamityTitan} from '../components/CalamityMonsters';
+import {
+  AuraRibbonVFX,
+  FireballVFX,
+  FloatingEmbersVFX,
+  LightningBoltVFX,
+  MagicSigilVFX,
+  RainStreaksVFX,
+} from '../components/StoryVFX';
+import {CinematicPostProcessing} from '../components/CinematicPostProcessing';
+import {FloatingHeadNumber} from '../components/FloatingHeadNumber';
+import {type ArmCounterSpec, type CounterFormat} from '../components/ArmCounter';
 import {ShortsHUD, type CaptionCue, type CaptionStyle} from '../components/ShortsHUD';
 import {IS_FAST_RENDER} from '../config/renderMode';
 import {
@@ -51,7 +68,7 @@ import {
   type HairId,
   type OutfitId,
 } from '../assets/catalog';
-import {type PoseKeyframeSpec, type PoseName} from '../animation/poses';
+import {POSE_IDS, type PoseKeyframeSpec, type PoseName} from '../animation/poses';
 import {
   CinematicCamera,
   ROOM_CAMERA_BOUNDS,
@@ -103,23 +120,7 @@ function toTownMood(mood: string): TownMood {
   }
 }
 
-const VALID_POSES = new Set<PoseName>([
-  'idle',
-  'walk',
-  'run',
-  'talk',
-  'wave',
-  'shocked',
-  'point',
-  'sit',
-  'think',
-  'scared',
-  'laugh',
-  'angry',
-  'sad',
-  'nod',
-  'crossedArms',
-]);
+const VALID_POSES = new Set<PoseName>(POSE_IDS);
 
 const DEFAULT_CAMERA_SHOT: CameraShot = {
   pos: [0.8, 4.2, 7.6],
@@ -186,12 +187,57 @@ interface CharacterDef {
   hair?: HairId | null;
   hatPath?: string | null;
   skinColor?: string;
+  archetype?: RobloxSeedCharacterProps['archetype'];
+  customAnatomy?: RobloxSeedCharacterProps['customAnatomy'];
   heightScale?: number;
   emissiveEyes?: string;
   wearingShades?: boolean;
   outfitTrim?: RobloxSeedCharacterProps['outfitTrim'];
   details?: RobloxSeedCharacterProps['details'];
+  curlyHair?: boolean;
+  curlyHairColor?: string;
   accentColor?: string;
+  bevelStyle?: RobloxSeedCharacterProps['bevelStyle'];
+  heroUniform?: RobloxSeedCharacterProps['heroUniform'];
+  eyeColorPower?: RobloxSeedCharacterProps['eyeColorPower'];
+  heroAccessory?: RobloxSeedCharacterProps['heroAccessory'];
+}
+
+interface MonsterBeatSpec {
+  type: 'cinder_worm' | 'calamity_titan';
+  position?: [number, number, number];
+  rotation?: [number, number, number];
+  scale?: number;
+  segments?: number;
+  speed?: number;
+  color?: string;
+  magmaColor?: string;
+  coreColor?: string;
+  armorColor?: string;
+  crown?: boolean;
+}
+
+interface VfxBeatSpec {
+  type: 'fireball' | 'lightning' | 'rain' | 'aura_ribbon' | 'magic_sigil' | 'floating_embers';
+  position?: [number, number, number];
+  center?: [number, number, number];
+  start?: [number, number, number];
+  end?: [number, number, number];
+  spread?: [number, number, number];
+  scale?: number;
+  radius?: number;
+  height?: number;
+  width?: number;
+  depth?: number;
+  count?: number;
+  opacity?: number;
+  strands?: number;
+  intensity?: number;
+  color?: string;
+  coreColor?: string;
+  glowColor?: string;
+  active?: boolean;
+  verticalBeam?: boolean;
 }
 
 interface ActorBeatState {
@@ -199,8 +245,14 @@ interface ActorBeatState {
   rotY: number;
   pose: PoseName;
   face?: FaceId;
+  expressions?: FaceKeyframe[];
   headNumber?: string | number;
+  headNumberLabel?: string;
   headNumberColor?: string;
+  headNumberStart?: number;
+  headNumberEnd?: number;
+  headNumberFormat?: CounterFormat;
+  armCounter?: ArmCounterSpec;
 }
 
 interface BeatSpec {
@@ -213,6 +265,8 @@ interface BeatSpec {
   };
   props?: ModularPropSpec[];
   sceneProps?: ModularPropSpec[];
+  monsters?: MonsterBeatSpec[];
+  vfx?: VfxBeatSpec[];
   actors: Record<string, ActorBeatState>;
 }
 
@@ -340,10 +394,10 @@ const BG_SLOTS_BY_LOCATION: Record<
     {pos: [3.8, 0.08, -8.8], rotY: -0.25, pose: 'wave', face: 'closedSmile'},
   ],
   CafeteriaInterior: [
-    {pos: [-6.8, 0.0, -4.6], rotY: 0.5, pose: 'talk', face: 'happy'},
-    {pos: [6.8, 0.0, -4.6], rotY: -0.5, pose: 'crossedArms', face: 'neutral'},
-    {pos: [-6.8, 0.0, 1.4], rotY: 0.4, pose: 'idle', face: 'ohMy'},
-    {pos: [6.8, 0.0, 1.4], rotY: -0.4, pose: 'wave', face: 'closedSmile'},
+    {pos: [-4.2, 0.0, -6.8], rotY: 0.45, pose: 'talk', face: 'happy'},
+    {pos: [4.2, 0.0, -6.8], rotY: -0.45, pose: 'crossedArms', face: 'neutral'},
+    {pos: [-7.6, 0.0, -6.8], rotY: 0.3, pose: 'idle', face: 'ohMy'},
+    {pos: [7.6, 0.0, -6.8], rotY: -0.3, pose: 'wave', face: 'closedSmile'},
   ],
   SinTowerStreet: [
     {pos: [-6.4, 0.02, -2.0], rotY: 0.5, pose: 'crossedArms', face: 'neutral'},
@@ -354,6 +408,29 @@ const BG_SLOTS_BY_LOCATION: Record<
     {pos: [-6.0, 0.02, -3.2], rotY: 0.5, pose: 'scared', face: 'ohMy'},
     {pos: [6.0, 0.02, -3.2], rotY: -0.5, pose: 'crossedArms', face: 'neutral'},
     {pos: [-5.6, 0.02, 2.8], rotY: 0.9, pose: 'idle', face: 'hmph'},
+  ],
+  SubwayTrainCar: [
+    {pos: [-2.0, 0.02, -8.8], rotY: 0.35, pose: 'crossedArms', face: 'neutral'},
+    {pos: [2.0, 0.02, -8.8], rotY: -0.35, pose: 'idle', face: 'hmph'},
+    {pos: [-1.9, 0.02, -11.8], rotY: 0.25, pose: 'think', face: 'ohMy'},
+    {pos: [1.9, 0.02, -11.8], rotY: -0.25, pose: 'talk', face: 'closedSmile'},
+  ],
+  PrincipalsOffice: [
+    {pos: [-6.4, 0.02, -2.2], rotY: 0.5, pose: 'crossedArms', face: 'neutral'},
+    {pos: [6.4, 0.02, -2.2], rotY: -0.5, pose: 'idle', face: 'hmph'},
+    {pos: [-6.0, 0.02, 3.8], rotY: 0.85, pose: 'talk', face: 'ohMy'},
+  ],
+  CourtroomInterior: [
+    {pos: [-5.2, 0.02, 4.1], rotY: 0.25, pose: 'idle', face: 'neutral'},
+    {pos: [5.2, 0.02, 4.1], rotY: -0.25, pose: 'crossedArms', face: 'ohMy'},
+    {pos: [-8.4, 0.02, -1.6], rotY: 0.55, pose: 'talk', face: 'hmph'},
+    {pos: [8.4, 0.02, -1.6], rotY: -0.55, pose: 'idle', face: 'closedSmile'},
+  ],
+  RetroDiner: [
+    {pos: [-4.4, 0.02, -8.3], rotY: 0.15, pose: 'wave', face: 'happy'},
+    {pos: [4.4, 0.02, -8.3], rotY: -0.15, pose: 'talk', face: 'closedSmile'},
+    {pos: [-4.8, 0.02, 4.4], rotY: 0.8, pose: 'crossedArms', face: 'smug'},
+    {pos: [4.8, 0.02, 4.4], rotY: -0.8, pose: 'idle', face: 'happy'},
   ],
 };
 
@@ -382,6 +459,10 @@ const INTERIOR_BOUNDS_KEYS: Partial<Record<BaseLocationId, RoomCameraId>> = {
   SecretSleepBunker: 'SecretSleepBunker',
   IndoorLoungeCorner: 'IndoorLoungeCorner',
   CafeteriaInterior: 'CafeteriaInterior',
+  SubwayTrainCar: 'SubwayTrainCar',
+  PrincipalsOffice: 'PrincipalsOffice',
+  CourtroomInterior: 'CourtroomInterior',
+  RetroDiner: 'RetroDiner',
 };
 
 export const DynamicStoryShort: React.FC = () => {
@@ -519,9 +600,123 @@ export const DynamicStoryShort: React.FC = () => {
         {location === 'IndoorLoungeCorner' && <IndoorLoungeCorner alertLights={isAlert} />}
         {location === 'RooftopSunset' && <RooftopSunset mood={skyMode === 'night' ? 'night' : skyMode === 'day' ? 'day' : 'sunset'} />}
         {location === 'CafeteriaInterior' && <CafeteriaInterior dimmed={skyMode === 'night' || isAlert} />}
+        {location === 'SubwayTrainCar' && <SubwayTrainCar alertLights={isAlert} moving={mood !== 'morning'} />}
+        {location === 'PrincipalsOffice' && <PrincipalsOffice dimmed={skyMode === 'night' || skyMode === 'sunset' || isAlert} />}
+        {location === 'CourtroomInterior' && <CourtroomInterior dramatic={isAlert || skyMode === 'night'} />}
+        {location === 'RetroDiner' && <RetroDiner night={skyMode === 'night'} />}
 
         {/* === AI MODULAR SCENE PROPS === */}
-        <ModularSceneProps props={mergedProps} />
+        <ModularSceneProps props={mergedProps} currentBeatIndex={safeBeatIdx} />
+
+        {/* === BEAT-LEVEL MONSTERS === */}
+        {Array.isArray(beat.monsters) &&
+          beat.monsters.map((m, mIdx) => {
+            if (!m || !m.type) return null;
+            if (m.type === 'cinder_worm') {
+              return (
+                <CinderWorm
+                  key={`monster-${safeBeatIdx}-${mIdx}`}
+                  position={sanitizeVec3(m.position, [0, 0, -6])}
+                  rotation={sanitizeVec3(m.rotation, [0, 0, 0])}
+                  scale={m.scale ?? 1}
+                  segments={m.segments ?? 20}
+                  speed={m.speed ?? 1}
+                  color={m.color ?? '#1c1917'}
+                  magmaColor={m.magmaColor ?? '#ff5a1f'}
+                />
+              );
+            }
+            if (m.type === 'calamity_titan') {
+              return (
+                <CalamityTitan
+                  key={`monster-${safeBeatIdx}-${mIdx}`}
+                  position={sanitizeVec3(m.position, [0, 0, -8])}
+                  rotation={sanitizeVec3(m.rotation, [0, 0, 0])}
+                  scale={m.scale ?? 1}
+                  coreColor={m.coreColor ?? m.color ?? '#38bdf8'}
+                  armorColor={m.armorColor ?? '#1e293b'}
+                  crown={m.crown ?? true}
+                />
+              );
+            }
+            return null;
+          })}
+
+        {/* === BEAT-LEVEL VFX === */}
+        {Array.isArray(beat.vfx) &&
+          beat.vfx.map((v, vIdx) => {
+            if (!v || !v.type) return null;
+            const key = `vfx-${safeBeatIdx}-${vIdx}`;
+            switch (v.type) {
+              case 'fireball':
+                return (
+                  <FireballVFX
+                    key={key}
+                    position={sanitizeVec3(v.position ?? v.center, [0, 3, -3])}
+                    scale={v.scale ?? 1}
+                    color={v.color ?? '#ff6a00'}
+                    coreColor={v.coreColor ?? '#fef08a'}
+                    intensity={v.intensity ?? 1}
+                  />
+                );
+              case 'lightning':
+                return (
+                  <LightningBoltVFX
+                    key={key}
+                    start={sanitizeVec3(v.start, [0, 18, -4])}
+                    end={sanitizeVec3(v.end ?? v.position, [0, 0, -4])}
+                    color={v.color ?? '#e0f2fe'}
+                    glowColor={v.glowColor ?? '#38bdf8'}
+                    active={v.active ?? true}
+                  />
+                );
+              case 'rain':
+                return (
+                  <RainStreaksVFX
+                    key={key}
+                    center={sanitizeVec3(v.center ?? v.position, [0, 6, 0])}
+                    width={v.width ?? 18}
+                    height={v.height ?? 14}
+                    depth={v.depth ?? 12}
+                    count={v.count ?? 140}
+                    opacity={v.opacity ?? 0.45}
+                  />
+                );
+              case 'aura_ribbon':
+                return (
+                  <AuraRibbonVFX
+                    key={key}
+                    position={sanitizeVec3(v.position ?? v.center, [0, 1.5, 0])}
+                    radius={v.radius ?? 1.6}
+                    color={v.color ?? '#a855f7'}
+                    strands={v.strands ?? 3}
+                    height={v.height ?? 3.2}
+                  />
+                );
+              case 'magic_sigil':
+                return (
+                  <MagicSigilVFX
+                    key={key}
+                    position={sanitizeVec3(v.position ?? v.center, [0, 0.08, 0])}
+                    radius={v.radius ?? 3.2}
+                    color={v.color ?? '#facc15'}
+                    verticalBeam={v.verticalBeam ?? true}
+                  />
+                );
+              case 'floating_embers':
+                return (
+                  <FloatingEmbersVFX
+                    key={key}
+                    center={sanitizeVec3(v.center ?? v.position, [0, 2, 0])}
+                    spread={sanitizeVec3(v.spread, [18, 12, 18])}
+                    count={v.count ?? 90}
+                    color={v.color ?? '#ff7a18'}
+                  />
+                );
+              default:
+                return null;
+            }
+          })}
 
         {/* === SEEDED BACKGROUND CHARACTERS (3-5 per scene) === */}
         {bgSlots.map((slot, idx) => {
@@ -534,6 +729,7 @@ export const DynamicStoryShort: React.FC = () => {
               heightScale={bgHeight}
               poses={[{atFrame: 0, pose: slot.pose, blendFrames: 0}]}
               face={slot.face}
+              phaseOffset={idx * 1.37}
               position={slot.pos}
               rotation={[0, slot.rotY, 0]}
               bevelSegments={IS_FAST_RENDER ? 2 : 5}
@@ -543,7 +739,7 @@ export const DynamicStoryShort: React.FC = () => {
         })}
 
         {/* === MAIN CAST === */}
-        {characters.map((char) => {
+        {characters.map((char, charIdx) => {
           if (!char?.id) return null;
           const actor = beat.actors?.[char.id];
           if (!actor) return null;
@@ -568,6 +764,20 @@ export const DynamicStoryShort: React.FC = () => {
             char.hatPath !== undefined ? char.hatPath : (preset?.hatPath ?? null);
           const resolvedSkin = char.skinColor ?? preset?.skinColor ?? '#F5DEC9';
           const resolvedFace = sanitizeFace(actor.face ?? preset?.face);
+          const resolvedExpressions =
+            Array.isArray(actor.expressions) && actor.expressions.length > 0
+              ? actor.expressions
+                  .filter(
+                    (kf) =>
+                      kf &&
+                      typeof kf.atFrame === 'number' &&
+                      Number.isFinite(kf.atFrame),
+                  )
+                  .map((kf) => ({
+                    atFrame: kf.atFrame,
+                    face: sanitizeFace(kf.face),
+                  }))
+              : undefined;
           const charHeightMult = char.heightScale ?? 1.0;
           return (
             <React.Fragment key={char.id}>
@@ -576,36 +786,67 @@ export const DynamicStoryShort: React.FC = () => {
                 hair={resolvedHair}
                 hatPath={resolvedHat}
                 skinColor={resolvedSkin}
-                archetype="human"
+                archetype={char.archetype ?? 'human'}
+                customAnatomy={char.customAnatomy}
                 heightScale={charHeightMult}
                 emissiveEyes={char.emissiveEyes}
                 wearingShades={char.wearingShades ?? false}
-                outfitTrim={undefined}
-                details={undefined}
+                outfitTrim={char.outfitTrim !== undefined ? char.outfitTrim : preset?.outfitTrim}
+                details={char.details !== undefined ? char.details : preset?.details}
                 accentColor={char.accentColor ?? preset?.accentColor}
+                bevelStyle={char.bevelStyle ?? preset?.bevelStyle}
+                heroUniform={char.heroUniform ?? preset?.heroUniform}
+                eyeColorPower={char.eyeColorPower ?? preset?.eyeColorPower}
+                heroAccessory={char.heroAccessory ?? preset?.heroAccessory}
                 poses={poseTimelines[char.id]}
                 face={resolvedFace}
+                expressions={resolvedExpressions}
+                phaseOffset={charIdx * 1.73}
                 position={safePos}
                 rotation={[0, safeRotY, 0]}
                 bevelSegments={IS_FAST_RENDER ? 5 : 6}
-                curlyHair={char.id === 'mc'}
-                curlyHairColor="#231815"
+                curlyHair={char.curlyHair ?? false}
+                curlyHairColor={char.curlyHairColor}
+                armCounter={actor.armCounter}
                 rimLight={false}
               />
+              {(actor.headNumber !== undefined ||
+                (actor.headNumberStart !== undefined && actor.headNumberEnd !== undefined)) && (
+                <FloatingHeadNumber
+                  value={actor.headNumber}
+                  label={actor.headNumberLabel}
+                  color={actor.headNumberColor ?? '#facc15'}
+                  startValue={actor.headNumberStart}
+                  endValue={actor.headNumberEnd}
+                  startFrame={startFrame}
+                  endFrame={endFrame}
+                  format={actor.headNumberFormat ?? 'raw'}
+                  position={[
+                    safePos[0],
+                    safePos[1] + 3.45 * charHeightMult,
+                    safePos[2],
+                  ]}
+                  scale={0.92}
+                />
+              )}
             </React.Fragment>
           );
         })}
+
+        {/* === CINEMATIC POST-PROCESSING (SSAO + Bloom + Bokeh DoF + Vignette) === */}
+        <CinematicPostProcessing focusTarget={cam.lookAt} enabled={!IS_FAST_RENDER} />
       </ThreeCanvas>
       </div>
 
-      {/* Clearly visible zero-cost cinematic radial vignette */}
+      {/* Clearly visible cinematic radial vignette (softer when EffectComposer vignette is active) */}
       <div
         style={{
           position: 'absolute',
           inset: 0,
           pointerEvents: 'none',
-          background:
-            'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 42%, rgba(0,0,0,0.68) 100%)',
+          background: IS_FAST_RENDER
+            ? 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 42%, rgba(0,0,0,0.68) 100%)'
+            : 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.28) 100%)',
         }}
       />
 

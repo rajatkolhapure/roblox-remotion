@@ -224,10 +224,9 @@ export const SchoolHallway: React.FC<SchoolHallwayProps> = ({tense = false}) => 
           <NoiseMaterial kind="brick" color="#9f4337" repeat={[2, 2]} bumpScale={0.1} />
         </RBox>
         {/* Glass doors */}
-        <mesh position={[0, 2.5, 0]}>
-          <boxGeometry args={[4.5, 4.9, 0.12]} />
+        <RBox args={[4.5, 4.9, 0.12]} radius={0.025} position={[0, 2.5, 0]} castShadow={false}>
           <meshStandardMaterial color="#bae6fd" opacity={0.45} transparent roughness={0.15} />
-        </mesh>
+        </RBox>
         {/* Exterior tree visible through glass */}
         <mesh position={[-1.5, 3.2, -6.5]}>
           <sphereGeometry args={[2.2, 10, 8]} />

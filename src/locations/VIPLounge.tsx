@@ -237,15 +237,13 @@ const ArcadeCabinet: React.FC<{
       <NoiseMaterial kind="metal" color="#312e81" metalness={0.4} roughness={0.35} />
     </RBox>
     {/* Neon marquee */}
-    <mesh position={[0, 3.25, 0.9]}>
-      <boxGeometry args={[1.25, 0.34, 0.04]} />
+    <RBox args={[1.25, 0.34, 0.04]} radius={0.015} position={[0, 3.25, 0.9]} castShadow={false}>
       <meshStandardMaterial color={accent} emissive={accent} emissiveIntensity={1.6} />
-    </mesh>
+    </RBox>
     {/* Glowing CRT screen */}
-    <mesh position={[0, 2.25, 0.74]} rotation={[-0.18, 0, 0]}>
-      <boxGeometry args={[1.15, 0.88, 0.06]} />
+    <RBox args={[1.15, 0.88, 0.06]} radius={0.02} position={[0, 2.25, 0.74]} rotation={[-0.18, 0, 0]} castShadow={false}>
       <meshStandardMaterial color="#0f172a" emissive={accent} emissiveIntensity={0.95} roughness={0.2} />
-    </mesh>
+    </RBox>
     {/* Control deck */}
     <RBox args={[1.45, 0.16, 0.55]} radius={0.04} position={[0, 1.56, 0.82]}>
       <NoiseMaterial kind="metal" color="#334155" metalness={0.5} roughness={0.35} />
@@ -314,24 +312,22 @@ export const VIPScannerPodium: React.FC<{
       >
         <NoiseMaterial kind="metal" color="#334155" metalness={0.6} roughness={0.3} />
       </RBox>
-      <mesh position={[0, 2.23, 0.06]} rotation={[0.22, 0, 0]}>
-        <boxGeometry args={[0.82, 0.04, 0.62]} />
+      <RBox args={[0.82, 0.04, 0.62]} radius={0.015} position={[0, 2.23, 0.06]} rotation={[0.22, 0, 0]} castShadow={false}>
         <meshStandardMaterial
           color={glowColor}
           emissive={glowColor}
           emissiveIntensity={2.0}
           roughness={0.18}
         />
-      </mesh>
+      </RBox>
       {/* Front status LED strip */}
-      <mesh position={[0, 1.35, 0.35]}>
-        <boxGeometry args={[0.56, 0.14, 0.04]} />
+      <RBox args={[0.56, 0.14, 0.04]} radius={0.015} position={[0, 1.35, 0.35]} castShadow={false}>
         <meshStandardMaterial
           color={glowColor}
           emissive={glowColor}
           emissiveIntensity={2.2}
         />
-      </mesh>
+      </RBox>
       <pointLight position={[0, 2.5, 0.4]} color={glowColor} intensity={5.5} distance={7} />
     </group>
   );
@@ -430,14 +426,13 @@ export const VIPLounge: React.FC<VIPLoungeProps> = ({
         <NoiseMaterial kind="stucco" color="#111827" repeat={[8, 8]} bumpScale={0.06} />
       </mesh>
       {[-6.5, 0, 6.5].map((z, i) => (
-        <mesh key={i} position={[0, 8.08, z]}>
-          <boxGeometry args={[12.5, 0.12, 0.35]} />
+        <RBox key={i} args={[12.5, 0.12, 0.35]} radius={0.04} position={[0, 8.08, z]} castShadow={false}>
           <meshStandardMaterial
             color="#ffffff"
             emissive={alertLights ? (flash ? '#ef4444' : '#3b82f6') : i % 2 === 0 ? '#e879f9' : '#22d3ee'}
             emissiveIntensity={1.7}
           />
-        </mesh>
+        </RBox>
       ))}
 
       {/* Back Wall (Z = -10.5) + Baseboard */}
@@ -495,14 +490,12 @@ export const VIPLounge: React.FC<VIPLoungeProps> = ({
         <NoiseMaterial kind="stucco" color="#28223d" repeat={[2, 1]} />
       </RBox>
       {/* Neon Wall Trim Strip on Right Wall */}
-      <mesh position={[9.86, 5.65, -7.85]}>
-        <boxGeometry args={[0.08, 0.14, 4.8]} />
+      <RBox args={[0.08, 0.14, 4.8]} radius={0.02} position={[9.86, 5.65, -7.85]} castShadow={false}>
         <meshStandardMaterial color="#e879f9" emissive="#e879f9" emissiveIntensity={1.6} />
-      </mesh>
-      <mesh position={[9.86, 5.65, 4.85]}>
-        <boxGeometry args={[0.08, 0.14, 10.6]} />
+      </RBox>
+      <RBox args={[0.08, 0.14, 10.6]} radius={0.02} position={[9.86, 5.65, 4.85]} castShadow={false}>
         <meshStandardMaterial color="#22d3ee" emissive="#22d3ee" emissiveIntensity={1.6} />
-      </mesh>
+      </RBox>
       {/* Metallic Door Frame & Neon Arch Trim */}
       <RBox args={[0.4, 5.2, 0.3]} radius={0.04} position={[10.0, 2.6, -5.2]}>
         <NoiseMaterial kind="metal" color="#475569" metalness={0.6} />
@@ -593,10 +586,9 @@ export const VIPLounge: React.FC<VIPLoungeProps> = ({
         <RBox args={[1.35, 0.14, 2.7]} radius={0.04} position={[0, 0.82, 0]}>
           <NoiseMaterial kind="metal" color="#0f172a" metalness={0.65} roughness={0.22} />
         </RBox>
-        <mesh position={[0, 0.73, 0]}>
-          <boxGeometry args={[1.25, 0.05, 2.6]} />
+        <RBox args={[1.25, 0.05, 2.6]} radius={0.02} position={[0, 0.73, 0]} castShadow={false}>
           <meshStandardMaterial color="#e879f9" emissive="#e879f9" emissiveIntensity={1.4} />
-        </mesh>
+        </RBox>
         {[-0.45, 0.45].map((lx) =>
           [-1.05, 1.05].map((lz) => (
             <mesh key={`${lx}-${lz}`} position={[lx, 0.4, lz]} castShadow>
@@ -619,10 +611,9 @@ export const VIPLounge: React.FC<VIPLoungeProps> = ({
         <RBox args={[4.6, 0.16, 1.55]} radius={0.04} position={[0, 1.9, 0]}>
           <NoiseMaterial kind="concrete" color="#1e293b" repeat={[3, 1]} roughness={0.28} />
         </RBox>
-        <mesh position={[0, 1.78, 0.71]}>
-          <boxGeometry args={[4.3, 0.08, 0.04]} />
+        <RBox args={[4.3, 0.08, 0.04]} radius={0.015} position={[0, 1.78, 0.71]} castShadow={false}>
           <meshStandardMaterial color="#22d3ee" emissive="#22d3ee" emissiveIntensity={1.6} />
-        </mesh>
+        </RBox>
       </group>
       <BarStool position={[6.5, 0, 3.2]} />
       <BarStool position={[6.5, 0, 5.4]} />

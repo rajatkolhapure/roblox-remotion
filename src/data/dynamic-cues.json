@@ -1,27 +1,652 @@
 {
   "fps": 30,
   "sampleRate": 24000,
-  "durationInSeconds": 18.0,
-  "durationInFrames": 540,
+  "durationInSeconds": 38.624,
+  "durationInFrames": 1159,
+  "voiceStyle": "am_adam_helium",
   "voice": "am_adam",
-  "baseSpeed": 1.02,
-  "pitchSpeedFactor": 1.35,
+  "baseSpeed": 0.94,
+  "pitchSpeedFactor": 1.24,
   "beatTimings": [
-    {"id": "hook_1", "scene": "hook", "speaker": "narrator", "text": "Principal banned phones, so I hacked his smartboard instead.", "startFrame": 0, "endFrame": 90, "startSec": 0.0, "endSec": 3.0},
-    {"id": "esc_1", "scene": "escalation", "speaker": "rival", "text": "Hand over your phone right now, Leo. Zero exceptions.", "startFrame": 90, "endFrame": 180, "startSec": 3.0, "endSec": 6.0},
-    {"id": "esc_2", "scene": "escalation", "speaker": "mc", "text": "Relax, Principal. Check your own desk drawer first.", "startFrame": 180, "endFrame": 270, "startSec": 6.0, "endSec": 9.0},
-    {"id": "conf_1", "scene": "confrontation", "speaker": "narrator", "text": "The whole class leaned forward as the smartboard flickered on.", "startFrame": 270, "endFrame": 360, "startSec": 9.0, "endSec": 12.0},
-    {"id": "conf_2", "scene": "confrontation", "speaker": "rival", "text": "WAIT—WHY IS MY SECRET GAMING ACCOUNT ON THE BIG SCREEN?!", "startFrame": 360, "endFrame": 450, "startSec": 12.0, "endSec": 15.0},
-    {"id": "fin_1", "scene": "finale", "speaker": "mc", "text": "Looks like you broke your own rule at 2 AM, sir.", "startFrame": 450, "endFrame": 540, "startSec": 15.0, "endSec": 18.0}
+    {
+      "id": "beat_1",
+      "scene": "hook",
+      "speaker": "mc",
+      "text": "She bet me this trophy I could not make her blush.",
+      "startFrame": 6,
+      "endFrame": 62,
+      "startSec": 0.2,
+      "endSec": 2.075
+    },
+    {
+      "id": "beat_2",
+      "scene": "escalation",
+      "speaker": "rival",
+      "text": "Keep dreaming, Elena. That trophy stays in my locker forever.",
+      "startFrame": 67,
+      "endFrame": 159,
+      "startSec": 2.235,
+      "endSec": 5.314
+    },
+    {
+      "id": "beat_3",
+      "scene": "escalation",
+      "speaker": "ally",
+      "text": "She is totally going to lose this one. She has no plan.",
+      "startFrame": 164,
+      "endFrame": 241,
+      "startSec": 5.474,
+      "endSec": 8.03
+    },
+    {
+      "id": "beat_4",
+      "scene": "escalation",
+      "speaker": "mc",
+      "text": "Zoe, grab the camera. It is showtime for the cafeteria crowd.",
+      "startFrame": 246,
+      "endFrame": 334,
+      "startSec": 8.19,
+      "endSec": 11.144
+    },
+    {
+      "id": "beat_5",
+      "scene": "escalation",
+      "speaker": "mc",
+      "text": "Pierre, you think you are smooth? Watch this.",
+      "startFrame": 339,
+      "endFrame": 393,
+      "startSec": 11.304,
+      "endSec": 13.091
+    },
+    {
+      "id": "beat_6",
+      "scene": "escalation",
+      "speaker": "mc",
+      "text": "I am lifting the megaphone to project the truth.",
+      "startFrame": 398,
+      "endFrame": 454,
+      "startSec": 13.251,
+      "endSec": 15.138
+    },
+    {
+      "id": "beat_7",
+      "scene": "twist",
+      "speaker": "mc",
+      "text": "Everyone listen up! Pierre has a crush on the cafeteria lady!",
+      "startFrame": 459,
+      "endFrame": 544,
+      "startSec": 15.298,
+      "endSec": 18.117
+    },
+    {
+      "id": "beat_8",
+      "scene": "twist",
+      "speaker": "rival",
+      "text": "What? No! Stop that right now, Elena!",
+      "startFrame": 548,
+      "endFrame": 597,
+      "startSec": 18.277,
+      "endSec": 19.911
+    },
+    {
+      "id": "beat_9",
+      "scene": "twist",
+      "speaker": "mc",
+      "text": "I have the photo right here, guys!",
+      "startFrame": 602,
+      "endFrame": 647,
+      "startSec": 20.071,
+      "endSec": 21.577
+    },
+    {
+      "id": "beat_10",
+      "scene": "confrontation",
+      "speaker": "rival",
+      "text": "My face is burning. Give me that camera!",
+      "startFrame": 652,
+      "endFrame": 713,
+      "startSec": 21.737,
+      "endSec": 23.765
+    },
+    {
+      "id": "beat_11",
+      "scene": "confrontation",
+      "speaker": "mc",
+      "text": "You are blushing redder than this megaphone, Pierre.",
+      "startFrame": 718,
+      "endFrame": 774,
+      "startSec": 23.925,
+      "endSec": 25.799
+    },
+    {
+      "id": "beat_12",
+      "scene": "confrontation",
+      "speaker": "ally",
+      "text": "He is totally bright red! Elena, you actually did it!",
+      "startFrame": 779,
+      "endFrame": 854,
+      "startSec": 25.959,
+      "endSec": 28.452
+    },
+    {
+      "id": "beat_13",
+      "scene": "payoff",
+      "speaker": "rival",
+      "text": "Fine, you win. Take the trophy and get out of here.",
+      "startFrame": 858,
+      "endFrame": 927,
+      "startSec": 28.612,
+      "endSec": 30.895
+    },
+    {
+      "id": "beat_14",
+      "scene": "payoff",
+      "speaker": "mc",
+      "text": "I do not want the trophy, Pierre.",
+      "startFrame": 932,
+      "endFrame": 971,
+      "startSec": 31.055,
+      "endSec": 32.368
+    },
+    {
+      "id": "beat_15",
+      "scene": "payoff",
+      "speaker": "mc",
+      "text": "I just wanted to see if you would ever smile at me.",
+      "startFrame": 976,
+      "endFrame": 1032,
+      "startSec": 32.528,
+      "endSec": 34.415
+    },
+    {
+      "id": "beat_16",
+      "scene": "payoff",
+      "speaker": "rival",
+      "text": "Wait, were you flirting the whole time?",
+      "startFrame": 1037,
+      "endFrame": 1085,
+      "startSec": 34.575,
+      "endSec": 36.169
+    },
+    {
+      "id": "beat_17",
+      "scene": "payoff",
+      "speaker": "mc",
+      "text": "Maybe. See you at prom, loser.",
+      "startFrame": 1090,
+      "endFrame": 1128,
+      "startSec": 36.329,
+      "endSec": 37.614
+    }
   ],
   "captions": [
-    {"text": "Principal banned phones,", "startFrame": 0, "endFrame": 45, "highlight": false},
-    {"text": "so I hacked his smartboard.", "startFrame": 45, "endFrame": 90, "highlight": true},
-    {"text": "Hand over your phone", "startFrame": 90, "endFrame": 135, "highlight": false},
-    {"text": "right now, Leo.", "startFrame": 135, "endFrame": 180, "highlight": true},
-    {"text": "Check your own desk drawer.", "startFrame": 180, "endFrame": 270, "highlight": true},
-    {"text": "The smartboard flickered on.", "startFrame": 270, "endFrame": 360, "highlight": false},
-    {"text": "MY SECRET GAMING ACCOUNT?!", "startFrame": 360, "endFrame": 450, "highlight": true},
-    {"text": "You broke your own rule.", "startFrame": 450, "endFrame": 540, "highlight": true}
+    {
+      "text": "She bet",
+      "startFrame": 6,
+      "endFrame": 14,
+      "highlight": false
+    },
+    {
+      "text": "me this",
+      "startFrame": 14,
+      "endFrame": 23,
+      "highlight": false
+    },
+    {
+      "text": "trophy I",
+      "startFrame": 23,
+      "endFrame": 33,
+      "highlight": false
+    },
+    {
+      "text": "could not",
+      "startFrame": 33,
+      "endFrame": 44,
+      "highlight": false
+    },
+    {
+      "text": "make her",
+      "startFrame": 44,
+      "endFrame": 54,
+      "highlight": false
+    },
+    {
+      "text": "blush.",
+      "startFrame": 54,
+      "endFrame": 62,
+      "highlight": false
+    },
+    {
+      "text": "Keep dreaming,",
+      "startFrame": 67,
+      "endFrame": 90,
+      "highlight": false
+    },
+    {
+      "text": "Elena. That",
+      "startFrame": 90,
+      "endFrame": 108,
+      "highlight": false
+    },
+    {
+      "text": "trophy stays",
+      "startFrame": 108,
+      "endFrame": 127,
+      "highlight": false
+    },
+    {
+      "text": "in my locker",
+      "startFrame": 127,
+      "endFrame": 145,
+      "highlight": false
+    },
+    {
+      "text": "forever.",
+      "startFrame": 145,
+      "endFrame": 159,
+      "highlight": false
+    },
+    {
+      "text": "She is",
+      "startFrame": 164,
+      "endFrame": 173,
+      "highlight": false
+    },
+    {
+      "text": "totally going",
+      "startFrame": 173,
+      "endFrame": 194,
+      "highlight": false
+    },
+    {
+      "text": "to lose this",
+      "startFrame": 194,
+      "endFrame": 211,
+      "highlight": false
+    },
+    {
+      "text": "one. She",
+      "startFrame": 211,
+      "endFrame": 223,
+      "highlight": false
+    },
+    {
+      "text": "has no",
+      "startFrame": 223,
+      "endFrame": 232,
+      "highlight": false
+    },
+    {
+      "text": "plan.",
+      "startFrame": 232,
+      "endFrame": 241,
+      "highlight": false
+    },
+    {
+      "text": "Zoe, grab",
+      "startFrame": 246,
+      "endFrame": 260,
+      "highlight": false
+    },
+    {
+      "text": "the camera. It",
+      "startFrame": 260,
+      "endFrame": 280,
+      "highlight": false
+    },
+    {
+      "text": "is showtime for",
+      "startFrame": 280,
+      "endFrame": 303,
+      "highlight": false
+    },
+    {
+      "text": "the cafeteria",
+      "startFrame": 303,
+      "endFrame": 324,
+      "highlight": false
+    },
+    {
+      "text": "crowd.",
+      "startFrame": 324,
+      "endFrame": 334,
+      "highlight": false
+    },
+    {
+      "text": "Pierre, you",
+      "startFrame": 339,
+      "endFrame": 353,
+      "highlight": false
+    },
+    {
+      "text": "think you",
+      "startFrame": 353,
+      "endFrame": 365,
+      "highlight": false
+    },
+    {
+      "text": "are smooth? Watch",
+      "startFrame": 365,
+      "endFrame": 386,
+      "highlight": false
+    },
+    {
+      "text": "this.",
+      "startFrame": 386,
+      "endFrame": 393,
+      "highlight": false
+    },
+    {
+      "text": "I am",
+      "startFrame": 398,
+      "endFrame": 402,
+      "highlight": false
+    },
+    {
+      "text": "lifting the",
+      "startFrame": 402,
+      "endFrame": 416,
+      "highlight": false
+    },
+    {
+      "text": "megaphone to",
+      "startFrame": 416,
+      "endFrame": 432,
+      "highlight": false
+    },
+    {
+      "text": "project the",
+      "startFrame": 432,
+      "endFrame": 446,
+      "highlight": false
+    },
+    {
+      "text": "truth.",
+      "startFrame": 446,
+      "endFrame": 454,
+      "highlight": false
+    },
+    {
+      "text": "Everyone listen",
+      "startFrame": 459,
+      "endFrame": 482,
+      "highlight": false
+    },
+    {
+      "text": "up! Pierre",
+      "startFrame": 482,
+      "endFrame": 497,
+      "highlight": false
+    },
+    {
+      "text": "has a",
+      "startFrame": 497,
+      "endFrame": 504,
+      "highlight": false
+    },
+    {
+      "text": "crush on",
+      "startFrame": 504,
+      "endFrame": 515,
+      "highlight": false
+    },
+    {
+      "text": "the cafeteria",
+      "startFrame": 515,
+      "endFrame": 535,
+      "highlight": false
+    },
+    {
+      "text": "lady!",
+      "startFrame": 535,
+      "endFrame": 544,
+      "highlight": false
+    },
+    {
+      "text": "What? No!",
+      "startFrame": 548,
+      "endFrame": 561,
+      "highlight": false
+    },
+    {
+      "text": "Stop that",
+      "startFrame": 561,
+      "endFrame": 574,
+      "highlight": false
+    },
+    {
+      "text": "right now,",
+      "startFrame": 574,
+      "endFrame": 588,
+      "highlight": false
+    },
+    {
+      "text": "Elena!",
+      "startFrame": 588,
+      "endFrame": 597,
+      "highlight": false
+    },
+    {
+      "text": "I have",
+      "startFrame": 602,
+      "endFrame": 610,
+      "highlight": false
+    },
+    {
+      "text": "the photo right",
+      "startFrame": 610,
+      "endFrame": 631,
+      "highlight": false
+    },
+    {
+      "text": "here, guys!",
+      "startFrame": 631,
+      "endFrame": 647,
+      "highlight": false
+    },
+    {
+      "text": "My face is",
+      "startFrame": 652,
+      "endFrame": 667,
+      "highlight": false
+    },
+    {
+      "text": "burning. Give",
+      "startFrame": 667,
+      "endFrame": 689,
+      "highlight": false
+    },
+    {
+      "text": "me that",
+      "startFrame": 689,
+      "endFrame": 700,
+      "highlight": false
+    },
+    {
+      "text": "camera!",
+      "startFrame": 700,
+      "endFrame": 713,
+      "highlight": false
+    },
+    {
+      "text": "You are",
+      "startFrame": 718,
+      "endFrame": 725,
+      "highlight": false
+    },
+    {
+      "text": "blushing redder",
+      "startFrame": 725,
+      "endFrame": 743,
+      "highlight": false
+    },
+    {
+      "text": "than this",
+      "startFrame": 743,
+      "endFrame": 753,
+      "highlight": false
+    },
+    {
+      "text": "megaphone,",
+      "startFrame": 753,
+      "endFrame": 765,
+      "highlight": false
+    },
+    {
+      "text": "Pierre.",
+      "startFrame": 765,
+      "endFrame": 774,
+      "highlight": false
+    },
+    {
+      "text": "He is",
+      "startFrame": 779,
+      "endFrame": 786,
+      "highlight": false
+    },
+    {
+      "text": "totally bright",
+      "startFrame": 786,
+      "endFrame": 808,
+      "highlight": false
+    },
+    {
+      "text": "red! Elena,",
+      "startFrame": 808,
+      "endFrame": 825,
+      "highlight": false
+    },
+    {
+      "text": "you actually",
+      "startFrame": 825,
+      "endFrame": 843,
+      "highlight": false
+    },
+    {
+      "text": "did it!",
+      "startFrame": 843,
+      "endFrame": 854,
+      "highlight": false
+    },
+    {
+      "text": "Fine, you",
+      "startFrame": 858,
+      "endFrame": 872,
+      "highlight": false
+    },
+    {
+      "text": "win. Take",
+      "startFrame": 872,
+      "endFrame": 885,
+      "highlight": false
+    },
+    {
+      "text": "the trophy and",
+      "startFrame": 885,
+      "endFrame": 905,
+      "highlight": false
+    },
+    {
+      "text": "get out",
+      "startFrame": 905,
+      "endFrame": 915,
+      "highlight": false
+    },
+    {
+      "text": "of here.",
+      "startFrame": 915,
+      "endFrame": 927,
+      "highlight": false
+    },
+    {
+      "text": "I do",
+      "startFrame": 932,
+      "endFrame": 936,
+      "highlight": false
+    },
+    {
+      "text": "not want the",
+      "startFrame": 936,
+      "endFrame": 951,
+      "highlight": false
+    },
+    {
+      "text": "trophy, Pierre.",
+      "startFrame": 951,
+      "endFrame": 971,
+      "highlight": false
+    },
+    {
+      "text": "I just",
+      "startFrame": 976,
+      "endFrame": 983,
+      "highlight": false
+    },
+    {
+      "text": "wanted to",
+      "startFrame": 983,
+      "endFrame": 994,
+      "highlight": false
+    },
+    {
+      "text": "see if",
+      "startFrame": 994,
+      "endFrame": 1001,
+      "highlight": false
+    },
+    {
+      "text": "you would",
+      "startFrame": 1001,
+      "endFrame": 1013,
+      "highlight": false
+    },
+    {
+      "text": "ever smile",
+      "startFrame": 1013,
+      "endFrame": 1025,
+      "highlight": false
+    },
+    {
+      "text": "at me.",
+      "startFrame": 1025,
+      "endFrame": 1032,
+      "highlight": false
+    },
+    {
+      "text": "Wait, were",
+      "startFrame": 1037,
+      "endFrame": 1050,
+      "highlight": false
+    },
+    {
+      "text": "you flirting",
+      "startFrame": 1050,
+      "endFrame": 1066,
+      "highlight": false
+    },
+    {
+      "text": "the whole time?",
+      "startFrame": 1066,
+      "endFrame": 1085,
+      "highlight": false
+    },
+    {
+      "text": "Maybe. See",
+      "startFrame": 1090,
+      "endFrame": 1104,
+      "highlight": false
+    },
+    {
+      "text": "you at",
+      "startFrame": 1104,
+      "endFrame": 1111,
+      "highlight": false
+    },
+    {
+      "text": "prom, loser.",
+      "startFrame": 1111,
+      "endFrame": 1128,
+      "highlight": false
+    }
   ]
 }

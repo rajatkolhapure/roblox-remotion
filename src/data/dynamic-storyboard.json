@@ -1,120 +1,1748 @@
 {
-  "title": "Principal Banned Phones, So I Hacked His Smartboard",
-  "description": "He banned phones in class... until his own smartboard exposed him. #roblox #robloxstory #shorts",
+  "title": "The Cafeteria Blush Bet",
+  "description": "I turned the tables on the school rival and won the ultimate prize. #roblox #robloxstory #schoolrivalry",
+  "genre": "school_drama",
+  "captionStyle": "bold_yellow",
+  "timeOfDay": "day",
+  "voiceStyle": "am_adam_helium",
+  "storyTone": "funny_savage",
+  "cameraStyle": "dynamic",
+  "bgSeedBase": 30002,
+  "sceneProps": [
+    {
+      "type": "trophy_cup",
+      "position": [
+        0,
+        2.16,
+        -9.2
+      ],
+      "scale": 1.35,
+      "color": "#facc15"
+    },
+    {
+      "type": "megaphone",
+      "position": [
+        -3.4,
+        2.16,
+        -9.2
+      ],
+      "scale": 0.9,
+      "color": "#ef4444"
+    },
+    {
+      "type": "camera",
+      "position": [
+        3.4,
+        2.16,
+        -9.2
+      ],
+      "scale": 1,
+      "color": "#18181b"
+    }
+  ],
   "characters": [
     {
       "id": "mc",
-      "name": "Leo",
-      "outfit": "Dark_Suit_Jacket",
-      "hair": "Black_Messy_Anime",
-      "skinColor": "#F2CCA8",
+      "name": "Elena",
+      "presetId": "Tech_Founder_Elena",
+      "outfit": "Street_Hoodie_Green",
+      "hair": "Blonde_Bob",
+      "hatPath": null,
+      "skinColor": "#F5DEC9",
       "archetype": "human",
-      "wearingShades": true,
-      "details": {"watch": true}
+      "heightScale": 1,
+      "wearingShades": false,
+      "accentColor": "#0ea5e9",
+      "outfitTrim": "collar",
+      "details": [
+        "glasses",
+        "watch"
+      ]
     },
     {
       "id": "rival",
-      "name": "Principal",
-      "outfit": "Mayor_Tuxedo",
-      "hair": "Bacon_Brown",
-      "skinColor": "#E6B891",
+      "name": "Pierre",
+      "presetId": "Fancy_Waiter_Pierre",
+      "outfit": "Waiter_Vest",
+      "hair": "Black_Messy_Anime",
+      "hatPath": null,
+      "skinColor": "#F5DEC9",
       "archetype": "human",
+      "heightScale": 1.02,
       "wearingShades": false,
-      "outfitTrim": {"collar": true, "belt": true}
+      "accentColor": "#be123c",
+      "outfitTrim": [
+        "collar",
+        "tie"
+      ],
+      "details": [
+        "watch",
+        "pocketSquare"
+      ]
     },
     {
       "id": "ally",
-      "name": "Maya",
+      "name": "Zoe",
+      "presetId": "Drama_Star_Zoe",
       "outfit": "School_Blazer_Girl",
-      "hair": "Blonde_Bob",
-      "skinColor": "#F5DEC9",
+      "hair": "Cute_Girl",
+      "hatPath": "assets/accessories/hats/Fedora_Of_A_Peacock_s_Tail_27.glb",
+      "skinColor": "#C68659",
       "archetype": "human",
-      "wearingShades": false
+      "heightScale": 0.98,
+      "wearingShades": false,
+      "accentColor": "#9333ea",
+      "outfitTrim": "scarf"
     }
   ],
   "beats": [
     {
-      "id": "hook_1",
-      "location": "SchoolClassroom",
+      "id": "beat_1",
+      "location": "CafeteriaInterior_RainyStorm",
       "mood": "day",
       "camera": {
-        "start": {"pos": [1.2, 3.8, 7.6], "lookAt": [0, 2.2, -3.5], "fov": 56},
-        "end": {"pos": [-1.2, 3.6, 7.0], "lookAt": [0, 2.2, -3.5], "fov": 54}
+        "start": {
+          "pos": [
+            1.62,
+            3.25,
+            7.29
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.08,
+            3.15,
+            6.55
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        }
       },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
       "actors": {
-        "mc": {"pos": [0, 0, -3.5], "rotY": 0.05, "pose": "crossedArms", "face": "smug"},
-        "rival": {"pos": [3.2, 0, -2.2], "rotY": -0.45, "pose": "point", "face": "angry"},
-        "ally": {"pos": [-3.2, 0, -2.2], "rotY": 0.45, "pose": "talk", "face": "ohMy"}
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "laugh",
+          "face": "laugh"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "idle",
+          "face": "neutral"
+        }
       }
     },
     {
-      "id": "esc_1",
-      "location": "SchoolClassroom",
+      "id": "beat_2",
+      "location": "CafeteriaInterior_RainyStorm",
       "mood": "day",
       "camera": {
-        "start": {"pos": [0.8, 2.9, 3.4], "lookAt": [3.2, 2.1, -2.2], "fov": 48},
-        "end": {"pos": [1.4, 2.8, 3.0], "lookAt": [3.2, 2.1, -2.2], "fov": 47}
+        "start": {
+          "pos": [
+            1.22,
+            3.15,
+            6.29
+          ],
+          "lookAt": [
+            3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            1.89,
+            3.05,
+            5.7
+          ],
+          "lookAt": [
+            3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        }
       },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
       "actors": {
-        "mc": {"pos": [0, 0, -3.5], "rotY": 0.25, "pose": "crossedArms", "face": "calmSmile"},
-        "rival": {"pos": [3.2, 0, -2.2], "rotY": -0.45, "pose": "angry", "face": "angry"},
-        "ally": {"pos": [-3.2, 0, -2.2], "rotY": 0.45, "pose": "idle", "face": "confused"}
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "think",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "talk",
+          "face": "smug"
+        },
+        "ally": {
+          "pos": [
+            0,
+            0.04,
+            -5.6
+          ],
+          "rotY": 0,
+          "pose": "idle",
+          "face": "neutral"
+        }
       }
     },
     {
-      "id": "esc_2",
-      "location": "SchoolClassroom",
+      "id": "beat_3",
+      "location": "CafeteriaInterior_RainyStorm",
       "mood": "day",
       "camera": {
-        "start": {"pos": [1.4, 3.0, 2.8], "lookAt": [0, 2.2, -3.5], "fov": 50},
-        "end": {"pos": [-1.0, 2.9, 2.4], "lookAt": [0, 2.2, -3.5], "fov": 49}
+        "start": {
+          "pos": [
+            -1.22,
+            3.15,
+            6.29
+          ],
+          "lookAt": [
+            -3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.89,
+            3.05,
+            5.7
+          ],
+          "lookAt": [
+            -3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        }
       },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
       "actors": {
-        "mc": {"pos": [0, 0, -3.5], "rotY": 0.05, "pose": "talk", "face": "smug"},
-        "rival": {"pos": [3.2, 0, -2.2], "rotY": -0.45, "pose": "idle", "face": "hmph"},
-        "ally": {"pos": [-3.2, 0, -2.2], "rotY": 0.45, "pose": "nod", "face": "happy"}
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -5.6
+          ],
+          "rotY": 0,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "laugh",
+          "face": "laugh"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "talk",
+          "face": "simple"
+        }
       }
     },
     {
-      "id": "conf_1",
-      "location": "SchoolClassroom",
+      "id": "beat_4",
+      "location": "CafeteriaInterior_RainyStorm",
       "mood": "day",
       "camera": {
-        "start": {"pos": [-1.0, 3.6, 7.0], "lookAt": [0, 2.2, -3.5], "fov": 55},
-        "end": {"pos": [1.0, 3.4, 6.4], "lookAt": [0, 2.2, -3.5], "fov": 53}
+        "start": {
+          "pos": [
+            1.62,
+            3.25,
+            7.29
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.08,
+            3.15,
+            6.55
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        }
       },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
       "actors": {
-        "mc": {"pos": [0, 0, -3.5], "rotY": 0.05, "pose": "point", "face": "yeah"},
-        "rival": {"pos": [3.2, 0, -2.2], "rotY": -0.65, "pose": "shocked", "face": "woah"},
-        "ally": {"pos": [-3.2, 0, -2.2], "rotY": 0.45, "pose": "laugh", "face": "bigSmile"}
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "point",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "talk",
+          "face": "confused"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "nod",
+          "face": "happy"
+        }
       }
     },
     {
-      "id": "conf_2",
-      "location": "SchoolClassroom",
+      "id": "beat_5",
+      "location": "CafeteriaInterior_RainyStorm",
       "mood": "day",
       "camera": {
-        "start": {"pos": [0.8, 2.9, 3.4], "lookAt": [3.2, 2.1, -2.2], "fov": 48},
-        "end": {"pos": [1.4, 2.8, 3.0], "lookAt": [3.2, 2.1, -2.2], "fov": 47}
+        "start": {
+          "pos": [
+            1.62,
+            3.25,
+            7.29
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.08,
+            3.15,
+            6.55
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        }
       },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
       "actors": {
-        "mc": {"pos": [0, 0, -3.5], "rotY": 0.25, "pose": "laugh", "face": "smug"},
-        "rival": {"pos": [3.2, 0, -2.2], "rotY": -0.45, "pose": "shocked", "face": "shocked"},
-        "ally": {"pos": [-3.2, 0, -2.2], "rotY": 0.45, "pose": "laugh", "face": "laugh"}
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "talk",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "angry",
+          "face": "hmph"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "idle",
+          "face": "ohMy"
+        }
       }
     },
     {
-      "id": "fin_1",
-      "location": "SchoolHallway",
+      "id": "beat_6",
+      "location": "CafeteriaInterior_RainyStorm",
       "mood": "day",
       "camera": {
-        "start": {"pos": [1.1, 2.8, 3.6], "lookAt": [0, 2.1, -2.0], "fov": 50},
-        "end": {"pos": [-0.9, 2.7, 3.2], "lookAt": [0, 2.1, -2.0], "fov": 49}
+        "start": {
+          "pos": [
+            1.62,
+            3.25,
+            7.29
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.08,
+            3.15,
+            6.55
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        }
       },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
       "actors": {
-        "mc": {"pos": [0, 0, -2.0], "rotY": 0.05, "pose": "crossedArms", "face": "yeah"},
-        "rival": {"pos": [2.7, 0, -4.2], "rotY": -0.55, "pose": "sad", "face": "tired"},
-        "ally": {"pos": [-2.7, 0, -4.2], "rotY": 0.55, "pose": "wave", "face": "bigSmile"}
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "talk",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "scared",
+          "face": "shocked"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "laugh",
+          "face": "laugh"
+        }
+      }
+    },
+    {
+      "id": "beat_7",
+      "location": "CafeteriaInterior_RainyStorm",
+      "mood": "day",
+      "camera": {
+        "start": {
+          "pos": [
+            1.62,
+            3.25,
+            7.29
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.08,
+            3.15,
+            6.55
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
+      "actors": {
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "talk",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "laugh",
+          "face": "laugh"
+        }
+      }
+    },
+    {
+      "id": "beat_8",
+      "location": "CafeteriaInterior_RainyStorm",
+      "mood": "day",
+      "camera": {
+        "start": {
+          "pos": [
+            1.22,
+            3.15,
+            6.29
+          ],
+          "lookAt": [
+            3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            1.89,
+            3.05,
+            5.7
+          ],
+          "lookAt": [
+            3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
+      "actors": {
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "laugh",
+          "face": "laugh"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "idle",
+          "face": "ohMy"
+        }
+      }
+    },
+    {
+      "id": "beat_9",
+      "location": "CafeteriaInterior_RainyStorm",
+      "mood": "day",
+      "camera": {
+        "start": {
+          "pos": [
+            1.62,
+            3.25,
+            7.29
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.08,
+            3.15,
+            6.55
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
+      "actors": {
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "talk",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "scared",
+          "face": "shocked"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "laugh",
+          "face": "laugh"
+        }
+      }
+    },
+    {
+      "id": "beat_10",
+      "location": "CafeteriaInterior_RainyStorm",
+      "mood": "day",
+      "camera": {
+        "start": {
+          "pos": [
+            1.22,
+            3.15,
+            6.29
+          ],
+          "lookAt": [
+            3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            1.89,
+            3.05,
+            5.7
+          ],
+          "lookAt": [
+            3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
+      "actors": {
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_11",
+      "location": "CafeteriaInterior_RainyStorm",
+      "mood": "day",
+      "camera": {
+        "start": {
+          "pos": [
+            1.62,
+            3.25,
+            7.29
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.08,
+            3.15,
+            6.55
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
+      "actors": {
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "talk",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "laugh",
+          "face": "laugh"
+        }
+      }
+    },
+    {
+      "id": "beat_12",
+      "location": "CafeteriaInterior_RainyStorm",
+      "mood": "day",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.22,
+            3.15,
+            6.29
+          ],
+          "lookAt": [
+            -3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.89,
+            3.05,
+            5.7
+          ],
+          "lookAt": [
+            -3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
+      "actors": {
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "nod",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "scared",
+          "face": "shocked"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "talk",
+          "face": "happy"
+        }
+      }
+    },
+    {
+      "id": "beat_13",
+      "location": "CafeteriaInterior_RainyStorm",
+      "mood": "day",
+      "camera": {
+        "start": {
+          "pos": [
+            1.22,
+            3.15,
+            6.29
+          ],
+          "lookAt": [
+            3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            1.89,
+            3.05,
+            5.7
+          ],
+          "lookAt": [
+            3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
+      "actors": {
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "idle",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "sad",
+          "face": "tired"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_14",
+      "location": "CafeteriaInterior_RainyStorm",
+      "mood": "day",
+      "camera": {
+        "start": {
+          "pos": [
+            1.62,
+            3.25,
+            7.29
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.08,
+            3.15,
+            6.55
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
+      "actors": {
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "talk",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "talk",
+          "face": "confused"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "shocked",
+          "face": "ohMy"
+        }
+      }
+    },
+    {
+      "id": "beat_15",
+      "location": "CafeteriaInterior_RainyStorm",
+      "mood": "day",
+      "camera": {
+        "start": {
+          "pos": [
+            1.62,
+            3.25,
+            7.29
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.08,
+            3.15,
+            6.55
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
+      "actors": {
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "talk",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "scared",
+          "face": "shocked"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "laugh",
+          "face": "laugh"
+        }
+      }
+    },
+    {
+      "id": "beat_16",
+      "location": "CafeteriaInterior_RainyStorm",
+      "mood": "day",
+      "camera": {
+        "start": {
+          "pos": [
+            1.22,
+            3.15,
+            6.29
+          ],
+          "lookAt": [
+            3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            1.89,
+            3.05,
+            5.7
+          ],
+          "lookAt": [
+            3,
+            2.15,
+            -2
+          ],
+          "fov": 52
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
+      "actors": {
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "laugh",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "talk",
+          "face": "confused"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "laugh",
+          "face": "laugh"
+        }
+      }
+    },
+    {
+      "id": "beat_17",
+      "location": "CafeteriaInterior_RainyStorm",
+      "mood": "day",
+      "camera": {
+        "start": {
+          "pos": [
+            1.62,
+            3.25,
+            7.29
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            -1.08,
+            3.15,
+            6.55
+          ],
+          "lookAt": [
+            0,
+            2.15,
+            -1
+          ],
+          "fov": 52
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "trophy_cup",
+          "position": [
+            -4.6,
+            0,
+            -5
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        },
+        {
+          "type": "megaphone",
+          "position": [
+            4.6,
+            0,
+            -5
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        },
+        {
+          "type": "camera",
+          "position": [
+            3.2,
+            0,
+            -6.8
+          ],
+          "scale": 1.2,
+          "color": "#18181b"
+        }
+      ],
+      "actors": {
+        "mc": {
+          "pos": [
+            0,
+            0.04,
+            -1
+          ],
+          "rotY": 0.08,
+          "pose": "walk",
+          "face": "calmSmile"
+        },
+        "rival": {
+          "pos": [
+            3,
+            0.04,
+            -2
+          ],
+          "rotY": -0.52,
+          "pose": "idle",
+          "face": "simple"
+        },
+        "ally": {
+          "pos": [
+            -3,
+            0.04,
+            -2
+          ],
+          "rotY": 0.52,
+          "pose": "wave",
+          "face": "happy"
+        }
       }
     }
   ]

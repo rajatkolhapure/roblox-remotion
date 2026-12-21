@@ -23,20 +23,20 @@ const BASE_LOCATION_PRESETS = {
     ],
     cameras: {
       establishingWide: {
-        start: {pos: [0.8, 4.4, 7.8], lookAt: [0, 2.0, -2.0], fov: 56},
-        end: {pos: [-0.8, 4.1, 7.2], lookAt: [0, 2.0, -2.0], fov: 54},
+        start: {pos: [1.0, 4.6, 9.6], lookAt: [0, 2.1, -2.0], fov: 56},
+        end: {pos: [-1.0, 4.3, 8.8], lookAt: [0, 2.1, -2.0], fov: 54},
       },
       centerMedium: {
-        start: {pos: [1.3, 3.2, 5.8], lookAt: [0, 2.2, 0.2], fov: 50},
-        end: {pos: [-0.9, 3.1, 5.4], lookAt: [0, 2.2, 0.2], fov: 49},
+        start: {pos: [2.2, 3.3, 8.2], lookAt: [0, 2.1, 0.2], fov: 50},
+        end: {pos: [-1.4, 3.2, 7.6], lookAt: [0, 2.1, 0.2], fov: 49},
       },
       leftMedium: {
-        start: {pos: [-0.8, 3.1, 4.4], lookAt: [-3.0, 2.2, -1.2], fov: 48},
-        end: {pos: [-1.4, 3.0, 4.0], lookAt: [-3.0, 2.2, -1.2], fov: 47},
+        start: {pos: [-0.2, 3.2, 6.8], lookAt: [-3.0, 2.1, -1.2], fov: 49},
+        end: {pos: [-1.2, 3.1, 6.2], lookAt: [-3.0, 2.1, -1.2], fov: 48},
       },
       rightMedium: {
-        start: {pos: [0.8, 3.1, 4.4], lookAt: [3.0, 2.2, -1.2], fov: 48},
-        end: {pos: [1.4, 3.0, 4.0], lookAt: [3.0, 2.2, -1.2], fov: 47},
+        start: {pos: [0.2, 3.2, 6.8], lookAt: [3.0, 2.1, -1.2], fov: 49},
+        end: {pos: [1.2, 3.1, 6.2], lookAt: [3.0, 2.1, -1.2], fov: 48},
       },
     },
   },
@@ -59,20 +59,20 @@ const BASE_LOCATION_PRESETS = {
     ],
     cameras: {
       establishingWide: {
-        start: {pos: [1.0, 4.2, 9.2], lookAt: [0, 2.2, -1.5], fov: 56},
-        end: {pos: [-1.0, 4.0, 8.6], lookAt: [0, 2.2, -1.5], fov: 54},
+        start: {pos: [1.2, 4.4, 10.6], lookAt: [0, 2.2, -1.5], fov: 56},
+        end: {pos: [-1.2, 4.2, 9.8], lookAt: [0, 2.2, -1.5], fov: 54},
       },
       centerMedium: {
-        start: {pos: [1.2, 3.1, 6.8], lookAt: [0, 2.2, 1.5], fov: 50},
-        end: {pos: [-1.0, 3.0, 6.4], lookAt: [0, 2.2, 1.5], fov: 49},
+        start: {pos: [2.2, 3.2, 9.4], lookAt: [0, 2.1, 1.5], fov: 50},
+        end: {pos: [-1.6, 3.1, 8.6], lookAt: [0, 2.1, 1.5], fov: 49},
       },
       leftMedium: {
-        start: {pos: [-0.6, 3.0, 5.5], lookAt: [-3.1, 2.2, 0.2], fov: 48},
-        end: {pos: [-1.2, 2.9, 5.0], lookAt: [-3.1, 2.2, 0.2], fov: 47},
+        start: {pos: [-0.2, 3.1, 8.0], lookAt: [-3.1, 2.1, 0.2], fov: 49},
+        end: {pos: [-1.2, 3.0, 7.2], lookAt: [-3.1, 2.1, 0.2], fov: 48},
       },
       rightMedium: {
-        start: {pos: [0.6, 3.0, 5.5], lookAt: [3.1, 2.2, 0.2], fov: 48},
-        end: {pos: [1.2, 2.9, 5.0], lookAt: [3.1, 2.2, 0.2], fov: 47},
+        start: {pos: [0.2, 3.1, 8.0], lookAt: [3.1, 2.1, 0.2], fov: 49},
+        end: {pos: [1.2, 3.0, 7.2], lookAt: [3.1, 2.1, 0.2], fov: 48},
       },
     },
   },
@@ -96,20 +96,20 @@ const BASE_LOCATION_PRESETS = {
     ],
     cameras: {
       establishingWide: {
-        start: {pos: [0.6, 3.4, 6.2], lookAt: [0, 2.1, -4.5], fov: 56},
-        end: {pos: [-0.6, 3.3, 5.4], lookAt: [0, 2.1, -4.5], fov: 54},
+        start: {pos: [0.8, 3.6, 8.4], lookAt: [0, 2.1, -4.5], fov: 56},
+        end: {pos: [-0.8, 3.5, 7.6], lookAt: [0, 2.1, -4.5], fov: 54},
       },
       centerMedium: {
-        start: {pos: [1.1, 2.8, 3.6], lookAt: [0, 2.1, -2.0], fov: 50},
-        end: {pos: [-0.9, 2.7, 3.2], lookAt: [0, 2.1, -2.0], fov: 49},
+        start: {pos: [1.8, 3.0, 6.4], lookAt: [0, 2.1, -2.0], fov: 50},
+        end: {pos: [-1.4, 2.9, 5.8], lookAt: [0, 2.1, -2.0], fov: 49},
       },
       leftMedium: {
-        start: {pos: [-0.4, 2.8, 1.8], lookAt: [-2.7, 2.1, -4.2], fov: 48},
-        end: {pos: [-0.9, 2.7, 1.4], lookAt: [-2.7, 2.1, -4.2], fov: 47},
+        start: {pos: [-0.2, 2.9, 4.6], lookAt: [-2.7, 2.1, -4.2], fov: 49},
+        end: {pos: [-1.0, 2.8, 4.0], lookAt: [-2.7, 2.1, -4.2], fov: 48},
       },
       rightMedium: {
-        start: {pos: [0.4, 2.8, 1.8], lookAt: [2.7, 2.1, -4.2], fov: 48},
-        end: {pos: [0.9, 2.7, 1.4], lookAt: [2.7, 2.1, -4.2], fov: 47},
+        start: {pos: [0.2, 2.9, 4.6], lookAt: [2.7, 2.1, -4.2], fov: 49},
+        end: {pos: [1.0, 2.8, 4.0], lookAt: [2.7, 2.1, -4.2], fov: 48},
       },
     },
   },
@@ -133,20 +133,20 @@ const BASE_LOCATION_PRESETS = {
     ],
     cameras: {
       establishingWide: {
-        start: {pos: [1.2, 3.8, 7.6], lookAt: [0, 2.2, -3.5], fov: 56},
-        end: {pos: [-1.2, 3.6, 7.0], lookAt: [0, 2.2, -3.5], fov: 54},
+        start: {pos: [1.5, 4.0, 9.2], lookAt: [0, 2.2, -3.5], fov: 56},
+        end: {pos: [-1.5, 3.8, 8.4], lookAt: [0, 2.2, -3.5], fov: 54},
       },
       centerMedium: {
-        start: {pos: [1.4, 3.0, 2.8], lookAt: [0, 2.2, -3.5], fov: 50},
-        end: {pos: [-1.0, 2.9, 2.4], lookAt: [0, 2.2, -3.5], fov: 49},
+        start: {pos: [2.2, 3.2, 5.8], lookAt: [0, 2.2, -3.5], fov: 50},
+        end: {pos: [-1.6, 3.1, 5.2], lookAt: [0, 2.2, -3.5], fov: 49},
       },
       leftMedium: {
-        start: {pos: [-0.8, 2.9, 3.4], lookAt: [-3.2, 2.1, -2.2], fov: 48},
-        end: {pos: [-1.4, 2.8, 3.0], lookAt: [-3.2, 2.1, -2.2], fov: 47},
+        start: {pos: [-0.4, 3.0, 6.2], lookAt: [-3.2, 2.1, -2.2], fov: 49},
+        end: {pos: [-1.4, 2.9, 5.6], lookAt: [-3.2, 2.1, -2.2], fov: 48},
       },
       rightMedium: {
-        start: {pos: [0.8, 2.9, 3.4], lookAt: [3.2, 2.1, -2.2], fov: 48},
-        end: {pos: [1.4, 2.8, 3.0], lookAt: [3.2, 2.1, -2.2], fov: 47},
+        start: {pos: [0.4, 3.0, 6.2], lookAt: [3.2, 2.1, -2.2], fov: 49},
+        end: {pos: [1.4, 2.9, 5.6], lookAt: [3.2, 2.1, -2.2], fov: 48},
       },
     },
   },
@@ -594,8 +594,8 @@ const BASE_LOCATION_PRESETS = {
     slots: {
       center: {pos: [0, 0.02, 0.2], rotY: 0.08},
       left: {pos: [-3.1, 0.02, -1.6], rotY: 0.52},
-      right: {pos: [3.1, 0.02, -1.6], rotY: -0.52},
-      back: {pos: [0, 0.02, -5.2], rotY: 0.0},
+      right: {pos: [3.6, 0.02, -0.4], rotY: -0.52},
+      back: {pos: [0, 0.02, -3.5], rotY: 0.0},
     },
     bgSlots: [
       {pos: [-6.4, 0.02, -3.2], rotY: 0.5, pose: 'think', face: 'woah'},
@@ -616,8 +616,8 @@ const BASE_LOCATION_PRESETS = {
         end: {pos: [-1.4, 2.8, 3.4], lookAt: [-3.1, 2.1, -1.6], fov: 47},
       },
       rightMedium: {
-        start: {pos: [0.8, 2.9, 3.8], lookAt: [3.1, 2.1, -1.6], fov: 48},
-        end: {pos: [1.4, 2.8, 3.4], lookAt: [3.1, 2.1, -1.6], fov: 47},
+        start: {pos: [1.0, 2.9, 4.4], lookAt: [3.6, 2.1, -0.4], fov: 48},
+        end: {pos: [1.6, 2.8, 4.0], lookAt: [3.6, 2.1, -0.4], fov: 47},
       },
     },
   },
@@ -786,20 +786,20 @@ const BASE_LOCATION_PRESETS = {
     ],
     cameras: {
       establishingWide: {
-        start: {pos: [1.2, 4.2, 7.6], lookAt: [0, 2.1, -3.2], fov: 55},
-        end: {pos: [-1.0, 3.9, 6.8], lookAt: [0, 2.1, -3.2], fov: 53},
+        start: {pos: [1.6, 4.4, 9.6], lookAt: [0, 2.2, -3.2], fov: 56},
+        end: {pos: [-1.4, 4.1, 8.8], lookAt: [0, 2.2, -3.2], fov: 54},
       },
       centerMedium: {
-        start: {pos: [1.2, 3.0, 4.4], lookAt: [0, 2.0, -1.2], fov: 48},
-        end: {pos: [-0.8, 2.9, 3.9], lookAt: [0, 2.0, -1.2], fov: 47},
+        start: {pos: [2.2, 3.2, 7.4], lookAt: [0, 2.1, -1.2], fov: 50},
+        end: {pos: [-1.6, 3.1, 6.8], lookAt: [0, 2.1, -1.2], fov: 49},
       },
       leftMedium: {
-        start: {pos: [-0.9, 2.9, 3.4], lookAt: [-3.1, 2.0, -2.0], fov: 48},
-        end: {pos: [-1.4, 2.8, 3.0], lookAt: [-3.1, 2.0, -2.0], fov: 47},
+        start: {pos: [-0.2, 3.1, 6.2], lookAt: [-3.1, 2.1, -2.0], fov: 49},
+        end: {pos: [-1.2, 3.0, 5.6], lookAt: [-3.1, 2.1, -2.0], fov: 48},
       },
       rightMedium: {
-        start: {pos: [0.9, 2.9, 3.4], lookAt: [3.1, 2.0, -2.0], fov: 48},
-        end: {pos: [1.4, 2.8, 3.0], lookAt: [3.1, 2.0, -2.0], fov: 47},
+        start: {pos: [0.2, 3.1, 6.2], lookAt: [3.1, 2.1, -2.0], fov: 49},
+        end: {pos: [1.2, 3.0, 5.6], lookAt: [3.1, 2.1, -2.0], fov: 48},
       },
     },
   },
@@ -808,6 +808,7 @@ const BASE_LOCATION_PRESETS = {
     id: 'CafeteriaInterior',
     label: 'Oakwood High School Cafeteria (Interior)',
     isInterior: true,
+    boundsKey: 'CafeteriaInterior',
     slots: {
       center: {pos: [0, 0.04, -1.0], rotY: 0.08},
       left: {pos: [-3.0, 0.04, -2.0], rotY: 0.52},
@@ -815,27 +816,174 @@ const BASE_LOCATION_PRESETS = {
       back: {pos: [0, 0.04, -5.6], rotY: 0.0},
     },
     bgSlots: [
-      {pos: [-6.8, 0.0, -4.6], rotY: 0.5, pose: 'talk', face: 'happy'},
-      {pos: [6.8, 0.0, -4.6], rotY: -0.5, pose: 'crossedArms', face: 'neutral'},
-      {pos: [-6.8, 0.0, 1.4], rotY: 0.4, pose: 'idle', face: 'ohMy'},
-      {pos: [6.8, 0.0, 1.4], rotY: -0.4, pose: 'wave', face: 'closedSmile'},
+      {pos: [-4.2, 0.0, -6.8], rotY: 0.45, pose: 'talk', face: 'happy'},
+      {pos: [4.2, 0.0, -6.8], rotY: -0.45, pose: 'crossedArms', face: 'neutral'},
+      {pos: [-7.6, 0.0, -6.8], rotY: 0.3, pose: 'idle', face: 'ohMy'},
+      {pos: [7.6, 0.0, -6.8], rotY: -0.3, pose: 'wave', face: 'closedSmile'},
     ],
     cameras: {
       establishingWide: {
-        start: {pos: [1.2, 4.1, 8.2], lookAt: [0, 2.1, -3.5], fov: 56},
-        end: {pos: [-1.0, 3.8, 7.4], lookAt: [0, 2.1, -3.5], fov: 54},
+        start: {pos: [1.6, 4.3, 9.6], lookAt: [0, 2.3, -3.5], fov: 58},
+        end: {pos: [-1.4, 4.0, 8.8], lookAt: [0, 2.3, -3.5], fov: 56},
       },
       centerMedium: {
-        start: {pos: [1.2, 3.0, 4.6], lookAt: [0, 2.0, -1.0], fov: 48},
-        end: {pos: [-0.8, 2.9, 4.1], lookAt: [0, 2.0, -1.0], fov: 47},
+        start: {pos: [2.2, 3.3, 7.8], lookAt: [0, 2.2, -1.0], fov: 52},
+        end: {pos: [-1.6, 3.2, 7.2], lookAt: [0, 2.2, -1.0], fov: 50},
       },
       leftMedium: {
-        start: {pos: [-0.9, 2.9, 3.6], lookAt: [-3.0, 2.0, -2.0], fov: 48},
-        end: {pos: [-1.4, 2.8, 3.2], lookAt: [-3.0, 2.0, -2.0], fov: 47},
+        start: {pos: [-0.2, 3.1, 6.4], lookAt: [-3.0, 2.1, -2.0], fov: 50},
+        end: {pos: [-1.2, 3.0, 5.8], lookAt: [-3.0, 2.1, -2.0], fov: 49},
       },
       rightMedium: {
-        start: {pos: [0.9, 2.9, 3.6], lookAt: [3.0, 2.0, -2.0], fov: 48},
-        end: {pos: [1.4, 2.8, 3.2], lookAt: [3.0, 2.0, -2.0], fov: 47},
+        start: {pos: [0.2, 3.1, 6.4], lookAt: [3.0, 2.1, -2.0], fov: 50},
+        end: {pos: [1.2, 3.0, 5.8], lookAt: [3.0, 2.1, -2.0], fov: 49},
+      },
+    },
+  },
+
+  SubwayTrainCar: {
+    id: 'SubwayTrainCar',
+    label: 'Night Express Subway Train Car (Interior)',
+    isInterior: true,
+    boundsKey: 'SubwayTrainCar',
+    slots: {
+      center: {pos: [0, 0.02, 1.0], rotY: 0.08},
+      left: {pos: [-1.85, 0.02, -1.6], rotY: 0.48},
+      right: {pos: [1.85, 0.02, -1.6], rotY: -0.48},
+      back: {pos: [0, 0.02, -5.2], rotY: 0.0},
+    },
+    bgSlots: [
+      {pos: [-2.0, 0.02, -8.8], rotY: 0.35, pose: 'crossedArms', face: 'neutral'},
+      {pos: [2.0, 0.02, -8.8], rotY: -0.35, pose: 'idle', face: 'hmph'},
+      {pos: [-1.9, 0.02, -11.8], rotY: 0.25, pose: 'think', face: 'ohMy'},
+      {pos: [1.9, 0.02, -11.8], rotY: -0.25, pose: 'talk', face: 'closedSmile'},
+    ],
+    cameras: {
+      establishingWide: {
+        start: {pos: [0.8, 3.6, 10.6], lookAt: [0, 2.2, -3.5], fov: 56},
+        end: {pos: [-0.8, 3.5, 9.8], lookAt: [0, 2.2, -3.5], fov: 54},
+      },
+      centerMedium: {
+        start: {pos: [1.0, 2.9, 7.2], lookAt: [0, 2.1, 1.0], fov: 50},
+        end: {pos: [-0.9, 2.8, 6.6], lookAt: [0, 2.1, 1.0], fov: 49},
+      },
+      leftMedium: {
+        start: {pos: [-0.3, 2.9, 5.0], lookAt: [-1.85, 2.1, -1.6], fov: 48},
+        end: {pos: [-0.9, 2.8, 4.4], lookAt: [-1.85, 2.1, -1.6], fov: 47},
+      },
+      rightMedium: {
+        start: {pos: [0.3, 2.9, 5.0], lookAt: [1.85, 2.1, -1.6], fov: 48},
+        end: {pos: [0.9, 2.8, 4.4], lookAt: [1.85, 2.1, -1.6], fov: 47},
+      },
+    },
+  },
+
+  PrincipalsOffice: {
+    id: 'PrincipalsOffice',
+    label: "Principal's Executive Office (Interior)",
+    isInterior: true,
+    boundsKey: 'PrincipalsOffice',
+    slots: {
+      center: {pos: [0, 0.02, -0.2], rotY: 0.06},
+      left: {pos: [-3.2, 0.02, 0.4], rotY: 0.48},
+      right: {pos: [3.2, 0.02, 0.4], rotY: -0.48},
+      back: {pos: [0, 0.02, -6.3], rotY: 0.0},
+    },
+    bgSlots: [
+      {pos: [-6.4, 0.02, -2.2], rotY: 0.5, pose: 'crossedArms', face: 'neutral'},
+      {pos: [6.4, 0.02, -2.2], rotY: -0.5, pose: 'idle', face: 'hmph'},
+      {pos: [-6.0, 0.02, 3.8], rotY: 0.85, pose: 'talk', face: 'ohMy'},
+    ],
+    cameras: {
+      establishingWide: {
+        start: {pos: [1.2, 3.9, 8.2], lookAt: [0, 2.2, -3.2], fov: 56},
+        end: {pos: [-1.2, 3.7, 7.6], lookAt: [0, 2.2, -3.2], fov: 54},
+      },
+      centerMedium: {
+        start: {pos: [1.4, 3.0, 6.2], lookAt: [0, 2.1, -0.2], fov: 50},
+        end: {pos: [-1.2, 2.9, 5.6], lookAt: [0, 2.1, -0.2], fov: 49},
+      },
+      leftMedium: {
+        start: {pos: [-0.4, 3.0, 6.6], lookAt: [-3.2, 2.1, 0.4], fov: 49},
+        end: {pos: [-1.2, 2.9, 6.0], lookAt: [-3.2, 2.1, 0.4], fov: 48},
+      },
+      rightMedium: {
+        start: {pos: [0.4, 3.0, 6.6], lookAt: [3.2, 2.1, 0.4], fov: 49},
+        end: {pos: [1.2, 2.9, 6.0], lookAt: [3.2, 2.1, 0.4], fov: 48},
+      },
+    },
+  },
+
+  CourtroomInterior: {
+    id: 'CourtroomInterior',
+    label: 'Municipal Courtroom & Gallery (Interior)',
+    isInterior: true,
+    boundsKey: 'CourtroomInterior',
+    slots: {
+      center: {pos: [0, 0.02, -0.4], rotY: 0.06},
+      left: {pos: [-3.0, 0.02, -0.2], rotY: 0.52},
+      right: {pos: [3.0, 0.02, -0.2], rotY: -0.52},
+      back: {pos: [0, 0.02, -5.4], rotY: 0.0},
+    },
+    bgSlots: [
+      {pos: [-5.2, 0.02, 4.1], rotY: 0.25, pose: 'idle', face: 'neutral'},
+      {pos: [5.2, 0.02, 4.1], rotY: -0.25, pose: 'crossedArms', face: 'ohMy'},
+      {pos: [-8.4, 0.02, -1.6], rotY: 0.55, pose: 'talk', face: 'hmph'},
+      {pos: [8.4, 0.02, -1.6], rotY: -0.55, pose: 'idle', face: 'closedSmile'},
+    ],
+    cameras: {
+      establishingWide: {
+        start: {pos: [1.4, 4.4, 9.8], lookAt: [0, 2.5, -4.2], fov: 56},
+        end: {pos: [-1.4, 4.2, 9.0], lookAt: [0, 2.5, -4.2], fov: 54},
+      },
+      centerMedium: {
+        start: {pos: [1.6, 3.2, 6.8], lookAt: [0, 2.1, -0.4], fov: 50},
+        end: {pos: [-1.4, 3.1, 6.2], lookAt: [0, 2.1, -0.4], fov: 49},
+      },
+      leftMedium: {
+        start: {pos: [-0.2, 3.0, 6.2], lookAt: [-3.0, 2.1, -0.2], fov: 49},
+        end: {pos: [-1.1, 2.9, 5.6], lookAt: [-3.0, 2.1, -0.2], fov: 48},
+      },
+      rightMedium: {
+        start: {pos: [0.2, 3.0, 6.2], lookAt: [3.0, 2.1, -0.2], fov: 49},
+        end: {pos: [1.1, 2.9, 5.6], lookAt: [3.0, 2.1, -0.2], fov: 48},
+      },
+    },
+  },
+
+  RetroDiner: {
+    id: 'RetroDiner',
+    label: 'Starlight Retro Diner & Booths (Interior)',
+    isInterior: true,
+    boundsKey: 'RetroDiner',
+    slots: {
+      center: {pos: [0, 0.02, 0.6], rotY: 0.08},
+      left: {pos: [-3.2, 0.02, -0.4], rotY: 0.52},
+      right: {pos: [3.2, 0.02, -0.4], rotY: -0.52},
+      back: {pos: [0, 0.02, -2.6], rotY: 0.0},
+    },
+    bgSlots: [
+      {pos: [-4.4, 0.02, -8.3], rotY: 0.15, pose: 'wave', face: 'happy'},
+      {pos: [4.4, 0.02, -8.3], rotY: -0.15, pose: 'talk', face: 'closedSmile'},
+      {pos: [-4.8, 0.02, 4.4], rotY: 0.8, pose: 'crossedArms', face: 'smug'},
+      {pos: [4.8, 0.02, 4.4], rotY: -0.8, pose: 'idle', face: 'happy'},
+    ],
+    cameras: {
+      establishingWide: {
+        start: {pos: [1.4, 4.1, 9.2], lookAt: [0, 2.3, -3.2], fov: 56},
+        end: {pos: [-1.4, 3.9, 8.4], lookAt: [0, 2.3, -3.2], fov: 54},
+      },
+      centerMedium: {
+        start: {pos: [1.6, 3.1, 7.2], lookAt: [0, 2.1, 0.6], fov: 50},
+        end: {pos: [-1.4, 3.0, 6.6], lookAt: [0, 2.1, 0.6], fov: 49},
+      },
+      leftMedium: {
+        start: {pos: [-0.2, 3.0, 6.0], lookAt: [-3.2, 2.1, -0.4], fov: 49},
+        end: {pos: [-1.1, 2.9, 5.4], lookAt: [-3.2, 2.1, -0.4], fov: 48},
+      },
+      rightMedium: {
+        start: {pos: [0.2, 3.0, 6.0], lookAt: [3.2, 2.1, -0.4], fov: 49},
+        end: {pos: [1.1, 2.9, 5.4], lookAt: [3.2, 2.1, -0.4], fov: 48},
       },
     },
   },
@@ -858,6 +1006,10 @@ export const BASE_LOCATION_IDS = [
   'ShadowForest',
   'RooftopSunset',
   'CafeteriaInterior',
+  'SubwayTrainCar',
+  'PrincipalsOffice',
+  'CourtroomInterior',
+  'RetroDiner',
 ];
 
 const REALISTIC_MOOD_PACKS = [

@@ -192,20 +192,17 @@ export const BakeryInterior: React.FC<BakeryInteriorProps> = ({
       </RBox>
 
       {/* Left & Right Stucco Walls */}
-      <mesh position={[-8.5, 4.8, 3]} receiveShadow>
-        <boxGeometry args={[0.8, 9.6, 30]} />
+      <RBox args={[0.8, 9.6, 30]} radius={0.08} position={[-8.5, 4.8, 3]} castShadow={false} receiveShadow>
         <NoiseMaterial kind="stucco" color="#f2e5d0" repeat={[9, 3]} bumpScale={0.08} roughness={0.85} />
-      </mesh>
-      <mesh position={[8.5, 4.8, 3]} receiveShadow>
-        <boxGeometry args={[0.8, 9.6, 30]} />
+      </RBox>
+      <RBox args={[0.8, 9.6, 30]} radius={0.08} position={[8.5, 4.8, 3]} castShadow={false} receiveShadow>
         <NoiseMaterial kind="stucco" color="#f2e5d0" repeat={[9, 3]} bumpScale={0.08} roughness={0.85} />
-      </mesh>
+      </RBox>
 
       {/* Ceiling + Exposed Timber Beams */}
-      <mesh position={[0, 9.6, 3]}>
-        <boxGeometry args={[18, 0.6, 30]} />
+      <RBox args={[18, 0.6, 30]} radius={0.08} position={[0, 9.6, 3]} castShadow={false} receiveShadow={false}>
         <NoiseMaterial kind="wood" color="#3b2313" repeat={[6, 9]} bumpScale={0.08} roughness={0.82} />
-      </mesh>
+      </RBox>
       {[-6.5, -2.0, 2.5].map((bz) => (
         <RBox key={bz} args={[17.2, 0.5, 0.55]} radius={0.05} position={[0, 9.15, bz]}>
           <NoiseMaterial kind="wood" color="#4a2e1b" repeat={[4, 1]} bumpScale={0.08} roughness={0.8} />
@@ -214,20 +211,17 @@ export const BakeryInterior: React.FC<BakeryInteriorProps> = ({
 
       {/* Back Brick Wall Split Around Back Door (x = -4.8) & Window (x = +1.8) */}
       {/* Left edge pier */}
-      <mesh position={[-7.4, 4.8, -9.0]} receiveShadow>
-        <boxGeometry args={[2.2, 9.6, 0.7]} />
+      <RBox args={[2.2, 9.6, 0.7]} radius={0.07} position={[-7.4, 4.8, -9.0]} castShadow={false} receiveShadow>
         <NoiseMaterial kind="brick" color="#8c3b2b" repeat={[1, 3]} bumpScale={0.12} roughness={0.85} />
-      </mesh>
+      </RBox>
       {/* Header above back door */}
-      <mesh position={[-4.8, 7.6, -9.0]} receiveShadow>
-        <boxGeometry args={[3.2, 4.0, 0.7]} />
+      <RBox args={[3.2, 4.0, 0.7]} radius={0.07} position={[-4.8, 7.6, -9.0]} castShadow={false} receiveShadow>
         <NoiseMaterial kind="brick" color="#8c3b2b" repeat={[2, 2]} bumpScale={0.12} roughness={0.85} />
-      </mesh>
+      </RBox>
       {/* Center-right wall behind prep table & oven */}
-      <mesh position={[2.6, 4.8, -9.0]} receiveShadow>
-        <boxGeometry args={[11.8, 9.6, 0.7]} />
+      <RBox args={[11.8, 9.6, 0.7]} radius={0.07} position={[2.6, 4.8, -9.0]} castShadow={false} receiveShadow>
         <NoiseMaterial kind="brick" color="#8c3b2b" repeat={[5, 3]} bumpScale={0.12} roughness={0.85} />
-      </mesh>
+      </RBox>
 
       {/* Wall Baseboards (rounded) */}
       <RBox args={[0.14, 0.44, 19.8]} radius={0.04} position={[-8.06, 0.22, 0]}>

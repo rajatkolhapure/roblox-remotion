@@ -31,9 +31,9 @@ Follow EVERY one of these rules on every single Short without exception:
 3. **Strong, Composed Main Character (MC)**:
    - Default the MC to **confident, composed, clever, or overpowered** (`smug`, `crossedArms`, `yeah`, `calmSmile`) who outsmarts or dominates rivals, bullies, or strict authorities.
    - **Avoid weak, begging, or panicking MCs** (`scared`, `crying`, fleeing terrified) unless briefly required by an intentional plot twist/fake-out before flipping control.
-4. **Fast ADHD Editing — Cut Every 3–5 Seconds & Constant Action**:
-   - Every shot MUST last **3–5 seconds** (`90–150` frames at `30 fps`; punchy reaction/dialogue cuts can be `2.5–3.5s`). **Never** hold a static shot longer than 5 seconds.
-   - Something MUST always be happening in every shot: characters walking, running, gesturing (`talk`, `point`, `wave`, `crossedArms`), props moving/dropping/spinning, dynamic lighting shifts, or subtle continuous camera push-in / dolly / pan motion.
+- **Fast ADHD Editing — Cut Every 1.8–2.6s (90–120s Stories) / 3–5s (30–60s Shorts)**:
+   - For **90–120s** storytelling reels (`cinematic_90s` / `epic_120s`), cut every **1.8–2.6s** (`54–78` frames at `30 fps`) with active-speaker and noun-matched framing. For classic 30–60s Shorts, keep shots **3–5s** (`90–150` frames) max. **Never** hold a static shot longer than 5 seconds.
+   - Something MUST always be happening in every shot: characters walking, running, gesturing (`talk`, `point`, `wave`, `crossedArms`), props moving/dropping/spinning, monsters/VFX animating, dynamic lighting shifts, or subtle continuous camera push-in / dolly / pan motion.
 5. **Active-Speaker Camera Rule (Environment-First)**:
    - Whenever a character is speaking (dialogue line or direct quote) or is the focal actor of a beat, **cut to frame that speaking character** in **`fullBody` (20–35% height)** or **`medium` (35–50% height)** with surrounding environmental context—do NOT automatically zoom into extreme close-ups.
    - Never leave the camera on an unrelated silent listener while another character delivers a spoken line.
@@ -203,13 +203,34 @@ Use **`src/camera/shotSystem.ts`** (`composeCharacterShot`, `composeGroupShot`, 
   - Use depth (foreground, midground, background) and multiple 3/4 angles (`angleOffsetRad`, `composeGroupShot`).
   - Active-speaker cuts frame the speaker in `fullBody` or `medium` (not automatic close-ups).
 - **Keep Sightlines Clear**: Place street lamps, trees, props, and walls outside the camera-to-subject corridor. Keep north-looking street cameras at `z <= 8.2` in `RobloxTown`.
-- **Post-Processing (`src/components/CinematicPostProcessing.tsx`)**: Mount `<CinematicPostProcessing focusTarget={cam.lookAt} enabled={!fastMode} />` as the **last child** inside `<ThreeCanvas>` to enable SSAO crevice darkening, `UnrealBloomPass` glow on emissives/`emissiveEyes`, auto-focused `BokehPass` Depth of Field, and subtle multiplicative Vignette (pass `enabled={false}` when `fastMode` is enabled for quick still checks).
+- **Post-Processing (`src/components/CinematicPostProcessing.tsx`)**: Mount `<CinematicPostProcessing focusTarget={cam.lookAt} enabled={!IS_FAST_RENDER} />` as the **last child** inside `<ThreeCanvas>` so local and remote-agent renders get SSAO crevice darkening, `UnrealBloomPass` glow on glowing eyes/fire/lava/emissives, auto-focused `BokehPass` Depth of Field, and subtle multiplicative Vignette. Keep CSS radial vignette softer when post-processing is enabled to avoid double-darkening.
 - **Clean Captions Only (`src/components/ShortsHUD.tsx`)**: Render ONLY centered word-by-word captions at `top: '68%'`, `fontSize: 76px` (`88px` yellow highlight on ALL-CAPS shouts), `15px` black stroke, spring pop-in. **ZERO** floating cards, badges, name tags, or Unicode emojis.
 - **Automated Story Generation & GitHub Actions Guardrails (`scripts/generate-daily-story.mjs`, `daily-reels.yml`)**:
+  - **Duration Presets**: Supports `standard_60s`, `extended_75s`, `max_88s`, plus **`cinematic_90s`** (`90–105s`, 26–34 beats, ~2.0–2.6s pace) and **`epic_120s`** (`110–135s`, 32–44 beats, ~1.8–2.6s pace).
   - **Auto-Lock Camera to Active Speaker Slot**: After `claimSlot()` resolves collisions, always override `camKey` to match `speaker`'s *actual* claimed slot (`center` -> `centerMedium`, `left` -> `leftMedium`, `right` -> `rightMedium`, `back` -> `establishingWide`). Never trust the AI's raw `cameraPreset` for speaking beats.
   - **Anti-Repetition Window**: Keep history lookback wide (`16` start locations, `5` genres, `8` locations used) so consecutive reels stay visually and narratively fresh.
-  - **Strict CI Capability Gate**: Reject/throw before rendering if a generated script requires unsupported assets/stunts (vehicles/chases, dragons/monsters/demons/robots/aliens, explosions, swimming, flying) or if `< 80%` of beats use verified `LOCATION_PRESETS`. Never post a broken or cheap fallback reel.
+  - **Capability Gate (Monsters & VFX Allowed)**: Monsters (`cinder_worm`, `calamity_titan`, `demon`, `robot`, `shadow_entity`, `beast`), fireballs, lightning, lava, and magic VFX are fully supported. Only reject unsupported high-speed vehicle chases or underwater/skydiving stunts, or scripts where `< 80%` of beats use verified `LOCATION_PRESETS`.
   - **GitHub Actions 30-Minute Budget (`daily-reels.yml`)**: Render with `REMOTION_FAST_RENDER=1`, `--gl=swangle`, `--scale=0.5`, `--concurrency=2`, 16 parallel chunks, `FAST_ROUNDED_SEGMENTS = 3`, `FAST_PROP_SEGMENTS = 3`, and **no** multi-pass `EffectComposer` / `SSAOPass` / `BokehPass` or per-character `<pointLight>`s.
+
+---
+
+## 5B. Example-Video Quality Standard (Permanent — Eye Color, Haystack & Calamity)
+
+Use these upgraded modular systems for crisp, iconic visuals matching our reference videos:
+
+1. **Crisp Classic R6 Hero MC (`HeroOutfitTextures.tsx`, `HeroCharacterAccessories.tsx`, `RobloxSeedCharacter.tsx`)**:
+   - Give the MC `bevelStyle="crisp"` (micro-bevel `radius=0.04, segments=3`) so their silhouette stands out cleanly from rounded side/background characters (`bevelStyle="rounded"` default).
+   - Use procedural `1024x1024` uniforms via `heroUniform` (`'academy_navy' | 'academy_crimson' | 'shadow_trench' | 'knight_white'`), `heroAccessory` (`blindfold`, `scarf`, `cuffColor`, `emblem: 'eye' | 'star' | 'crest'`), and **`eyeColorPower="#4ade80"`** for glowing circular iris rings + additive halos (readable even in CI fast mode).
+   - Distinct MC presets in `src/assets/catalog.ts`: `Hero_Blindfold_Academy`, `Hero_BlueEye_Academy`, `Hero_GoldEye_Prodigy`, `Hero_GreenEye_Ally`, `Hero_Crimson_Rival`.
+2. **Literal Hero Objects (`src/components/HeroStoryObjects.tsx` & `ModularSceneProps.tsx`)**:
+   - Every central concrete noun in the title/premise MUST appear physically in the scene on the beats that mention it (via `sceneProps` / `activeBeats`):
+     `HeroHaystack` (`haystack_mountain`), `LavaCrackGround` (`lava_cracks`), `LoreChalkboard` (`lore_chalkboard`), `GiantSpoon` (`giant_spoon`), `GlowingNeedle` (`glowing_needle`), `PitchforkProp` (`pitchfork`), `SimplePiano` (`simple_piano`), `ShopStall` (`shop_stall`).
+3. **Multi-Part Calamity Monsters & StoryVFX (`CalamityMonsters.tsx`, `StoryVFX.tsx`)**:
+   - Pass per-beat `monsters` (`CinderWorm` / `cinder_worm`, `CalamityTitan` / `calamity_titan`) and `vfx` (`FireballVFX` / `fireball`, `LightningBoltVFX` / `lightning`, `RainStreaksVFX` / `rain`, `AuraRibbonVFX` / `aura_ribbon`, `MagicSigilVFX` / `magic_sigil`, `FloatingEmbersVFX` / `floating_embers`) — all deterministically driven by Remotion `useCurrentFrame()`.
+4. **90–120s Pacing & Dynamic Camera Presets (`src/camera/shotSystem.ts`)**:
+   - Aim for **1.8–2.6s average cuts** on `cinematic_90s`/`epic_120s` stories using active-speaker and noun-matched framing, plus `overShoulder`, `lowAngleHero`, `toweringReveal`, `reactionPunch`, and `wideCalamity`.
+5. **Local / Remote-Agent Post-Processing**:
+   - Keep `<CinematicPostProcessing focusTarget={activeCam.lookAt} enabled={!IS_FAST_RENDER} />` mounted inside `<ThreeCanvas>` so local/remote renders get Bloom halos on eyes/fire/lava, SSAO depth, and DoF bokeh.
 
 ---
 
@@ -246,8 +267,12 @@ Use **`src/camera/shotSystem.ts`** (`composeCharacterShot`, `composeGroupShot`, 
 
 Before running a final MP4 render, render key stills (explicitly including **~9s / beat 3–4** and **every interior shot**) and verify EVERY item below:
 
-- **STORY & CHARACTER CHECK**:
+- **STORY, NARRATIVE CLARITY & CHARACTER CHECK**:
   - [ ] **Direct 0-second hook**: Beat 1 opens immediately in conflict/action or `< 12`-word hook for ages 13–18 (PG-13 `'naughty-lite'` Instagram-safe; NO slow `"In this town..."` setup)?
+  - [ ] **No orphan pronouns**: Beat 1 NEVER opens with an unanchored `"he/she/they/it"` — every recurring character is introduced by name + visible trait on first appearance?
+  - [ ] **Consistent gender/names**: Pronouns (`he/him` vs `she/her`) match each character preset's name/gender across every beat?
+  - [ ] **Literal object visibility**: Every central concrete noun in the title/premise (`haystack`, `needle`, `worm`, `lava`, `fireball`, `lightning`, `crown`, `sword`, `piano`, `spoon`, etc.) is explicitly visible in `sceneProps`/`monsters`/`vfx` on the beats that mention it?
+  - [ ] **Distinct character silhouettes**: MC uses crisp micro-bevel (`bevelStyle="crisp"`, `Hero_*` preset, `heroUniform` / `eyeColorPower` / blindfold or scarf) so MC reads clearly apart from rounded side/background characters?
   - [ ] **Strong Main Character**: MC is confident, composed, clever, or overpowered (`smug`, `crossedArms`, `yeah`, `calmSmile`) outsmarting/dominating rivals/bullies/authorities (no weak/panicking MC unless brief twist)?
   - [ ] Correct characters present and appearances consistent across shots?
   - [ ] Facial expressions match dialogue emotion (not random or stretched)?

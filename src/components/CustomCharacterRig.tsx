@@ -1,9 +1,9 @@
-import React, {useLayoutEffect, useMemo, useRef} from 'react';
+import React, {useEffect, useLayoutEffect, useMemo, useRef} from 'react';
 import * as THREE from 'three';
 import {useThree} from '@react-three/fiber';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import {useCurrentFrame, useVideoConfig} from 'remotion';
-import {blendPose, evaluatePose, type PoseKeyframeSpec, type PoseName} from '../animation/poses';
+import {evaluatePose, evaluatePoseSequence, type PoseKeyframeSpec, type PoseName} from '../animation/poses';
 
 export type CustomArchetype =
   | 'demon'
@@ -214,6 +214,71 @@ function makeRoundedBox(
   return new RoundedBoxGeometry(w, h, d, segments, r);
 }
 
+function makeCurvedHornGeometry(
+  radiusBase: number,
+  height: number,
+  curveBack: number,
+): THREE.TubeGeometry {
+  const curve = new THREE.CatmullRomCurve3([
+    new THREE.Vector3(0, 0, 0),
+    new THREE.Vector3(0.06, height * 0.34, -curveBack * 0.18),
+    new THREE.Vector3(0.02, height * 0.72, -curveBack * 0.62),
+    new THREE.Vector3(-0.04, height * 1.02, -curveBack * 1.05),
+  ]);
+  const tubularSegments = 18;
+  const radialSegments = 10;
+  const geo = new THREE.TubeGeometry(curve, tubularSegments, radiusBase, radialSegments, false);
+  const pos = geo.getAttribute('position');
+  const ringVerts = radialSegments + 1;
+  const center = new THREE.Vector3();
+  for (let i = 0; i <= tubularSegments; i++) {
+    const u = i / tubularSegments;
+    curve.getPointAt(u, center);
+    const taper = Math.max(0.08, Math.pow(1 - u, 0.85));
+    for (let j = 0; j < ringVerts; j++) {
+      const vi = i * ringVerts + j;
+      pos.setXYZ(
+        vi,
+        center.x + (pos.getX(vi) - center.x) * taper,
+        center.y + (pos.getY(vi) - center.y) * taper,
+        center.z + (pos.getZ(vi) - center.z) * taper,
+      );
+    }
+  }
+  pos.needsUpdate = true;
+  geo.computeVertexNormals();
+  return geo;
+}
+
+let cachedContactShadowTex: THREE.CanvasTexture | null = null;
+function getContactShadowTexture(): THREE.CanvasTexture | null {
+  if (cachedContactShadowTex) return cachedContactShadowTex;
+  if (typeof document === 'undefined') return null;
+  const size = 64;
+  const canvas = document.createElement('canvas');
+  canvas.width = size;
+  canvas.height = size;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return null;
+  const grad = ctx.createRadialGradient(
+    size * 0.5,
+    size * 0.5,
+    size * 0.08,
+    size * 0.5,
+    size * 0.5,
+    size * 0.5,
+  );
+  grad.addColorStop(0, 'rgba(0, 0, 0, 0.52)');
+  grad.addColorStop(0.55, 'rgba(0, 0, 0, 0.24)');
+  grad.addColorStop(1, 'rgba(0, 0, 0, 0)');
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, size, size);
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.needsUpdate = true;
+  cachedContactShadowTex = tex;
+  return tex;
+}
+
 /**
  * Procedural articulated R6-compatible 3D rig for non-human archetypes
  * (demon, robot, shadow_entity, beast) and per-story custom anatomies.
@@ -278,35 +343,38 @@ export const CustomCharacterRig: React.FC<CustomCharacterRigProps> = ({
       legSeam: makeRoundedBox(0.03, lh * 0.82, 0.03, 0.012, 3),
       rib: makeRoundedBox(tw * 0.78, 0.12, td + 0.07, 0.04, 3),
       shard: makeRoundedBox(0.18, 0.55, 0.18, 0.06, 3),
+      cape: makeRoundedBox(tw * 0.92, th * 1.25, 0.08, 0.035, 3),
+      wingFeathers: [0, 1, 2].map((featherIdx) =>
+        makeRoundedBox(1.65 - featherIdx * 0.34, 0.24, 0.08, 0.035, 3),
+      ),
+      horn: makeCurvedHornGeometry(0.12, 1.05, 0.42),
     };
   }, [spec]);
+
+  useEffect(() => {
+    return () => {
+      Object.values(geos).forEach((entry) => {
+        if (Array.isArray(entry)) {
+          entry.forEach((g) => g.dispose());
+        } else {
+          entry.dispose();
+        }
+      });
+    };
+  }, [geos]);
+
+  const contactShadowTex = useMemo(() => getContactShadowTexture(), []);
+  const safeFps = Number.isFinite(fps) && fps > 0 ? fps : 30;
+  const animTime = frame / safeFps + phaseOffset;
 
   const baseTorsoY = spec.legSize[1] + spec.torsoSize[1] * 0.5;
   const finalScale = scale * (spec.heightScale ?? 1.0);
 
   useLayoutEffect(() => {
-    let p = evaluatePose(pose, frame, fps, phaseOffset);
-    if (poses && poses.length > 0) {
-      let prevIdx = -1;
-      let currIdx = -1;
-      for (let i = 0; i < poses.length; i++) {
-        if (frame >= poses[i].atFrame) {
-          prevIdx = currIdx;
-          currIdx = i;
-        }
-      }
-      if (currIdx >= 0) {
-        const currKf = poses[currIdx];
-        const currState = evaluatePose(currKf.pose, frame, fps, phaseOffset);
-        const blendLen = currKf.blendFrames ?? 10;
-        if (prevIdx >= 0 && blendLen > 0 && frame - currKf.atFrame < blendLen) {
-          const prevState = evaluatePose(poses[prevIdx].pose, frame, fps, phaseOffset);
-          p = blendPose(prevState, currState, (frame - currKf.atFrame) / blendLen);
-        } else {
-          p = currState;
-        }
-      }
-    }
+    const p =
+      poses && poses.length > 0
+        ? evaluatePoseSequence(poses, frame, fps, phaseOffset, pose)
+        : evaluatePose(pose, frame, fps, phaseOffset);
 
     if (torsoRef.current) {
       torsoRef.current.position.set(
@@ -396,12 +464,16 @@ export const CustomCharacterRig: React.FC<CustomCharacterRigProps> = ({
           archetype === 'robot' ||
           archetype === 'shadow_entity' ||
           archetype === 'cyborg') && (
-          <mesh position={[0, th * 0.16, td * 0.52]}>
+          <mesh
+            position={[0, th * 0.16, td * 0.52]}
+            rotation={[0, animTime * 0.9, 0]}
+            scale={1 + Math.sin(animTime * 3.4) * 0.12}
+          >
             <octahedronGeometry args={[0.18, 0]} />
             <meshStandardMaterial
               color={spec.glowColor}
               emissive={spec.glowColor}
-              emissiveIntensity={2.6}
+              emissiveIntensity={2.2 + Math.sin(animTime * 3.4) * 0.7}
               toneMapped={false}
             />
           </mesh>
@@ -429,48 +501,67 @@ export const CustomCharacterRig: React.FC<CustomCharacterRigProps> = ({
         {/* Modular 3D Wings (Angel / Demon / Cyber) */}
         {spec.wings &&
           spec.wings !== 'none' &&
-          [-1, 1].map((side) => (
-            <group
-              key={`wing-${side}`}
-              position={[side * (tw * 0.45), th * 0.28, -td * 0.52]}
-              rotation={[0.18, side * -0.42, side * 0.14]}
-            >
-              {[0, 1, 2].map((featherIdx) => {
-                const len = 1.65 - featherIdx * 0.34;
-                const yOff = 0.22 - featherIdx * 0.38;
-                const xOff = side * (0.72 - featherIdx * 0.12);
-                const wingColor =
-                  spec.wings === 'angel'
-                    ? '#f8fafc'
-                    : spec.wings === 'cyber'
-                      ? spec.glowColor
-                      : spec.accentColor;
-                const isEmissive = spec.wings === 'cyber';
-                return (
-                  <mesh
-                    key={featherIdx}
-                    position={[xOff, yOff, -0.08 * featherIdx]}
-                    rotation={[0, 0, side * (-0.25 - featherIdx * 0.14)]}
-                    castShadow
-                  >
-                    <boxGeometry args={[len, 0.24, 0.08]} />
-                    <meshStandardMaterial
-                      color={wingColor}
-                      emissive={isEmissive ? spec.glowColor : spec.wings === 'angel' ? '#fef9c3' : '#000000'}
-                      emissiveIntensity={isEmissive ? 1.8 : spec.wings === 'angel' ? 0.35 : 0}
-                      roughness={spec.wings === 'cyber' ? 0.25 : 0.6}
-                      metalness={spec.wings === 'cyber' ? 0.7 : 0.1}
-                    />
-                  </mesh>
-                );
-              })}
-            </group>
-          ))}
+          [-1, 1].map((side) => {
+            const wingFlap =
+              Math.sin(animTime * 2.4) * 0.14 + Math.sin(animTime * 1.1) * 0.04;
+            return (
+              <group
+                key={`wing-${side}`}
+                position={[side * (tw * 0.45), th * 0.28, -td * 0.52]}
+                rotation={[
+                  0.18 + Math.sin(animTime * 2.4) * 0.04,
+                  side * (-0.42 + wingFlap * 1.1),
+                  side * (0.14 + wingFlap * 0.55),
+                ]}
+              >
+                {[0, 1, 2].map((featherIdx) => {
+                  const yOff = 0.22 - featherIdx * 0.38;
+                  const xOff = side * (0.72 - featherIdx * 0.12);
+                  const wingColor =
+                    spec.wings === 'angel'
+                      ? '#f8fafc'
+                      : spec.wings === 'cyber'
+                        ? spec.glowColor
+                        : spec.accentColor;
+                  const isEmissive = spec.wings === 'cyber';
+                  return (
+                    <mesh
+                      key={featherIdx}
+                      geometry={geos.wingFeathers[featherIdx]}
+                      position={[xOff, yOff, -0.08 * featherIdx]}
+                      rotation={[
+                        0,
+                        0,
+                        side * (-0.25 - featherIdx * 0.14 + Math.sin(animTime * 2.4 - featherIdx * 0.35) * 0.04),
+                      ]}
+                      castShadow
+                    >
+                      <meshStandardMaterial
+                        color={wingColor}
+                        emissive={isEmissive ? spec.glowColor : spec.wings === 'angel' ? '#fef9c3' : '#000000'}
+                        emissiveIntensity={isEmissive ? 1.8 : spec.wings === 'angel' ? 0.35 : 0}
+                        roughness={spec.wings === 'cyber' ? 0.25 : 0.6}
+                        metalness={spec.wings === 'cyber' ? 0.7 : 0.1}
+                      />
+                    </mesh>
+                  );
+                })}
+              </group>
+            );
+          })}
 
         {/* Draped Cape */}
         {spec.cape && (
-          <mesh position={[0, -th * 0.18, -td * 0.56]} rotation={[0.14, 0, 0]} castShadow>
-            <boxGeometry args={[tw * 0.92, th * 1.25, 0.08]} />
+          <mesh
+            geometry={geos.cape}
+            position={[0, -th * 0.18, -td * 0.56]}
+            rotation={[
+              0.14 + Math.sin(animTime * 2.1) * 0.055,
+              0,
+              Math.sin(animTime * 1.35 + 0.7) * 0.04,
+            ]}
+            castShadow
+          >
             <meshStandardMaterial color={spec.accentColor} roughness={0.78} metalness={0.05} />
           </mesh>
         )}
@@ -481,11 +572,16 @@ export const CustomCharacterRig: React.FC<CustomCharacterRigProps> = ({
           Array.from({length: Math.min(4, spec.tentacles)}).map((_, idx) => {
             const side = idx % 2 === 0 ? -1 : 1;
             const row = Math.floor(idx / 2);
+            const tentPhase = animTime * 2.6 + idx * 1.15;
             return (
               <group
                 key={`tent-${idx}`}
                 position={[side * (tw * 0.35), th * (0.15 - row * 0.32), -td * 0.5]}
-                rotation={[-0.35 - row * 0.15, side * 0.45, side * 0.32]}
+                rotation={[
+                  -0.35 - row * 0.15 + Math.sin(tentPhase) * 0.14,
+                  side * 0.45 + Math.cos(tentPhase * 0.8) * 0.12,
+                  side * (0.32 + Math.sin(tentPhase * 0.9 + 0.5) * 0.1),
+                ]}
               >
                 <mesh position={[0, 0.55, -0.25]} castShadow>
                   <cylinderGeometry args={[0.07, 0.13, 1.25, 8]} />
@@ -505,7 +601,10 @@ export const CustomCharacterRig: React.FC<CustomCharacterRigProps> = ({
 
         {/* Floating Geometric Aura Ring */}
         {spec.auraRing && (
-          <mesh position={[0, th * 0.25, -td * 0.68]}>
+          <mesh
+            position={[0, th * 0.25, -td * 0.68]}
+            rotation={[Math.sin(animTime * 0.9) * 0.08, Math.cos(animTime * 0.7) * 0.08, animTime * 0.65]}
+          >
             <torusGeometry args={[tw * 0.85, 0.05, 8, 28]} />
             <meshStandardMaterial
               color={spec.glowColor}
@@ -518,7 +617,11 @@ export const CustomCharacterRig: React.FC<CustomCharacterRigProps> = ({
 
         {/* Articulated Tail */}
         {spec.tail && (
-          <mesh position={[0, -th * 0.42, -td * 0.65]} rotation={[-0.75, 0, 0]} castShadow>
+          <mesh
+            position={[0, -th * 0.42, -td * 0.65]}
+            rotation={[-0.75 + Math.sin(animTime * 1.7 + 0.4) * 0.08, Math.sin(animTime * 3.1) * 0.24, 0]}
+            castShadow
+          >
             <coneGeometry args={[0.12, 1.35, 8]} />
             <meshStandardMaterial color={spec.accentColor} roughness={0.55} metalness={0.2} />
           </mesh>
@@ -526,17 +629,28 @@ export const CustomCharacterRig: React.FC<CustomCharacterRigProps> = ({
 
         {/* Floating Shadow Shards */}
         {archetype === 'shadow_entity' &&
-          [-1, 1].map((side) => (
-            <mesh
-              key={side}
-              geometry={geos.shard}
-              position={[side * (tw * 0.72), th * 0.42, -0.05]}
-              rotation={[0.2, 0, side * -0.35]}
-              castShadow
-            >
-              <meshStandardMaterial color={spec.accentColor} roughness={0.4} metalness={0.5} />
-            </mesh>
-          ))}
+          [-1, 1].map((side) => {
+            const shardAngle = animTime * 1.35 + (side < 0 ? 0 : Math.PI);
+            return (
+              <mesh
+                key={side}
+                geometry={geos.shard}
+                position={[
+                  Math.cos(shardAngle) * (tw * 0.74),
+                  th * 0.42 + Math.sin(animTime * 2.4 + side) * 0.14,
+                  Math.sin(shardAngle) * 0.28 - 0.05,
+                ]}
+                rotation={[
+                  0.2 + animTime * 0.8,
+                  animTime * 1.1 * side,
+                  side * -0.35 + Math.sin(animTime * 2.0) * 0.15,
+                ]}
+                castShadow
+              >
+                <meshStandardMaterial color={spec.accentColor} roughness={0.4} metalness={0.5} />
+              </mesh>
+            );
+          })}
 
         {/* Neck & Head Pivot */}
         <group ref={neckRef} position={[0, th * 0.5 + hh * 0.52, 0]}>
@@ -626,12 +740,12 @@ export const CustomCharacterRig: React.FC<CustomCharacterRigProps> = ({
                 <cylinderGeometry args={[0.03, 0.04, 0.48, 8]} />
                 <meshStandardMaterial color={spec.accentColor} metalness={0.85} roughness={0.22} />
               </mesh>
-              <mesh position={[0, 0.48, 0]}>
+              <mesh position={[0, 0.48, 0]} scale={1 + Math.sin(animTime * 4.2 + 0.6) * 0.14}>
                 <sphereGeometry args={[0.08, 10, 10]} />
                 <meshStandardMaterial
                   color={spec.glowColor}
                   emissive={spec.glowColor}
-                  emissiveIntensity={2.5}
+                  emissiveIntensity={1.9 + Math.sin(animTime * 4.2 + 0.6) * 0.9}
                   toneMapped={false}
                 />
               </mesh>
@@ -641,60 +755,22 @@ export const CustomCharacterRig: React.FC<CustomCharacterRigProps> = ({
           {/* Swept-Back Curved 3D Horns */}
           {spec.horns &&
             [-1, 1].map((side) => (
-              <group
-                key={side}
-                position={[side * hw * 0.38, hh * 0.42, -0.05]}
-                rotation={[-0.45, 0, side * -0.45]}
-              >
-                <mesh position={[0, 0.34, 0]} castShadow>
-                  <coneGeometry args={[0.14, 0.72, 10]} />
-                  <meshStandardMaterial color={spec.accentColor} roughness={0.35} metalness={0.3} />
-                </mesh>
-                <mesh position={[0, 0.74, -0.16]} rotation={[-0.45, 0, 0]} castShadow>
-                  <coneGeometry args={[0.09, 0.52, 8]} />
-                  <meshStandardMaterial color={spec.accentColor} roughness={0.35} metalness={0.3} />
-                </mesh>
-              </group>
-            ))}
-        </group>
-
-        {/* Left Arm Pivot */}
-        <group
-          ref={lShoulderRef}
-          position={[-(tw * 0.5 + aw * 0.55), th * 0.5 - ah * 0.08, 0]}
-        >
-          <mesh geometry={geos.arm} position={[0, -ah * 0.42, 0]} castShadow receiveShadow>
-            <meshStandardMaterial color={spec.skinColor} roughness={rough} metalness={metal} />
-          </mesh>
-          {spec.surfaceLines && (
-            <mesh
-              geometry={geos.armSeam}
-              position={[-aw * 0.5, -ah * 0.42, 0]}
-              castShadow
-            >
-              <meshStandardMaterial color={spec.accentColor} roughness={0.45} metalness={0.35} />
-            </mesh>
-          )}
-          <mesh geometry={geos.handCap} position={[0, -ah * 0.9, 0]} castShadow>
-            <meshStandardMaterial color={spec.accentColor} roughness={rough} metalness={metal} />
-          </mesh>
-          {spec.claws &&
-            [-0.14, 0, 0.14].map((cx, idx) => (
               <mesh
-                key={idx}
-                position={[cx, -ah * 0.96 - 0.16, ad * 0.2]}
-                rotation={[0.25, 0, 0]}
+                key={side}
+                geometry={geos.horn}
+                position={[side * hw * 0.36, hh * 0.38, -0.02]}
+                rotation={[-0.25, side * -0.18, side * -0.38]}
+                scale={[side, 1, 1]}
                 castShadow
               >
-                <coneGeometry args={[0.05, 0.34, 6]} />
-                <meshStandardMaterial color={spec.accentColor} roughness={0.3} metalness={0.6} />
+                <meshStandardMaterial color={spec.accentColor} roughness={0.35} metalness={0.3} />
               </mesh>
             ))}
         </group>
 
-        {/* Right Arm Pivot */}
+        {/* Left Arm Pivot (+X in character +Z forward R6 convention) */}
         <group
-          ref={rShoulderRef}
+          ref={lShoulderRef}
           position={[tw * 0.5 + aw * 0.55, th * 0.5 - ah * 0.08, 0]}
         >
           <mesh geometry={geos.arm} position={[0, -ah * 0.42, 0]} castShadow receiveShadow>
@@ -726,23 +802,42 @@ export const CustomCharacterRig: React.FC<CustomCharacterRigProps> = ({
             ))}
         </group>
 
-        {/* Left Leg Pivot */}
-        <group ref={lHipRef} position={[-tw * 0.27, -th * 0.5, 0]}>
-          <mesh geometry={geos.leg} position={[0, -lh * 0.5, 0]} castShadow receiveShadow>
+        {/* Right Arm Pivot (-X in character +Z forward R6 convention) */}
+        <group
+          ref={rShoulderRef}
+          position={[-(tw * 0.5 + aw * 0.55), th * 0.5 - ah * 0.08, 0]}
+        >
+          <mesh geometry={geos.arm} position={[0, -ah * 0.42, 0]} castShadow receiveShadow>
             <meshStandardMaterial color={spec.skinColor} roughness={rough} metalness={metal} />
           </mesh>
           {spec.surfaceLines && (
-            <mesh geometry={geos.legSeam} position={[-lw * 0.5, -lh * 0.5, 0]} castShadow>
+            <mesh
+              geometry={geos.armSeam}
+              position={[-aw * 0.5, -ah * 0.42, 0]}
+              castShadow
+            >
               <meshStandardMaterial color={spec.accentColor} roughness={0.45} metalness={0.35} />
             </mesh>
           )}
-          <mesh geometry={geos.footCap} position={[0, -lh + lw * 0.28, ld * 0.18]} castShadow>
+          <mesh geometry={geos.handCap} position={[0, -ah * 0.9, 0]} castShadow>
             <meshStandardMaterial color={spec.accentColor} roughness={rough} metalness={metal} />
           </mesh>
+          {spec.claws &&
+            [-0.14, 0, 0.14].map((cx, idx) => (
+              <mesh
+                key={idx}
+                position={[cx, -ah * 0.96 - 0.16, ad * 0.2]}
+                rotation={[0.25, 0, 0]}
+                castShadow
+              >
+                <coneGeometry args={[0.05, 0.34, 6]} />
+                <meshStandardMaterial color={spec.accentColor} roughness={0.3} metalness={0.6} />
+              </mesh>
+            ))}
         </group>
 
-        {/* Right Leg Pivot */}
-        <group ref={rHipRef} position={[tw * 0.27, -th * 0.5, 0]}>
+        {/* Left Leg Pivot (+X in character +Z forward R6 convention) */}
+        <group ref={lHipRef} position={[tw * 0.27, -th * 0.5, 0]}>
           <mesh geometry={geos.leg} position={[0, -lh * 0.5, 0]} castShadow receiveShadow>
             <meshStandardMaterial color={spec.skinColor} roughness={rough} metalness={metal} />
           </mesh>
@@ -755,7 +850,34 @@ export const CustomCharacterRig: React.FC<CustomCharacterRigProps> = ({
             <meshStandardMaterial color={spec.accentColor} roughness={rough} metalness={metal} />
           </mesh>
         </group>
+
+        {/* Right Leg Pivot (-X in character +Z forward R6 convention) */}
+        <group ref={rHipRef} position={[-tw * 0.27, -th * 0.5, 0]}>
+          <mesh geometry={geos.leg} position={[0, -lh * 0.5, 0]} castShadow receiveShadow>
+            <meshStandardMaterial color={spec.skinColor} roughness={rough} metalness={metal} />
+          </mesh>
+          {spec.surfaceLines && (
+            <mesh geometry={geos.legSeam} position={[-lw * 0.5, -lh * 0.5, 0]} castShadow>
+              <meshStandardMaterial color={spec.accentColor} roughness={0.45} metalness={0.35} />
+            </mesh>
+          )}
+          <mesh geometry={geos.footCap} position={[0, -lh + lw * 0.28, ld * 0.18]} castShadow>
+            <meshStandardMaterial color={spec.accentColor} roughness={rough} metalness={metal} />
+          </mesh>
+        </group>
       </group>
+      {contactShadowTex && (
+        <mesh position={[0, 0.03, 0]} rotation={[-Math.PI / 2, 0, 0]} renderOrder={1}>
+          <circleGeometry args={[Math.max(1.45, tw * 0.95), 20]} />
+          <meshBasicMaterial
+            map={contactShadowTex}
+            transparent
+            depthWrite={false}
+            polygonOffset
+            polygonOffsetFactor={-1}
+          />
+        </mesh>
+      )}
     </group>
   );
 };

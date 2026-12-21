@@ -263,50 +263,41 @@ export const MansionInterior: React.FC<MansionInteriorProps> = ({
       </RoundedMesh>
 
       {/* Back Wall (z = -12) */}
-      <mesh position={[0, 4.7, -12]} receiveShadow>
-        <boxGeometry args={[21, 9.4, 0.5]} />
+      <RoundedMesh args={[21, 9.4, 0.5]} radius={0.08} position={[0, 4.7, -12]} receiveShadow>
         <NoiseMaterial kind="stucco" color="#3d3c42" repeat={[8, 4]} bumpScale={0.08} />
-      </mesh>
+      </RoundedMesh>
       {/* Baseboard on Back Wall */}
-      <mesh position={[0, 0.25, -11.7]}>
-        <boxGeometry args={[20.8, 0.5, 0.14]} />
+      <RoundedMesh args={[20.8, 0.5, 0.14]} radius={0.04} position={[0, 0.25, -11.7]}>
         <NoiseMaterial kind="wood" color="#291d16" />
-      </mesh>
+      </RoundedMesh>
 
       {/* Left Wall (x = -10) with Archway into West Hallway (z = -5 .. -1) */}
-      <mesh position={[-10, 4.7, -8.5]} receiveShadow>
-        <boxGeometry args={[0.5, 9.4, 7.0]} />
+      <RoundedMesh args={[0.5, 9.4, 7.0]} radius={0.08} position={[-10, 4.7, -8.5]} receiveShadow>
         <NoiseMaterial kind="stucco" color="#3f3e44" repeat={[4, 4]} />
-      </mesh>
-      <mesh position={[-10, 4.7, 4.5]} receiveShadow>
-        <boxGeometry args={[0.5, 9.4, 11.0]} />
+      </RoundedMesh>
+      <RoundedMesh args={[0.5, 9.4, 11.0]} radius={0.08} position={[-10, 4.7, 4.5]} receiveShadow>
         <NoiseMaterial kind="stucco" color="#3f3e44" repeat={[5, 4]} />
-      </mesh>
-      <mesh position={[-10, 7.2, -3.0]} receiveShadow>
-        <boxGeometry args={[0.5, 4.4, 4.2]} />
+      </RoundedMesh>
+      <RoundedMesh args={[0.5, 4.4, 4.2]} radius={0.08} position={[-10, 7.2, -3.0]} receiveShadow>
         <NoiseMaterial kind="stucco" color="#3f3e44" repeat={[2, 2]} />
-      </mesh>
+      </RoundedMesh>
 
       {/* Right Wall (x = +10) with Wide Archway into Kitchen (z = -5 .. +1) */}
-      <mesh position={[10, 4.7, -8.5]} receiveShadow>
-        <boxGeometry args={[0.5, 9.4, 7.0]} />
+      <RoundedMesh args={[0.5, 9.4, 7.0]} radius={0.08} position={[10, 4.7, -8.5]} receiveShadow>
         <NoiseMaterial kind="stucco" color="#3f3e44" repeat={[4, 4]} />
-      </mesh>
-      <mesh position={[10, 4.7, 5.5]} receiveShadow>
-        <boxGeometry args={[0.5, 9.4, 9.0]} />
+      </RoundedMesh>
+      <RoundedMesh args={[0.5, 9.4, 9.0]} radius={0.08} position={[10, 4.7, 5.5]} receiveShadow>
         <NoiseMaterial kind="stucco" color="#3f3e44" repeat={[5, 4]} />
-      </mesh>
-      <mesh position={[10, 7.2, -2.0]} receiveShadow>
-        <boxGeometry args={[0.5, 4.4, 6.2]} />
+      </RoundedMesh>
+      <RoundedMesh args={[0.5, 4.4, 6.2]} radius={0.08} position={[10, 7.2, -2.0]} receiveShadow>
         <NoiseMaterial kind="stucco" color="#3f3e44" repeat={[3, 2]} />
-      </mesh>
+      </RoundedMesh>
 
       {/* Tall Moonlight Window on Left Wall */}
       <group position={[-9.7, 4.8, 4.2]} rotation={[0, Math.PI / 2, 0]}>
-        <mesh>
-          <boxGeometry args={[2.6, 4.4, 0.14]} />
+        <RoundedMesh args={[2.6, 4.4, 0.14]} radius={0.04}>
           <meshStandardMaterial color="#0f172a" emissive="#1d4ed8" emissiveIntensity={0.45} />
-        </mesh>
+        </RoundedMesh>
         {/* Curtains */}
         <RoundedMesh args={[0.65, 4.7, 0.28]} radius={0.1} position={[-1.45, 0, 0.1]}>
           <NoiseMaterial kind="fabric" color="#3b1d24" repeat={[1, 3]} />
@@ -346,10 +337,9 @@ export const MansionInterior: React.FC<MansionInteriorProps> = ({
                 <NoiseMaterial kind="wood" color="#3d271b" repeat={[3, 1]} />
               </RoundedMesh>
               {/* Center red carpet runner */}
-              <mesh position={[0, y + stepH / 2 + 0.015, z]}>
-                <boxGeometry args={[2.6, 0.03, stepD + 0.02]} />
+              <RoundedMesh args={[2.6, 0.03, stepD + 0.02]} radius={0.01} position={[0, y + stepH / 2 + 0.015, z]}>
                 <NoiseMaterial kind="fabric" color="#5c1a1a" repeat={[2, 1]} />
-              </mesh>
+              </RoundedMesh>
             </group>
           );
         })}
@@ -362,10 +352,9 @@ export const MansionInterior: React.FC<MansionInteriorProps> = ({
               <NoiseMaterial kind="wood" color="#2e1c12" />
             </RoundedMesh>
             {/* Sloped Handrail */}
-            <mesh position={[rx, 3.2, -5.0]} rotation={[0.57, 0, 0]} castShadow>
-              <boxGeometry args={[0.2, 0.16, 8.2]} />
+            <RoundedMesh args={[0.2, 0.16, 8.2]} radius={0.05} position={[rx, 3.2, -5.0]} rotation={[0.57, 0, 0]} castShadow>
               <NoiseMaterial kind="wood" color="#2e1c12" />
-            </mesh>
+            </RoundedMesh>
           </group>
         ))}
 
@@ -377,10 +366,9 @@ export const MansionInterior: React.FC<MansionInteriorProps> = ({
         {/* Upper Balcony Railings (left & right of staircase opening) */}
         {[-6.4, 6.4].map((bx) => (
           <group key={bx} position={[bx, 4.5, -8.55]}>
-            <mesh position={[0, 0.95, 0]} castShadow>
-              <boxGeometry args={[6.6, 0.14, 0.18]} />
+            <RoundedMesh args={[6.6, 0.14, 0.18]} radius={0.04} position={[0, 0.95, 0]} castShadow>
               <NoiseMaterial kind="wood" color="#2e1c12" />
-            </mesh>
+            </RoundedMesh>
             {[-2.8, -1.9, -1.0, 0, 1.0, 1.9, 2.8].map((px) => (
               <mesh key={px} position={[px, 0.48, 0]}>
                 <cylinderGeometry args={[0.05, 0.05, 0.92, 6]} />
@@ -449,32 +437,26 @@ export const MansionInterior: React.FC<MansionInteriorProps> = ({
           <NoiseMaterial kind="fabric" color="#5c1a1a" repeat={[8, 1]} />
         </mesh>
         {/* Side Walls */}
-        <mesh position={[-17, 3.1, -6.0]} receiveShadow>
-          <boxGeometry args={[14.5, 6.2, 0.4]} />
+        <RoundedMesh args={[14.5, 6.2, 0.4]} radius={0.08} position={[-17, 3.1, -6.0]} receiveShadow>
           <NoiseMaterial kind="stucco" color="#3a3940" repeat={[6, 3]} />
-        </mesh>
-        <mesh position={[-17, 3.1, 1.0]} receiveShadow>
-          <boxGeometry args={[14.5, 6.2, 0.4]} />
+        </RoundedMesh>
+        <RoundedMesh args={[14.5, 6.2, 0.4]} radius={0.08} position={[-17, 3.1, 1.0]} receiveShadow>
           <NoiseMaterial kind="stucco" color="#3a3940" repeat={[6, 3]} />
-        </mesh>
+        </RoundedMesh>
         {/* End Wall with Door Frame */}
-        <mesh position={[-24, 3.1, -4.8]}>
-          <boxGeometry args={[0.5, 6.2, 2.4]} />
+        <RoundedMesh args={[0.5, 6.2, 2.4]} radius={0.08} position={[-24, 3.1, -4.8]}>
           <NoiseMaterial kind="stucco" color="#323138" />
-        </mesh>
-        <mesh position={[-24, 3.1, -0.2]}>
-          <boxGeometry args={[0.5, 6.2, 2.4]} />
+        </RoundedMesh>
+        <RoundedMesh args={[0.5, 6.2, 2.4]} radius={0.08} position={[-24, 3.1, -0.2]}>
           <NoiseMaterial kind="stucco" color="#323138" />
-        </mesh>
-        <mesh position={[-24, 5.1, -2.5]}>
-          <boxGeometry args={[0.5, 2.2, 2.4]} />
+        </RoundedMesh>
+        <RoundedMesh args={[0.5, 2.2, 2.4]} radius={0.08} position={[-24, 5.1, -2.5]}>
           <NoiseMaterial kind="stucco" color="#323138" />
-        </mesh>
+        </RoundedMesh>
         {/* Dark Room Beyond Door */}
-        <mesh position={[-25.5, 3.1, -2.5]}>
-          <boxGeometry args={[2.5, 6.2, 6.5]} />
+        <RoundedMesh args={[2.5, 6.2, 6.5]} radius={0.08} position={[-25.5, 3.1, -2.5]}>
           <meshStandardMaterial color="#05060a" />
-        </mesh>
+        </RoundedMesh>
 
         {/* Animated Hinged Hallway Door */}
         <group position={[-23.75, 0, -3.55]} rotation={[0, doorAngle, 0]}>
@@ -523,15 +505,13 @@ export const MansionInterior: React.FC<MansionInteriorProps> = ({
           <NoiseMaterial kind="stucco" color="#2d3038" repeat={[6, 6]} />
         </mesh>
         {/* Back Wall (z = -7.0) */}
-        <mesh position={[17.5, 3.4, -7.0]} receiveShadow>
-          <boxGeometry args={[15.5, 6.8, 0.45]} />
+        <RoundedMesh args={[15.5, 6.8, 0.45]} radius={0.08} position={[17.5, 3.4, -7.0]} receiveShadow>
           <NoiseMaterial kind="stucco" color="#47464d" repeat={[6, 3]} />
-        </mesh>
+        </RoundedMesh>
         {/* Right Wall (x = +25.0) */}
-        <mesh position={[25.0, 3.4, -0.5]} receiveShadow>
-          <boxGeometry args={[0.45, 6.8, 13.5]} />
+        <RoundedMesh args={[0.45, 6.8, 13.5]} radius={0.08} position={[25.0, 3.4, -0.5]} receiveShadow>
           <NoiseMaterial kind="stucco" color="#47464d" repeat={[6, 3]} />
-        </mesh>
+        </RoundedMesh>
 
         {/* Kitchen Cabinets & Counters along Back Wall */}
         <RoundedMesh args={[9.2, 1.55, 1.4]} radius={0.05} position={[16.2, 0.78, -6.0]} castShadow receiveShadow>

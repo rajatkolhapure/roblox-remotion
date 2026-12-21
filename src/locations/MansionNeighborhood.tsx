@@ -180,14 +180,12 @@ const SuburbanHouse: React.FC<{
     </RoundedMesh>
     {/* Pitched Roof */}
     <group position={[0, 4.9, 0]}>
-      <mesh position={[-2.1, 1.15, 0]} rotation={[0, 0, 0.54]} castShadow receiveShadow>
-        <boxGeometry args={[4.9, 0.32, 7.6]} />
+      <RoundedMesh args={[4.9, 0.32, 7.6]} radius={0.07} position={[-2.1, 1.15, 0]} rotation={[0, 0, 0.54]} castShadow receiveShadow>
         <NoiseMaterial kind="roof" color={roofColor} repeat={[4, 4]} bumpScale={0.12} />
-      </mesh>
-      <mesh position={[2.1, 1.15, 0]} rotation={[0, 0, -0.54]} castShadow receiveShadow>
-        <boxGeometry args={[4.9, 0.32, 7.6]} />
+      </RoundedMesh>
+      <RoundedMesh args={[4.9, 0.32, 7.6]} radius={0.07} position={[2.1, 1.15, 0]} rotation={[0, 0, -0.54]} castShadow receiveShadow>
         <NoiseMaterial kind="roof" color={roofColor} repeat={[4, 4]} bumpScale={0.12} />
-      </mesh>
+      </RoundedMesh>
       <mesh position={[0, 1.05, 0]} rotation={[0, Math.PI / 4, 0]}>
         <cylinderGeometry args={[0, 4.2, 2.1, 4]} />
         <NoiseMaterial kind="stucco" color={wallColor} repeat={[2, 2]} />
@@ -207,15 +205,14 @@ const SuburbanHouse: React.FC<{
         <RoundedMesh args={[1.5, 1.4, 0.16]} radius={0.04}>
           <NoiseMaterial kind="wood" color="#e2e8f0" />
         </RoundedMesh>
-        <mesh position={[0, 0, 0.04]}>
-          <boxGeometry args={[1.22, 1.12, 0.1]} />
+        <RoundedMesh args={[1.22, 1.12, 0.1]} radius={0.025} position={[0, 0, 0.04]}>
           <meshStandardMaterial
             color={litWindows ? '#fde68a' : '#1e293b'}
             emissive={litWindows ? '#f59e0b' : '#000000'}
             emissiveIntensity={litWindows ? 0.65 : 0}
             roughness={0.2}
           />
-        </mesh>
+        </RoundedMesh>
       </group>
     ))}
   </group>
@@ -246,8 +243,7 @@ const MansionWindow: React.FC<{
       <NoiseMaterial kind="wood" color="#1e293b" />
     </RoundedMesh>
     {/* Glass Pane */}
-    <mesh position={[0, 0, 0.07]}>
-      <boxGeometry args={[width, height, 0.1]} />
+    <RoundedMesh args={[width, height, 0.1]} radius={0.025} position={[0, 0, 0.07]}>
       <meshStandardMaterial
         color={lit ? '#fcd34d' : '#111827'}
         emissive={lit ? '#d97706' : '#0b1324'}
@@ -255,16 +251,14 @@ const MansionWindow: React.FC<{
         roughness={0.18}
         metalness={0.25}
       />
-    </mesh>
+    </RoundedMesh>
     {/* Mullion crossbars */}
-    <mesh position={[0, 0, 0.13]}>
-      <boxGeometry args={[0.08, height, 0.05]} />
+    <RoundedMesh args={[0.08, height, 0.05]} radius={0.015} position={[0, 0, 0.13]}>
       <NoiseMaterial kind="wood" color="#334155" />
-    </mesh>
-    <mesh position={[0, 0.15, 0.13]}>
-      <boxGeometry args={[width, 0.08, 0.05]} />
+    </RoundedMesh>
+    <RoundedMesh args={[width, 0.08, 0.05]} radius={0.015} position={[0, 0.15, 0.13]}>
       <NoiseMaterial kind="wood" color="#334155" />
-    </mesh>
+    </RoundedMesh>
   </group>
 );
 
@@ -379,14 +373,12 @@ export const MansionNeighborhood: React.FC<MansionNeighborhoodProps> = ({
           <RoundedMesh args={[4.0, 0.45, 0.4]} radius={0.04} position={[0, 0.3, 0]}>
             <NoiseMaterial kind="concrete" color="#4b5563" />
           </RoundedMesh>
-          <mesh position={[0, 1.85, 0]}>
-            <boxGeometry args={[4.0, 0.08, 0.08]} />
+          <RoundedMesh args={[4.0, 0.08, 0.08]} radius={0.02} position={[0, 1.85, 0]}>
             <NoiseMaterial kind="metal" color="#111827" metalness={0.7} roughness={0.35} />
-          </mesh>
-          <mesh position={[0, 0.75, 0]}>
-            <boxGeometry args={[4.0, 0.08, 0.08]} />
+          </RoundedMesh>
+          <RoundedMesh args={[4.0, 0.08, 0.08]} radius={0.02} position={[0, 0.75, 0]}>
             <NoiseMaterial kind="metal" color="#111827" metalness={0.7} roughness={0.35} />
-          </mesh>
+          </RoundedMesh>
           {[-1.5, -0.9, -0.3, 0.3, 0.9, 1.5].map((bx) => (
             <mesh key={bx} position={[bx, 1.3, 0]} castShadow>
               <cylinderGeometry args={[0.045, 0.045, 1.45, 6]} />
@@ -398,14 +390,12 @@ export const MansionNeighborhood: React.FC<MansionNeighborhoodProps> = ({
 
       {/* Iron Gate Wings */}
       <group position={[-3.0, 0, -17.2]} rotation={[0, gateOpen ? -1.05 : 0, 0]}>
-        <mesh position={[1.45, 0.45, 0]}>
-          <boxGeometry args={[2.8, 0.14, 0.1]} />
+        <RoundedMesh args={[2.8, 0.14, 0.1]} radius={0.025} position={[1.45, 0.45, 0]}>
           <NoiseMaterial kind="metal" color="#0f172a" metalness={0.75} roughness={0.35} />
-        </mesh>
-        <mesh position={[1.45, 2.45, 0]}>
-          <boxGeometry args={[2.9, 0.14, 0.12]} />
+        </RoundedMesh>
+        <RoundedMesh args={[2.9, 0.14, 0.12]} radius={0.025} position={[1.45, 2.45, 0]}>
           <NoiseMaterial kind="metal" color="#1e293b" metalness={0.7} />
-        </mesh>
+        </RoundedMesh>
         {[0.3, 0.85, 1.4, 1.95, 2.5].map((gx) => (
           <mesh key={gx} position={[gx, 1.45, 0]} castShadow>
             <cylinderGeometry args={[0.05, 0.05, 2.0, 6]} />
@@ -414,14 +404,12 @@ export const MansionNeighborhood: React.FC<MansionNeighborhoodProps> = ({
         ))}
       </group>
       <group position={[3.0, 0, -17.2]} rotation={[0, gateOpen ? 1.15 : 0, 0]}>
-        <mesh position={[-1.45, 0.45, 0]}>
-          <boxGeometry args={[2.8, 0.14, 0.1]} />
+        <RoundedMesh args={[2.8, 0.14, 0.1]} radius={0.025} position={[-1.45, 0.45, 0]}>
           <NoiseMaterial kind="metal" color="#0f172a" metalness={0.75} roughness={0.35} />
-        </mesh>
-        <mesh position={[-1.45, 2.45, 0]}>
-          <boxGeometry args={[2.9, 0.14, 0.12]} />
+        </RoundedMesh>
+        <RoundedMesh args={[2.9, 0.14, 0.12]} radius={0.025} position={[-1.45, 2.45, 0]}>
           <NoiseMaterial kind="metal" color="#1e293b" metalness={0.7} />
-        </mesh>
+        </RoundedMesh>
         {[-0.3, -0.85, -1.4, -1.95, -2.5].map((gx) => (
           <mesh key={gx} position={[gx, 1.45, 0]} castShadow>
             <cylinderGeometry args={[0.05, 0.05, 2.0, 6]} />
@@ -448,14 +436,12 @@ export const MansionNeighborhood: React.FC<MansionNeighborhoodProps> = ({
 
       {/* Physical "SOLD" Estate Sign in Front Yard */}
       <group position={[-4.6, 0, -19.4]} rotation={[0, 0.35, 0]}>
-        <mesh position={[0, 1.25, 0]} castShadow>
-          <boxGeometry args={[0.16, 2.5, 0.16]} />
+        <RoundedMesh args={[0.16, 2.5, 0.16]} radius={0.04} position={[0, 1.25, 0]} castShadow>
           <NoiseMaterial kind="wood" color="#3f2e21" />
-        </mesh>
-        <mesh position={[0, 2.1, 0.08]} castShadow>
-          <boxGeometry args={[1.6, 1.0, 0.1]} />
+        </RoundedMesh>
+        <RoundedMesh args={[1.6, 1.0, 0.1]} radius={0.025} position={[0, 2.1, 0.08]} castShadow>
           <meshStandardMaterial map={soldTex} roughness={0.65} />
-        </mesh>
+        </RoundedMesh>
       </group>
 
       {/* Overgrown Mansion Garden Bushes & Tall Gnarled Trees */}
@@ -503,14 +489,12 @@ export const MansionNeighborhood: React.FC<MansionNeighborhoodProps> = ({
 
         {/* Main Pitched Gabled Roof */}
         <group position={[0, 10.65, 0]}>
-          <mesh position={[-3.3, 2.0, 0]} rotation={[0, 0, 0.55]} castShadow receiveShadow>
-            <boxGeometry args={[7.8, 0.38, 13.4]} />
+          <RoundedMesh args={[7.8, 0.38, 13.4]} radius={0.08} position={[-3.3, 2.0, 0]} rotation={[0, 0, 0.55]} castShadow receiveShadow>
             <NoiseMaterial kind="roof" color="#262b34" repeat={[6, 6]} bumpScale={0.14} />
-          </mesh>
-          <mesh position={[3.3, 2.0, 0]} rotation={[0, 0, -0.55]} castShadow receiveShadow>
-            <boxGeometry args={[7.8, 0.38, 13.4]} />
+          </RoundedMesh>
+          <RoundedMesh args={[7.8, 0.38, 13.4]} radius={0.08} position={[3.3, 2.0, 0]} rotation={[0, 0, -0.55]} castShadow receiveShadow>
             <NoiseMaterial kind="roof" color="#262b34" repeat={[6, 6]} bumpScale={0.14} />
-          </mesh>
+          </RoundedMesh>
           {/* Gable triangle fill */}
           <mesh position={[0, 1.85, 0]} rotation={[0, Math.PI / 4, 0]}>
             <cylinderGeometry args={[0, 7.2, 3.7, 4]} />
@@ -522,10 +506,9 @@ export const MansionNeighborhood: React.FC<MansionNeighborhoodProps> = ({
               <RoundedMesh args={[1.6, 1.6, 2.0]} radius={0.05}>
                 <NoiseMaterial kind="stucco" color="#9ca3af" />
               </RoundedMesh>
-              <mesh position={[0, 0, 1.02]}>
-                <boxGeometry args={[1.05, 1.1, 0.08]} />
+              <RoundedMesh args={[1.05, 1.1, 0.08]} radius={0.02} position={[0, 0, 1.02]}>
                 <meshStandardMaterial color="#0f172a" roughness={0.2} />
-              </mesh>
+              </RoundedMesh>
             </group>
           ))}
         </group>
@@ -546,14 +529,12 @@ export const MansionNeighborhood: React.FC<MansionNeighborhoodProps> = ({
             </RoundedMesh>
             {/* Wing Pitched Roof */}
             <group position={[0, 8.6, 0]}>
-              <mesh position={[0, 1.4, -2.8]} rotation={[-0.48, 0, 0]} castShadow>
-                <boxGeometry args={[7.4, 0.34, 6.4]} />
+              <RoundedMesh args={[7.4, 0.34, 6.4]} radius={0.08} position={[0, 1.4, -2.8]} rotation={[-0.48, 0, 0]} castShadow>
                 <NoiseMaterial kind="roof" color="#262b34" repeat={[4, 4]} bumpScale={0.14} />
-              </mesh>
-              <mesh position={[0, 1.4, 2.8]} rotation={[0.48, 0, 0]} castShadow>
-                <boxGeometry args={[7.4, 0.34, 6.4]} />
+              </RoundedMesh>
+              <RoundedMesh args={[7.4, 0.34, 6.4]} radius={0.08} position={[0, 1.4, 2.8]} rotation={[0.48, 0, 0]} castShadow>
                 <NoiseMaterial kind="roof" color="#262b34" repeat={[4, 4]} bumpScale={0.14} />
-              </mesh>
+              </RoundedMesh>
             </group>
             {/* Wing Windows (Ground & Second Floor) */}
             <MansionWindow position={[0, 2.8, 5.36]} lit={wx > 0 && mansionLightsOn} dim />

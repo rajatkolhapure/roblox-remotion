@@ -1,59 +1,65 @@
 import React, {useMemo} from 'react';
-import * as THREE from 'three';
 import {useCurrentFrame} from 'remotion';
+import {
+  createCounterBadgeCanvas,
+  resolveCounterText,
+  type CounterFormat,
+} from './ArmCounter';
 
 export interface FloatingHeadNumberProps {
-  value: string | number;
+  value?: string | number;
+  label?: string;
   position: [number, number, number];
   color?: string;
+  backgroundColor?: string;
   scale?: number;
+  startValue?: number;
+  endValue?: number;
+  startFrame?: number;
+  endFrame?: number;
+  format?: CounterFormat;
 }
 
 /**
- * Clean 3D floating number/counter rendered above a character's head
- * (no card/badge background — crisp outlined digits with subtle hover).
+ * Sleek 3D floating counter badge rendered above a character's head
+ * with a dark translucent rounded background, glowing colored border,
+ * optional uppercase label (e.g. "STEPS", "TIME", "WATCHING"), and
+ * optional frame-synced countdown/count-up animation.
  */
 export const FloatingHeadNumber: React.FC<FloatingHeadNumberProps> = ({
   value,
+  label,
   position,
   color = '#facc15',
+  backgroundColor = '#090b10',
   scale = 1,
+  startValue,
+  endValue,
+  startFrame,
+  endFrame,
+  format = 'raw',
 }) => {
   const frame = useCurrentFrame();
-  const text = String(value ?? '').trim().slice(0, 10);
+  const text = resolveCounterText(
+    {value, startValue, endValue, startFrame, endFrame, format},
+    frame,
+  );
 
   const texture = useMemo(() => {
-    const canvas = document.createElement('canvas');
-    canvas.width = 512;
-    canvas.height = 256;
-    const ctx = canvas.getContext('2d');
-    if (ctx) {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      const fontSize = text.length <= 2 ? 170 : text.length <= 5 ? 115 : 82;
-      ctx.font = `900 ${fontSize}px Inter, system-ui, -apple-system, sans-serif`;
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.lineJoin = 'round';
-      ctx.lineWidth = 22;
-      ctx.strokeStyle = '#090d16';
-      ctx.strokeText(text, canvas.width / 2, canvas.height / 2);
-      ctx.fillStyle = color;
-      ctx.fillText(text, canvas.width / 2, canvas.height / 2);
-    }
-    const tex = new THREE.CanvasTexture(canvas);
-    tex.colorSpace = THREE.SRGBColorSpace;
-    tex.needsUpdate = true;
-    return tex;
-  }, [text, color]);
+    return createCounterBadgeCanvas(text, {
+      color,
+      label,
+      backgroundColor,
+      variant: 'pill',
+    }).texture;
+  }, [text, color, label, backgroundColor]);
 
   if (!text) return null;
 
-  const hoverY = Math.sin(frame * 0.1) * 0.08;
-
   return (
     <sprite
-      position={[position[0], position[1] + hoverY, position[2]]}
-      scale={[1.8 * scale, 0.9 * scale, 1]}
+      position={position}
+      scale={[1.82 * scale, 0.68 * scale, 1]}
     >
       <spriteMaterial
         map={texture}

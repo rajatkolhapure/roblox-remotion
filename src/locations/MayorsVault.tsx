@@ -123,7 +123,7 @@ const CashStackPile: React.FC<{position: [number, number, number]; rotY?: number
     [],
   );
   const bandGeo = useMemo(
-    () => new RoundedBoxGeometry(0.32, 0.32, 0.68, 2, 0.04),
+    () => new RoundedBoxGeometry(0.32, 0.32, 0.68, 4, 0.04),
     [],
   );
   return (

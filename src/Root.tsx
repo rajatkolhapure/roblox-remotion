@@ -68,6 +68,10 @@ import {
   CHEAT_ROBOT_DURATION,
 } from './scenes/CheatRobotShort';
 import {StoryPropsShowcase} from './scenes/StoryPropsShowcase';
+import {
+  ExampleQualityShowcase,
+  EXAMPLE_QUALITY_SHOWCASE_DURATION,
+} from './scenes/ExampleQualityShowcase';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -263,6 +267,14 @@ export const RemotionRoot: React.FC = () => {
         fps={30}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="ExampleQualityShowcase"
+        component={ExampleQualityShowcase}
+        durationInFrames={EXAMPLE_QUALITY_SHOWCASE_DURATION}
+        fps={30}
+        width={1080}
+        height={1920}
       />
     </>
   );

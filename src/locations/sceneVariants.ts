@@ -18,7 +18,11 @@ export type BaseLocationId =
   | 'IndoorLoungeCorner'
   | 'ShadowForest'
   | 'RooftopSunset'
-  | 'CafeteriaInterior';
+  | 'CafeteriaInterior'
+  | 'SubwayTrainCar'
+  | 'PrincipalsOffice'
+  | 'CourtroomInterior'
+  | 'RetroDiner';
 
 export interface SceneVariant {
   id: string;
@@ -58,6 +62,10 @@ const REALISTIC_BASE_LOCATIONS: Record<
   ShadowForest: {title: 'Pinewood Trail & Clearing', isExterior: true, primaryColor: '#15803d'},
   RooftopSunset: {title: 'Golden-Hour City Rooftop', isExterior: true, primaryColor: '#f59e0b'},
   CafeteriaInterior: {title: 'Oakwood High Cafeteria', isExterior: false, primaryColor: '#1d4ed8'},
+  SubwayTrainCar: {title: 'Night Express Subway Car', isExterior: false, primaryColor: '#2563eb'},
+  PrincipalsOffice: {title: "Principal's Executive Office", isExterior: false, primaryColor: '#92400e'},
+  CourtroomInterior: {title: 'Municipal Courtroom', isExterior: false, primaryColor: '#78350f'},
+  RetroDiner: {title: 'Starlight Retro Diner', isExterior: false, primaryColor: '#e11d48'},
 };
 
 interface MoodPack {

@@ -327,10 +327,9 @@ const IndustrialBoilerUnit: React.FC<{
         <NoiseMaterial kind="metal" color="#1e293b" repeat={[1, 1]} metalness={0.75} roughness={0.4} />
       </RBox>
       {/* Subtle warm ember slit */}
-      <mesh position={[0, 0.14, 0.11]}>
-        <boxGeometry args={[0.42, 0.1, 0.03]} />
+      <RBox args={[0.42, 0.1, 0.03]} radius={0.01} position={[0, 0.14, 0.11]} castShadow={false}>
         <meshStandardMaterial color="#fb923c" emissive="#ea580c" emissiveIntensity={1.5} />
-      </mesh>
+      </RBox>
     </group>
 
     {/* Pressure gauge & red shutoff handwheels */}
@@ -497,14 +496,13 @@ export const SchoolBasement: React.FC<SchoolBasementProps> = ({
             <RBox args={[2.2, 0.14, 0.56]} radius={0.03} position={[0, 0.12, 0]}>
               <NoiseMaterial kind="metal" color="#334155" repeat={[2, 1]} metalness={0.65} />
             </RBox>
-            <mesh position={[0, -0.04, 0]}>
-              <boxGeometry args={[1.95, 0.07, 0.32]} />
+            <RBox args={[1.95, 0.07, 0.32]} radius={0.02} position={[0, -0.04, 0]} castShadow={false}>
               <meshStandardMaterial
                 color={uvFloodlights ? '#f5f3ff' : '#e2e8f0'}
                 emissive={uvFloodlights ? '#a855f7' : '#cbd5e1'}
                 emissiveIntensity={uvFloodlights ? 1.8 : 0.95}
               />
-            </mesh>
+            </RBox>
           </group>
         )),
       )}
@@ -588,10 +586,9 @@ export const SchoolBasement: React.FC<SchoolBasementProps> = ({
           <RBox args={[2.8, 1.05, 0.16]} radius={0.03} position={[0, 0, 0]}>
             <NoiseMaterial kind="metal" color="#1e293b" repeat={[2, 1]} metalness={0.6} />
           </RBox>
-          <mesh position={[0, 0, 0.05]}>
-            <boxGeometry args={[2.45, 0.72, 0.05]} />
+          <RBox args={[2.45, 0.72, 0.05]} radius={0.015} position={[0, 0, 0.05]} castShadow={false}>
             <meshStandardMaterial color="#1e3a5f" emissive="#1d4ed8" emissiveIntensity={0.28} roughness={0.25} />
-          </mesh>
+          </RBox>
           {[-0.8, -0.27, 0.27, 0.8].map((bx, bi) => (
             <mesh key={bi} position={[bx, 0, 0.09]}>
               <cylinderGeometry args={[0.025, 0.025, 0.78, 8]} />
@@ -647,8 +644,7 @@ export const SchoolBasement: React.FC<SchoolBasementProps> = ({
             <RBox args={[0.76, 1.32, 0.24]} radius={0.02} position={[0.45, 3.2, 0]}>
               <NoiseMaterial kind="metal" color="#1e293b" repeat={[1, 1]} metalness={0.75} />
             </RBox>
-            <mesh position={[0.45, 3.2, 0]}>
-              <boxGeometry args={[0.56, 1.1, 0.26]} />
+            <RBox args={[0.56, 1.1, 0.26]} radius={0.02} position={[0.45, 3.2, 0]} castShadow={false}>
               <meshStandardMaterial
                 color="#bae6fd"
                 emissive={doorOpen ? '#fef3c7' : '#fde68a'}
@@ -657,7 +653,7 @@ export const SchoolBasement: React.FC<SchoolBasementProps> = ({
                 opacity={0.72}
                 roughness={0.18}
               />
-            </mesh>
+            </RBox>
             {/* Door-mounted 'BASEMENT' metal plate */}
             <mesh position={[-0.36, 3.25, 0.1]}>
               <planeGeometry args={[1.05, 0.35]} />

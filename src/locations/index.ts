@@ -29,6 +29,10 @@ export {SinTowerStreet, type SinTowerStreetProps} from './SinTowerStreet';
 export {InvertedAbyssBasement, type InvertedAbyssBasementProps} from './InvertedAbyssBasement';
 export {RooftopSunset, type RooftopSunsetProps} from './RooftopSunset';
 export {CafeteriaInterior, type CafeteriaInteriorProps} from './CafeteriaInterior';
+export {SubwayTrainCar, type SubwayTrainCarProps} from './SubwayTrainCar';
+export {PrincipalsOffice, type PrincipalsOfficeProps} from './PrincipalsOffice';
+export {CourtroomInterior, type CourtroomInteriorProps} from './CourtroomInterior';
+export {RetroDiner, type RetroDinerProps} from './RetroDiner';
 export {
   SCENE_VARIANTS,
   SCENE_VARIANT_IDS,

@@ -96,7 +96,39 @@ const VALID_HATS = [
   'assets/accessories/hats/Hat_1396351_02.glb',
 ];
 
-const VALID_ARCHETYPES = ['human'];
+const VALID_ARCHETYPES = [
+  'human',
+  'demon',
+  'robot',
+  'shadow_entity',
+  'beast',
+  'cinder_worm',
+  'calamity_titan',
+];
+
+const HERO_MC_PRESET_IDS = [
+  'Hero_Blindfold_Academy',
+  'Hero_BlueEye_Academy',
+  'Hero_GoldEye_Prodigy',
+];
+
+const VALID_HERO_UNIFORMS = [
+  'academy_navy',
+  'academy_crimson',
+  'shadow_trench',
+  'knight_white',
+];
+
+const VALID_MONSTER_TYPES = ['cinder_worm', 'calamity_titan'];
+
+const VALID_VFX_TYPES = [
+  'fireball',
+  'lightning',
+  'rain',
+  'aura_ribbon',
+  'magic_sigil',
+  'floating_embers',
+];
 
 const VALID_STORY_TONES = [
   'funny_savage',
@@ -143,6 +175,30 @@ const VALID_DURATION_PRESETS = {
     minWordsHard: 150,
     maxWordsHard: 390,
   },
+  cinematic_90s: {
+    id: 'cinematic_90s',
+    label: '90-105 seconds (~2.0-2.6s avg shot pace)',
+    minBeatsPrompt: 26,
+    maxBeatsPrompt: 34,
+    minWordsPrompt: 220,
+    maxWordsPrompt: 290,
+    minBeatsHard: 20,
+    maxBeatsHard: 36,
+    minWordsHard: 180,
+    maxWordsHard: 340,
+  },
+  epic_120s: {
+    id: 'epic_120s',
+    label: '110-135 seconds (~1.8-2.6s avg shot pace)',
+    minBeatsPrompt: 32,
+    maxBeatsPrompt: 44,
+    minWordsPrompt: 280,
+    maxWordsPrompt: 360,
+    minBeatsHard: 24,
+    maxBeatsHard: 46,
+    minWordsHard: 220,
+    maxWordsHard: 420,
+  },
 };
 
 const VALID_CAPTION_STYLES = ['classic_pop', 'bold_yellow', 'crimson_punch', 'minimal_clean'];
@@ -180,6 +236,14 @@ const VALID_MODULAR_PROPS = [
   'camera',
   'gift_box',
   'basketball',
+  'haystack_mountain',
+  'lava_cracks',
+  'lore_chalkboard',
+  'giant_spoon',
+  'glowing_needle',
+  'pitchfork',
+  'simple_piano',
+  'shop_stall',
 ];
 
 const VALID_FACES = [
@@ -433,8 +497,202 @@ function sanitizeSceneProps(rawProps) {
         position: [px, py, pz],
         scale: resolvePropScale(p.scale, p.size, 1.0),
         color: resolvePropColor(p.color, '#38bdf8'),
+        ...(typeof p.label === 'string' && p.label.trim() ? {label: sanitizeText(p.label, '').slice(0, 48)} : {}),
+        ...(Array.isArray(p.lines) ? {lines: p.lines.slice(0, 5).map((l) => sanitizeText(l, '').slice(0, 40)).filter(Boolean)} : {}),
+        ...(typeof p.showNeedle === 'boolean' ? {showNeedle: p.showNeedle} : {}),
+        ...(Number.isFinite(Number(p.strawCount)) ? {strawCount: Math.round(clampNum(p.strawCount, 120, 1400, 600))} : {}),
+        ...(Array.isArray(p.activeBeats) ? {activeBeats: p.activeBeats.filter((n) => Number.isInteger(Number(n))).map(Number)} : {}),
       };
     });
+}
+
+function sanitizeMonsters(rawMonsters) {
+  if (!Array.isArray(rawMonsters)) return [];
+  return rawMonsters
+    .filter((m) => m && typeof m === 'object' && VALID_MONSTER_TYPES.includes(m.type))
+    .slice(0, 2)
+    .map((m, idx) => {
+      const defaults = [
+        [0, 0, -9.5],
+        [4.5, 0, -10.5],
+      ];
+      const defPos = defaults[idx % defaults.length];
+      const rawPos = Array.isArray(m.position) && m.position.length === 3 ? m.position : defPos;
+      const rawRot = Array.isArray(m.rotation) && m.rotation.length === 3 ? m.rotation : [0, 0, 0];
+      return {
+        type: m.type,
+        position: [
+          clampNum(rawPos[0], -14, 14, defPos[0]),
+          clampNum(rawPos[1], -1, 8, defPos[1]),
+          clampNum(rawPos[2], -20, 2, defPos[2]),
+        ],
+        rotation: [
+          clampNum(rawRot[0], -Math.PI, Math.PI, 0),
+          clampNum(rawRot[1], -Math.PI, Math.PI, 0),
+          clampNum(rawRot[2], -Math.PI, Math.PI, 0),
+        ],
+        scale: clampNum(m.scale, 0.5, 2.5, 1.0),
+        ...(m.color ? {color: resolvePropColor(m.color, '#1c1917')} : {}),
+        ...(m.magmaColor ? {magmaColor: resolvePropColor(m.magmaColor, '#ff5a1f')} : {}),
+        ...(m.coreColor ? {coreColor: resolvePropColor(m.coreColor, '#38bdf8')} : {}),
+        ...(m.armorColor ? {armorColor: resolvePropColor(m.armorColor, '#1e293b')} : {}),
+        ...(typeof m.crown === 'boolean' ? {crown: m.crown} : {}),
+      };
+    });
+}
+
+function sanitizeVfx(rawVfx) {
+  if (!Array.isArray(rawVfx)) return [];
+  return rawVfx
+    .filter((v) => v && typeof v === 'object' && VALID_VFX_TYPES.includes(v.type))
+    .slice(0, 4)
+    .map((v) => {
+      const out = {type: v.type};
+      if (Array.isArray(v.position) && v.position.length === 3) {
+        out.position = [
+          clampNum(v.position[0], -14, 14, 0),
+          clampNum(v.position[1], 0, 12, 1.5),
+          clampNum(v.position[2], -20, 6, -5),
+        ];
+      }
+      if (Array.isArray(v.start) && v.start.length === 3) {
+        out.start = [
+          clampNum(v.start[0], -14, 14, 0),
+          clampNum(v.start[1], 2, 24, 18),
+          clampNum(v.start[2], -20, 6, -6),
+        ];
+      }
+      if (Array.isArray(v.end) && v.end.length === 3) {
+        out.end = [
+          clampNum(v.end[0], -14, 14, 0),
+          clampNum(v.end[1], 0, 12, 0),
+          clampNum(v.end[2], -20, 6, -6),
+        ];
+      }
+      if (Array.isArray(v.center) && v.center.length === 3) {
+        out.center = [
+          clampNum(v.center[0], -14, 14, 0),
+          clampNum(v.center[1], 0, 14, 4),
+          clampNum(v.center[2], -20, 6, -5),
+        ];
+      }
+      if (v.scale !== undefined) out.scale = clampNum(v.scale, 0.3, 3.0, 1.0);
+      if (v.radius !== undefined) out.radius = clampNum(v.radius, 0.5, 8.0, 2.5);
+      if (v.color) out.color = resolvePropColor(v.color, '#38bdf8');
+      if (v.coreColor) out.coreColor = resolvePropColor(v.coreColor, '#fef08a');
+      if (v.glowColor) out.glowColor = resolvePropColor(v.glowColor, '#38bdf8');
+      if (typeof v.verticalBeam === 'boolean') out.verticalBeam = v.verticalBeam;
+      return out;
+    });
+}
+
+const KNOWN_FEMALE_NAMES = new Set([
+  'nora', 'maya', 'chloe', 'zoe', 'aria', 'lily', 'mia', 'emma', 'ava', 'sofia',
+  'clara', 'hana', 'elena', 'ruby', 'jade', 'iris', 'luna', 'bella', 'sarah', 'kira',
+]);
+const KNOWN_MALE_NAMES = new Set([
+  'kael', 'vex', 'pierre', 'leo', 'daniel', 'zane', 'kai', 'marcus', 'noah', 'lucas',
+  'ethan', 'liam', 'axel', 'dante', 'cole', 'ryan', 'blake', 'tyler', 'owen', 'jude',
+]);
+
+function inferGenderHint(char) {
+  const nameLower = String(char?.name || char?.defaultName || '').trim().toLowerCase();
+  const idLower = String(char?.id || char?.presetId || '').trim().toLowerCase();
+  const hair = String(char?.hair || '');
+  const outfit = String(char?.outfit || '');
+  if (
+    KNOWN_FEMALE_NAMES.has(nameLower) ||
+    /ally|girl|female|sister|queen|princess/.test(idLower) ||
+    outfit === 'School_Blazer_Girl' ||
+    hair === 'Cute_Girl' ||
+    hair === 'Blonde_Bob'
+  ) {
+    return 'female';
+  }
+  if (
+    KNOWN_MALE_NAMES.has(nameLower) ||
+    /blindfold|blueeye|goldeye|crimson_rival|mayor|businessman|police|security|brother|king|prince/.test(idLower)
+  ) {
+    return 'male';
+  }
+  return 'neutral';
+}
+
+const LITERAL_NOUN_RULES = [
+  {regex: /\bhaystack\b/i, propTypes: ['haystack_mountain']},
+  {regex: /\bneedle\b/i, propTypes: ['glowing_needle', 'haystack_mountain']},
+  {regex: /\bpitchfork\b/i, propTypes: ['pitchfork']},
+  {regex: /\bspoon\b/i, propTypes: ['giant_spoon']},
+  {regex: /\bpiano\b/i, propTypes: ['simple_piano']},
+  {regex: /\bchalkboard\b|\bblackboard\b/i, propTypes: ['lore_chalkboard']},
+  {regex: /\bshop stall\b|\bhay shop\b|\bmarket stall\b/i, propTypes: ['shop_stall']},
+  {regex: /\blava\b|\bmagma\b/i, propTypes: ['lava_cracks']},
+  {regex: /\bcrown\b/i, propTypes: ['crown']},
+  {regex: /\bsword\b|\bblade\b/i, propTypes: ['sword', 'katana']},
+  {regex: /\bcinder worm\b|\bgiant worm\b|\bworm\b/i, monsterTypes: ['cinder_worm']},
+  {regex: /\bcalamity titan\b|\btitan\b/i, monsterTypes: ['calamity_titan']},
+  {regex: /\bfireball\b/i, vfxTypes: ['fireball']},
+  {regex: /\blightning\b|\bthunderbolt\b/i, vfxTypes: ['lightning']},
+  {regex: /\brainstorm\b|\bpouring rain\b/i, vfxTypes: ['rain']},
+  {regex: /\bmagic sigil\b|\brune circle\b/i, vfxTypes: ['magic_sigil']},
+];
+
+function validateNarrativeClarity(title, characters, boundedBeats, topSceneProps, storyboardBeats) {
+  const warnings = [];
+  const beat1Text = String(boundedBeats[0]?._sanitizedText || '').trim();
+  if (/^(he|she|they|it|him|her|them)\b/i.test(beat1Text)) {
+    warnings.push(
+      `Beat 1 starts with an orphan pronoun ("${beat1Text.slice(0, 60)}"). Prefer naming the character or noun directly.`,
+    );
+  }
+
+  // Gender / pronoun consistency check
+  for (const ch of characters) {
+    const gender = inferGenderHint(ch);
+    if (gender === 'neutral' || !ch.name) continue;
+    const escaped = ch.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const wrongRe =
+      gender === 'male'
+        ? new RegExp(`\\b${escaped}\\b[^.!?]{0,40}\\b(she|her|hers|herself)\\b`, 'i')
+        : new RegExp(`\\b${escaped}\\b[^.!?]{0,40}\\b(he|him|his|himself)\\b`, 'i');
+    for (let i = 0; i < boundedBeats.length; i++) {
+      const txt = boundedBeats[i]._sanitizedText;
+      if (wrongRe.test(txt)) {
+        warnings.push(
+          `Possible pronoun mismatch on beat_${i + 1} for ${ch.name} (${gender}): "${txt}"`,
+        );
+      }
+    }
+  }
+
+  // Literal Show-What-You-Say check against title + beat text
+  const usedProps = new Set(topSceneProps.map((p) => p.type));
+  const usedMonsters = new Set();
+  const usedVfx = new Set();
+  for (const sb of storyboardBeats) {
+    for (const p of sb.sceneProps || []) usedProps.add(p.type);
+    for (const m of sb.monsters || []) usedMonsters.add(m.type);
+    for (const v of sb.vfx || []) usedVfx.add(v.type);
+  }
+  const combinedText = `${title} ${boundedBeats.map((b) => b._sanitizedText).join(' ')}`;
+  for (const rule of LITERAL_NOUN_RULES) {
+    if (!rule.regex.test(combinedText)) continue;
+    const propOk = rule.propTypes ? rule.propTypes.some((t) => usedProps.has(t)) : false;
+    const monsterOk = rule.monsterTypes ? rule.monsterTypes.some((t) => usedMonsters.has(t)) : false;
+    const vfxOk = rule.vfxTypes ? rule.vfxTypes.some((t) => usedVfx.has(t)) : false;
+    if (!propOk && !monsterOk && !vfxOk) {
+      const expected = [
+        ...(rule.propTypes || []),
+        ...(rule.monsterTypes || []),
+        ...(rule.vfxTypes || []),
+      ].join('/');
+      warnings.push(
+        `Literal object check: script mentions ${rule.regex} but no matching visual (${expected}) was placed.`,
+      );
+    }
+  }
+
+  return warnings;
 }
 
 function repairJsonText(text) {
@@ -594,19 +852,42 @@ function selectGenreAndStart(history) {
 function selectCharacterPresets(history, count) {
   if (CHARACTER_PRESET_IDS.length === 0) return [];
   const recentPresets = new Set(history.slice(-10).flatMap((h) => h.presetsUsed || []));
-  let pool = CHARACTER_PRESET_IDS.filter((id) => !recentPresets.has(id));
-  if (pool.length < count) {
-    pool = [...CHARACTER_PRESET_IDS];
-  }
   const chosen = [];
   const used = new Set();
-  while (chosen.length < count && used.size < pool.length) {
+
+  // Distinct Character Coding: default MC to one of the crisp Hero_* presets when available.
+  const availableHeroIds = HERO_MC_PRESET_IDS.filter((id) => CHARACTER_PRESETS[id]);
+  if (availableHeroIds.length > 0 && count >= 1) {
+    const freshHeroes = availableHeroIds.filter((id) => !recentPresets.has(id));
+    const mcId = pickRandom(freshHeroes.length > 0 ? freshHeroes : availableHeroIds);
+    const mcCfg = CHARACTER_PRESETS[mcId];
+    const parts = mcId.split('_');
+    const defaultName = mcCfg.name || parts[parts.length - 1] || 'Kael';
+    chosen.push({
+      id: mcId,
+      defaultName,
+      bevelStyle: 'crisp',
+      ...mcCfg,
+    });
+    used.add(mcId);
+  }
+
+  let pool = CHARACTER_PRESET_IDS.filter(
+    (id) => !recentPresets.has(id) && !used.has(id),
+  );
+  if (pool.length < count - chosen.length) {
+    pool = CHARACTER_PRESET_IDS.filter((id) => !used.has(id));
+  }
+  while (chosen.length < count && used.size < CHARACTER_PRESET_IDS.length) {
     const id = pickRandom(pool);
-    if (used.has(id)) continue;
+    if (!id || used.has(id)) {
+      if (pool.every((p) => used.has(p))) break;
+      continue;
+    }
     used.add(id);
     const cfg = CHARACTER_PRESETS[id];
     const parts = id.split('_');
-    const defaultName = parts[parts.length - 1] || id;
+    const defaultName = cfg?.name || parts[parts.length - 1] || id;
     chosen.push({
       id,
       defaultName,
@@ -712,11 +993,13 @@ async function callGemini(apiKey, topicHint, genre, startLocation, history, opti
         : '3 named human characters: "mc", "rival", and "ally"';
 
   const castPresetHint = chosenPresets.length > 0
-    ? `Suggested character presets (keep archetype "human" and these distinct styles/names):\n` +
+    ? `Suggested character presets (keep distinct styles, names, and matching pronouns!):\n` +
       chosenPresets
         .map((p, idx) => {
           const role = ['mc', 'rival', 'ally', 'extra'][idx] || 'extra';
-          return `- ${role}: presetId="${p.id}", name="${p.defaultName}", outfit="${p.outfit}", hair="${p.hair}"`;
+          const gender = inferGenderHint(p);
+          const pronouns = gender === 'female' ? 'she/her' : gender === 'male' ? 'he/him' : 'they/them';
+          return `- ${role}: presetId="${p.id}", name="${p.defaultName}", gender="${gender}" (${pronouns}), outfit="${p.outfit}", hair="${p.hair}", archetype="${p.archetype || 'human'}", bevelStyle="${role === 'mc' ? 'crisp' : p.bevelStyle || 'rounded'}"`;
         })
         .join('\n')
     : '';
@@ -740,7 +1023,7 @@ Story tone: ${storyTone}
 Ending style: ${endingStyle}
 Camera style: ${cameraStyle}
 Story premise: ${topicHint}
-STRICT HUMAN-ONLY R6 CAST: Every character MUST be human (archetype: "human"). Never include robots, demons, angels, monsters, SCP anomalies, or non-human anatomy.
+ARCHETYPES ALLOWED: ${VALID_ARCHETYPES.join(', ')}. Use "human" for normal characters and non-human archetypes/monsters ("demon", "robot", "shadow_entity", "beast", "cinder_worm", "calamity_titan") whenever the story calls for them!
 ${castPresetHint}
 
 DO NOT REPEAT THESE RECENT VIDEOS (make the plot, characters, locations, and visual vibe completely different):
@@ -748,28 +1031,35 @@ ${recentSummary || '(none yet)'}
 
 STRICT RULES:
 1. Beat 1 ("hook_1") MUST be < 12 words, dropping straight into action/conflict or a cheeky PG-13 Instagram-safe hook. Start Beat 1 in "${startLocation}" with cameraPreset "${startCamera}". NO slow "In this town..." setups.
-2. Main Character ("mc") MUST be confident, happy, clever, and expressive (smug, bigSmile, yeah, calmSmile, closedSmile, laugh). For funny/love/wholesome stories, use upbeat, warm, expressive faces — AVOID sad, crying, tired, or squinting faces unless the scene literally calls for tears.
+2. ANTI-CLUNK NARRATIVE & SPEAKER IDENTITY:
+   - NEVER open Beat 1 with an orphan pronoun ("she/he/they/it") without naming or showing who/what it refers to!
+   - Introduce every recurring character by name + visible trait on their first appearance (e.g. "Pierre in the crimson blazer", "blindfolded Kael").
+   - GENDER / NAME CONSISTENCY: Match each character's pronouns ("she/her" vs "he/him") strictly to their name/preset gender across EVERY beat. Never call a male rival "she" or vice versa!
+3. Main Character ("mc") MUST be confident, happy, clever, and expressive (smug, bigSmile, yeah, calmSmile, closedSmile, laugh). Give MC "bevelStyle": "crisp" (distinct silhouette from rounded side/background characters).
    - ALWAYS alternate speakers cleanly between "mc" and "rival" (or "ally") so viewers know who is talking, and include at least 3-4 "establishingWide" 2-shots so BOTH characters are clearly seen together!
    - Keep "wearingShades": false unless the story explicitly needs sunglasses so eyes stay expressive and readable.
-3. SIMPLE, EASY ENGLISH ONLY: Short, punchy words teens say out loud. NO complex formal vocabulary.
-4. HUMAN CHARACTER DESIGN:
+4. SIMPLE, EASY ENGLISH ONLY: Short, punchy words teens say out loud. NO complex formal vocabulary.
+5. CHARACTER DESIGN:
    - Define ${charIdsDesc}.
-   - Every character MUST have "archetype": "human", varied "outfit" (${VALID_OUTFITS.join(', ')}), "hair" (${VALID_HAIRS.join(', ')}), optional "hatPath" (${VALID_HATS.slice(0, 14).join(', ')}), and "heightScale" (0.92 to 1.08).
-5. CALLABLE 3D STORY PROPS (color + size customizable — NO floating numbers/cards/badges):
-   - Include 2 to 5 grounded "sceneProps" at the top level or per beat from: ${VALID_MODULAR_PROPS.join(', ')}.
-   - Every prop MUST match what happens in the story! You can customize "color" (named colors like "red", "gold", "emerald", "cyan", "purple", "crimson", "pink", "silver", "black", "white", or any "#RRGGBB" hex) and "size" ("tiny", "small", "normal", "big", "huge", "giant", or numeric "scale" 0.4–2.5).
+   - Every character MUST have "archetype" (${VALID_ARCHETYPES.join(', ')}), varied "outfit" (${VALID_OUTFITS.join(', ')}), "hair" (${VALID_HAIRS.join(', ')}), optional "hatPath" (${VALID_HATS.slice(0, 14).join(', ')}), and "heightScale" (0.92 to 1.08).
+   - Optional MC hero fields: "bevelStyle" ("crisp" for MC, "rounded" for side/background), "heroUniform" (${VALID_HERO_UNIFORMS.join(', ')}), "eyeColorPower" ("#RRGGBB" glowing iris color).
+6. LITERAL SHOW-WHAT-YOU-SAY (3D Props, Monsters & VFX — NO floating numbers/cards/badges):
+   - Every central concrete noun in the title/premise (e.g., haystack, needle, worm, lava, fireball, lightning, crown, sword, piano, spoon, chalkboard, shop) MUST appear explicitly in "sceneProps", "monsters", or "vfx" on the beats that mention it!
+   - Callable "sceneProps" (${VALID_MODULAR_PROPS.join(', ')}): include 2 to 5 grounded props at top level or per beat. Customize "color" (named colors or "#RRGGBB") and "size" ("tiny"|"small"|"normal"|"big"|"huge"|"giant" or numeric "scale" 0.4–2.5).
+   - Optional per-beat "monsters" (${VALID_MONSTER_TYPES.join(', ')}): e.g. [{"type": "cinder_worm", "position": [0, 0, -9.5], "scale": 1.1}].
+   - Optional per-beat "vfx" (${VALID_VFX_TYPES.join(', ')}): e.g. [{"type": "fireball", "position": [0, 2.8, -5.5], "scale": 1.0}, {"type": "lightning", "start": [0, 18, -6], "end": [0, 0, -6]}].
    - Keep props outside the center walking corridor (e.g. [-4.6, 0, -5.0], [4.6, 0, -5.0], [-3.2, 0, -6.8], [3.2, 0, -6.8]) and flush on the floor (y = 0).
    - NEVER add floating head numbers, status cards, badges, or popups.
-6. NO Unicode emojis anywhere. Clean English dialogue & narration only.
-7. DURATION & PACING (${durationConfig.label}): Generate ${durationConfig.minBeatsPrompt} to ${durationConfig.maxBeatsPrompt} beats totaling roughly ${durationConfig.minWordsPrompt} to ${durationConfig.maxWordsPrompt} words across all beats!
-8. Build a crisp 5-part arc across 2 to 4 different locations: Hook -> Escalation -> Twist -> Confrontation -> Payoff (${endingStyle} ending).
-9. ${moodRule}
-10. Use ONLY these location IDs: ${availableLocations.join(', ')}.
-11. Use ONLY these camera presets per beat: "establishingWide", "centerMedium", "leftMedium", "rightMedium". (Whenever a character speaks, frame that character's slot!)
-12. Use ONLY these character slots: "center", "left", "right", "back". Each actor in a beat MUST have a DIFFERENT slot!
-13. Use ONLY these poses: ${VALID_POSES.join(', ')}.
-14. Use ONLY these faces: ${VALID_FACES.join(', ')}.
-15. Use ONLY these sfx: ${VALID_SFX.join(', ')}.
+7. NO Unicode emojis anywhere. Clean English dialogue & narration only.
+8. DURATION & PACING (${durationConfig.label}): Generate ${durationConfig.minBeatsPrompt} to ${durationConfig.maxBeatsPrompt} beats totaling roughly ${durationConfig.minWordsPrompt} to ${durationConfig.maxWordsPrompt} words across all beats! Aim for crisp 1.8-2.6s cuts on cinematic_90s/epic_120s.
+9. Build a crisp 5-part arc across 2 to 4 different locations: Hook -> Escalation -> Twist -> Confrontation -> Payoff (${endingStyle} ending).
+10. ${moodRule}
+11. Use ONLY these location IDs: ${availableLocations.join(', ')}.
+12. Use ONLY these camera presets per beat: "establishingWide", "centerMedium", "leftMedium", "rightMedium". (Whenever a character speaks, frame that character's slot!)
+13. Use ONLY these character slots: "center", "left", "right", "back". Each actor in a beat MUST have a DIFFERENT slot!
+14. Use ONLY these poses: ${VALID_POSES.join(', ')}.
+15. Use ONLY these faces: ${VALID_FACES.join(', ')}.
+16. Use ONLY these sfx: ${VALID_SFX.join(', ')}.
 
 Return ONLY valid JSON matching this structure (no markdown fences):
 {
@@ -779,7 +1069,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
     {"type": "park_bench", "position": [-4.8, 0, -5.4], "scale": 1.0, "color": "#92400e"}
   ],
   "characters": [
-    {"id": "mc", "name": "Kael", "archetype": "human", "outfit": "Dark_Suit_Jacket", "hair": "Black_Messy_Anime", "hatPath": null, "heightScale": 1.0, "wearingShades": false},
+    {"id": "mc", "name": "Kael", "archetype": "human", "bevelStyle": "crisp", "heroUniform": "academy_navy", "outfit": "Street_Hoodie_Green", "hair": "Black_Messy_Anime", "hatPath": null, "heightScale": 1.0, "wearingShades": false},
     {"id": "rival", "name": "Vex", "archetype": "human", "outfit": "Mayor_Tuxedo", "hair": "Bacon_Brown", "hatPath": null, "heightScale": 1.04, "wearingShades": false},
     {"id": "ally", "name": "Nora", "archetype": "human", "outfit": "School_Blazer_Girl", "hair": "Blonde_Bob", "hatPath": null, "heightScale": 0.96, "wearingShades": false}
   ],
@@ -788,7 +1078,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
       "id": "hook_1",
       "scene": "hook",
       "speaker": "narrator",
-      "text": "He locked the VIP door, not knowing I owned the building.",
+      "text": "Vex locked the VIP door, not knowing Kael owned the building.",
       "sfx": "boom",
       "location": "${startLocation}",
       "mood": "${timeOfDay === 'auto' ? 'day' : timeOfDay === 'morning' ? 'day' : timeOfDay}",
@@ -914,6 +1204,33 @@ function sanitizeCharacterDef(raw, fallbackId, fallbackName, defaultShades = fal
       : pickRandom(VALID_HAIRS),
   );
 
+  const archetype = pick(
+    raw?.archetype,
+    VALID_ARCHETYPES,
+    presetConfig?.archetype && VALID_ARCHETYPES.includes(presetConfig.archetype)
+      ? presetConfig.archetype
+      : 'human',
+  );
+  const bevelStyle =
+    raw?.bevelStyle === 'crisp' || raw?.bevelStyle === 'rounded'
+      ? raw.bevelStyle
+      : presetConfig?.bevelStyle === 'crisp' || presetConfig?.bevelStyle === 'rounded'
+        ? presetConfig.bevelStyle
+        : fallbackId === 'mc'
+          ? 'crisp'
+          : 'rounded';
+  const heroUniform = pick(
+    raw?.heroUniform || presetConfig?.heroUniform,
+    VALID_HERO_UNIFORMS,
+    undefined,
+  );
+  const eyeColorPower =
+    typeof (raw?.eyeColorPower || presetConfig?.eyeColorPower) === 'string'
+      ? sanitizeHex(raw?.eyeColorPower || presetConfig?.eyeColorPower, '') || undefined
+      : undefined;
+  const heroAccessory =
+    presetConfig?.heroAccessory || raw?.heroAccessory || undefined;
+
   return {
     id: fallbackId,
     name: sanitizeText(raw?.name, presetConfig?.defaultName || fallbackName),
@@ -922,7 +1239,11 @@ function sanitizeCharacterDef(raw, fallbackId, fallbackName, defaultShades = fal
     hair,
     hatPath,
     skinColor: sanitizeHex(raw?.skinColor, presetConfig?.skinColor || pickRandom(SKIN_TONES)),
-    archetype: 'human',
+    archetype,
+    bevelStyle,
+    ...(heroUniform ? {heroUniform} : {}),
+    ...(eyeColorPower ? {eyeColorPower} : {}),
+    ...(heroAccessory ? {heroAccessory} : {}),
     heightScale: clampNum(raw?.heightScale, 0.92, 1.12, 1.0),
     wearingShades: typeof raw?.wearingShades === 'boolean' ? raw.wearingShades : defaultShades,
     accentColor: presetConfig?.accentColor ? sanitizeHex(presetConfig.accentColor, '#1e293b') : undefined,
@@ -952,7 +1273,7 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {})
   }
 
   const durationConfig =
-    options.durationConfig || VALID_DURATION_PRESETS.medium_45s;
+    options.durationConfig || VALID_DURATION_PRESETS.standard_60s;
   const captionStyle = options.captionStyle || 'classic_pop';
   const timeOfDay = options.timeOfDay || 'auto';
   const voiceStyle = options.voiceStyle || 'am_adam_helium';
@@ -1032,12 +1353,11 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {})
     );
   }
 
-  // Strict GitHub Actions capability gate: reject stories that require
-  // non-human rigs, vehicles, or stunts DynamicStoryShort cannot render cleanly.
+  // Capability gate: allow monsters, demons, calamities, fireballs, lightning, and VFX.
+  // Only reject unsupported high-speed vehicle chases or underwater/skydiving stunts.
   const UNSUPPORTED_CI_PATTERNS = [
     /\b(car chase|highway chase|motorcycle|helicopter|airplane|spaceship|rocket ship|submarine|shipwreck)\b/i,
-    /\b(dragon|alien|monster|demon|zombie|werewolf|vampire|dinosaur|giant spider|mech suit)\b/i,
-    /\b(swimming|underwater|skydiving|flying through|explosion|burning building|earthquake collapse)\b/i,
+    /\b(swimming|underwater|skydiving|flying through)\b/i,
   ];
   const fullScriptText = boundedBeats.map((b) => b._sanitizedText).join(' ');
   const hitUnsupported = UNSUPPORTED_CI_PATTERNS.find((re) => re.test(fullScriptText));
@@ -1163,6 +1483,8 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {})
           ? 'day'
           : timeOfDay;
     const beatProps = sanitizeSceneProps(b.sceneProps);
+    const beatMonsters = sanitizeMonsters(b.monsters);
+    const beatVfx = sanitizeVfx(b.vfx);
     storyboardBeats.push({
       id,
       location: locId,
@@ -1173,12 +1495,26 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {})
         : defaultMood,
       camera: cam,
       sceneProps: beatProps.length > 0 ? beatProps : topSceneProps,
+      ...(beatMonsters.length > 0 ? {monsters: beatMonsters} : {}),
+      ...(beatVfx.length > 0 ? {vfx: beatVfx} : {}),
       actors,
     });
   });
 
+  const clarityWarnings = validateNarrativeClarity(
+    title,
+    characters,
+    boundedBeats,
+    topSceneProps,
+    storyboardBeats,
+  );
+  for (const w of clarityWarnings) {
+    console.warn(`[NarrativeClarity] ${w}`);
+  }
+
   const bgSeedBase = Math.floor(10000 + Math.random() * 89000);
   const presetsUsed = characters.map((c) => c.presetId).filter(Boolean);
+  const archetypesUsed = [...new Set(characters.map((c) => c.archetype || 'human'))];
 
   return {
     ttsScript: {
@@ -1210,7 +1546,7 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {})
       startLocation: storyboardBeats[0]?.location || startLocation,
       locationsUsed: [...locationsUsed],
       presetsUsed,
-      archetypesUsed: ['human'],
+      archetypesUsed,
       title,
     },
   };

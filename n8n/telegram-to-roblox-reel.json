@@ -230,7 +230,7 @@
     },
     {
       "parameters": {
-        "jsCode": "const cb = $('Telegram Trigger').first().json.callback_query || {};\nconst data = String(cb.data || '');\nconst chatId = cb.message?.chat?.id ?? cb.from?.id ?? '';\nconst messageId = cb.message?.message_id ?? '';\n\nconst match = data.match(/^pick:([^:]+):(\\d+)$/);\nif (!match) {\n  return [{ json: { found: false, chat_id: chatId, message_id: messageId, reason: 'Invalid selection.' } }];\n}\n\nconst reqId = match[1];\nconst idx = Number(match[2]);\nconst store = $getWorkflowStaticData('global');\nconst entry = store.pending?.[reqId];\nconst chosen = entry?.options?.[idx];\n\nif (!chosen) {\n  return [{ json: { found: false, chat_id: chatId, message_id: messageId, reason: 'This option expired. Please send your reel idea again.' } }];\n}\n\nreturn [\n  {\n    json: {\n      found: true,\n      chat_id: chatId,\n      message_id: messageId,\n      title: chosen.title,\n      inputs: chosen.inputs,\n      options_parsed: chosen.options_parsed,\n    },\n  },\n];"
+        "jsCode": "const cb = $('Telegram Trigger').first().json.callback_query || {};\nconst data = String(cb.data || '');\nconst chatId = cb.message?.chat?.id ?? cb.from?.id ?? '';\nconst messageId = cb.message?.message_id ?? '';\n\nconst match = data.match(/^pick:([^:]+):(\\d+)$/);\nif (!match) {\n  return [{ json: { found: false, chat_id: chatId, message_id: messageId, reason: 'Invalid selection.' } }];\n}\n\nconst reqId = match[1];\nconst idx = Number(match[2]);\nconst store = $getWorkflowStaticData('global');\nconst entry = store.pending?.[reqId];\nconst chosen = entry?.options?.[idx];\n\nif (!chosen) {\n  return [{ json: { found: false, chat_id: chatId, message_id: messageId, reason: 'This option expired. Please send your reel idea again.' } }];\n}\n\nlet optionsObj = {};\ntry {\n  optionsObj = JSON.parse(chosen.inputs?.options_json || '{}');\n} catch {\n  optionsObj = {};\n}\nif (chatId !== '') {\n  optionsObj.chat_id = String(chatId);\n}\n\nreturn [\n  {\n    json: {\n      found: true,\n      chat_id: chatId,\n      message_id: messageId,\n      title: chosen.title,\n      inputs: {\n        ...chosen.inputs,\n        options_json: JSON.stringify(optionsObj),\n      },\n      options_parsed: chosen.options_parsed,\n    },\n  },\n];"
       },
       "id": "33333333-4444-4555-8666-777777770003",
       "name": "Load Chosen Option",
@@ -363,6 +363,60 @@
           "name": "Telegram account 2"
         }
       }
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "roblox-reel-status",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "66666666-7777-4888-9999-000000000006",
+      "name": "GitHub Actions Callback",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -1100,
+        520
+      ],
+      "webhookId": "c9d0e1f2-2222-4333-8444-555566667777"
+    },
+    {
+      "parameters": {
+        "jsCode": "const raw = $input.first().json || {};\nconst body = (raw.body && typeof raw.body === 'object') ? raw.body : raw;\nconst esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\nconst status = body.status === 'success' ? 'success' : 'failure';\nconst stage = body.stage || 'merge-and-publish';\nconst title = body.title || 'Untitled Reel';\nconst duration = Number.isFinite(Number(body.duration_seconds))\n  ? `${Number(body.duration_seconds).toFixed(1)}s`\n  : 'n/a';\nconst runUrl = body.run_url || '';\nconst ytStatus = body.youtube_status || 'skipped';\nconst ytUrl = body.youtube_url || '';\nconst igStatus = body.instagram_status || 'skipped';\nconst chatId = body.chat_id || '';\n\nif (!chatId) {\n  return [];\n}\n\nlet text;\nif (status === 'success') {\n  const lines = [\n    `✅ <b>Reel Finished: ${esc(title)}</b>`,\n    '',\n    `• <b>Length:</b> ${esc(duration)}`,\n    `• <b>YouTube:</b> ${esc(ytStatus)}${ytUrl ? ` — ${esc(ytUrl)}` : ''}`,\n    `• <b>Instagram:</b> ${esc(igStatus)}`,\n  ];\n  if (runUrl) {\n    lines.push(`• <b>Run:</b> <a href=\"${esc(runUrl)}\">GitHub Actions Logs</a>`);\n  }\n  text = lines.join('\\n');\n} else {\n  const lines = [\n    `❌ <b>Reel Failed (${esc(stage)})</b>`,\n    '',\n    `• <b>Title:</b> ${esc(title)}`,\n    `• <b>YouTube:</b> ${esc(ytStatus)} • <b>Instagram:</b> ${esc(igStatus)}`,\n  ];\n  if (runUrl) {\n    lines.push(`• <b>Logs:</b> <a href=\"${esc(runUrl)}\">Open GitHub Run</a>`);\n  }\n  text = lines.join('\\n');\n}\n\nreturn [{ json: { chat_id: chatId, text, status } }];"
+      },
+      "id": "77777777-8888-4999-8000-111111110007",
+      "name": "Format Status Message",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -840,
+        520
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $json.chat_id }}",
+        "text": "={{ $json.text }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "88888888-9999-4000-8111-222222220008",
+      "name": "Send Reel Status",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        -580,
+        520
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "4h1d72aLAF6IW2IC",
+          "name": "Telegram account 2"
+        }
+      }
     }
   ],
   "pinData": {},
@@ -470,6 +524,28 @@
         [
           {
             "node": "Reply Reel Queued",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GitHub Actions Callback": {
+      "main": [
+        [
+          {
+            "node": "Format Status Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Status Message": {
+      "main": [
+        [
+          {
+            "node": "Send Reel Status",
             "type": "main",
             "index": 0
           }

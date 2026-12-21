@@ -8,9 +8,30 @@ import {
   StoryProp,
   type StoryPropType,
 } from './StoryProps';
+import {
+  HeroHaystack,
+  LavaCrackGround,
+  LoreChalkboard,
+  GiantSpoon,
+  GlowingNeedle,
+  PitchforkProp,
+  SimplePiano,
+  ShopStall,
+} from './HeroStoryObjects';
+
+export type HeroModularPropType =
+  | 'haystack_mountain'
+  | 'lava_cracks'
+  | 'lore_chalkboard'
+  | 'giant_spoon'
+  | 'glowing_needle'
+  | 'pitchfork'
+  | 'simple_piano'
+  | 'shop_stall';
 
 export type ModularPropType =
   | StoryPropType
+  | HeroModularPropType
   | 'containment_pod'
   | 'glowing_portal'
   | 'floating_monolith'
@@ -39,10 +60,27 @@ export interface ModularPropSpec {
   scale?: number;
   size?: string;
   color?: string;
+  activeBeats?: number[];
+  label?: string;
+  lines?: string[];
+  showNeedle?: boolean;
+  strawCount?: number;
 }
+
+export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
+  'haystack_mountain',
+  'lava_cracks',
+  'lore_chalkboard',
+  'giant_spoon',
+  'glowing_needle',
+  'pitchfork',
+  'simple_piano',
+  'shop_stall',
+];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
   ...STORY_PROP_TYPES,
+  ...HERO_MODULAR_PROPS,
   'containment_pod',
   'glowing_portal',
   'floating_monolith',
@@ -529,25 +567,142 @@ const SingleModularProp: React.FC<{spec: ModularPropSpec; idx: number}> = ({spec
   );
 };
 
-export const ModularSceneProps: React.FC<{props?: ModularPropSpec[]}> = ({props}) => {
+const isHeroModularProp = (t: ModularPropType): t is HeroModularPropType =>
+  (HERO_MODULAR_PROPS as string[]).includes(t);
+
+const renderHeroModularProp = (spec: ModularPropSpec, key: string) => {
+  const sc = typeof spec.scale === 'number' && Number.isFinite(spec.scale) ? spec.scale : 1;
+  const rot = spec.rotation ?? [0, 0, 0];
+  switch (spec.type) {
+    case 'haystack_mountain':
+      return (
+        <HeroHaystack
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          strawCount={spec.strawCount}
+          showNeedle={spec.showNeedle}
+        />
+      );
+    case 'lava_cracks':
+      return (
+        <LavaCrackGround
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          lavaColor={spec.color || '#ff5500'}
+        />
+      );
+    case 'lore_chalkboard':
+      return (
+        <LoreChalkboard
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          title={spec.label || 'EYE POWERS'}
+          lines={spec.lines}
+          accentColor={spec.color || '#4ade80'}
+        />
+      );
+    case 'giant_spoon':
+      return (
+        <GiantSpoon
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          color={spec.color}
+        />
+      );
+    case 'glowing_needle':
+      return (
+        <GlowingNeedle
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          color={spec.color}
+        />
+      );
+    case 'pitchfork':
+      return (
+        <PitchforkProp
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          color={spec.color}
+        />
+      );
+    case 'simple_piano':
+      return (
+        <SimplePiano
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          color={spec.color}
+        />
+      );
+    case 'shop_stall':
+      return (
+        <ShopStall
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          title={spec.label || 'HAY SHOP'}
+          accentColor={spec.color || '#f59e0b'}
+        />
+      );
+    default:
+      return null;
+  }
+};
+
+export interface ModularScenePropsComponentProps {
+  props?: ModularPropSpec[];
+  currentBeatIndex?: number;
+}
+
+export const ModularSceneProps: React.FC<ModularScenePropsComponentProps> = ({
+  props,
+  currentBeatIndex,
+}) => {
   if (!Array.isArray(props) || props.length === 0) return null;
   return (
     <group>
-      {props.map((spec, idx) =>
-        spec.type in STORY_PROP_REGISTRY ? (
-          <StoryProp
-            key={`${spec.type}-${idx}`}
-            type={spec.type as StoryPropType}
-            position={spec.position}
-            rotation={spec.rotation}
-            scale={spec.scale}
-            size={spec.size}
-            color={spec.color}
-          />
-        ) : (
-          <SingleModularProp key={`${spec.type}-${idx}`} spec={spec} idx={idx} />
-        ),
-      )}
+      {props.map((spec, idx) => {
+        if (
+          typeof currentBeatIndex === 'number' &&
+          Array.isArray(spec.activeBeats) &&
+          spec.activeBeats.length > 0 &&
+          !spec.activeBeats.includes(currentBeatIndex)
+        ) {
+          return null;
+        }
+        const key = `${spec.type}-${idx}`;
+        if (isHeroModularProp(spec.type)) {
+          return renderHeroModularProp(spec, key);
+        }
+        if (spec.type in STORY_PROP_REGISTRY) {
+          return (
+            <StoryProp
+              key={key}
+              type={spec.type as StoryPropType}
+              position={spec.position}
+              rotation={spec.rotation}
+              scale={spec.scale}
+              size={spec.size}
+              color={spec.color}
+            />
+          );
+        }
+        return <SingleModularProp key={key} spec={spec} idx={idx} />;
+      })}
     </group>
   );
 };
