@@ -94,9 +94,19 @@ jobs:
       - name: Typecheck
         run: npx tsc --noEmit
 
+      - name: Install Chromium headless-shell dependencies
+        if: github.event.inputs.action == 'stills' || github.event.inputs.action == 'both'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            libnss3 libnspr4 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 \
+            libxfixes3 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libegl1 libgles2 \
+            libasound2t64 || sudo apt-get install -y -qq --no-install-recommends libasound2
+          npx remotion browser ensure
+
       - name: Render preview stills
         if: github.event.inputs.action == 'stills' || github.event.inputs.action == 'both'
-        timeout-minutes: 5
+        timeout-minutes: 8
         env:
           REMOTION_FAST_RENDER: '1'
         run: |
@@ -105,7 +115,11 @@ jobs:
           for f in "${ADDR[@]}"; do
             frame=$(echo "$f" | xargs)
             echo "Rendering frame $frame..."
-            npx remotion still src/index.ts DynamicStoryShort "preview_stills/still-frame-$frame.png" --frame="$frame" --gl=swangle --scale=0.5
+            npx remotion still src/index.ts DynamicStoryShort "preview_stills/still-frame-$frame.png" \
+              --frame="$frame" \
+              --gl=swangle \
+              --chromium-flags='{"enable-unsafe-swiftshader":true}' \
+              --scale=0.5
           done
           ls -lh preview_stills/
 
