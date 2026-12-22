@@ -5,6 +5,7 @@ This repository is a modular **9:16 (`1080x1920 @ 30fps`, `30–60s`) 3D Roblox 
 ## Agent Instructions
 - Whenever asked to create, edit, or render a Roblox Short video, **always load and follow the project-local skill**:
   `.agents/skills/roblox-short-factory/SKILL.md`
+- When running inside the **network-restricted remote VM / scheduled automation**, also load and follow `.agents/skills/remote-automation-pipeline/SKILL.md` (offload TTS, typecheck, and preview stills to `generate-assets.yml`; poll and inspect `daily-reels.yml` via `gh api`).
 - **Hard Production Rules**:
   - **NO floating cards, head badges, UI popups, or Unicode emojis** — render ONLY clean word-by-word captions (`<ShortsHUD />`).
   - **Direct 0-second hook (ages 13–18)**: Beat 1 MUST open immediately in conflict, action, or a punchy **`< 12`-word** hook—**no slow `'In this town...'` / `'In this world...'` setup** when direct tension hits harder. Keep PG-13 `'naughty-lite'` cheeky/juicy clickbait hooks completely Instagram-safe.
