@@ -576,7 +576,11 @@ const SingleModularProp: React.FC<{spec: ModularPropSpec; idx: number}> = ({spec
 const isHeroModularProp = (t: ModularPropType): t is HeroModularPropType =>
   (HERO_MODULAR_PROPS as string[]).includes(t);
 
-const renderHeroModularProp = (spec: ModularPropSpec, key: string) => {
+const renderHeroModularProp = (
+  spec: ModularPropSpec,
+  key: string,
+  currentBeatIndex?: number,
+) => {
   const sc = typeof spec.scale === 'number' && Number.isFinite(spec.scale) ? spec.scale : 1;
   const rot = spec.rotation ?? [0, 0, 0];
   switch (spec.type) {
@@ -717,7 +721,7 @@ export const ModularSceneProps: React.FC<ModularScenePropsComponentProps> = ({
         }
         const key = `${spec.type}-${idx}`;
         if (isHeroModularProp(spec.type)) {
-          return renderHeroModularProp(spec, key);
+          return renderHeroModularProp(spec, key, currentBeatIndex);
         }
         if (spec.type in STORY_PROP_REGISTRY) {
           return (
