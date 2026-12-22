@@ -1,7 +1,7 @@
 {
-  "title": "Director Vance Locked The Quantum Core But Forgot My Master Key",
+  "title": "Conductor Knox Locked The Midnight Express But Forgot My Plasma Breaker",
   "captionStyle": "classic_pop",
-  "timeOfDay": "sunset",
+  "timeOfDay": "night",
   "voiceStyle": "am_adam_helium",
   "storyTone": "dramatic_twist",
   "cameraStyle": "dynamic",
@@ -9,288 +9,296 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "leo",
-      "text": "Director Vance sealed the Quantum Core and laughed in my face.",
+      "speaker": "kael",
+      "text": "Conductor Knox locked the Midnight Express and laughed in my face.",
       "sfx": "boom",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "vance",
-      "text": "No student can ever breach my ten-layer singularity firewall!",
+      "speaker": "knox",
+      "text": "This four-hundred-mile-an-hour bullet train is on a runaway collision course!",
       "sfx": "thud",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "vance",
-      "text": "I wager my entire ten-million-credit tech empire on this rooftop!",
+      "speaker": "knox",
+      "text": "Every manual override switch in this locomotive is welded with diamond alloy!",
       "sfx": "pop",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_4",
-      "scene": "escalation",
-      "speaker": "maya",
-      "text": "Leo, do not do it! That quantum surge fries neural chips instantly!",
+      "scene": "hook",
+      "speaker": "sora",
+      "text": "Kael, look at the route monitor! We are rocketing toward the canyon terminal!",
       "sfx": "warn_beep",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "leo",
-      "text": "Relax, Maya. I wrote the encryption algorithm he copied.",
+      "speaker": "kael",
+      "text": "Relax, Sora. Knox forgot who engineered this train's magnetic power grid.",
       "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "leo",
-      "text": "The crowd cheered as the golden sunset bathed the sky terrace.",
-      "sfx": "soft_drop",
-      "pitchBoost": 1.02
+      "speaker": "knox",
+      "text": "Keep dreaming, academy boy! The syndicate wired me twenty million credits!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "speaker": "vance",
-      "text": "Step into the Neon Arena then, prodigy! Show us your courage!",
-      "sfx": "gavel",
+      "speaker": "knox",
+      "text": "I am jumping into the escape pod and leaving you to vaporize!",
+      "sfx": "thud",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "leo",
-      "text": "I adjusted my academy blazer and strolled down to the arena pad.",
-      "sfx": "soft_drop",
-      "pitchBoost": 1.02
+      "speaker": "sora",
+      "text": "The emergency brake levers are completely severed from the master console!",
+      "sfx": "alarm",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_9",
       "scene": "escalation",
-      "speaker": "leo",
-      "text": "Three massive magnetic pylons hummed with blinding violet plasma.",
-      "sfx": "scan",
+      "speaker": "kael",
+      "text": "Manual brake levers are for amateurs. Step back and give me room.",
+      "sfx": "soft_drop",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_10",
       "scene": "escalation",
-      "speaker": "leo",
-      "text": "At the center floated the colossal Prismatic Singularity Core.",
-      "sfx": "scan",
+      "speaker": "kael",
+      "text": "I unlatched my reinforced titanium case right in the center aisle.",
+      "sfx": "tick",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_11",
       "scene": "escalation",
-      "speaker": "vance",
-      "text": "Engage the lockdown clamps! Trap the challenger inside the perimeter!",
-      "sfx": "siren_short",
+      "speaker": "knox",
+      "text": "What is inside that metal box? You cannot patch severed brake lines!",
+      "sfx": "warn_beep",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_12",
-      "scene": "stakes",
-      "speaker": "leo",
-      "text": "Neon laser grids erupted from the deck, cutting off my exit.",
-      "sfx": "warn_beep",
+      "scene": "escalation",
+      "speaker": "kael",
+      "text": "Behold the experimental Plasma Breaker Core, fully calibrated and primed.",
+      "sfx": "finale_swell",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_13",
-      "scene": "stakes",
-      "speaker": "maya",
-      "text": "Vance rigged the contest! He never intended a fair duel!",
-      "sfx": "alarm",
+      "scene": "escalation",
+      "speaker": "sora",
+      "text": "Woah! That tri-ring fusion core radiates pure electromagnetic power!",
+      "sfx": "chime",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_14",
-      "scene": "stakes",
-      "speaker": "vance",
-      "text": "Behold my twenty-foot Calamity Sentry Titan! Eliminate the intruder!",
-      "sfx": "boom",
-      "pitchBoost": 0.94
+      "scene": "confrontation",
+      "speaker": "knox",
+      "text": "Security enforcer droids, seize that reactor before he touches the floor conduit!",
+      "sfx": "alarm_mayor",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_15",
-      "scene": "stakes",
-      "speaker": "leo",
-      "text": "A titanic obsidian automaton materialized with glowing crimson armor.",
-      "sfx": "thud",
-      "pitchBoost": 1.02
+      "scene": "confrontation",
+      "speaker": "sora",
+      "text": "Kael, watch out! Heavy shock baton droids are storming the aisle!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_16",
-      "scene": "stakes",
-      "speaker": "leo",
-      "text": "Its armored fist charged with arcs of crackling blue lightning.",
+      "scene": "confrontation",
+      "speaker": "kael",
+      "text": "A standard rail droid cannot withstand thirty thousand volts of inverse arc.",
       "sfx": "boom",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_17",
-      "scene": "stakes",
-      "speaker": "vance",
-      "text": "Beg on your knees, Leo, and maybe I will spare your life!",
-      "sfx": "gavel",
-      "pitchBoost": 0.96
+      "scene": "confrontation",
+      "speaker": "kael",
+      "text": "I activated the outer magnetic gimbal rings with a single touch.",
+      "sfx": "scan",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_18",
-      "scene": "stakes",
-      "speaker": "leo",
-      "text": "I did not flinch as the giant machine raised its heavy hammer.",
+      "scene": "confrontation",
+      "speaker": "sora",
+      "text": "The entire carriage ceiling is glowing electric cyan!",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_19",
+      "scene": "confrontation",
+      "speaker": "knox",
+      "text": "Fire shock charges immediately! Do not let him bridge the primary circuit!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_20",
+      "scene": "confrontation",
+      "speaker": "kael",
+      "text": "Sora, hold onto the safety handrail and brace for reverse velocity.",
       "sfx": "tick",
       "pitchBoost": 1.02
     },
     {
-      "id": "beat_19",
-      "scene": "twist",
-      "speaker": "leo",
-      "text": "Your sentry runs on quantum firmware version two point zero, Vance.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_20",
-      "scene": "twist",
-      "speaker": "vance",
-      "text": "What are you babbling about? Crush him into scrap metal right now!",
-      "sfx": "thud",
-      "pitchBoost": 0.96
-    },
-    {
       "id": "beat_21",
-      "scene": "twist",
-      "speaker": "leo",
-      "text": "Lightning slammed into the arena deck inches from my boots.",
+      "scene": "climax",
+      "speaker": "kael",
+      "text": "I slammed the Plasma Breaker directly into the main track conduit!",
       "sfx": "boom",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_22",
-      "scene": "twist",
-      "speaker": "leo",
-      "text": "The shockwave shook the crowd, but my gold iris flared bright.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
+      "scene": "climax",
+      "speaker": "sora",
+      "text": "Blinding electromagnetic lightning is ripping across the outside windows!",
+      "sfx": "finale_swell",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_23",
-      "scene": "twist",
-      "speaker": "leo",
-      "text": "You stole this core from my freshman archive three years ago.",
-      "sfx": "scan",
-      "pitchBoost": 1.02
+      "scene": "climax",
+      "speaker": "knox",
+      "text": "My ignition console just fried! What happened to the throttle controls?!",
+      "sfx": "siren_full",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_24",
-      "scene": "twist",
-      "speaker": "leo",
-      "text": "And you forgot one tiny detail: I left a root override.",
-      "sfx": "pop",
+      "scene": "climax",
+      "speaker": "kael",
+      "text": "The engine polarity is inverted into a massive reverse quantum vortex.",
+      "sfx": "scan",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_25",
       "scene": "climax",
-      "speaker": "leo",
-      "text": "I reached into my pocket and produced the Prismatic Master Key.",
-      "sfx": "chime",
+      "speaker": "kael",
+      "text": "The express train shattered the tunnel barrier and surged into the neon sky terminal!",
+      "sfx": "boom",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_26",
       "scene": "climax",
-      "speaker": "vance",
-      "text": "That key is impossible! The master cipher was wiped clean!",
-      "sfx": "alarm",
-      "pitchBoost": 0.96
+      "speaker": "sora",
+      "text": "Look at the terminal platform ahead! The magnetic arrestor rails are deploying!",
+      "sfx": "chime",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_27",
       "scene": "climax",
-      "speaker": "maya",
-      "text": "Look at the terminal! The resonance frequency is syncing to Leo!",
-      "sfx": "pop",
-      "pitchBoost": 1.04
+      "speaker": "knox",
+      "text": "We are approaching at fatal speed! Those arrestor clamps will tear us in half!",
+      "sfx": "alarm",
+      "pitchBoost": 0.94
     },
     {
       "id": "beat_28",
       "scene": "climax",
-      "speaker": "leo",
-      "text": "I calmly slotted the faceted crystal key into the central console.",
-      "sfx": "scan",
+      "speaker": "kael",
+      "text": "Not with my plasma damping field shielding the entire hull chassis.",
+      "sfx": "finale_swell",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_29",
-      "scene": "climax",
-      "speaker": "leo",
-      "text": "Instantly, the three counter-rotating gimbal rings locked in place.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_30",
-      "scene": "climax",
-      "speaker": "leo",
-      "text": "The crimson glow snapped to radiant golden solar light.",
-      "sfx": "finale_swell",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_31",
-      "scene": "climax",
-      "speaker": "leo",
-      "text": "The Calamity Titan froze mid-swing, bowing its mechanical head.",
+      "scene": "reversal",
+      "speaker": "kael",
+      "text": "Massive kinetic clamps locked onto the glowing rails with thunderous force.",
       "sfx": "thud",
       "pitchBoost": 1.02
     },
     {
+      "id": "beat_30",
+      "scene": "reversal",
+      "speaker": "sora",
+      "text": "The speedometer dropped from four hundred straight to zero in two seconds!",
+      "sfx": "chime",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_31",
+      "scene": "reversal",
+      "speaker": "knox",
+      "text": "We stopped?! How did a student survive a four-hundred-mile terminal crash?!",
+      "sfx": "pop",
+      "pitchBoost": 0.96
+    },
+    {
       "id": "beat_32",
-      "scene": "climax",
-      "speaker": "vance",
-      "text": "NO! My quantum security grid! Override authorization revoked?!",
-      "sfx": "siren_full",
-      "pitchBoost": 0.94
+      "scene": "reversal",
+      "speaker": "kael",
+      "text": "Because real engineers calculate emergency friction before stepping on board.",
+      "sfx": "soft_drop",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_33",
       "scene": "finale",
-      "speaker": "leo",
-      "text": "A colossal holographic feed beamed across the entire city skyline.",
-      "sfx": "finale_swell",
-      "pitchBoost": 1.02
+      "speaker": "knox",
+      "text": "No matter! My syndicate escape pod is ready on the lower deck!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_34",
       "scene": "finale",
-      "speaker": "leo",
-      "text": "Displaying Vance's secret offshore accounts and stolen patents.",
-      "sfx": "pop",
+      "speaker": "kael",
+      "text": "Check your encrypted radio, Knox. I redirected your live audio to Dispatch.",
+      "sfx": "scan",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "maya",
-      "text": "He confessed on the live academy broadcast! Vance is completely finished!",
-      "sfx": "chime",
+      "speaker": "sora",
+      "text": "The Rail Transit Marshals have already locked down every terminal exit!",
+      "sfx": "finale_swell",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_36",
       "scene": "finale",
-      "speaker": "leo",
-      "text": "Thanks for the ten-million tech empire, Vance. Class is dismissed.",
+      "speaker": "knox",
+      "text": "Wait! I have twenty million credits! We can split the bounty fifty-fifty!",
+      "sfx": "cuffs",
+      "pitchBoost": 0.94
+    },
+    {
+      "id": "beat_37",
+      "scene": "finale",
+      "speaker": "kael",
+      "text": "Thanks for the express ride, Knox. Maximum security is your next stop.",
       "sfx": "finale_swell",
       "pitchBoost": 1.02
     }

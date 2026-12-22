@@ -160,5 +160,23 @@
       "human"
     ],
     "title": "Director Vance Locked The Quantum Core But Forgot My Master Key"
+  },
+  {
+    "timestamp": "2026-12-22T17:15:00.000Z",
+    "genre": "sci_fi_heist",
+    "startLocation": "SubwayTrainCar_Night",
+    "locationsUsed": [
+      "SubwayTrainCar_Night",
+      "CyberNeonArena_Night"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "Cyber_Hacker_Kai",
+      "Hero_GreenEye_Ally"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Conductor Knox Locked The Midnight Express But Forgot My Plasma Breaker"
   }
 ]
