@@ -1,8 +1,8 @@
 {
   "fps": 30,
   "sampleRate": 24000,
-  "durationInSeconds": 116.938,
-  "durationInFrames": 3509,
+  "durationInSeconds": 114.015,
+  "durationInFrames": 3421,
   "voiceStyle": "am_adam_helium",
   "voice": "am_adam",
   "baseSpeed": 0.94,
@@ -11,1611 +11,1551 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "kaelen",
-      "text": "Guildmaster Kane locked me inside his Molten Colosseum for cheating.",
+      "speaker": "leo",
+      "text": "Director Vance sealed the Quantum Core and laughed in my face.",
       "startFrame": 6,
-      "endFrame": 100,
+      "endFrame": 83,
       "startSec": 0.2,
-      "endSec": 3.345
+      "endSec": 2.778
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "kane",
-      "text": "Hand over your gold insignia, Kaelen, or get incinerated right now!",
-      "startFrame": 105,
-      "endFrame": 209,
-      "startSec": 3.505,
-      "endSec": 6.979
+      "speaker": "vance",
+      "text": "No student can ever breach my ten-layer singularity firewall!",
+      "startFrame": 88,
+      "endFrame": 179,
+      "startSec": 2.938,
+      "endSec": 5.956
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "rhea",
-      "text": "Kaelen, do not do it! He shut down all the emergency exits!",
-      "startFrame": 214,
-      "endFrame": 303,
-      "startSec": 7.139,
-      "endSec": 10.103
+      "speaker": "vance",
+      "text": "I wager my entire ten-million-credit tech empire on this rooftop!",
+      "startFrame": 183,
+      "endFrame": 279,
+      "startSec": 6.116,
+      "endSec": 9.286
     },
     {
       "id": "beat_4",
       "scene": "escalation",
-      "speaker": "kaelen",
-      "text": "I did not even flinch. I just checked my wrist chronometer.",
-      "startFrame": 308,
-      "endFrame": 383,
-      "startSec": 10.263,
-      "endSec": 12.776
+      "speaker": "maya",
+      "text": "Leo, do not do it! That quantum surge fries neural chips instantly!",
+      "startFrame": 283,
+      "endFrame": 382,
+      "startSec": 9.446,
+      "endSec": 12.74
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "kane",
-      "text": "You think this is a joke? Release the Calamity Titan!",
-      "startFrame": 388,
-      "endFrame": 468,
-      "startSec": 12.936,
-      "endSec": 15.605
+      "speaker": "leo",
+      "text": "Relax, Maya. I wrote the encryption algorithm he copied.",
+      "startFrame": 387,
+      "endFrame": 467,
+      "startSec": 12.9,
+      "endSec": 15.571
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "kaelen",
-      "text": "The entire arena floor fractured into glowing molten lava cracks.",
-      "startFrame": 473,
-      "endFrame": 570,
-      "startSec": 15.765,
-      "endSec": 19.01
+      "speaker": "leo",
+      "text": "The crowd cheered as the golden sunset bathed the sky terrace.",
+      "startFrame": 472,
+      "endFrame": 556,
+      "startSec": 15.731,
+      "endSec": 18.535
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "speaker": "kaelen",
-      "text": "A forty foot armored Calamity Titan rose from the volcanic abyss.",
-      "startFrame": 575,
-      "endFrame": 670,
-      "startSec": 19.17,
-      "endSec": 22.329
+      "speaker": "vance",
+      "text": "Step into the Neon Arena then, prodigy! Show us your courage!",
+      "startFrame": 561,
+      "endFrame": 650,
+      "startSec": 18.695,
+      "endSec": 21.651
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "rhea",
-      "text": "The spectators are running for their lives! Move, Kaelen, move!",
-      "startFrame": 675,
-      "endFrame": 759,
-      "startSec": 22.489,
-      "endSec": 25.3
+      "speaker": "leo",
+      "text": "I adjusted my academy blazer and strolled down to the arena pad.",
+      "startFrame": 654,
+      "endFrame": 753,
+      "startSec": 21.811,
+      "endSec": 25.108
     },
     {
       "id": "beat_9",
       "scene": "escalation",
-      "speaker": "kane",
-      "text": "No one survives my beast! Your guild career ends today, boy!",
-      "startFrame": 764,
-      "endFrame": 861,
-      "startSec": 25.46,
-      "endSec": 28.687
+      "speaker": "leo",
+      "text": "Three massive magnetic pylons hummed with blinding violet plasma.",
+      "startFrame": 758,
+      "endFrame": 858,
+      "startSec": 25.268,
+      "endSec": 28.589
     },
     {
       "id": "beat_10",
       "scene": "escalation",
-      "speaker": "kaelen",
-      "text": "Kane forgot one fatal detail about this colosseum fortress.",
-      "startFrame": 865,
-      "endFrame": 954,
-      "startSec": 28.847,
-      "endSec": 31.797
+      "speaker": "leo",
+      "text": "At the center floated the colossal Prismatic Singularity Core.",
+      "startFrame": 862,
+      "endFrame": 942,
+      "startSec": 28.749,
+      "endSec": 31.396
     },
     {
       "id": "beat_11",
       "scene": "escalation",
-      "speaker": "kaelen",
-      "text": "I engineered the Molten Anvil Core that powers its magnetic generators.",
-      "startFrame": 959,
-      "endFrame": 1068,
-      "startSec": 31.957,
-      "endSec": 35.594
+      "speaker": "vance",
+      "text": "Engage the lockdown clamps! Trap the challenger inside the perimeter!",
+      "startFrame": 947,
+      "endFrame": 1047,
+      "startSec": 31.556,
+      "endSec": 34.884
     },
     {
       "id": "beat_12",
       "scene": "stakes",
-      "speaker": "kaelen",
-      "text": "The Titan swung a mountain sized obsidian fist straight at my head.",
-      "startFrame": 1073,
-      "endFrame": 1158,
-      "startSec": 35.754,
-      "endSec": 38.593
+      "speaker": "leo",
+      "text": "Neon laser grids erupted from the deck, cutting off my exit.",
+      "startFrame": 1051,
+      "endFrame": 1145,
+      "startSec": 35.044,
+      "endSec": 38.152
     },
     {
       "id": "beat_13",
       "scene": "stakes",
-      "speaker": "rhea",
-      "text": "Dodge left! The thermal shockwave will vaporize the entire sector!",
-      "startFrame": 1163,
-      "endFrame": 1259,
-      "startSec": 38.753,
-      "endSec": 41.976
+      "speaker": "maya",
+      "text": "Vance rigged the contest! He never intended a fair duel!",
+      "startFrame": 1149,
+      "endFrame": 1231,
+      "startSec": 38.312,
+      "endSec": 41.019
     },
     {
       "id": "beat_14",
       "scene": "stakes",
-      "speaker": "kaelen",
-      "text": "I stayed completely still and snapped my fingers at the core relay.",
-      "startFrame": 1264,
-      "endFrame": 1353,
-      "startSec": 42.136,
-      "endSec": 45.103
+      "speaker": "vance",
+      "text": "Behold my twenty-foot Calamity Sentry Titan! Eliminate the intruder!",
+      "startFrame": 1235,
+      "endFrame": 1346,
+      "startSec": 41.179,
+      "endSec": 44.866
     },
     {
       "id": "beat_15",
       "scene": "stakes",
-      "speaker": "kaelen",
-      "text": "A massive glowing magic sigil ignited across the arena stone.",
-      "startFrame": 1358,
-      "endFrame": 1449,
-      "startSec": 45.263,
-      "endSec": 48.284
+      "speaker": "leo",
+      "text": "A titanic obsidian automaton materialized with glowing crimson armor.",
+      "startFrame": 1351,
+      "endFrame": 1459,
+      "startSec": 45.026,
+      "endSec": 48.641
     },
     {
       "id": "beat_16",
       "scene": "stakes",
-      "speaker": "kaelen",
-      "text": "Twin bolts of azure lightning surged directly into the Titan's chest plate.",
-      "startFrame": 1453,
-      "endFrame": 1552,
-      "startSec": 48.444,
-      "endSec": 51.739
+      "speaker": "leo",
+      "text": "Its armored fist charged with arcs of crackling blue lightning.",
+      "startFrame": 1464,
+      "endFrame": 1546,
+      "startSec": 48.801,
+      "endSec": 51.524
     },
     {
       "id": "beat_17",
       "scene": "stakes",
-      "speaker": "kaelen",
-      "text": "Its burning red eyes turned brilliant gold, freezing completely in place.",
-      "startFrame": 1557,
-      "endFrame": 1658,
-      "startSec": 51.899,
-      "endSec": 55.274
+      "speaker": "vance",
+      "text": "Beg on your knees, Leo, and maybe I will spare your life!",
+      "startFrame": 1551,
+      "endFrame": 1626,
+      "startSec": 51.684,
+      "endSec": 54.212
     },
     {
       "id": "beat_18",
-      "scene": "twist",
-      "speaker": "kaelen",
-      "text": "Kane dropped his goblet over the VIP railing in utter shock.",
-      "startFrame": 1663,
-      "endFrame": 1745,
-      "startSec": 55.434,
-      "endSec": 58.167
+      "scene": "stakes",
+      "speaker": "leo",
+      "text": "I did not flinch as the giant machine raised its heavy hammer.",
+      "startFrame": 1631,
+      "endFrame": 1713,
+      "startSec": 54.372,
+      "endSec": 57.116
     },
     {
       "id": "beat_19",
       "scene": "twist",
-      "speaker": "kane",
-      "text": "IMPOSSIBLE! Attack him, you brainless beast! SQUASH HIM!",
-      "startFrame": 1750,
-      "endFrame": 1829,
-      "startSec": 58.327,
-      "endSec": 60.979
+      "speaker": "leo",
+      "text": "Your sentry runs on quantum firmware version two point zero, Vance.",
+      "startFrame": 1718,
+      "endFrame": 1814,
+      "startSec": 57.276,
+      "endSec": 60.459
     },
     {
       "id": "beat_20",
       "scene": "twist",
-      "speaker": "kaelen",
-      "text": "The Calamity Titan slowly bowed its horned head to my command.",
-      "startFrame": 1834,
-      "endFrame": 1916,
-      "startSec": 61.139,
-      "endSec": 63.854
+      "speaker": "vance",
+      "text": "What are you babbling about? Crush him into scrap metal right now!",
+      "startFrame": 1819,
+      "endFrame": 1905,
+      "startSec": 60.619,
+      "endSec": 63.484
     },
     {
       "id": "beat_21",
       "scene": "twist",
-      "speaker": "kaelen",
-      "text": "You bought black market military tech, Kane. You never owned it.",
-      "startFrame": 1920,
-      "endFrame": 2000,
-      "startSec": 64.014,
-      "endSec": 66.668
+      "speaker": "leo",
+      "text": "Lightning slammed into the arena deck inches from my boots.",
+      "startFrame": 1909,
+      "endFrame": 1984,
+      "startSec": 63.644,
+      "endSec": 66.141
     },
     {
       "id": "beat_22",
       "scene": "twist",
-      "speaker": "kaelen",
-      "text": "And you never bothered to change the master administrator passcode.",
-      "startFrame": 2005,
-      "endFrame": 2084,
-      "startSec": 66.828,
-      "endSec": 69.454
+      "speaker": "leo",
+      "text": "The shockwave shook the crowd, but my gold iris flared bright.",
+      "startFrame": 1989,
+      "endFrame": 2076,
+      "startSec": 66.301,
+      "endSec": 69.212
     },
     {
       "id": "beat_23",
       "scene": "twist",
-      "speaker": "kane",
-      "text": "Security override! Lockdown the arena! Kill all broadcast frequencies!",
-      "startFrame": 2088,
-      "endFrame": 2202,
-      "startSec": 69.614,
-      "endSec": 73.397
+      "speaker": "leo",
+      "text": "You stole this core from my freshman archive three years ago.",
+      "startFrame": 2081,
+      "endFrame": 2157,
+      "startSec": 69.372,
+      "endSec": 71.916
     },
     {
       "id": "beat_24",
-      "scene": "climax",
-      "speaker": "kaelen",
-      "text": "The Molten Anvil Core spun into high velocity overdrive mode.",
-      "startFrame": 2207,
-      "endFrame": 2302,
-      "startSec": 73.557,
-      "endSec": 76.745
+      "scene": "twist",
+      "speaker": "leo",
+      "text": "And you forgot one tiny detail: I left a root override.",
+      "startFrame": 2162,
+      "endFrame": 2248,
+      "startSec": 72.076,
+      "endSec": 74.921
     },
     {
       "id": "beat_25",
       "scene": "climax",
-      "speaker": "kaelen",
-      "text": "Heavy blast gates slammed down, sealing Kane inside his private balcony.",
-      "startFrame": 2307,
-      "endFrame": 2411,
-      "startSec": 76.905,
-      "endSec": 80.37
+      "speaker": "leo",
+      "text": "I reached into my pocket and produced the Prismatic Master Key.",
+      "startFrame": 2252,
+      "endFrame": 2335,
+      "startSec": 75.081,
+      "endSec": 77.835
     },
     {
       "id": "beat_26",
       "scene": "climax",
-      "speaker": "kane",
-      "text": "Open this door! I am the Guildmaster! You cannot lock me in!",
-      "startFrame": 2416,
-      "endFrame": 2504,
-      "startSec": 80.53,
-      "endSec": 83.456
+      "speaker": "vance",
+      "text": "That key is impossible! The master cipher was wiped clean!",
+      "startFrame": 2340,
+      "endFrame": 2430,
+      "startSec": 77.995,
+      "endSec": 80.991
     },
     {
       "id": "beat_27",
       "scene": "climax",
-      "speaker": "rhea",
-      "text": "Too late, Kane! The High Council is watching your live feed right now!",
-      "startFrame": 2508,
-      "endFrame": 2603,
-      "startSec": 83.616,
-      "endSec": 86.78
+      "speaker": "maya",
+      "text": "Look at the terminal! The resonance frequency is syncing to Leo!",
+      "startFrame": 2435,
+      "endFrame": 2517,
+      "startSec": 81.151,
+      "endSec": 83.895
     },
     {
       "id": "beat_28",
       "scene": "climax",
-      "speaker": "kaelen",
-      "text": "Every screen in the metropolis broadcast his illegal beast breeding logs.",
-      "startFrame": 2608,
-      "endFrame": 2709,
-      "startSec": 86.94,
-      "endSec": 90.295
+      "speaker": "leo",
+      "text": "I calmly slotted the faceted crystal key into the central console.",
+      "startFrame": 2522,
+      "endFrame": 2619,
+      "startSec": 84.055,
+      "endSec": 87.297
     },
     {
       "id": "beat_29",
       "scene": "climax",
-      "speaker": "guard",
-      "text": "Drop your master key, Kane! By Council decree, you are under arrest!",
-      "startFrame": 2714,
-      "endFrame": 2810,
-      "startSec": 90.455,
-      "endSec": 93.66
+      "speaker": "leo",
+      "text": "Instantly, the three counter-rotating gimbal rings locked in place.",
+      "startFrame": 2624,
+      "endFrame": 2710,
+      "startSec": 87.457,
+      "endSec": 90.325
     },
     {
       "id": "beat_30",
       "scene": "climax",
-      "speaker": "kane",
-      "text": "You do not understand! This guild will crumble without my fortune!",
-      "startFrame": 2815,
-      "endFrame": 2906,
-      "startSec": 93.82,
-      "endSec": 96.876
+      "speaker": "leo",
+      "text": "The crimson glow snapped to radiant golden solar light.",
+      "startFrame": 2715,
+      "endFrame": 2790,
+      "startSec": 90.485,
+      "endSec": 93.014
     },
     {
       "id": "beat_31",
-      "scene": "finale",
-      "speaker": "kaelen",
-      "text": "Heavy energy cuffs snapped shut, dragging Kane down the marble steps.",
-      "startFrame": 2911,
-      "endFrame": 3002,
-      "startSec": 97.036,
-      "endSec": 100.06
+      "scene": "climax",
+      "speaker": "leo",
+      "text": "The Calamity Titan froze mid-swing, bowing its mechanical head.",
+      "startFrame": 2795,
+      "endFrame": 2890,
+      "startSec": 93.174,
+      "endSec": 96.334
     },
     {
       "id": "beat_32",
-      "scene": "finale",
-      "speaker": "kaelen",
-      "text": "The Calamity Titan knelt down and offered me its armored hand.",
-      "startFrame": 3007,
-      "endFrame": 3088,
-      "startSec": 100.22,
-      "endSec": 102.933
+      "scene": "climax",
+      "speaker": "vance",
+      "text": "NO! My quantum security grid! Override authorization revoked?!",
+      "startFrame": 2895,
+      "endFrame": 2999,
+      "startSec": 96.494,
+      "endSec": 99.974
     },
     {
       "id": "beat_33",
       "scene": "finale",
-      "speaker": "kaelen",
-      "text": "I stepped onto its palm, ascending effortlessly to the upper pavilion.",
-      "startFrame": 3093,
-      "endFrame": 3184,
-      "startSec": 103.093,
-      "endSec": 106.136
+      "speaker": "leo",
+      "text": "A colossal holographic feed beamed across the entire city skyline.",
+      "startFrame": 3004,
+      "endFrame": 3104,
+      "startSec": 100.134,
+      "endSec": 103.47
     },
     {
       "id": "beat_34",
       "scene": "finale",
-      "speaker": "rhea",
-      "text": "Rhea held up the golden Guildmaster crown with a knowing grin.",
-      "startFrame": 3189,
-      "endFrame": 3272,
-      "startSec": 106.296,
-      "endSec": 109.077
+      "speaker": "leo",
+      "text": "Displaying Vance's secret offshore accounts and stolen patents.",
+      "startFrame": 3109,
+      "endFrame": 3192,
+      "startSec": 103.63,
+      "endSec": 106.415
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "kane",
-      "text": "Kane glared through the bars: You will never control this guild, rookie!",
-      "startFrame": 3277,
-      "endFrame": 3376,
-      "startSec": 109.237,
-      "endSec": 112.52
+      "speaker": "maya",
+      "text": "He confessed on the live academy broadcast! Vance is completely finished!",
+      "startFrame": 3197,
+      "endFrame": 3297,
+      "startSec": 106.575,
+      "endSec": 109.903
     },
     {
       "id": "beat_36",
       "scene": "finale",
-      "speaker": "kaelen",
-      "text": "I placed the crown on my head: I am not controlling it. I am replacing you.",
-      "startFrame": 3380,
-      "endFrame": 3478,
-      "startSec": 112.68,
-      "endSec": 115.928
+      "speaker": "leo",
+      "text": "Thanks for the ten-million tech empire, Vance. Class is dismissed.",
+      "startFrame": 3302,
+      "endFrame": 3390,
+      "startSec": 110.063,
+      "endSec": 113.005
     }
   ],
   "captions": [
     {
-      "text": "Guildmaster",
+      "text": "Director Vance",
       "startFrame": 6,
-      "endFrame": 24,
+      "endFrame": 25,
       "highlight": false
     },
     {
-      "text": "Kane locked",
-      "startFrame": 24,
-      "endFrame": 40,
+      "text": "sealed the",
+      "startFrame": 25,
+      "endFrame": 39,
       "highlight": false
     },
     {
-      "text": "me inside",
-      "startFrame": 40,
-      "endFrame": 52,
+      "text": "Quantum Core",
+      "startFrame": 39,
+      "endFrame": 55,
       "highlight": false
     },
     {
-      "text": "his Molten",
-      "startFrame": 52,
-      "endFrame": 67,
+      "text": "and laughed in",
+      "startFrame": 55,
+      "endFrame": 73,
       "highlight": false
     },
     {
-      "text": "Colosseum for",
-      "startFrame": 67,
-      "endFrame": 86,
+      "text": "my face.",
+      "startFrame": 73,
+      "endFrame": 83,
       "highlight": false
     },
     {
-      "text": "cheating.",
-      "startFrame": 86,
-      "endFrame": 100,
+      "text": "No student",
+      "startFrame": 88,
+      "endFrame": 104,
       "highlight": false
     },
     {
-      "text": "Hand over",
-      "startFrame": 105,
-      "endFrame": 120,
+      "text": "can ever",
+      "startFrame": 104,
+      "endFrame": 115,
       "highlight": false
     },
     {
-      "text": "your gold",
-      "startFrame": 120,
-      "endFrame": 134,
+      "text": "breach my",
+      "startFrame": 115,
+      "endFrame": 129,
       "highlight": false
     },
     {
-      "text": "insignia,",
-      "startFrame": 134,
-      "endFrame": 151,
+      "text": "ten-layer",
+      "startFrame": 129,
+      "endFrame": 145,
       "highlight": false
     },
     {
-      "text": "Kaelen, or",
-      "startFrame": 151,
-      "endFrame": 167,
+      "text": "singularity",
+      "startFrame": 145,
+      "endFrame": 163,
       "highlight": false
     },
     {
-      "text": "get incinerated",
-      "startFrame": 167,
-      "endFrame": 193,
+      "text": "firewall!",
+      "startFrame": 163,
+      "endFrame": 179,
       "highlight": false
     },
     {
-      "text": "right now!",
-      "startFrame": 193,
-      "endFrame": 209,
+      "text": "I wager",
+      "startFrame": 183,
+      "endFrame": 194,
       "highlight": false
     },
     {
-      "text": "Kaelen, do",
-      "startFrame": 214,
-      "endFrame": 231,
+      "text": "my entire",
+      "startFrame": 194,
+      "endFrame": 207,
+      "highlight": false
+    },
+    {
+      "text": "ten-million-credit",
+      "startFrame": 207,
+      "endFrame": 238,
+      "highlight": false
+    },
+    {
+      "text": "tech empire",
+      "startFrame": 238,
+      "endFrame": 255,
+      "highlight": false
+    },
+    {
+      "text": "on this rooftop!",
+      "startFrame": 255,
+      "endFrame": 279,
+      "highlight": false
+    },
+    {
+      "text": "Leo, do",
+      "startFrame": 283,
+      "endFrame": 294,
       "highlight": false
     },
     {
       "text": "not do it!",
-      "startFrame": 231,
-      "endFrame": 246,
+      "startFrame": 294,
+      "endFrame": 308,
       "highlight": false
     },
     {
-      "text": "He shut",
-      "startFrame": 246,
-      "endFrame": 257,
-      "highlight": false
-    },
-    {
-      "text": "down all",
-      "startFrame": 257,
-      "endFrame": 270,
-      "highlight": false
-    },
-    {
-      "text": "the emergency",
-      "startFrame": 270,
-      "endFrame": 292,
-      "highlight": false
-    },
-    {
-      "text": "exits!",
-      "startFrame": 292,
-      "endFrame": 303,
-      "highlight": false
-    },
-    {
-      "text": "I did",
+      "text": "That quantum",
       "startFrame": 308,
-      "endFrame": 314,
+      "endFrame": 327,
       "highlight": false
     },
     {
-      "text": "not even flinch.",
-      "startFrame": 314,
-      "endFrame": 336,
+      "text": "surge fries",
+      "startFrame": 327,
+      "endFrame": 345,
       "highlight": false
     },
     {
-      "text": "I just",
-      "startFrame": 336,
-      "endFrame": 343,
-      "highlight": false
-    },
-    {
-      "text": "checked my",
-      "startFrame": 343,
-      "endFrame": 357,
-      "highlight": false
-    },
-    {
-      "text": "wrist",
-      "startFrame": 357,
+      "text": "neural chips",
+      "startFrame": 345,
       "endFrame": 365,
       "highlight": false
     },
     {
-      "text": "chronometer.",
+      "text": "instantly!",
       "startFrame": 365,
-      "endFrame": 383,
+      "endFrame": 382,
       "highlight": false
     },
     {
-      "text": "You think",
-      "startFrame": 388,
-      "endFrame": 403,
+      "text": "Relax, Maya.",
+      "startFrame": 387,
+      "endFrame": 405,
       "highlight": false
     },
     {
-      "text": "this is",
-      "startFrame": 403,
-      "endFrame": 414,
+      "text": "I wrote",
+      "startFrame": 405,
+      "endFrame": 415,
       "highlight": false
     },
     {
-      "text": "a joke? Release",
-      "startFrame": 414,
+      "text": "the encryption",
+      "startFrame": 415,
       "endFrame": 437,
       "highlight": false
     },
     {
-      "text": "the Calamity",
+      "text": "algorithm he",
       "startFrame": 437,
-      "endFrame": 457,
+      "endFrame": 455,
       "highlight": false
     },
     {
-      "text": "Titan!",
-      "startFrame": 457,
-      "endFrame": 468,
+      "text": "copied.",
+      "startFrame": 455,
+      "endFrame": 467,
       "highlight": false
     },
     {
-      "text": "The entire arena",
-      "startFrame": 473,
-      "endFrame": 497,
+      "text": "The crowd cheered",
+      "startFrame": 472,
+      "endFrame": 496,
       "highlight": false
     },
     {
-      "text": "floor fractured",
-      "startFrame": 497,
-      "endFrame": 522,
+      "text": "as the",
+      "startFrame": 496,
+      "endFrame": 504,
       "highlight": false
     },
     {
-      "text": "into glowing",
-      "startFrame": 522,
-      "endFrame": 541,
+      "text": "golden sunset",
+      "startFrame": 504,
+      "endFrame": 524,
       "highlight": false
     },
     {
-      "text": "molten lava",
-      "startFrame": 541,
-      "endFrame": 558,
+      "text": "bathed the",
+      "startFrame": 524,
+      "endFrame": 538,
       "highlight": false
     },
     {
-      "text": "cracks.",
-      "startFrame": 558,
-      "endFrame": 570,
+      "text": "sky terrace.",
+      "startFrame": 538,
+      "endFrame": 556,
       "highlight": false
     },
     {
-      "text": "A forty foot",
+      "text": "Step into",
+      "startFrame": 561,
+      "endFrame": 575,
+      "highlight": false
+    },
+    {
+      "text": "the Neon Arena",
       "startFrame": 575,
-      "endFrame": 592,
+      "endFrame": 596,
       "highlight": false
     },
     {
-      "text": "armored",
-      "startFrame": 592,
-      "endFrame": 604,
+      "text": "then, prodigy!",
+      "startFrame": 596,
+      "endFrame": 618,
       "highlight": false
     },
     {
-      "text": "Calamity Titan",
-      "startFrame": 604,
-      "endFrame": 627,
+      "text": "Show us",
+      "startFrame": 618,
+      "endFrame": 629,
       "highlight": false
     },
     {
-      "text": "rose from",
-      "startFrame": 627,
-      "endFrame": 641,
+      "text": "your courage!",
+      "startFrame": 629,
+      "endFrame": 650,
       "highlight": false
     },
     {
-      "text": "the volcanic",
-      "startFrame": 641,
-      "endFrame": 660,
+      "text": "I adjusted",
+      "startFrame": 654,
+      "endFrame": 671,
       "highlight": false
     },
     {
-      "text": "abyss.",
-      "startFrame": 660,
-      "endFrame": 670,
+      "text": "my academy blazer",
+      "startFrame": 671,
+      "endFrame": 699,
       "highlight": false
     },
     {
-      "text": "The spectators",
-      "startFrame": 675,
-      "endFrame": 695,
+      "text": "and strolled down",
+      "startFrame": 699,
+      "endFrame": 727,
       "highlight": false
     },
     {
-      "text": "are running for",
-      "startFrame": 695,
-      "endFrame": 715,
+      "text": "to the arena",
+      "startFrame": 727,
+      "endFrame": 746,
       "highlight": false
     },
     {
-      "text": "their lives!",
-      "startFrame": 715,
-      "endFrame": 732,
+      "text": "pad.",
+      "startFrame": 746,
+      "endFrame": 753,
       "highlight": false
     },
     {
-      "text": "Move, Kaelen,",
-      "startFrame": 732,
-      "endFrame": 751,
+      "text": "Three massive",
+      "startFrame": 758,
+      "endFrame": 779,
       "highlight": false
     },
     {
-      "text": "move!",
-      "startFrame": 751,
-      "endFrame": 759,
+      "text": "magnetic pylons",
+      "startFrame": 779,
+      "endFrame": 803,
       "highlight": false
     },
     {
-      "text": "No one",
-      "startFrame": 764,
-      "endFrame": 773,
+      "text": "hummed with",
+      "startFrame": 803,
+      "endFrame": 821,
       "highlight": false
     },
     {
-      "text": "survives my",
-      "startFrame": 773,
-      "endFrame": 793,
+      "text": "blinding violet",
+      "startFrame": 821,
+      "endFrame": 845,
       "highlight": false
     },
     {
-      "text": "beast! Your",
-      "startFrame": 793,
-      "endFrame": 812,
+      "text": "plasma.",
+      "startFrame": 845,
+      "endFrame": 858,
       "highlight": false
     },
     {
-      "text": "guild career",
-      "startFrame": 812,
-      "endFrame": 834,
+      "text": "At the center",
+      "startFrame": 862,
+      "endFrame": 879,
       "highlight": false
     },
     {
-      "text": "ends today,",
-      "startFrame": 834,
-      "endFrame": 853,
+      "text": "floated the",
+      "startFrame": 879,
+      "endFrame": 893,
       "highlight": false
     },
     {
-      "text": "boy!",
-      "startFrame": 853,
-      "endFrame": 861,
+      "text": "colossal",
+      "startFrame": 893,
+      "endFrame": 905,
       "highlight": false
     },
     {
-      "text": "Kane forgot",
-      "startFrame": 865,
-      "endFrame": 883,
+      "text": "Prismatic",
+      "startFrame": 905,
+      "endFrame": 918,
       "highlight": false
     },
     {
-      "text": "one fatal",
-      "startFrame": 883,
-      "endFrame": 897,
+      "text": "Singularity",
+      "startFrame": 918,
+      "endFrame": 935,
       "highlight": false
     },
     {
-      "text": "detail about",
-      "startFrame": 897,
-      "endFrame": 916,
+      "text": "Core.",
+      "startFrame": 935,
+      "endFrame": 942,
       "highlight": false
     },
     {
-      "text": "this colosseum",
-      "startFrame": 916,
-      "endFrame": 938,
+      "text": "Engage the",
+      "startFrame": 947,
+      "endFrame": 962,
       "highlight": false
     },
     {
-      "text": "fortress.",
-      "startFrame": 938,
-      "endFrame": 954,
+      "text": "lockdown",
+      "startFrame": 962,
+      "endFrame": 975,
       "highlight": false
     },
     {
-      "text": "I engineered",
-      "startFrame": 959,
-      "endFrame": 978,
+      "text": "clamps! Trap",
+      "startFrame": 975,
+      "endFrame": 993,
       "highlight": false
     },
     {
-      "text": "the Molten Anvil",
-      "startFrame": 978,
-      "endFrame": 1003,
+      "text": "the challenger",
+      "startFrame": 993,
+      "endFrame": 1015,
       "highlight": false
     },
     {
-      "text": "Core that",
-      "startFrame": 1003,
-      "endFrame": 1018,
+      "text": "inside the",
+      "startFrame": 1015,
+      "endFrame": 1030,
       "highlight": false
     },
     {
-      "text": "powers its",
-      "startFrame": 1018,
-      "endFrame": 1034,
+      "text": "perimeter!",
+      "startFrame": 1030,
+      "endFrame": 1047,
       "highlight": false
     },
     {
-      "text": "magnetic",
-      "startFrame": 1034,
-      "endFrame": 1048,
-      "highlight": false
-    },
-    {
-      "text": "generators.",
-      "startFrame": 1048,
+      "text": "Neon laser",
+      "startFrame": 1051,
       "endFrame": 1068,
       "highlight": false
     },
     {
-      "text": "The Titan swung",
-      "startFrame": 1073,
-      "endFrame": 1092,
+      "text": "grids erupted",
+      "startFrame": 1068,
+      "endFrame": 1090,
       "highlight": false
     },
     {
-      "text": "a mountain sized",
-      "startFrame": 1092,
-      "endFrame": 1114,
+      "text": "from the",
+      "startFrame": 1090,
+      "endFrame": 1104,
       "highlight": false
     },
     {
-      "text": "obsidian fist",
-      "startFrame": 1114,
-      "endFrame": 1132,
+      "text": "deck, cutting",
+      "startFrame": 1104,
+      "endFrame": 1126,
       "highlight": false
     },
     {
-      "text": "straight at",
-      "startFrame": 1132,
-      "endFrame": 1147,
+      "text": "off my",
+      "startFrame": 1126,
+      "endFrame": 1135,
       "highlight": false
     },
     {
-      "text": "my head.",
-      "startFrame": 1147,
-      "endFrame": 1158,
+      "text": "exit.",
+      "startFrame": 1135,
+      "endFrame": 1145,
       "highlight": false
     },
     {
-      "text": "Dodge left!",
-      "startFrame": 1163,
-      "endFrame": 1180,
+      "text": "Vance rigged",
+      "startFrame": 1149,
+      "endFrame": 1168,
       "highlight": false
     },
     {
-      "text": "The thermal",
-      "startFrame": 1180,
-      "endFrame": 1197,
+      "text": "the contest! He",
+      "startFrame": 1168,
+      "endFrame": 1191,
       "highlight": false
     },
     {
-      "text": "shockwave will",
-      "startFrame": 1197,
-      "endFrame": 1219,
+      "text": "never intended",
+      "startFrame": 1191,
+      "endFrame": 1213,
       "highlight": false
     },
     {
-      "text": "vaporize the",
-      "startFrame": 1219,
-      "endFrame": 1237,
+      "text": "a fair duel!",
+      "startFrame": 1213,
+      "endFrame": 1231,
       "highlight": false
     },
     {
-      "text": "entire sector!",
-      "startFrame": 1237,
-      "endFrame": 1259,
+      "text": "Behold my",
+      "startFrame": 1235,
+      "endFrame": 1250,
       "highlight": false
     },
     {
-      "text": "I stayed",
-      "startFrame": 1264,
-      "endFrame": 1275,
+      "text": "twenty-foot",
+      "startFrame": 1250,
+      "endFrame": 1270,
       "highlight": false
     },
     {
-      "text": "completely",
-      "startFrame": 1275,
-      "endFrame": 1291,
+      "text": "Calamity Sentry",
+      "startFrame": 1270,
+      "endFrame": 1296,
       "highlight": false
     },
     {
-      "text": "still and",
-      "startFrame": 1291,
-      "endFrame": 1304,
+      "text": "Titan!",
+      "startFrame": 1296,
+      "endFrame": 1307,
       "highlight": false
     },
     {
-      "text": "snapped my",
-      "startFrame": 1304,
-      "endFrame": 1318,
+      "text": "Eliminate the",
+      "startFrame": 1307,
+      "endFrame": 1329,
       "highlight": false
     },
     {
-      "text": "fingers at",
-      "startFrame": 1318,
-      "endFrame": 1332,
+      "text": "intruder!",
+      "startFrame": 1329,
+      "endFrame": 1346,
       "highlight": false
     },
     {
-      "text": "the core relay.",
-      "startFrame": 1332,
-      "endFrame": 1353,
+      "text": "A titanic",
+      "startFrame": 1351,
+      "endFrame": 1365,
       "highlight": false
     },
     {
-      "text": "A massive glowing",
-      "startFrame": 1358,
-      "endFrame": 1384,
+      "text": "obsidian",
+      "startFrame": 1365,
+      "endFrame": 1379,
       "highlight": false
     },
     {
-      "text": "magic sigil",
-      "startFrame": 1384,
-      "endFrame": 1401,
+      "text": "automaton",
+      "startFrame": 1379,
+      "endFrame": 1395,
       "highlight": false
     },
     {
-      "text": "ignited across",
-      "startFrame": 1401,
-      "endFrame": 1424,
+      "text": "materialized",
+      "startFrame": 1395,
+      "endFrame": 1417,
       "highlight": false
     },
     {
-      "text": "the arena stone.",
-      "startFrame": 1424,
-      "endFrame": 1449,
+      "text": "with glowing",
+      "startFrame": 1417,
+      "endFrame": 1436,
       "highlight": false
     },
     {
-      "text": "Twin bolts",
-      "startFrame": 1453,
-      "endFrame": 1467,
+      "text": "crimson armor.",
+      "startFrame": 1436,
+      "endFrame": 1459,
       "highlight": false
     },
     {
-      "text": "of azure",
-      "startFrame": 1467,
-      "endFrame": 1478,
+      "text": "Its armored",
+      "startFrame": 1464,
+      "endFrame": 1479,
       "highlight": false
     },
     {
-      "text": "lightning",
-      "startFrame": 1478,
-      "endFrame": 1492,
+      "text": "fist charged",
+      "startFrame": 1479,
+      "endFrame": 1496,
       "highlight": false
     },
     {
-      "text": "surged directly",
-      "startFrame": 1492,
-      "endFrame": 1514,
+      "text": "with arcs",
+      "startFrame": 1496,
+      "endFrame": 1508,
       "highlight": false
     },
     {
-      "text": "into the",
-      "startFrame": 1514,
-      "endFrame": 1524,
+      "text": "of crackling blue",
+      "startFrame": 1508,
+      "endFrame": 1531,
       "highlight": false
     },
     {
-      "text": "Titan's chest",
-      "startFrame": 1524,
-      "endFrame": 1543,
+      "text": "lightning.",
+      "startFrame": 1531,
+      "endFrame": 1546,
       "highlight": false
     },
     {
-      "text": "plate.",
-      "startFrame": 1543,
-      "endFrame": 1552,
+      "text": "Beg on",
+      "startFrame": 1551,
+      "endFrame": 1559,
       "highlight": false
     },
     {
-      "text": "Its burning",
-      "startFrame": 1557,
-      "endFrame": 1573,
+      "text": "your knees,",
+      "startFrame": 1559,
+      "endFrame": 1575,
       "highlight": false
     },
     {
-      "text": "red eyes",
-      "startFrame": 1573,
-      "endFrame": 1584,
+      "text": "Leo, and",
+      "startFrame": 1575,
+      "endFrame": 1587,
       "highlight": false
     },
     {
-      "text": "turned",
-      "startFrame": 1584,
-      "endFrame": 1594,
+      "text": "maybe I",
+      "startFrame": 1587,
+      "endFrame": 1597,
       "highlight": false
     },
     {
-      "text": "brilliant gold,",
-      "startFrame": 1594,
-      "endFrame": 1616,
+      "text": "will spare",
+      "startFrame": 1597,
+      "endFrame": 1612,
       "highlight": false
     },
     {
-      "text": "freezing",
-      "startFrame": 1616,
-      "endFrame": 1629,
+      "text": "your life!",
+      "startFrame": 1612,
+      "endFrame": 1626,
       "highlight": false
     },
     {
-      "text": "completely in",
-      "startFrame": 1629,
-      "endFrame": 1649,
+      "text": "I did",
+      "startFrame": 1631,
+      "endFrame": 1638,
       "highlight": false
     },
     {
-      "text": "place.",
-      "startFrame": 1649,
-      "endFrame": 1658,
+      "text": "not flinch as",
+      "startFrame": 1638,
+      "endFrame": 1655,
       "highlight": false
     },
     {
-      "text": "Kane dropped",
-      "startFrame": 1663,
-      "endFrame": 1681,
+      "text": "the giant machine",
+      "startFrame": 1655,
+      "endFrame": 1680,
       "highlight": false
     },
     {
-      "text": "his goblet over",
-      "startFrame": 1681,
-      "endFrame": 1702,
+      "text": "raised its",
+      "startFrame": 1680,
+      "endFrame": 1694,
       "highlight": false
     },
     {
-      "text": "the",
-      "startFrame": 1702,
-      "endFrame": 1707,
+      "text": "heavy hammer.",
+      "startFrame": 1694,
+      "endFrame": 1713,
       "highlight": false
     },
     {
-      "text": "VIP",
-      "startFrame": 1707,
-      "endFrame": 1712,
-      "highlight": true
-    },
-    {
-      "text": "railing in",
-      "startFrame": 1712,
-      "endFrame": 1727,
+      "text": "Your sentry",
+      "startFrame": 1718,
+      "endFrame": 1735,
       "highlight": false
     },
     {
-      "text": "utter shock.",
-      "startFrame": 1727,
+      "text": "runs on",
+      "startFrame": 1735,
       "endFrame": 1745,
       "highlight": false
     },
     {
-      "text": "IMPOSSIBLE!",
-      "startFrame": 1750,
-      "endFrame": 1768,
-      "highlight": true
-    },
-    {
-      "text": "Attack him,",
-      "startFrame": 1768,
-      "endFrame": 1784,
+      "text": "quantum",
+      "startFrame": 1745,
+      "endFrame": 1757,
       "highlight": false
     },
     {
-      "text": "you brainless",
-      "startFrame": 1784,
-      "endFrame": 1803,
+      "text": "firmware",
+      "startFrame": 1757,
+      "endFrame": 1770,
       "highlight": false
     },
     {
-      "text": "beast!",
-      "startFrame": 1803,
-      "endFrame": 1813,
+      "text": "version two",
+      "startFrame": 1770,
+      "endFrame": 1787,
       "highlight": false
     },
     {
-      "text": "SQUASH",
-      "startFrame": 1813,
-      "endFrame": 1823,
-      "highlight": true
-    },
-    {
-      "text": "HIM!",
-      "startFrame": 1823,
-      "endFrame": 1829,
-      "highlight": true
-    },
-    {
-      "text": "The Calamity",
-      "startFrame": 1834,
-      "endFrame": 1851,
+      "text": "point zero,",
+      "startFrame": 1787,
+      "endFrame": 1804,
       "highlight": false
     },
     {
-      "text": "Titan slowly",
-      "startFrame": 1851,
-      "endFrame": 1869,
+      "text": "Vance.",
+      "startFrame": 1804,
+      "endFrame": 1814,
       "highlight": false
     },
     {
-      "text": "bowed its",
-      "startFrame": 1869,
-      "endFrame": 1881,
+      "text": "What are",
+      "startFrame": 1819,
+      "endFrame": 1830,
       "highlight": false
     },
     {
-      "text": "horned head",
-      "startFrame": 1881,
-      "endFrame": 1897,
+      "text": "you babbling",
+      "startFrame": 1830,
+      "endFrame": 1847,
       "highlight": false
     },
     {
-      "text": "to my command.",
-      "startFrame": 1897,
-      "endFrame": 1916,
+      "text": "about? Crush",
+      "startFrame": 1847,
+      "endFrame": 1864,
       "highlight": false
     },
     {
-      "text": "You bought",
-      "startFrame": 1920,
-      "endFrame": 1934,
+      "text": "him into",
+      "startFrame": 1864,
+      "endFrame": 1875,
       "highlight": false
     },
     {
-      "text": "black market",
-      "startFrame": 1934,
-      "endFrame": 1950,
-      "highlight": false
-    },
-    {
-      "text": "military tech,",
-      "startFrame": 1950,
-      "endFrame": 1969,
-      "highlight": false
-    },
-    {
-      "text": "Kane. You",
-      "startFrame": 1969,
-      "endFrame": 1981,
-      "highlight": false
-    },
-    {
-      "text": "never owned",
-      "startFrame": 1981,
-      "endFrame": 1996,
-      "highlight": false
-    },
-    {
-      "text": "it.",
-      "startFrame": 1996,
-      "endFrame": 2000,
-      "highlight": false
-    },
-    {
-      "text": "And you never",
-      "startFrame": 2005,
-      "endFrame": 2020,
-      "highlight": false
-    },
-    {
-      "text": "bothered to",
-      "startFrame": 2020,
-      "endFrame": 2033,
-      "highlight": false
-    },
-    {
-      "text": "change the",
-      "startFrame": 2033,
-      "endFrame": 2046,
-      "highlight": false
-    },
-    {
-      "text": "master",
-      "startFrame": 2046,
-      "endFrame": 2054,
-      "highlight": false
-    },
-    {
-      "text": "administrator",
-      "startFrame": 2054,
-      "endFrame": 2071,
-      "highlight": false
-    },
-    {
-      "text": "passcode.",
-      "startFrame": 2071,
-      "endFrame": 2084,
-      "highlight": false
-    },
-    {
-      "text": "Security",
-      "startFrame": 2088,
-      "endFrame": 2103,
-      "highlight": false
-    },
-    {
-      "text": "override!",
-      "startFrame": 2103,
-      "endFrame": 2120,
-      "highlight": false
-    },
-    {
-      "text": "Lockdown the",
-      "startFrame": 2120,
-      "endFrame": 2140,
-      "highlight": false
-    },
-    {
-      "text": "arena! Kill",
-      "startFrame": 2140,
-      "endFrame": 2158,
-      "highlight": false
-    },
-    {
-      "text": "all broadcast",
-      "startFrame": 2158,
-      "endFrame": 2180,
-      "highlight": false
-    },
-    {
-      "text": "frequencies!",
-      "startFrame": 2180,
-      "endFrame": 2202,
-      "highlight": false
-    },
-    {
-      "text": "The Molten Anvil",
-      "startFrame": 2207,
-      "endFrame": 2232,
-      "highlight": false
-    },
-    {
-      "text": "Core spun",
-      "startFrame": 2232,
-      "endFrame": 2247,
-      "highlight": false
-    },
-    {
-      "text": "into high",
-      "startFrame": 2247,
-      "endFrame": 2262,
-      "highlight": false
-    },
-    {
-      "text": "velocity",
-      "startFrame": 2262,
-      "endFrame": 2277,
-      "highlight": false
-    },
-    {
-      "text": "overdrive mode.",
-      "startFrame": 2277,
-      "endFrame": 2302,
-      "highlight": false
-    },
-    {
-      "text": "Heavy blast",
-      "startFrame": 2307,
-      "endFrame": 2324,
-      "highlight": false
-    },
-    {
-      "text": "gates slammed",
-      "startFrame": 2324,
-      "endFrame": 2344,
-      "highlight": false
-    },
-    {
-      "text": "down, sealing",
-      "startFrame": 2344,
-      "endFrame": 2364,
-      "highlight": false
-    },
-    {
-      "text": "Kane inside",
-      "startFrame": 2364,
-      "endFrame": 2381,
-      "highlight": false
-    },
-    {
-      "text": "his private",
-      "startFrame": 2381,
-      "endFrame": 2398,
-      "highlight": false
-    },
-    {
-      "text": "balcony.",
-      "startFrame": 2398,
-      "endFrame": 2411,
-      "highlight": false
-    },
-    {
-      "text": "Open this",
-      "startFrame": 2416,
-      "endFrame": 2430,
-      "highlight": false
-    },
-    {
-      "text": "door! I",
-      "startFrame": 2430,
-      "endFrame": 2441,
-      "highlight": false
-    },
-    {
-      "text": "am the",
-      "startFrame": 2441,
-      "endFrame": 2450,
-      "highlight": false
-    },
-    {
-      "text": "Guildmaster!",
-      "startFrame": 2450,
-      "endFrame": 2471,
-      "highlight": false
-    },
-    {
-      "text": "You cannot",
-      "startFrame": 2471,
-      "endFrame": 2488,
-      "highlight": false
-    },
-    {
-      "text": "lock me",
-      "startFrame": 2488,
-      "endFrame": 2498,
-      "highlight": false
-    },
-    {
-      "text": "in!",
-      "startFrame": 2498,
-      "endFrame": 2504,
-      "highlight": false
-    },
-    {
-      "text": "Too late,",
-      "startFrame": 2508,
-      "endFrame": 2522,
-      "highlight": false
-    },
-    {
-      "text": "Kane! The",
-      "startFrame": 2522,
-      "endFrame": 2535,
-      "highlight": false
-    },
-    {
-      "text": "High Council",
-      "startFrame": 2535,
-      "endFrame": 2553,
-      "highlight": false
-    },
-    {
-      "text": "is watching your",
-      "startFrame": 2553,
-      "endFrame": 2576,
-      "highlight": false
-    },
-    {
-      "text": "live feed",
-      "startFrame": 2576,
-      "endFrame": 2589,
+      "text": "scrap metal",
+      "startFrame": 1875,
+      "endFrame": 1890,
       "highlight": false
     },
     {
       "text": "right now!",
-      "startFrame": 2589,
-      "endFrame": 2603,
+      "startFrame": 1890,
+      "endFrame": 1905,
       "highlight": false
     },
     {
-      "text": "Every screen",
-      "startFrame": 2608,
-      "endFrame": 2626,
+      "text": "Lightning",
+      "startFrame": 1909,
+      "endFrame": 1923,
       "highlight": false
     },
     {
-      "text": "in the metropolis",
-      "startFrame": 2626,
+      "text": "slammed into",
+      "startFrame": 1923,
+      "endFrame": 1939,
+      "highlight": false
+    },
+    {
+      "text": "the arena deck",
+      "startFrame": 1939,
+      "endFrame": 1957,
+      "highlight": false
+    },
+    {
+      "text": "inches from",
+      "startFrame": 1957,
+      "endFrame": 1972,
+      "highlight": false
+    },
+    {
+      "text": "my boots.",
+      "startFrame": 1972,
+      "endFrame": 1984,
+      "highlight": false
+    },
+    {
+      "text": "The shockwave",
+      "startFrame": 1989,
+      "endFrame": 2009,
+      "highlight": false
+    },
+    {
+      "text": "shook the",
+      "startFrame": 2009,
+      "endFrame": 2023,
+      "highlight": false
+    },
+    {
+      "text": "crowd, but",
+      "startFrame": 2023,
+      "endFrame": 2038,
+      "highlight": false
+    },
+    {
+      "text": "my gold iris",
+      "startFrame": 2038,
+      "endFrame": 2055,
+      "highlight": false
+    },
+    {
+      "text": "flared bright.",
+      "startFrame": 2055,
+      "endFrame": 2076,
+      "highlight": false
+    },
+    {
+      "text": "You stole",
+      "startFrame": 2081,
+      "endFrame": 2093,
+      "highlight": false
+    },
+    {
+      "text": "this core",
+      "startFrame": 2093,
+      "endFrame": 2105,
+      "highlight": false
+    },
+    {
+      "text": "from my",
+      "startFrame": 2105,
+      "endFrame": 2114,
+      "highlight": false
+    },
+    {
+      "text": "freshman",
+      "startFrame": 2114,
+      "endFrame": 2126,
+      "highlight": false
+    },
+    {
+      "text": "archive three",
+      "startFrame": 2126,
+      "endFrame": 2144,
+      "highlight": false
+    },
+    {
+      "text": "years ago.",
+      "startFrame": 2144,
+      "endFrame": 2157,
+      "highlight": false
+    },
+    {
+      "text": "And you forgot",
+      "startFrame": 2162,
+      "endFrame": 2185,
+      "highlight": false
+    },
+    {
+      "text": "one tiny",
+      "startFrame": 2185,
+      "endFrame": 2198,
+      "highlight": false
+    },
+    {
+      "text": "detail: I",
+      "startFrame": 2198,
+      "endFrame": 2213,
+      "highlight": false
+    },
+    {
+      "text": "left a",
+      "startFrame": 2213,
+      "endFrame": 2223,
+      "highlight": false
+    },
+    {
+      "text": "root override.",
+      "startFrame": 2223,
+      "endFrame": 2248,
+      "highlight": false
+    },
+    {
+      "text": "I reached",
+      "startFrame": 2252,
+      "endFrame": 2265,
+      "highlight": false
+    },
+    {
+      "text": "into my",
+      "startFrame": 2265,
+      "endFrame": 2274,
+      "highlight": false
+    },
+    {
+      "text": "pocket and",
+      "startFrame": 2274,
+      "endFrame": 2288,
+      "highlight": false
+    },
+    {
+      "text": "produced the",
+      "startFrame": 2288,
+      "endFrame": 2305,
+      "highlight": false
+    },
+    {
+      "text": "Prismatic",
+      "startFrame": 2305,
+      "endFrame": 2319,
+      "highlight": false
+    },
+    {
+      "text": "Master Key.",
+      "startFrame": 2319,
+      "endFrame": 2335,
+      "highlight": false
+    },
+    {
+      "text": "That key",
+      "startFrame": 2340,
+      "endFrame": 2353,
+      "highlight": false
+    },
+    {
+      "text": "is impossible!",
+      "startFrame": 2353,
+      "endFrame": 2377,
+      "highlight": false
+    },
+    {
+      "text": "The master cipher",
+      "startFrame": 2377,
+      "endFrame": 2404,
+      "highlight": false
+    },
+    {
+      "text": "was wiped clean!",
+      "startFrame": 2404,
+      "endFrame": 2430,
+      "highlight": false
+    },
+    {
+      "text": "Look at",
+      "startFrame": 2435,
+      "endFrame": 2444,
+      "highlight": false
+    },
+    {
+      "text": "the terminal! The",
+      "startFrame": 2444,
+      "endFrame": 2467,
+      "highlight": false
+    },
+    {
+      "text": "resonance",
+      "startFrame": 2467,
+      "endFrame": 2480,
+      "highlight": false
+    },
+    {
+      "text": "frequency is",
+      "startFrame": 2480,
+      "endFrame": 2497,
+      "highlight": false
+    },
+    {
+      "text": "syncing to",
+      "startFrame": 2497,
+      "endFrame": 2511,
+      "highlight": false
+    },
+    {
+      "text": "Leo!",
+      "startFrame": 2511,
+      "endFrame": 2517,
+      "highlight": false
+    },
+    {
+      "text": "I calmly",
+      "startFrame": 2522,
+      "endFrame": 2534,
+      "highlight": false
+    },
+    {
+      "text": "slotted the",
+      "startFrame": 2534,
+      "endFrame": 2551,
+      "highlight": false
+    },
+    {
+      "text": "faceted crystal",
+      "startFrame": 2551,
+      "endFrame": 2575,
+      "highlight": false
+    },
+    {
+      "text": "key into",
+      "startFrame": 2575,
+      "endFrame": 2588,
+      "highlight": false
+    },
+    {
+      "text": "the central",
+      "startFrame": 2588,
+      "endFrame": 2605,
+      "highlight": false
+    },
+    {
+      "text": "console.",
+      "startFrame": 2605,
+      "endFrame": 2619,
+      "highlight": false
+    },
+    {
+      "text": "Instantly, the",
+      "startFrame": 2624,
+      "endFrame": 2643,
+      "highlight": false
+    },
+    {
+      "text": "three",
+      "startFrame": 2643,
       "endFrame": 2650,
       "highlight": false
     },
     {
-      "text": "broadcast his",
+      "text": "counter-rotating",
       "startFrame": 2650,
-      "endFrame": 2669,
+      "endFrame": 2673,
       "highlight": false
     },
     {
-      "text": "illegal beast",
-      "startFrame": 2669,
-      "endFrame": 2688,
+      "text": "gimbal rings",
+      "startFrame": 2673,
+      "endFrame": 2689,
       "highlight": false
     },
     {
-      "text": "breeding logs.",
-      "startFrame": 2688,
-      "endFrame": 2709,
+      "text": "locked in",
+      "startFrame": 2689,
+      "endFrame": 2701,
       "highlight": false
     },
     {
-      "text": "Drop your",
-      "startFrame": 2714,
-      "endFrame": 2727,
+      "text": "place.",
+      "startFrame": 2701,
+      "endFrame": 2710,
       "highlight": false
     },
     {
-      "text": "master key,",
-      "startFrame": 2727,
-      "endFrame": 2744,
+      "text": "The crimson glow",
+      "startFrame": 2715,
+      "endFrame": 2737,
       "highlight": false
     },
     {
-      "text": "Kane! By",
-      "startFrame": 2744,
-      "endFrame": 2756,
+      "text": "snapped to",
+      "startFrame": 2737,
+      "endFrame": 2752,
       "highlight": false
     },
     {
-      "text": "Council decree,",
-      "startFrame": 2756,
-      "endFrame": 2779,
+      "text": "radiant golden",
+      "startFrame": 2752,
+      "endFrame": 2773,
       "highlight": false
     },
     {
-      "text": "you are",
-      "startFrame": 2779,
+      "text": "solar light.",
+      "startFrame": 2773,
       "endFrame": 2790,
       "highlight": false
     },
     {
-      "text": "under arrest!",
-      "startFrame": 2790,
-      "endFrame": 2810,
-      "highlight": false
-    },
-    {
-      "text": "You do",
-      "startFrame": 2815,
-      "endFrame": 2823,
-      "highlight": false
-    },
-    {
-      "text": "not understand!",
-      "startFrame": 2823,
-      "endFrame": 2846,
-      "highlight": false
-    },
-    {
-      "text": "This guild",
-      "startFrame": 2846,
-      "endFrame": 2860,
-      "highlight": false
-    },
-    {
-      "text": "will crumble",
-      "startFrame": 2860,
-      "endFrame": 2878,
-      "highlight": false
-    },
-    {
-      "text": "without my",
-      "startFrame": 2878,
-      "endFrame": 2893,
-      "highlight": false
-    },
-    {
-      "text": "fortune!",
-      "startFrame": 2893,
-      "endFrame": 2906,
-      "highlight": false
-    },
-    {
-      "text": "Heavy energy",
-      "startFrame": 2911,
-      "endFrame": 2928,
-      "highlight": false
-    },
-    {
-      "text": "cuffs snapped",
-      "startFrame": 2928,
-      "endFrame": 2946,
-      "highlight": false
-    },
-    {
-      "text": "shut, dragging",
-      "startFrame": 2946,
-      "endFrame": 2966,
-      "highlight": false
-    },
-    {
-      "text": "Kane down",
-      "startFrame": 2966,
-      "endFrame": 2979,
-      "highlight": false
-    },
-    {
-      "text": "the marble steps.",
-      "startFrame": 2979,
-      "endFrame": 3002,
-      "highlight": false
-    },
-    {
       "text": "The Calamity",
-      "startFrame": 3007,
-      "endFrame": 3024,
+      "startFrame": 2795,
+      "endFrame": 2814,
       "highlight": false
     },
     {
-      "text": "Titan knelt",
-      "startFrame": 3024,
+      "text": "Titan froze",
+      "startFrame": 2814,
+      "endFrame": 2831,
+      "highlight": false
+    },
+    {
+      "text": "mid-swing,",
+      "startFrame": 2831,
+      "endFrame": 2849,
+      "highlight": false
+    },
+    {
+      "text": "bowing its",
+      "startFrame": 2849,
+      "endFrame": 2864,
+      "highlight": false
+    },
+    {
+      "text": "mechanical",
+      "startFrame": 2864,
+      "endFrame": 2881,
+      "highlight": false
+    },
+    {
+      "text": "head.",
+      "startFrame": 2881,
+      "endFrame": 2890,
+      "highlight": false
+    },
+    {
+      "text": "NO!",
+      "startFrame": 2895,
+      "endFrame": 2901,
+      "highlight": true
+    },
+    {
+      "text": "My quantum",
+      "startFrame": 2901,
+      "endFrame": 2918,
+      "highlight": false
+    },
+    {
+      "text": "security grid!",
+      "startFrame": 2918,
+      "endFrame": 2942,
+      "highlight": false
+    },
+    {
+      "text": "Override",
+      "startFrame": 2942,
+      "endFrame": 2957,
+      "highlight": false
+    },
+    {
+      "text": "authorization",
+      "startFrame": 2957,
+      "endFrame": 2982,
+      "highlight": false
+    },
+    {
+      "text": "revoked?!",
+      "startFrame": 2982,
+      "endFrame": 2999,
+      "highlight": false
+    },
+    {
+      "text": "A colossal",
+      "startFrame": 3004,
+      "endFrame": 3020,
+      "highlight": false
+    },
+    {
+      "text": "holographic",
+      "startFrame": 3020,
       "endFrame": 3039,
       "highlight": false
     },
     {
-      "text": "down and",
+      "text": "feed beamed",
       "startFrame": 3039,
-      "endFrame": 3050,
+      "endFrame": 3057,
       "highlight": false
     },
     {
-      "text": "offered me",
-      "startFrame": 3050,
-      "endFrame": 3065,
+      "text": "across the",
+      "startFrame": 3057,
+      "endFrame": 3072,
       "highlight": false
     },
     {
-      "text": "its armored",
-      "startFrame": 3065,
-      "endFrame": 3080,
+      "text": "entire city",
+      "startFrame": 3072,
+      "endFrame": 3090,
       "highlight": false
     },
     {
-      "text": "hand.",
-      "startFrame": 3080,
-      "endFrame": 3088,
+      "text": "skyline.",
+      "startFrame": 3090,
+      "endFrame": 3104,
       "highlight": false
     },
     {
-      "text": "I stepped",
-      "startFrame": 3093,
-      "endFrame": 3105,
+      "text": "Displaying",
+      "startFrame": 3109,
+      "endFrame": 3124,
       "highlight": false
     },
     {
-      "text": "onto its",
-      "startFrame": 3105,
-      "endFrame": 3116,
+      "text": "Vance's secret",
+      "startFrame": 3124,
+      "endFrame": 3143,
       "highlight": false
     },
     {
-      "text": "palm, ascending",
-      "startFrame": 3116,
-      "endFrame": 3137,
+      "text": "offshore",
+      "startFrame": 3143,
+      "endFrame": 3155,
       "highlight": false
     },
     {
-      "text": "effortlessly to",
-      "startFrame": 3137,
-      "endFrame": 3158,
+      "text": "accounts and",
+      "startFrame": 3155,
+      "endFrame": 3172,
       "highlight": false
     },
     {
-      "text": "the upper",
-      "startFrame": 3158,
-      "endFrame": 3170,
+      "text": "stolen patents.",
+      "startFrame": 3172,
+      "endFrame": 3192,
       "highlight": false
     },
     {
-      "text": "pavilion.",
-      "startFrame": 3170,
-      "endFrame": 3184,
+      "text": "He confessed",
+      "startFrame": 3197,
+      "endFrame": 3215,
       "highlight": false
     },
     {
-      "text": "Rhea held",
-      "startFrame": 3189,
-      "endFrame": 3202,
+      "text": "on the live",
+      "startFrame": 3215,
+      "endFrame": 3229,
       "highlight": false
     },
     {
-      "text": "up the",
-      "startFrame": 3202,
-      "endFrame": 3210,
+      "text": "academy",
+      "startFrame": 3229,
+      "endFrame": 3240,
       "highlight": false
     },
     {
-      "text": "golden",
-      "startFrame": 3210,
-      "endFrame": 3219,
+      "text": "broadcast!",
+      "startFrame": 3240,
+      "endFrame": 3256,
       "highlight": false
     },
     {
-      "text": "Guildmaster",
-      "startFrame": 3219,
-      "endFrame": 3237,
+      "text": "Vance is",
+      "startFrame": 3256,
+      "endFrame": 3267,
       "highlight": false
     },
     {
-      "text": "crown with",
-      "startFrame": 3237,
-      "endFrame": 3251,
+      "text": "completely",
+      "startFrame": 3267,
+      "endFrame": 3283,
       "highlight": false
     },
     {
-      "text": "a knowing grin.",
-      "startFrame": 3251,
-      "endFrame": 3272,
+      "text": "finished!",
+      "startFrame": 3283,
+      "endFrame": 3297,
       "highlight": false
     },
     {
-      "text": "Kane glared",
-      "startFrame": 3277,
-      "endFrame": 3293,
+      "text": "Thanks for",
+      "startFrame": 3302,
+      "endFrame": 3316,
       "highlight": false
     },
     {
-      "text": "through the",
-      "startFrame": 3293,
-      "endFrame": 3309,
+      "text": "the ten-million",
+      "startFrame": 3316,
+      "endFrame": 3338,
       "highlight": false
     },
     {
-      "text": "bars: You",
-      "startFrame": 3309,
-      "endFrame": 3322,
-      "highlight": false
-    },
-    {
-      "text": "will never",
-      "startFrame": 3322,
-      "endFrame": 3337,
-      "highlight": false
-    },
-    {
-      "text": "control this",
-      "startFrame": 3337,
+      "text": "tech empire,",
+      "startFrame": 3338,
       "endFrame": 3355,
       "highlight": false
     },
     {
-      "text": "guild, rookie!",
+      "text": "Vance. Class",
       "startFrame": 3355,
-      "endFrame": 3376,
+      "endFrame": 3372,
       "highlight": false
     },
     {
-      "text": "I placed",
-      "startFrame": 3380,
-      "endFrame": 3392,
-      "highlight": false
-    },
-    {
-      "text": "the crown on",
-      "startFrame": 3392,
-      "endFrame": 3408,
-      "highlight": false
-    },
-    {
-      "text": "my head: I",
-      "startFrame": 3408,
-      "endFrame": 3421,
-      "highlight": false
-    },
-    {
-      "text": "am not",
-      "startFrame": 3421,
-      "endFrame": 3429,
-      "highlight": false
-    },
-    {
-      "text": "controlling it.",
-      "startFrame": 3429,
-      "endFrame": 3452,
-      "highlight": false
-    },
-    {
-      "text": "I am",
-      "startFrame": 3452,
-      "endFrame": 3457,
-      "highlight": false
-    },
-    {
-      "text": "replacing you.",
-      "startFrame": 3457,
-      "endFrame": 3478,
+      "text": "is dismissed.",
+      "startFrame": 3372,
+      "endFrame": 3390,
       "highlight": false
     }
   ]
