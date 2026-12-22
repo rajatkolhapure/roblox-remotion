@@ -30,7 +30,7 @@
       "presetId": "Cyber_Hacker_Kai",
       "outfit": "Dark_Suit_Jacket",
       "hair": "Business_Comb",
-      "hatPath": "public/assets/accessories/hats/Fedora_Of_The_Future_26.glb",
+      "hatPath": "assets/accessories/hats/Fedora_Of_The_Future_26.glb",
       "skinColor": "#DFC1A7",
       "archetype": "human",
       "heightScale": 1.04,

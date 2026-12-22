@@ -704,10 +704,14 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
   const {gl, scene, camera} = useThree();
 
   const activeFace = resolveActiveFace(face, expressions, frame);
-  const outfitUrl = staticFile(OUTFITS[outfit]);
-  const hairUrl = hair ? staticFile(HAIRSTYLES[hair]) : null;
-  const hatUrl = hatPath ? staticFile(hatPath) : null;
-  const faceUrl = activeFace ? staticFile(FACE_EMOTIONS[activeFace]) : null;
+  const cleanOutfit = OUTFITS[outfit]?.replace(/^(public\/|\/)/, '') ?? OUTFITS[outfit];
+  const outfitUrl = staticFile(cleanOutfit);
+  const cleanHair = hair && HAIRSTYLES[hair] ? HAIRSTYLES[hair].replace(/^(public\/|\/)/, '') : null;
+  const hairUrl = cleanHair ? staticFile(cleanHair) : null;
+  const cleanHat = hatPath ? hatPath.replace(/^(public\/|\/)/, '') : null;
+  const hatUrl = cleanHat ? staticFile(cleanHat) : null;
+  const cleanFace = activeFace && FACE_EMOTIONS[activeFace] ? FACE_EMOTIONS[activeFace].replace(/^(public\/|\/)/, '') : null;
+  const faceUrl = cleanFace ? staticFile(cleanFace) : null;
 
   // Synchronous delayRender on mount so Remotion waits until GLBs + textures are drawn
   const [initHandle] = useState<number | null>(() =>

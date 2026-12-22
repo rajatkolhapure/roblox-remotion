@@ -193,7 +193,6 @@ export const BASE_LOCATION_LIST: BaseLocationId[] = Object.keys(
 ) as BaseLocationId[];
 
 const LEGACY_TO_REALISTIC: Record<string, BaseLocationId> = {
-  CyberNeonArena: 'VIPLounge',
   CelestialSanctuary: 'MansionInterior',
   CrystalAbyss: 'ShadowForest',
   SCPContainmentLab: 'SchoolBasement',
