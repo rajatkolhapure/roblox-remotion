@@ -19,6 +19,7 @@ import {
   ShopStall,
 } from './HeroStoryObjects';
 import {MoltenAnvilCore} from './MoltenAnvilCore';
+import {PrismaticSingularityCore} from './PrismaticSingularityCore';
 
 export type HeroModularPropType =
   | 'haystack_mountain'
@@ -29,7 +30,8 @@ export type HeroModularPropType =
   | 'pitchfork'
   | 'simple_piano'
   | 'shop_stall'
-  | 'molten_anvil_core';
+  | 'molten_anvil_core'
+  | 'prismatic_singularity_core';
 
 export type ModularPropType =
   | StoryPropType
@@ -79,6 +81,7 @@ export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
   'simple_piano',
   'shop_stall',
   'molten_anvil_core',
+  'prismatic_singularity_core',
 ];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
@@ -670,6 +673,20 @@ const renderHeroModularProp = (spec: ModularPropSpec, key: string) => {
           scale={sc}
           coreColor={spec.color || '#ff4500'}
           plasmaGlow={spec.label || '#facc15'}
+        />
+      );
+    case 'prismatic_singularity_core':
+      return (
+        <PrismaticSingularityCore
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          coreColor={spec.color || '#38bdf8'}
+          neonCyan={spec.color || '#22d3ee'}
+          neonMagenta="#d946ef"
+          neonGold="#facc15"
+          goldenMode={spec.label === 'golden' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 28)}
         />
       );
     default:

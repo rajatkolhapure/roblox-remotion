@@ -19,6 +19,7 @@ import {
   SubwayTrainCar,
   PrincipalsOffice,
   CourtroomInterior,
+  CyberNeonArena,
   RetroDiner,
   MansionNeighborhood,
   MayorsVault,
@@ -603,6 +604,7 @@ export const DynamicStoryShort: React.FC = () => {
         {location === 'SubwayTrainCar' && <SubwayTrainCar alertLights={isAlert} moving={mood !== 'morning'} />}
         {location === 'PrincipalsOffice' && <PrincipalsOffice dimmed={skyMode === 'night' || skyMode === 'sunset' || isAlert} />}
         {location === 'CourtroomInterior' && <CourtroomInterior dramatic={isAlert || skyMode === 'night'} />}
+        {location === 'CyberNeonArena' && <CyberNeonArena mood={skyMode === 'sunset' ? 'sunset' : skyMode === 'day' ? 'day' : 'night'} />}
         {location === 'RetroDiner' && <RetroDiner night={skyMode === 'night'} />}
 
         {/* === AI MODULAR SCENE PROPS === */}

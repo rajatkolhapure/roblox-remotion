@@ -1,5 +1,5 @@
 {
-  "title": "Guildmaster Kane Trapped Me Inside The Molten Colosseum",
+  "title": "Director Vance Locked The Quantum Core But Forgot My Master Key",
   "captionStyle": "classic_pop",
   "timeOfDay": "sunset",
   "voiceStyle": "am_adam_helium",
@@ -9,290 +9,290 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "kaelen",
-      "text": "Guildmaster Kane locked me inside his Molten Colosseum for cheating.",
+      "speaker": "leo",
+      "text": "Director Vance sealed the Quantum Core and laughed in my face.",
       "sfx": "boom",
-      "pitchBoost": 1.04
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "kane",
-      "text": "Hand over your gold insignia, Kaelen, or get incinerated right now!",
-      "sfx": "alarm",
+      "speaker": "vance",
+      "text": "No student can ever breach my ten-layer singularity firewall!",
+      "sfx": "thud",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "rhea",
-      "text": "Kaelen, do not do it! He shut down all the emergency exits!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.02
+      "speaker": "vance",
+      "text": "I wager my entire ten-million-credit tech empire on this rooftop!",
+      "sfx": "pop",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_4",
       "scene": "escalation",
-      "speaker": "kaelen",
-      "text": "I did not even flinch. I just checked my wrist chronometer.",
-      "sfx": "tick",
+      "speaker": "maya",
+      "text": "Leo, do not do it! That quantum surge fries neural chips instantly!",
+      "sfx": "warn_beep",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "kane",
-      "text": "You think this is a joke? Release the Calamity Titan!",
-      "sfx": "siren_short",
-      "pitchBoost": 0.96
+      "speaker": "leo",
+      "text": "Relax, Maya. I wrote the encryption algorithm he copied.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "kaelen",
-      "text": "The entire arena floor fractured into glowing molten lava cracks.",
-      "sfx": "thud",
-      "pitchBoost": 1.04
+      "speaker": "leo",
+      "text": "The crowd cheered as the golden sunset bathed the sky terrace.",
+      "sfx": "soft_drop",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "speaker": "kaelen",
-      "text": "A forty foot armored Calamity Titan rose from the volcanic abyss.",
-      "sfx": "boom",
-      "pitchBoost": 1.04
+      "speaker": "vance",
+      "text": "Step into the Neon Arena then, prodigy! Show us your courage!",
+      "sfx": "gavel",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "rhea",
-      "text": "The spectators are running for their lives! Move, Kaelen, move!",
-      "sfx": "warn_beep",
+      "speaker": "leo",
+      "text": "I adjusted my academy blazer and strolled down to the arena pad.",
+      "sfx": "soft_drop",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_9",
       "scene": "escalation",
-      "speaker": "kane",
-      "text": "No one survives my beast! Your guild career ends today, boy!",
-      "sfx": "chime",
-      "pitchBoost": 0.96
+      "speaker": "leo",
+      "text": "Three massive magnetic pylons hummed with blinding violet plasma.",
+      "sfx": "scan",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_10",
       "scene": "escalation",
-      "speaker": "kaelen",
-      "text": "Kane forgot one fatal detail about this colosseum fortress.",
-      "sfx": "tick",
-      "pitchBoost": 1.04
+      "speaker": "leo",
+      "text": "At the center floated the colossal Prismatic Singularity Core.",
+      "sfx": "scan",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_11",
       "scene": "escalation",
-      "speaker": "kaelen",
-      "text": "I engineered the Molten Anvil Core that powers its magnetic generators.",
-      "sfx": "scan",
-      "pitchBoost": 1.04
+      "speaker": "vance",
+      "text": "Engage the lockdown clamps! Trap the challenger inside the perimeter!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_12",
       "scene": "stakes",
-      "speaker": "kaelen",
-      "text": "The Titan swung a mountain sized obsidian fist straight at my head.",
-      "sfx": "thud",
-      "pitchBoost": 1.04
-    },
-    {
-      "id": "beat_13",
-      "scene": "stakes",
-      "speaker": "rhea",
-      "text": "Dodge left! The thermal shockwave will vaporize the entire sector!",
+      "speaker": "leo",
+      "text": "Neon laser grids erupted from the deck, cutting off my exit.",
       "sfx": "warn_beep",
       "pitchBoost": 1.02
     },
     {
+      "id": "beat_13",
+      "scene": "stakes",
+      "speaker": "maya",
+      "text": "Vance rigged the contest! He never intended a fair duel!",
+      "sfx": "alarm",
+      "pitchBoost": 1.04
+    },
+    {
       "id": "beat_14",
       "scene": "stakes",
-      "speaker": "kaelen",
-      "text": "I stayed completely still and snapped my fingers at the core relay.",
-      "sfx": "pop",
-      "pitchBoost": 1.04
+      "speaker": "vance",
+      "text": "Behold my twenty-foot Calamity Sentry Titan! Eliminate the intruder!",
+      "sfx": "boom",
+      "pitchBoost": 0.94
     },
     {
       "id": "beat_15",
       "scene": "stakes",
-      "speaker": "kaelen",
-      "text": "A massive glowing magic sigil ignited across the arena stone.",
-      "sfx": "boom",
-      "pitchBoost": 1.04
+      "speaker": "leo",
+      "text": "A titanic obsidian automaton materialized with glowing crimson armor.",
+      "sfx": "thud",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_16",
       "scene": "stakes",
-      "speaker": "kaelen",
-      "text": "Twin bolts of azure lightning surged directly into the Titan's chest plate.",
-      "sfx": "siren_full",
-      "pitchBoost": 1.04
+      "speaker": "leo",
+      "text": "Its armored fist charged with arcs of crackling blue lightning.",
+      "sfx": "boom",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_17",
       "scene": "stakes",
-      "speaker": "kaelen",
-      "text": "Its burning red eyes turned brilliant gold, freezing completely in place.",
-      "sfx": "scan",
-      "pitchBoost": 1.04
+      "speaker": "vance",
+      "text": "Beg on your knees, Leo, and maybe I will spare your life!",
+      "sfx": "gavel",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_18",
-      "scene": "twist",
-      "speaker": "kaelen",
-      "text": "Kane dropped his goblet over the VIP railing in utter shock.",
-      "sfx": "soft_drop",
-      "pitchBoost": 1.04
+      "scene": "stakes",
+      "speaker": "leo",
+      "text": "I did not flinch as the giant machine raised its heavy hammer.",
+      "sfx": "tick",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_19",
       "scene": "twist",
-      "speaker": "kane",
-      "text": "IMPOSSIBLE! Attack him, you brainless beast! SQUASH HIM!",
-      "sfx": "alarm_mayor",
-      "pitchBoost": 0.96
+      "speaker": "leo",
+      "text": "Your sentry runs on quantum firmware version two point zero, Vance.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_20",
       "scene": "twist",
-      "speaker": "kaelen",
-      "text": "The Calamity Titan slowly bowed its horned head to my command.",
-      "sfx": "tick",
-      "pitchBoost": 1.04
+      "speaker": "vance",
+      "text": "What are you babbling about? Crush him into scrap metal right now!",
+      "sfx": "thud",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_21",
       "scene": "twist",
-      "speaker": "kaelen",
-      "text": "You bought black market military tech, Kane. You never owned it.",
-      "sfx": "chime",
-      "pitchBoost": 1.04
+      "speaker": "leo",
+      "text": "Lightning slammed into the arena deck inches from my boots.",
+      "sfx": "boom",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_22",
       "scene": "twist",
-      "speaker": "kaelen",
-      "text": "And you never bothered to change the master administrator passcode.",
-      "sfx": "siren_short",
-      "pitchBoost": 1.04
+      "speaker": "leo",
+      "text": "The shockwave shook the crowd, but my gold iris flared bright.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_23",
       "scene": "twist",
-      "speaker": "kane",
-      "text": "Security override! Lockdown the arena! Kill all broadcast frequencies!",
-      "sfx": "warn_beep",
-      "pitchBoost": 0.96
+      "speaker": "leo",
+      "text": "You stole this core from my freshman archive three years ago.",
+      "sfx": "scan",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_24",
-      "scene": "climax",
-      "speaker": "kaelen",
-      "text": "The Molten Anvil Core spun into high velocity overdrive mode.",
-      "sfx": "boom",
-      "pitchBoost": 1.04
+      "scene": "twist",
+      "speaker": "leo",
+      "text": "And you forgot one tiny detail: I left a root override.",
+      "sfx": "pop",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_25",
       "scene": "climax",
-      "speaker": "kaelen",
-      "text": "Heavy blast gates slammed down, sealing Kane inside his private balcony.",
-      "sfx": "scan",
-      "pitchBoost": 1.04
+      "speaker": "leo",
+      "text": "I reached into my pocket and produced the Prismatic Master Key.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_26",
       "scene": "climax",
-      "speaker": "kane",
-      "text": "Open this door! I am the Guildmaster! You cannot lock me in!",
-      "sfx": "thud",
+      "speaker": "vance",
+      "text": "That key is impossible! The master cipher was wiped clean!",
+      "sfx": "alarm",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_27",
       "scene": "climax",
-      "speaker": "rhea",
-      "text": "Too late, Kane! The High Council is watching your live feed right now!",
-      "sfx": "chime",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_28",
-      "scene": "climax",
-      "speaker": "kaelen",
-      "text": "Every screen in the metropolis broadcast his illegal beast breeding logs.",
+      "speaker": "maya",
+      "text": "Look at the terminal! The resonance frequency is syncing to Leo!",
       "sfx": "pop",
       "pitchBoost": 1.04
     },
     {
+      "id": "beat_28",
+      "scene": "climax",
+      "speaker": "leo",
+      "text": "I calmly slotted the faceted crystal key into the central console.",
+      "sfx": "scan",
+      "pitchBoost": 1.02
+    },
+    {
       "id": "beat_29",
       "scene": "climax",
-      "speaker": "guard",
-      "text": "Drop your master key, Kane! By Council decree, you are under arrest!",
-      "sfx": "siren_full",
-      "pitchBoost": 0.94
+      "speaker": "leo",
+      "text": "Instantly, the three counter-rotating gimbal rings locked in place.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_30",
       "scene": "climax",
-      "speaker": "kane",
-      "text": "You do not understand! This guild will crumble without my fortune!",
-      "sfx": "warn_beep",
-      "pitchBoost": 0.96
+      "speaker": "leo",
+      "text": "The crimson glow snapped to radiant golden solar light.",
+      "sfx": "finale_swell",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_31",
-      "scene": "finale",
-      "speaker": "kaelen",
-      "text": "Heavy energy cuffs snapped shut, dragging Kane down the marble steps.",
-      "sfx": "cuffs",
-      "pitchBoost": 1.04
+      "scene": "climax",
+      "speaker": "leo",
+      "text": "The Calamity Titan froze mid-swing, bowing its mechanical head.",
+      "sfx": "thud",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_32",
-      "scene": "finale",
-      "speaker": "kaelen",
-      "text": "The Calamity Titan knelt down and offered me its armored hand.",
-      "sfx": "thud",
-      "pitchBoost": 1.04
+      "scene": "climax",
+      "speaker": "vance",
+      "text": "NO! My quantum security grid! Override authorization revoked?!",
+      "sfx": "siren_full",
+      "pitchBoost": 0.94
     },
     {
       "id": "beat_33",
       "scene": "finale",
-      "speaker": "kaelen",
-      "text": "I stepped onto its palm, ascending effortlessly to the upper pavilion.",
+      "speaker": "leo",
+      "text": "A colossal holographic feed beamed across the entire city skyline.",
       "sfx": "finale_swell",
-      "pitchBoost": 1.04
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_34",
       "scene": "finale",
-      "speaker": "rhea",
-      "text": "Rhea held up the golden Guildmaster crown with a knowing grin.",
-      "sfx": "chime",
+      "speaker": "leo",
+      "text": "Displaying Vance's secret offshore accounts and stolen patents.",
+      "sfx": "pop",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "kane",
-      "text": "Kane glared through the bars: You will never control this guild, rookie!",
-      "sfx": "soft_drop",
-      "pitchBoost": 0.96
+      "speaker": "maya",
+      "text": "He confessed on the live academy broadcast! Vance is completely finished!",
+      "sfx": "chime",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_36",
       "scene": "finale",
-      "speaker": "kaelen",
-      "text": "I placed the crown on my head: I am not controlling it. I am replacing you.",
+      "speaker": "leo",
+      "text": "Thanks for the ten-million tech empire, Vance. Class is dismissed.",
       "sfx": "finale_swell",
-      "pitchBoost": 1.04
+      "pitchBoost": 1.02
     }
   ]
 }

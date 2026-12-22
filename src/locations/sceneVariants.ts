@@ -22,6 +22,7 @@ export type BaseLocationId =
   | 'SubwayTrainCar'
   | 'PrincipalsOffice'
   | 'CourtroomInterior'
+  | 'CyberNeonArena'
   | 'RetroDiner';
 
 export interface SceneVariant {
@@ -65,6 +66,7 @@ const REALISTIC_BASE_LOCATIONS: Record<
   SubwayTrainCar: {title: 'Night Express Subway Car', isExterior: false, primaryColor: '#2563eb'},
   PrincipalsOffice: {title: "Principal's Executive Office", isExterior: false, primaryColor: '#92400e'},
   CourtroomInterior: {title: 'Municipal Courtroom', isExterior: false, primaryColor: '#78350f'},
+  CyberNeonArena: {title: 'Cyberpunk Neon Arena', isExterior: true, primaryColor: '#06b6d4'},
   RetroDiner: {title: 'Starlight Retro Diner', isExterior: false, primaryColor: '#e11d48'},
 };
 

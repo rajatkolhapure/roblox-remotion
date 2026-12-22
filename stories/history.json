@@ -142,5 +142,23 @@
       "human"
     ],
     "title": "Guildmaster Kane Trapped Me Inside The Molten Colosseum"
+  },
+  {
+    "timestamp": "2026-12-22T03:42:00.000Z",
+    "genre": "academy_prodigy",
+    "startLocation": "RooftopSunset_Sunset",
+    "locationsUsed": [
+      "RooftopSunset_Sunset",
+      "CyberNeonArena_Night"
+    ],
+    "presetsUsed": [
+      "Hero_GoldEye_Prodigy",
+      "Auction_Host_Reggie",
+      "Neon_Streamer_Zed"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Director Vance Locked The Quantum Core But Forgot My Master Key"
   }
 ]
