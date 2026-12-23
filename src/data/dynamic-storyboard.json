@@ -1,23 +1,23 @@
 {
   "version": "1.0",
-  "title": "Conductor Knox Locked The Midnight Express But Forgot My Plasma Breaker",
+  "title": "Judge Sterling Smashed His Gavel But Forgot My Chrono Core",
   "captionStyle": "classic_pop",
   "characters": [
     {
       "id": "kael",
       "name": "Kael",
-      "presetId": "Hero_BlueEye_Academy",
-      "outfit": "School_Navy",
-      "hair": "Black_Messy_Anime",
-      "skinColor": "#F5DEC9",
+      "presetId": "Hero_GoldEye_Prodigy",
+      "outfit": "School_Blazer_Girl",
+      "hair": "Brown_Floof",
+      "skinColor": "#F2CCA8",
       "archetype": "human",
       "heightScale": 1.0,
       "wearingShades": false,
       "bevelStyle": "crisp",
       "heroUniform": "academy_navy",
-      "eyeColorPower": "#38bdf8",
+      "eyeColorPower": "#facc15",
       "heroAccessory": {
-        "emblem": "eye",
+        "emblem": "star",
         "cuffColor": "#f8fafc"
       },
       "details": {
@@ -25,30 +25,33 @@
       }
     },
     {
-      "id": "knox",
-      "name": "Conductor Knox",
-      "presetId": "Cyber_Hacker_Kai",
-      "outfit": "Dark_Suit_Jacket",
-      "hair": "Business_Comb",
-      "hatPath": "assets/accessories/hats/Fedora_Of_The_Future_26.glb",
-      "skinColor": "#DFC1A7",
+      "id": "sterling",
+      "name": "Judge Sterling",
+      "presetId": "CEO_Sterling",
+      "outfit": "Mayor_Tuxedo",
+      "hair": "Brown_Floof",
+      "skinColor": "#F5DEC9",
       "archetype": "human",
       "heightScale": 1.04,
       "wearingShades": false,
       "bevelStyle": "rounded",
-      "accentColor": "#ef4444",
+      "accentColor": "#d4af37",
       "outfitTrim": {
         "collar": true,
-        "cuffs": true
+        "belt": true
+      },
+      "details": {
+        "watch": true,
+        "pocketSquare": true
       }
     },
     {
-      "id": "sora",
-      "name": "Sora",
+      "id": "lyra",
+      "name": "Lyra",
       "presetId": "Hero_GreenEye_Ally",
       "outfit": "School_Cardigan",
       "hair": "Cute_Girl",
-      "skinColor": "#F5DEC9",
+      "skinColor": "#F2CCA8",
       "archetype": "human",
       "heightScale": 0.98,
       "wearingShades": false,
@@ -56,41 +59,42 @@
       "eyeColorPower": "#4ade80",
       "accentColor": "#4ade80",
       "outfitTrim": {
-        "collar": true
+        "collar": true,
+        "cuffs": true
       }
     }
   ],
   "beats": [
     {
       "id": "beat_1",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
       "speaker": "kael",
-      "text": "Conductor Knox locked the Midnight Express and laughed in my face.",
+      "text": "Judge Sterling slammed his gavel and demanded my immediate expulsion.",
       "camera": {
         "start": {
           "pos": [
-            0.45,
-            2.3,
-            0.6
+            0.55,
+            2.15,
+            -1.1
           ],
           "lookAt": [
             0.0,
-            2.1,
-            -2.2
+            1.8,
+            -3.8
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            0.2,
-            2.25,
-            0.2
+            0.35,
+            2.1,
+            -1.5
           ],
           "lookAt": [
             0.0,
-            2.1,
-            -2.2
+            1.8,
+            -3.8
           ],
           "fov": 45
         }
@@ -100,69 +104,68 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
+            -3.8
           ],
-          "rotY": 0.08,
+          "rotY": 3.14,
           "pose": "talk",
           "face": "smug"
         },
-        "knox": {
+        "sterling": {
           "pos": [
             0.0,
-            0.02,
-            3.4
+            0.72,
+            -10.2
           ],
-          "rotY": 3.14,
+          "rotY": 0.0,
           "pose": "angry",
           "face": "angry"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
+          "rotY": 2.85,
           "pose": "think",
-          "face": "scared"
+          "face": "calmSmile"
         }
       },
       "sceneProps": [],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_2",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "knox",
-      "text": "This four-hundred-mile-an-hour bullet train is on a runaway collision course!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "Student Kael, you are caught red-handed stealing the sacred Chrono Verdict Core!",
       "camera": {
         "start": {
           "pos": [
-            -0.35,
-            2.35,
-            0.8
+            -0.5,
+            2.5,
+            -6.6
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            2.4,
+            -10.2
           ],
-          "fov": 45
+          "fov": 46
         },
         "end": {
           "pos": [
-            0.25,
-            2.3,
-            1.2
+            -0.25,
+            2.55,
+            -6.9
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            2.4,
+            -10.2
           ],
-          "fov": 44
+          "fov": 45
         }
       },
       "actors": {
@@ -170,69 +173,68 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
+            -3.8
           ],
-          "rotY": 0.08,
+          "rotY": 3.14,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "knox": {
+        "sterling": {
           "pos": [
             0.0,
-            0.02,
-            3.4
+            0.72,
+            -10.2
           ],
-          "rotY": 3.14,
+          "rotY": 0.0,
           "pose": "talk",
           "face": "angry"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
-          "pose": "scared",
+          "rotY": 2.85,
+          "pose": "shocked",
           "face": "ohMy"
         }
       },
       "sceneProps": [],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_3",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "knox",
-      "text": "Every manual override switch in this locomotive is welded with diamond alloy!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "kael",
+      "text": "I stood in the center of the grand municipal courtroom, completely unbothered.",
       "camera": {
         "start": {
           "pos": [
-            -0.35,
-            2.35,
-            0.8
+            0.5,
+            2.15,
+            -1.2
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            1.8,
+            -3.8
           ],
-          "fov": 45
+          "fov": 46
         },
         "end": {
           "pos": [
             0.25,
-            2.3,
-            1.2
+            2.1,
+            -1.5
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            1.8,
+            -3.8
           ],
-          "fov": 44
+          "fov": 45
         }
       },
       "actors": {
@@ -240,67 +242,66 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
+            -3.8
           ],
           "rotY": 3.14,
-          "pose": "talk",
-          "face": "angry"
+          "pose": "crossedArms",
+          "face": "calmSmile"
         },
-        "sora": {
+        "sterling": {
           "pos": [
-            -1.7,
-            0.02,
-            -4.6
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.52,
-          "pose": "scared",
-          "face": "ohMy"
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "calmSmile"
         }
       },
       "sceneProps": [],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_4",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "sora",
-      "text": "Kael, look at the route monitor! We are rocketing toward the canyon terminal!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "lyra",
+      "text": "Kael, look at the judicial bench! Sterling forged sixty counts of contraband!",
       "camera": {
         "start": {
           "pos": [
-            -1.4,
-            2.25,
-            -2.2
+            -2.0,
+            2.05,
+            -1.2
           ],
           "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
+            -2.6,
+            1.7,
+            -3.8
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            -1.6,
-            2.2,
-            -2.6
+            -2.2,
+            2.0,
+            -1.5
           ],
           "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
+            -2.6,
+            1.7,
+            -3.8
           ],
           "fov": 45
         }
@@ -310,67 +311,66 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
+            -3.8
           ],
-          "rotY": 0.08,
+          "rotY": 3.14,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "knox": {
+        "sterling": {
           "pos": [
             0.0,
-            0.02,
-            3.4
+            0.72,
+            -10.2
           ],
-          "rotY": 3.14,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "sora": {
-          "pos": [
-            -1.7,
-            0.02,
-            -4.6
-          ],
-          "rotY": 0.52,
-          "pose": "talk",
+          "rotY": 0.0,
+          "pose": "shocked",
           "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "talk",
+          "face": "woah"
         }
       },
       "sceneProps": [],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_5",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "kael",
-      "text": "Relax, Sora. Knox forgot who engineered this train's magnetic power grid.",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "Surrender your academy insignia, or my armored bailiffs will lock you in chains!",
       "camera": {
         "start": {
           "pos": [
-            0.45,
-            2.3,
-            0.6
+            -0.45,
+            2.5,
+            -6.8
           ],
           "lookAt": [
             0.0,
-            2.1,
-            -2.2
+            2.4,
+            -10.2
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            0.2,
-            2.25,
-            0.2
+            -0.25,
+            2.52,
+            -7.1
           ],
           "lookAt": [
             0.0,
-            2.1,
-            -2.2
+            2.4,
+            -10.2
           ],
           "fov": 45
         }
@@ -380,69 +380,68 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
+            -3.8
           ],
           "rotY": 3.14,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "sterling": {
+          "pos": [
+            0.0,
+            0.72,
+            -10.2
+          ],
+          "rotY": 0.0,
           "pose": "talk",
           "face": "angry"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
-          "pose": "think",
-          "face": "scared"
+          "rotY": 2.85,
+          "pose": "shocked",
+          "face": "ohMy"
         }
       },
       "sceneProps": [],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_6",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "knox",
-      "text": "Keep dreaming, academy boy! The syndicate wired me twenty million credits!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "kael",
+      "text": "Chains? You should have read subsection four of the Imperial Charter, Judge.",
       "camera": {
         "start": {
           "pos": [
-            -0.35,
-            2.35,
-            0.8
+            0.5,
+            2.15,
+            -1.2
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            1.8,
+            -3.8
           ],
-          "fov": 45
+          "fov": 46
         },
         "end": {
           "pos": [
             0.25,
-            2.3,
-            1.2
+            2.1,
+            -1.5
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            1.8,
+            -3.8
           ],
-          "fov": 44
+          "fov": 45
         }
       },
       "actors": {
@@ -450,69 +449,68 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
+            -3.8
           ],
           "rotY": 3.14,
           "pose": "talk",
+          "face": "smug"
+        },
+        "sterling": {
+          "pos": [
+            0.0,
+            0.72,
+            -10.2
+          ],
+          "rotY": 0.0,
+          "pose": "angry",
           "face": "angry"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
-          "pose": "scared",
-          "face": "ohMy"
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "calmSmile"
         }
       },
       "sceneProps": [],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_7",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "knox",
-      "text": "I am jumping into the escape pod and leaving you to vaporize!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "Silence! No academy student outranks the High Magistrate of the Central Tribunal!",
       "camera": {
         "start": {
           "pos": [
-            -0.35,
-            2.35,
-            0.8
+            -0.45,
+            2.5,
+            -6.8
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            2.4,
+            -10.2
           ],
-          "fov": 45
+          "fov": 46
         },
         "end": {
           "pos": [
-            0.25,
-            2.3,
-            1.2
+            -0.25,
+            2.52,
+            -7.1
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            2.4,
+            -10.2
           ],
-          "fov": 44
+          "fov": 45
         }
       },
       "actors": {
@@ -520,67 +518,66 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
+            -3.8
           ],
-          "rotY": 0.08,
+          "rotY": 3.14,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "knox": {
+        "sterling": {
           "pos": [
             0.0,
-            0.02,
-            3.4
+            0.72,
+            -10.2
           ],
-          "rotY": 3.14,
+          "rotY": 0.0,
           "pose": "talk",
           "face": "angry"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
-          "pose": "scared",
-          "face": "ohMy"
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "confused"
         }
       },
       "sceneProps": [],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_8",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "sora",
-      "text": "The emergency brake levers are completely severed from the master console!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "lyra",
+      "text": "His armored bailiffs are sealing the heavy brass exit doors right now!",
       "camera": {
         "start": {
           "pos": [
-            -1.4,
-            2.25,
-            -2.2
+            -2.0,
+            2.05,
+            -1.2
           ],
           "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
+            -2.6,
+            1.7,
+            -3.8
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            -1.6,
-            2.2,
-            -2.6
+            -2.2,
+            2.0,
+            -1.5
           ],
           "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
+            -2.6,
+            1.7,
+            -3.8
           ],
           "fov": 45
         }
@@ -590,67 +587,66 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
+            -3.8
           ],
-          "rotY": 0.08,
+          "rotY": 3.14,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "knox": {
+        "sterling": {
           "pos": [
             0.0,
-            0.02,
-            3.4
+            0.72,
+            -10.2
           ],
-          "rotY": 3.14,
-          "pose": "angry",
-          "face": "angry"
+          "rotY": 0.0,
+          "pose": "shocked",
+          "face": "shocked"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
+          "rotY": 2.85,
           "pose": "talk",
           "face": "shocked"
         }
       },
       "sceneProps": [],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_9",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "kael",
-      "text": "Manual brake levers are for amateurs. Step back and give me room.",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "Hand over the contraband! A common prodigy has no right to celestial relics!",
       "camera": {
         "start": {
           "pos": [
-            0.45,
-            2.3,
-            0.6
+            -0.45,
+            2.5,
+            -6.8
           ],
           "lookAt": [
             0.0,
-            2.1,
-            -2.2
+            2.4,
+            -10.2
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            0.2,
-            2.25,
-            0.2
+            -0.25,
+            2.52,
+            -7.1
           ],
           "lookAt": [
             0.0,
-            2.1,
-            -2.2
+            2.4,
+            -10.2
           ],
           "fov": 45
         }
@@ -660,78 +656,66 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
+            -3.8
           ],
           "rotY": 3.14,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "sterling": {
+          "pos": [
+            0.0,
+            0.72,
+            -10.2
+          ],
+          "rotY": 0.0,
           "pose": "talk",
           "face": "angry"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
+          "rotY": 2.85,
           "pose": "think",
-          "face": "scared"
+          "face": "confused"
         }
       },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -1.4
-          ],
-          "scale": 0.75,
-          "color": "#0f172a"
-        }
-      ],
-      "monsters": [],
+      "sceneProps": [],
       "vfx": []
     },
     {
       "id": "beat_10",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
       "speaker": "kael",
-      "text": "I unlatched my reinforced titanium case right in the center aisle.",
+      "text": "I unlatched my reinforced silver briefcase directly in the center aisle.",
       "camera": {
         "start": {
           "pos": [
-            0.45,
-            2.3,
-            0.6
+            0.5,
+            2.15,
+            -1.2
           ],
           "lookAt": [
             0.0,
-            2.1,
-            -2.2
+            1.8,
+            -3.8
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            0.2,
-            2.25,
-            0.2
+            0.25,
+            2.1,
+            -1.5
           ],
           "lookAt": [
             0.0,
-            2.1,
-            -2.2
+            1.8,
+            -3.8
           ],
           "fov": 45
         }
@@ -741,91 +725,79 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "point",
-          "face": "calmSmile"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
+            -3.8
           ],
           "rotY": 3.14,
-          "pose": "talk",
-          "face": "angry"
+          "pose": "point",
+          "face": "smug"
         },
-        "sora": {
+        "sterling": {
           "pos": [
-            -1.7,
-            0.02,
-            -4.6
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.52,
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
           "pose": "think",
-          "face": "scared"
+          "face": "calmSmile"
         }
       },
       "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "stable"
-        },
         {
           "type": "briefcase",
           "position": [
             0.9,
             0.02,
-            -1.4
+            -3.6
           ],
-          "scale": 0.75,
-          "color": "#0f172a"
+          "color": "#94a3b8",
+          "scale": 0.95
         }
       ],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_11",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "knox",
-      "text": "What is inside that metal box? You cannot patch severed brake lines!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "What is that glowing apparatus? That toy cannot override my municipal seal!",
       "camera": {
         "start": {
           "pos": [
-            -0.35,
-            2.35,
-            0.8
+            -0.45,
+            2.5,
+            -6.8
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            2.4,
+            -10.2
           ],
-          "fov": 45
+          "fov": 46
         },
         "end": {
           "pos": [
-            0.25,
-            2.3,
-            1.2
+            -0.25,
+            2.52,
+            -7.1
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            2.4,
+            -10.2
           ],
-          "fov": 44
+          "fov": 45
         }
       },
       "actors": {
@@ -833,89 +805,88 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
+            -3.8
           ],
-          "rotY": 0.08,
+          "rotY": 3.14,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "knox": {
+        "sterling": {
           "pos": [
             0.0,
-            0.02,
-            3.4
+            0.72,
+            -10.2
           ],
-          "rotY": 3.14,
+          "rotY": 0.0,
           "pose": "talk",
           "face": "shocked"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
+          "rotY": 2.85,
           "pose": "think",
-          "face": "scared"
+          "face": "confused"
         }
       },
       "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "stable"
-        },
         {
           "type": "briefcase",
           "position": [
             0.9,
             0.02,
-            -1.4
+            -3.6
           ],
-          "scale": 0.75,
-          "color": "#0f172a"
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_12",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
       "speaker": "kael",
-      "text": "Behold the experimental Plasma Breaker Core, fully calibrated and primed.",
+      "text": "This is not an override, Sterling. This is the authentic Chrono Verdict Core.",
       "camera": {
         "start": {
           "pos": [
-            1.4,
+            2.2,
             2.3,
-            0.2
+            -1.8
           ],
           "lookAt": [
-            -0.3,
+            0.0,
             1.8,
-            -2.0
+            -4.8
           ],
           "fov": 48
         },
         "end": {
           "pos": [
-            1.1,
+            1.8,
             2.25,
-            -0.2
+            -2.1
           ],
           "lookAt": [
-            -0.3,
+            0.0,
             1.8,
-            -2.0
+            -4.8
           ],
           "fov": 47
         }
@@ -925,91 +896,90 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
+            -3.8
           ],
           "rotY": 3.14,
           "pose": "talk",
-          "face": "angry"
+          "face": "smug"
         },
-        "sora": {
+        "sterling": {
           "pos": [
-            -1.7,
-            0.02,
-            -4.6
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.52,
+          "rotY": 0.0,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
           "pose": "think",
-          "face": "scared"
+          "face": "calmSmile"
         }
       },
       "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "stable"
-        },
         {
           "type": "briefcase",
           "position": [
             0.9,
             0.02,
-            -1.4
+            -3.6
           ],
-          "scale": 0.75,
-          "color": "#0f172a"
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_13",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "sora",
-      "text": "Woah! That tri-ring fusion core radiates pure electromagnetic power!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "lyra",
+      "text": "Woah! Look at the counter-rotating celestial gimbal rings locking into place!",
       "camera": {
         "start": {
           "pos": [
-            -1.4,
-            2.25,
-            -2.2
+            -1.8,
+            2.1,
+            -1.3
           ],
           "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
+            -2.4,
+            1.7,
+            -4.2
           ],
-          "fov": 46
+          "fov": 47
         },
         "end": {
           "pos": [
-            -1.6,
-            2.2,
-            -2.6
+            -2.0,
+            2.05,
+            -1.6
           ],
           "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
+            -2.4,
+            1.7,
+            -4.2
           ],
-          "fov": 45
+          "fov": 46
         }
       },
       "actors": {
@@ -1017,91 +987,90 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
+            -3.8
           ],
-          "rotY": 0.08,
+          "rotY": 3.14,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "knox": {
+        "sterling": {
           "pos": [
             0.0,
-            0.02,
-            3.4
+            0.72,
+            -10.2
           ],
-          "rotY": 3.14,
-          "pose": "angry",
-          "face": "angry"
+          "rotY": 0.0,
+          "pose": "shocked",
+          "face": "shocked"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
+          "rotY": 2.85,
           "pose": "talk",
           "face": "woah"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "stable"
-        },
-        {
           "type": "briefcase",
           "position": [
             0.9,
             0.02,
-            -1.4
+            -3.6
           ],
-          "scale": 0.75,
-          "color": "#0f172a"
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_14",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "knox",
-      "text": "Security enforcer droids, seize that reactor before he touches the floor conduit!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "Guards, seize that unauthorized contraption before it synchronizes!",
       "camera": {
         "start": {
           "pos": [
-            -0.35,
-            2.35,
-            0.8
+            -0.45,
+            2.5,
+            -6.8
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            2.4,
+            -10.2
           ],
-          "fov": 45
+          "fov": 46
         },
         "end": {
           "pos": [
-            0.25,
-            2.3,
-            1.2
+            -0.25,
+            2.52,
+            -7.1
           ],
           "lookAt": [
             0.0,
-            1.85,
-            3.4
+            2.4,
+            -10.2
           ],
-          "fov": 44
+          "fov": 45
         }
       },
       "actors": {
@@ -1109,89 +1078,88 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
+            -3.8
           ],
-          "rotY": 0.08,
+          "rotY": 3.14,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "knox": {
+        "sterling": {
           "pos": [
             0.0,
-            0.02,
-            3.4
+            0.72,
+            -10.2
           ],
-          "rotY": 3.14,
+          "rotY": 0.0,
           "pose": "talk",
           "face": "angry"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
-          "pose": "scared",
+          "rotY": 2.85,
+          "pose": "shocked",
           "face": "ohMy"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "stable"
-        },
-        {
           "type": "briefcase",
           "position": [
             0.9,
             0.02,
-            -1.4
+            -3.6
           ],
-          "scale": 0.75,
-          "color": "#0f172a"
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
       "vfx": []
     },
     {
       "id": "beat_15",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "sora",
-      "text": "Kael, watch out! Heavy shock baton droids are storming the aisle!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "kael",
+      "text": "The core pulsed with blinding gold energy, throwing the bailiffs backward.",
       "camera": {
         "start": {
           "pos": [
-            -1.4,
-            2.25,
-            -2.2
+            0.5,
+            2.15,
+            -1.2
           ],
           "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
+            0.0,
+            1.8,
+            -3.8
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            -1.6,
-            2.2,
-            -2.6
+            0.25,
+            2.1,
+            -1.5
           ],
           "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
+            0.0,
+            1.8,
+            -3.8
           ],
           "fov": 45
         }
@@ -1201,278 +1169,111 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
+            -3.8
           ],
-          "rotY": 0.08,
+          "rotY": 3.14,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "knox": {
+        "sterling": {
           "pos": [
             0.0,
-            0.02,
-            3.4
+            0.72,
+            -10.2
           ],
-          "rotY": 3.14,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "sora": {
-          "pos": [
-            -1.7,
-            0.02,
-            -4.6
-          ],
-          "rotY": 0.52,
-          "pose": "talk",
+          "rotY": 0.0,
+          "pose": "shocked",
           "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "shocked",
+          "face": "woah"
         }
       },
       "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "stable"
-        },
         {
           "type": "briefcase",
           "position": [
             0.9,
             0.02,
-            -1.4
+            -3.6
           ],
-          "scale": 0.75,
-          "color": "#0f172a"
-        }
-      ],
-      "monsters": [],
-      "vfx": []
-    },
-    {
-      "id": "beat_16",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "kael",
-      "text": "A standard rail droid cannot withstand thirty thousand volts of inverse arc.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.45,
-            2.3,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            2.1,
-            -2.2
-          ],
-          "fov": 46
-        },
-        "end": {
-          "pos": [
-            0.2,
-            2.25,
-            0.2
-          ],
-          "lookAt": [
-            0.0,
-            2.1,
-            -2.2
-          ],
-          "fov": 45
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
-          ],
-          "rotY": 3.14,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "sora": {
-          "pos": [
-            -1.7,
-            0.02,
-            -4.6
-          ],
-          "rotY": 0.52,
-          "pose": "think",
-          "face": "scared"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "stable"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "briefcase",
+          "type": "chrono_verdict_core",
           "position": [
-            0.9,
+            0.0,
             0.02,
-            -1.4
+            -5.8
           ],
-          "scale": 0.75,
-          "color": "#0f172a"
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
-      "vfx": []
-    },
-    {
-      "id": "beat_17",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "kael",
-      "text": "I activated the outer magnetic gimbal rings with a single touch.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.45,
-            2.3,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            2.1,
-            -2.2
-          ],
-          "fov": 46
-        },
-        "end": {
-          "pos": [
-            0.2,
-            2.25,
-            0.2
-          ],
-          "lookAt": [
-            0.0,
-            2.1,
-            -2.2
-          ],
-          "fov": 45
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "point",
-          "face": "calmSmile"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
-          ],
-          "rotY": 3.14,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "sora": {
-          "pos": [
-            -1.7,
-            0.02,
-            -4.6
-          ],
-          "rotY": 0.52,
-          "pose": "think",
-          "face": "scared"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "stable"
-        }
-      ],
-      "monsters": [],
       "vfx": [
         {
           "type": "aura_ribbon",
-          "position": [
+          "center": [
             0.0,
-            1.2,
-            0.6
+            2.0,
+            -5.8
           ],
-          "radius": 1.4,
+          "color": "#facc15",
+          "scale": 1.2
+        },
+        {
+          "type": "magic_sigil",
+          "center": [
+            0.0,
+            0.05,
+            -5.8
+          ],
           "color": "#38bdf8",
-          "strands": 3,
-          "height": 2.2
+          "scale": 1.4
         }
       ]
     },
     {
-      "id": "beat_18",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "sora",
-      "text": "The entire carriage ceiling is glowing electric cyan!",
+      "id": "beat_16",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "lyra",
+      "text": "The entire courtroom floor is lighting up with celestial judgment runes!",
       "camera": {
         "start": {
           "pos": [
-            -1.4,
-            2.25,
-            -2.2
+            -1.8,
+            2.1,
+            -1.3
           ],
           "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
+            -2.4,
+            1.7,
+            -4.2
           ],
-          "fov": 46
+          "fov": 47
         },
         "end": {
           "pos": [
-            -1.6,
-            2.2,
-            -2.6
+            -2.0,
+            2.05,
+            -1.6
           ],
           "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
+            -2.4,
+            1.7,
+            -4.2
           ],
-          "fov": 45
+          "fov": 46
         }
       },
       "actors": {
@@ -1480,174 +1281,302 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
+            -3.8
           ],
-          "rotY": 0.08,
+          "rotY": 3.14,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "knox": {
+        "sterling": {
           "pos": [
             0.0,
-            0.02,
-            3.4
+            0.72,
+            -10.2
           ],
-          "rotY": 3.14,
-          "pose": "angry",
-          "face": "angry"
+          "rotY": 0.0,
+          "pose": "shocked",
+          "face": "shocked"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
+          "rotY": 2.85,
           "pose": "talk",
           "face": "woah"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            -0.65,
+            0.9,
             0.02,
-            -1.8
+            -3.6
           ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "stable"
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
       "vfx": [
         {
           "type": "aura_ribbon",
+          "center": [
+            0.0,
+            2.0,
+            -5.8
+          ],
+          "color": "#facc15",
+          "scale": 1.2
+        },
+        {
+          "type": "magic_sigil",
+          "center": [
+            0.0,
+            0.05,
+            -5.8
+          ],
+          "color": "#38bdf8",
+          "scale": 1.4
+        }
+      ]
+    },
+    {
+      "id": "beat_17",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "This is illegal interference! I am the supreme law of this academy district!",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.45,
+            2.5,
+            -6.8
+          ],
+          "lookAt": [
+            0.0,
+            2.4,
+            -10.2
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.25,
+            2.52,
+            -7.1
+          ],
+          "lookAt": [
+            0.0,
+            2.4,
+            -10.2
+          ],
+          "fov": 45
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            0.0,
+            0.02,
+            -3.8
+          ],
+          "rotY": 3.14,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "sterling": {
+          "pos": [
+            0.0,
+            0.72,
+            -10.2
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "confused"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            0.9,
+            0.02,
+            -3.6
+          ],
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
           "position": [
             0.0,
-            1.2,
-            0.6
+            0.02,
+            -5.8
           ],
-          "radius": 1.4,
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_18",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "kael",
+      "text": "Then explain why the core is projecting your secret encrypted ledger, Sterling.",
+      "camera": {
+        "start": {
+          "pos": [
+            0.5,
+            2.15,
+            -1.2
+          ],
+          "lookAt": [
+            0.0,
+            1.8,
+            -3.8
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            0.25,
+            2.1,
+            -1.5
+          ],
+          "lookAt": [
+            0.0,
+            1.8,
+            -3.8
+          ],
+          "fov": 45
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            0.0,
+            0.02,
+            -3.8
+          ],
+          "rotY": 3.14,
+          "pose": "talk",
+          "face": "smug"
+        },
+        "sterling": {
+          "pos": [
+            0.0,
+            0.72,
+            -10.2
+          ],
+          "rotY": 0.0,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            0.9,
+            0.02,
+            -3.6
+          ],
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
+        }
+      ],
+      "vfx": [
+        {
+          "type": "magic_sigil",
+          "center": [
+            0.0,
+            3.8,
+            -5.8
+          ],
           "color": "#38bdf8",
-          "strands": 3,
-          "height": 2.2
+          "scale": 1.6
         }
       ]
     },
     {
       "id": "beat_19",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "knox",
-      "text": "Fire shock charges immediately! Do not let him bridge the primary circuit!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "lyra",
+      "text": "Look at the holographic projection beaming above the magistrate's dais!",
       "camera": {
         "start": {
           "pos": [
-            -0.35,
-            2.35,
-            0.8
+            -1.9,
+            2.0,
+            -1.2
           ],
           "lookAt": [
-            0.0,
-            1.85,
-            3.4
-          ],
-          "fov": 45
-        },
-        "end": {
-          "pos": [
-            0.25,
-            2.3,
-            1.2
-          ],
-          "lookAt": [
-            0.0,
-            1.85,
-            3.4
-          ],
-          "fov": 44
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
-          ],
-          "rotY": 3.14,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "sora": {
-          "pos": [
-            -1.7,
-            0.02,
-            -4.6
-          ],
-          "rotY": 0.52,
-          "pose": "think",
-          "face": "scared"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "stable"
-        }
-      ],
-      "monsters": [],
-      "vfx": []
-    },
-    {
-      "id": "beat_20",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "kael",
-      "text": "Sora, hold onto the safety handrail and brace for reverse velocity.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.45,
-            2.3,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            2.1,
-            -2.2
+            -2.6,
+            1.75,
+            -3.8
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            0.2,
-            2.25,
-            0.2
+            -2.1,
+            1.95,
+            -1.5
           ],
           "lookAt": [
-            0.0,
-            2.1,
-            -2.2
+            -2.6,
+            1.75,
+            -3.8
           ],
           "fov": 45
         }
@@ -1657,92 +1586,201 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "talk",
-          "face": "calmSmile"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
+            -3.8
           ],
           "rotY": 3.14,
-          "pose": "talk",
-          "face": "angry"
+          "pose": "crossedArms",
+          "face": "calmSmile"
         },
-        "sora": {
+        "sterling": {
           "pos": [
-            -1.7,
-            0.02,
-            -4.6
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.52,
-          "pose": "think",
-          "face": "scared"
+          "rotY": 0.0,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "talk",
+          "face": "shocked"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            -0.65,
+            0.9,
             0.02,
-            -1.8
+            -3.6
           ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "stable"
-        }
-      ],
-      "monsters": [],
-      "vfx": [
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
         {
-          "type": "aura_ribbon",
+          "type": "chrono_verdict_core",
           "position": [
             0.0,
-            1.2,
-            0.6
+            0.02,
+            -5.8
           ],
-          "radius": 1.4,
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
+        }
+      ],
+      "vfx": [
+        {
+          "type": "magic_sigil",
+          "center": [
+            0.0,
+            3.8,
+            -5.8
+          ],
           "color": "#38bdf8",
-          "strands": 3,
-          "height": 2.2
+          "scale": 1.6
+        }
+      ]
+    },
+    {
+      "id": "beat_20",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "lyra",
+      "text": "Sterling took fifty million credits from the shadow syndicate to frame Kael!",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.9,
+            2.0,
+            -1.2
+          ],
+          "lookAt": [
+            -2.6,
+            1.75,
+            -3.8
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -2.1,
+            1.95,
+            -1.5
+          ],
+          "lookAt": [
+            -2.6,
+            1.75,
+            -3.8
+          ],
+          "fov": 45
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            0.0,
+            0.02,
+            -3.8
+          ],
+          "rotY": 3.14,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "sterling": {
+          "pos": [
+            0.0,
+            0.72,
+            -10.2
+          ],
+          "rotY": 0.0,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "talk",
+          "face": "shocked"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            0.9,
+            0.02,
+            -3.6
+          ],
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
+        }
+      ],
+      "vfx": [
+        {
+          "type": "magic_sigil",
+          "center": [
+            0.0,
+            3.8,
+            -5.8
+          ],
+          "color": "#38bdf8",
+          "scale": 1.6
         }
       ]
     },
     {
       "id": "beat_21",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "kael",
-      "text": "I slammed the Plasma Breaker directly into the main track conduit!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "Those records are forged lies! Shut that accursed relic down immediately!",
       "camera": {
         "start": {
           "pos": [
-            0.45,
-            2.3,
-            0.6
+            -0.45,
+            2.5,
+            -6.8
           ],
           "lookAt": [
             0.0,
-            2.1,
-            -2.2
+            2.4,
+            -10.2
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            0.2,
-            2.25,
-            0.2
+            -0.25,
+            2.52,
+            -7.1
           ],
           "lookAt": [
             0.0,
-            2.1,
-            -2.2
+            2.4,
+            -10.2
           ],
           "fov": 45
         }
@@ -1752,223 +1790,361 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "talk",
-          "face": "yeah"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
+            -3.8
           ],
           "rotY": 3.14,
-          "pose": "scared",
-          "face": "scared"
+          "pose": "crossedArms",
+          "face": "smug"
         },
-        "sora": {
+        "sterling": {
           "pos": [
-            -1.7,
-            0.02,
-            -4.6
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.52,
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
           "pose": "think",
-          "face": "scared"
+          "face": "confused"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            -0.65,
+            0.9,
             0.02,
-            -1.8
+            -3.6
           ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "overload"
-        }
-      ],
-      "monsters": [],
-      "vfx": [
-        {
-          "type": "lightning",
-          "start": [
-            -4.5,
-            8.0,
-            0.0
-          ],
-          "end": [
-            -4.5,
-            -2.0,
-            0.0
-          ],
-          "color": "#e0f2fe",
-          "glowColor": "#38bdf8"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "lightning",
-          "start": [
-            4.5,
-            8.0,
-            2.0
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
           ],
-          "end": [
-            4.5,
-            -2.0,
-            2.0
-          ],
-          "color": "#e0f2fe",
-          "glowColor": "#22d3ee"
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
         }
-      ]
+      ],
+      "vfx": []
     },
     {
       "id": "beat_22",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "sora",
-      "text": "Blinding electromagnetic lightning is ripping across the outside windows!",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "kael",
+      "text": "The Chrono Core cannot lie. It records every frequency spoken in this hall.",
       "camera": {
         "start": {
           "pos": [
-            -1.4,
-            2.25,
-            -2.2
+            0.5,
+            2.15,
+            -1.2
           ],
           "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
+            0.0,
+            1.8,
+            -3.8
           ],
           "fov": 46
-        },
-        "end": {
-          "pos": [
-            -1.6,
-            2.2,
-            -2.6
-          ],
-          "lookAt": [
-            -1.7,
-            1.75,
-            -4.6
-          ],
-          "fov": 45
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "yeah"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
-          ],
-          "rotY": 3.14,
-          "pose": "scared",
-          "face": "shocked"
-        },
-        "sora": {
-          "pos": [
-            -1.7,
-            0.02,
-            -4.6
-          ],
-          "rotY": 0.52,
-          "pose": "talk",
-          "face": "shocked"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "overload"
-        }
-      ],
-      "monsters": [],
-      "vfx": [
-        {
-          "type": "lightning",
-          "start": [
-            -4.5,
-            8.0,
-            0.0
-          ],
-          "end": [
-            -4.5,
-            -2.0,
-            0.0
-          ],
-          "color": "#e0f2fe",
-          "glowColor": "#38bdf8"
-        },
-        {
-          "type": "lightning",
-          "start": [
-            4.5,
-            8.0,
-            2.0
-          ],
-          "end": [
-            4.5,
-            -2.0,
-            2.0
-          ],
-          "color": "#e0f2fe",
-          "glowColor": "#22d3ee"
-        }
-      ]
-    },
-    {
-      "id": "beat_23",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "knox",
-      "text": "My ignition console just fried! What happened to the throttle controls?!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.35,
-            2.35,
-            0.8
-          ],
-          "lookAt": [
-            0.0,
-            1.85,
-            3.4
-          ],
-          "fov": 45
         },
         "end": {
           "pos": [
             0.25,
-            2.3,
-            1.2
+            2.1,
+            -1.5
           ],
           "lookAt": [
             0.0,
+            1.8,
+            -3.8
+          ],
+          "fov": 45
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            0.0,
+            0.02,
+            -3.8
+          ],
+          "rotY": 3.14,
+          "pose": "talk",
+          "face": "calmSmile"
+        },
+        "sterling": {
+          "pos": [
+            0.0,
+            0.72,
+            -10.2
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            0.9,
+            0.02,
+            -3.6
+          ],
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_23",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "I will smash that glowing machine into scrap metal with my own hands!",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.4,
+            2.6,
+            -7.2
+          ],
+          "lookAt": [
+            0.0,
+            2.3,
+            -10.2
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.55,
+            -7.6
+          ],
+          "lookAt": [
+            0.0,
+            2.3,
+            -10.2
+          ],
+          "fov": 43
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            0.0,
+            0.02,
+            -3.8
+          ],
+          "rotY": 3.14,
+          "pose": "point",
+          "face": "smug"
+        },
+        "sterling": {
+          "pos": [
+            0.0,
+            0.72,
+            -10.2
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "shocked",
+          "face": "scared"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            0.9,
+            0.02,
+            -3.6
+          ],
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_24",
+      "scene": "CourtroomInterior_Day",
+      "location": "CourtroomInterior",
+      "speaker": "kael",
+      "text": "Sterling lunged across his mahogany bench in complete, unhinged panic.",
+      "camera": {
+        "start": {
+          "pos": [
+            0.5,
+            2.15,
+            -1.2
+          ],
+          "lookAt": [
+            0.0,
+            1.8,
+            -3.8
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            0.25,
+            2.1,
+            -1.5
+          ],
+          "lookAt": [
+            0.0,
+            1.8,
+            -3.8
+          ],
+          "fov": 45
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            0.0,
+            0.02,
+            -3.8
+          ],
+          "rotY": 3.14,
+          "pose": "crossedArms",
+          "face": "yeah"
+        },
+        "sterling": {
+          "pos": [
+            0.0,
+            0.72,
+            -10.2
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            0.9,
+            0.02,
+            -3.6
+          ],
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "color": "#facc15",
+          "label": "#38bdf8",
+          "scale": 1.05
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_25",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
+      "speaker": "kael",
+      "text": "I snapped my fingers and triggered the relic's maximum verdict resonance.",
+      "camera": {
+        "start": {
+          "pos": [
+            0.4,
+            1.9,
+            -1.2
+          ],
+          "lookAt": [
+            0.0,
+            1.9,
+            -3.8
+          ],
+          "fov": 45
+        },
+        "end": {
+          "pos": [
+            0.2,
             1.85,
-            3.4
+            -1.6
+          ],
+          "lookAt": [
+            0.0,
+            1.9,
+            -3.8
           ],
           "fov": 44
         }
@@ -1978,474 +2154,381 @@
           "pos": [
             0.0,
             0.02,
-            -2.2
+            -3.8
           ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
+          "rotY": 3.14,
+          "pose": "point",
           "face": "smug"
         },
-        "knox": {
+        "sterling": {
           "pos": [
             0.0,
-            0.02,
-            3.4
+            0.72,
+            -10.2
           ],
-          "rotY": 3.14,
-          "pose": "talk",
+          "rotY": 0.0,
+          "pose": "shocked",
           "face": "shocked"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            -1.7,
+            -2.6,
             0.02,
-            -4.6
+            -3.8
           ],
-          "rotY": 0.52,
-          "pose": "think",
-          "face": "scared"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "overload"
-        }
-      ],
-      "monsters": [],
-      "vfx": []
-    },
-    {
-      "id": "beat_24",
-      "scene": "SubwayTrainCar_Alert",
-      "location": "SubwayTrainCar",
-      "speaker": "kael",
-      "text": "The engine polarity is inverted into a massive reverse quantum vortex.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.45,
-            2.3,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            2.1,
-            -2.2
-          ],
-          "fov": 46
-        },
-        "end": {
-          "pos": [
-            0.2,
-            2.25,
-            0.2
-          ],
-          "lookAt": [
-            0.0,
-            2.1,
-            -2.2
-          ],
-          "fov": 45
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.2
-          ],
-          "rotY": 0.08,
-          "pose": "talk",
-          "face": "yeah"
-        },
-        "knox": {
-          "pos": [
-            0.0,
-            0.02,
-            3.4
-          ],
-          "rotY": 3.14,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "sora": {
-          "pos": [
-            -1.7,
-            0.02,
-            -4.6
-          ],
-          "rotY": 0.52,
-          "pose": "think",
-          "face": "scared"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            -0.65,
-            0.02,
-            -1.8
-          ],
-          "scale": 0.65,
-          "color": "#06b6d4",
-          "label": "overload"
-        }
-      ],
-      "monsters": [],
-      "vfx": [
-        {
-          "type": "lightning",
-          "start": [
-            -4.5,
-            8.0,
-            0.0
-          ],
-          "end": [
-            -4.5,
-            -2.0,
-            0.0
-          ],
-          "color": "#e0f2fe",
-          "glowColor": "#38bdf8"
-        },
-        {
-          "type": "lightning",
-          "start": [
-            4.5,
-            8.0,
-            2.0
-          ],
-          "end": [
-            4.5,
-            -2.0,
-            2.0
-          ],
-          "color": "#e0f2fe",
-          "glowColor": "#22d3ee"
-        }
-      ]
-    },
-    {
-      "id": "beat_25",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
-      "speaker": "kael",
-      "text": "The express train shattered the tunnel barrier and surged into the neon sky terminal!",
-      "camera": {
-        "start": {
-          "pos": [
-            1.5,
-            4.2,
-            9.8
-          ],
-          "lookAt": [
-            0.0,
-            2.5,
-            -3.5
-          ],
-          "fov": 52
-        },
-        "end": {
-          "pos": [
-            -1.0,
-            3.8,
-            8.4
-          ],
-          "lookAt": [
-            0.0,
-            2.5,
-            -3.5
-          ],
-          "fov": 50
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.08,
-            -1.6
-          ],
-          "rotY": 0.15,
-          "pose": "talk",
-          "face": "yeah"
-        },
-        "knox": {
-          "pos": [
-            -3.2,
-            0.08,
-            -2.4
-          ],
-          "rotY": 0.65,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "sora": {
-          "pos": [
-            3.2,
-            0.08,
-            -2.2
-          ],
-          "rotY": -0.65,
-          "pose": "idle",
+          "rotY": 2.85,
+          "pose": "shocked",
           "face": "woah"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            0.0,
-            0.08,
-            -8.5
+            0.9,
+            0.02,
+            -3.6
           ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "holo_terminal",
-          "position": [
-            1.3,
-            0.95,
-            -1.3
-          ],
-          "scale": 0.55,
-          "color": "#22d3ee"
-        }
-      ],
-      "monsters": [
-        {
-          "type": "calamity_titan",
+          "type": "chrono_verdict_core",
           "position": [
             0.0,
-            0.0,
-            -16.0
+            0.02,
+            -5.8
           ],
-          "rotation": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "scale": 1.4,
-          "coreColor": "#38bdf8",
-          "armorColor": "#0f172a",
-          "crown": true
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
         }
       ],
       "vfx": [
         {
-          "type": "lightning",
-          "start": [
-            -6.0,
-            22.0,
-            -8.0
-          ],
-          "end": [
-            -2.0,
+          "type": "aura_ribbon",
+          "center": [
             0.0,
-            -8.0
+            2.2,
+            -5.8
           ],
-          "color": "#e0f2fe",
-          "glowColor": "#38bdf8"
+          "color": "#facc15",
+          "scale": 1.6
         },
         {
           "type": "lightning",
           "start": [
-            6.0,
-            22.0,
-            -8.0
+            0.0,
+            8.5,
+            -5.8
           ],
           "end": [
-            2.0,
             0.0,
-            -8.0
+            2.2,
+            -5.8
           ],
-          "color": "#e0f2fe",
-          "glowColor": "#22d3ee"
+          "coreColor": "#fef08a",
+          "glowColor": "#38bdf8",
+          "intensity": 2.2
+        },
+        {
+          "type": "floating_embers",
+          "center": [
+            0.0,
+            2.0,
+            -5.8
+          ],
+          "color": "#facc15",
+          "count": 25
         }
       ]
     },
     {
       "id": "beat_26",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
-      "speaker": "sora",
-      "text": "Look at the terminal platform ahead! The magnetic arrestor rails are deploying!",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
+      "speaker": "lyra",
+      "text": "The golden balance scales are swinging into absolute, divine equilibrium!",
       "camera": {
         "start": {
           "pos": [
-            2.2,
-            2.3,
-            2.8
+            -2.0,
+            2.05,
+            -1.2
           ],
           "lookAt": [
-            3.2,
-            1.8,
-            -2.2
+            -2.6,
+            1.7,
+            -3.8
           ],
-          "fov": 45
+          "fov": 46
         },
         "end": {
           "pos": [
-            1.6,
-            2.25,
-            2.2
+            -2.2,
+            2.0,
+            -1.5
           ],
           "lookAt": [
-            3.2,
-            1.8,
-            -2.2
+            -2.6,
+            1.7,
+            -3.8
           ],
-          "fov": 44
+          "fov": 45
         }
       },
       "actors": {
         "kael": {
           "pos": [
             0.0,
-            0.08,
-            -1.6
+            0.02,
+            -3.8
           ],
-          "rotY": 0.15,
+          "rotY": 3.14,
           "pose": "crossedArms",
-          "face": "calmSmile"
+          "face": "yeah"
         },
-        "knox": {
+        "sterling": {
           "pos": [
-            -3.2,
-            0.08,
-            -2.4
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.65,
-          "pose": "angry",
-          "face": "shocked"
+          "rotY": 0.0,
+          "pose": "scared",
+          "face": "scared"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            3.2,
-            0.08,
-            -2.2
+            -2.6,
+            0.02,
+            -3.8
           ],
-          "rotY": -0.65,
+          "rotY": 2.85,
           "pose": "talk",
           "face": "woah"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            0.0,
-            0.08,
-            -8.5
+            0.9,
+            0.02,
+            -3.6
           ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "holo_terminal",
-          "position": [
-            1.3,
-            0.95,
-            -1.3
-          ],
-          "scale": 0.55,
-          "color": "#22d3ee"
-        }
-      ],
-      "monsters": [
-        {
-          "type": "calamity_titan",
+          "type": "chrono_verdict_core",
           "position": [
             0.0,
-            0.0,
-            -16.0
+            0.02,
+            -5.8
           ],
-          "rotation": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "scale": 1.4,
-          "coreColor": "#38bdf8",
-          "armorColor": "#0f172a",
-          "crown": true
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
         }
       ],
       "vfx": [
         {
-          "type": "lightning",
-          "start": [
-            -6.0,
-            22.0,
-            -8.0
-          ],
-          "end": [
-            -2.0,
+          "type": "aura_ribbon",
+          "center": [
             0.0,
-            -8.0
+            2.2,
+            -5.8
           ],
-          "color": "#e0f2fe",
-          "glowColor": "#38bdf8"
+          "color": "#facc15",
+          "scale": 1.6
         },
         {
           "type": "lightning",
           "start": [
-            6.0,
-            22.0,
-            -8.0
+            0.0,
+            8.5,
+            -5.8
           ],
           "end": [
-            2.0,
             0.0,
-            -8.0
+            2.2,
+            -5.8
           ],
-          "color": "#e0f2fe",
-          "glowColor": "#22d3ee"
+          "coreColor": "#fef08a",
+          "glowColor": "#38bdf8",
+          "intensity": 2.2
+        },
+        {
+          "type": "floating_embers",
+          "center": [
+            0.0,
+            2.0,
+            -5.8
+          ],
+          "color": "#facc15",
+          "count": 25
         }
       ]
     },
     {
       "id": "beat_27",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
-      "speaker": "knox",
-      "text": "We are approaching at fatal speed! Those arrestor clamps will tear us in half!",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "No! My judicial badge is disintegrating into worthless ash!",
       "camera": {
         "start": {
           "pos": [
-            -2.2,
-            2.3,
-            2.8
+            -0.45,
+            2.5,
+            -6.8
           ],
           "lookAt": [
-            -3.2,
-            1.85,
-            -2.4
+            0.0,
+            2.4,
+            -10.2
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.25,
+            2.52,
+            -7.1
+          ],
+          "lookAt": [
+            0.0,
+            2.4,
+            -10.2
+          ],
+          "fov": 45
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            0.0,
+            0.02,
+            -3.8
+          ],
+          "rotY": 3.14,
+          "pose": "crossedArms",
+          "face": "yeah"
+        },
+        "sterling": {
+          "pos": [
+            0.0,
+            0.72,
+            -10.2
+          ],
+          "rotY": 0.0,
+          "pose": "point",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "confused"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            0.9,
+            0.02,
+            -3.6
+          ],
+          "color": "#94a3b8",
+          "scale": 0.95
+        },
+        {
+          "type": "chrono_verdict_core",
+          "position": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
+        }
+      ],
+      "vfx": [
+        {
+          "type": "aura_ribbon",
+          "center": [
+            0.0,
+            2.2,
+            -5.8
+          ],
+          "color": "#facc15",
+          "scale": 1.6
+        },
+        {
+          "type": "lightning",
+          "start": [
+            0.0,
+            8.5,
+            -5.8
+          ],
+          "end": [
+            0.0,
+            2.2,
+            -5.8
+          ],
+          "coreColor": "#fef08a",
+          "glowColor": "#38bdf8",
+          "intensity": 2.2
+        },
+        {
+          "type": "floating_embers",
+          "center": [
+            0.0,
+            2.0,
+            -5.8
+          ],
+          "color": "#facc15",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "id": "beat_28",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
+      "speaker": "kael",
+      "text": "The central spire unleashed a soaring beam of celestial justice straight through the roof.",
+      "camera": {
+        "start": {
+          "pos": [
+            0.4,
+            1.9,
+            -1.2
+          ],
+          "lookAt": [
+            0.0,
+            1.9,
+            -3.8
           ],
           "fov": 45
         },
         "end": {
           "pos": [
-            -1.6,
-            2.25,
-            2.2
+            0.2,
+            1.85,
+            -1.6
           ],
           "lookAt": [
-            -3.2,
-            1.85,
-            -2.4
+            0.0,
+            1.9,
+            -3.8
           ],
           "fov": 44
         }
@@ -2454,108 +2537,126 @@
         "kael": {
           "pos": [
             0.0,
-            0.08,
-            -1.6
+            0.02,
+            -3.8
           ],
-          "rotY": 0.15,
+          "rotY": 3.14,
           "pose": "crossedArms",
-          "face": "smug"
+          "face": "yeah"
         },
-        "knox": {
+        "sterling": {
           "pos": [
-            -3.2,
-            0.08,
-            -2.4
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.65,
-          "pose": "talk",
+          "rotY": 0.0,
+          "pose": "scared",
           "face": "scared"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            3.2,
-            0.08,
-            -2.2
+            -2.6,
+            0.02,
+            -3.8
           ],
-          "rotY": -0.65,
-          "pose": "scared",
-          "face": "ohMy"
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "calmSmile"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            0.0,
-            0.08,
-            -8.5
+            0.9,
+            0.02,
+            -3.6
           ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "holo_terminal",
+          "type": "chrono_verdict_core",
           "position": [
-            1.3,
-            0.95,
-            -1.3
+            0.0,
+            0.02,
+            -5.8
           ],
-          "scale": 0.55,
-          "color": "#22d3ee"
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
         }
       ],
-      "monsters": [
+      "vfx": [
         {
-          "type": "calamity_titan",
-          "position": [
+          "type": "aura_ribbon",
+          "center": [
             0.0,
-            0.0,
-            -16.0
+            2.2,
+            -5.8
           ],
-          "rotation": [
+          "color": "#facc15",
+          "scale": 1.6
+        },
+        {
+          "type": "lightning",
+          "start": [
             0.0,
-            0.0,
-            0.0
+            8.5,
+            -5.8
           ],
-          "scale": 1.4,
-          "coreColor": "#38bdf8",
-          "armorColor": "#0f172a",
-          "crown": true
+          "end": [
+            0.0,
+            2.2,
+            -5.8
+          ],
+          "coreColor": "#fef08a",
+          "glowColor": "#38bdf8",
+          "intensity": 2.2
+        },
+        {
+          "type": "floating_embers",
+          "center": [
+            0.0,
+            2.0,
+            -5.8
+          ],
+          "color": "#facc15",
+          "count": 25
         }
-      ],
-      "vfx": []
+      ]
     },
     {
-      "id": "beat_28",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
-      "speaker": "kael",
-      "text": "Not with my plasma damping field shielding the entire hull chassis.",
+      "id": "beat_29",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
+      "speaker": "lyra",
+      "text": "The High Grand Inquisitor's emblem is manifesting above the tribunal!",
       "camera": {
         "start": {
           "pos": [
-            0.6,
-            2.5,
-            4.8
+            -2.0,
+            2.05,
+            -1.2
           ],
           "lookAt": [
-            0.0,
-            1.85,
-            -1.6
+            -2.6,
+            1.7,
+            -3.8
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            -0.3,
-            2.4,
-            4.0
+            -2.2,
+            2.0,
+            -1.5
           ],
           "lookAt": [
-            0.0,
-            1.85,
-            -1.6
+            -2.6,
+            1.7,
+            -3.8
           ],
           "fov": 45
         }
@@ -2564,372 +2665,202 @@
         "kael": {
           "pos": [
             0.0,
-            0.08,
-            -1.6
+            0.02,
+            -3.8
           ],
-          "rotY": 0.15,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "knox": {
-          "pos": [
-            -3.2,
-            0.08,
-            -2.4
-          ],
-          "rotY": 0.65,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "sora": {
-          "pos": [
-            3.2,
-            0.08,
-            -2.2
-          ],
-          "rotY": -0.65,
-          "pose": "idle",
-          "face": "woah"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            0.0,
-            0.08,
-            -8.5
-          ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
-        },
-        {
-          "type": "holo_terminal",
-          "position": [
-            1.3,
-            0.95,
-            -1.3
-          ],
-          "scale": 0.55,
-          "color": "#22d3ee"
-        }
-      ],
-      "monsters": [
-        {
-          "type": "calamity_titan",
-          "position": [
-            0.0,
-            0.0,
-            -16.0
-          ],
-          "rotation": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "scale": 1.4,
-          "coreColor": "#38bdf8",
-          "armorColor": "#0f172a",
-          "crown": true
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_29",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
-      "speaker": "kael",
-      "text": "Massive kinetic clamps locked onto the glowing rails with thunderous force.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.0,
-            4.5,
-            10.5
-          ],
-          "lookAt": [
-            0.0,
-            2.0,
-            -3.0
-          ],
-          "fov": 52
-        },
-        "end": {
-          "pos": [
-            0.5,
-            4.0,
-            9.0
-          ],
-          "lookAt": [
-            0.0,
-            2.0,
-            -3.0
-          ],
-          "fov": 50
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.08,
-            -1.6
-          ],
-          "rotY": 0.15,
-          "pose": "point",
+          "rotY": 3.14,
+          "pose": "crossedArms",
           "face": "yeah"
         },
-        "knox": {
+        "sterling": {
           "pos": [
-            -3.2,
-            0.08,
-            -2.4
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.65,
-          "pose": "talk",
-          "face": "angry"
+          "rotY": 0.0,
+          "pose": "scared",
+          "face": "scared"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            3.2,
-            0.08,
-            -2.2
+            -2.6,
+            0.02,
+            -3.8
           ],
-          "rotY": -0.65,
-          "pose": "idle",
+          "rotY": 2.85,
+          "pose": "talk",
           "face": "woah"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            0.0,
-            0.08,
-            -8.5
+            0.9,
+            0.02,
+            -3.6
           ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "holo_terminal",
-          "position": [
-            1.3,
-            0.95,
-            -1.3
-          ],
-          "scale": 0.55,
-          "color": "#22d3ee"
-        }
-      ],
-      "monsters": [
-        {
-          "type": "calamity_titan",
+          "type": "chrono_verdict_core",
           "position": [
             0.0,
-            0.0,
-            -16.0
+            0.02,
+            -5.8
           ],
-          "rotation": [
-            0.0,
-            0.0,
-            0.0
-          ],
-          "scale": 1.4,
-          "coreColor": "#38bdf8",
-          "armorColor": "#0f172a",
-          "crown": true
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
         }
       ],
       "vfx": [
         {
-          "type": "lightning",
-          "start": [
-            -6.0,
-            22.0,
-            -8.0
-          ],
-          "end": [
-            -2.0,
-            0.0,
-            -8.0
-          ],
-          "color": "#e0f2fe",
-          "glowColor": "#38bdf8"
-        },
-        {
-          "type": "lightning",
-          "start": [
-            6.0,
-            22.0,
-            -8.0
-          ],
-          "end": [
-            2.0,
-            0.0,
-            -8.0
-          ],
-          "color": "#e0f2fe",
-          "glowColor": "#22d3ee"
-        },
-        {
-          "type": "floating_embers",
+          "type": "magic_sigil",
           "center": [
             0.0,
-            2.5,
-            -2.0
+            5.0,
+            -8.2
           ],
-          "spread": [
-            14.0,
-            8.0,
-            14.0
-          ],
-          "count": 65,
-          "color": "#38bdf8"
+          "color": "#f59e0b",
+          "scale": 2.0
         }
       ]
     },
     {
       "id": "beat_30",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
-      "speaker": "sora",
-      "text": "The speedometer dropped from four hundred straight to zero in two seconds!",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
+      "speaker": "kael",
+      "text": "The Grand Inquisitor's imperial decree echoed across every speaker in the city.",
       "camera": {
         "start": {
           "pos": [
-            2.2,
-            2.3,
-            2.8
+            0.5,
+            2.15,
+            -1.2
           ],
           "lookAt": [
-            3.2,
+            0.0,
             1.8,
-            -2.2
+            -3.8
           ],
-          "fov": 45
+          "fov": 46
         },
         "end": {
           "pos": [
-            1.6,
-            2.25,
-            2.2
+            0.25,
+            2.1,
+            -1.5
           ],
           "lookAt": [
-            3.2,
+            0.0,
             1.8,
-            -2.2
+            -3.8
           ],
-          "fov": 44
+          "fov": 45
         }
       },
       "actors": {
         "kael": {
           "pos": [
             0.0,
-            0.08,
-            -1.6
+            0.02,
+            -3.8
           ],
-          "rotY": 0.15,
+          "rotY": 3.14,
           "pose": "crossedArms",
+          "face": "yeah"
+        },
+        "sterling": {
+          "pos": [
+            0.0,
+            0.72,
+            -10.2
+          ],
+          "rotY": 0.0,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "lyra": {
+          "pos": [
+            -2.6,
+            0.02,
+            -3.8
+          ],
+          "rotY": 2.85,
+          "pose": "think",
           "face": "calmSmile"
-        },
-        "knox": {
-          "pos": [
-            -3.2,
-            0.08,
-            -2.4
-          ],
-          "rotY": 0.65,
-          "pose": "angry",
-          "face": "shocked"
-        },
-        "sora": {
-          "pos": [
-            3.2,
-            0.08,
-            -2.2
-          ],
-          "rotY": -0.65,
-          "pose": "talk",
-          "face": "bigSmile"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            0.0,
-            0.08,
-            -8.5
+            0.9,
+            0.02,
+            -3.6
           ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "holo_terminal",
+          "type": "chrono_verdict_core",
           "position": [
-            1.3,
-            0.95,
-            -1.3
+            0.0,
+            0.02,
+            -5.8
           ],
-          "scale": 0.55,
-          "color": "#22d3ee"
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
       "vfx": [
         {
-          "type": "floating_embers",
+          "type": "magic_sigil",
           "center": [
             0.0,
-            2.5,
-            -2.0
+            5.0,
+            -8.2
           ],
-          "spread": [
-            14.0,
-            8.0,
-            14.0
-          ],
-          "count": 65,
-          "color": "#38bdf8"
+          "color": "#f59e0b",
+          "scale": 2.0
         }
       ]
     },
     {
       "id": "beat_31",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
-      "speaker": "knox",
-      "text": "We stopped?! How did a student survive a four-hundred-mile terminal crash?!",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "Inquisitor, wait! This student hacked my terminal! Grant me asylum!",
       "camera": {
         "start": {
           "pos": [
-            -2.2,
-            2.3,
-            2.8
+            -0.5,
+            2.4,
+            -7.0
           ],
           "lookAt": [
-            -3.2,
-            1.85,
-            -2.4
+            0.0,
+            2.2,
+            -10.2
           ],
           "fov": 45
         },
         "end": {
           "pos": [
-            -1.6,
-            2.25,
-            2.2
+            -0.3,
+            2.35,
+            -7.4
           ],
           "lookAt": [
-            -3.2,
-            1.85,
-            -2.4
+            0.0,
+            2.2,
+            -10.2
           ],
           "fov": 44
         }
@@ -2938,106 +2869,89 @@
         "kael": {
           "pos": [
             0.0,
-            0.08,
-            -1.6
+            0.02,
+            -3.8
           ],
-          "rotY": 0.15,
+          "rotY": 3.14,
           "pose": "crossedArms",
-          "face": "smug"
+          "face": "yeah"
         },
-        "knox": {
+        "sterling": {
           "pos": [
-            -3.2,
-            0.08,
-            -2.4
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.65,
-          "pose": "talk",
+          "rotY": 0.0,
+          "pose": "scared",
           "face": "scared"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            3.2,
-            0.08,
-            -2.2
+            -2.6,
+            0.02,
+            -3.8
           ],
-          "rotY": -0.65,
-          "pose": "crossedArms",
-          "face": "smug"
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "confused"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            0.0,
-            0.08,
-            -8.5
+            0.9,
+            0.02,
+            -3.6
           ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "holo_terminal",
+          "type": "chrono_verdict_core",
           "position": [
-            1.3,
-            0.95,
-            -1.3
+            0.0,
+            0.02,
+            -5.8
           ],
-          "scale": 0.55,
-          "color": "#22d3ee"
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
-      "vfx": [
-        {
-          "type": "floating_embers",
-          "center": [
-            0.0,
-            2.5,
-            -2.0
-          ],
-          "spread": [
-            14.0,
-            8.0,
-            14.0
-          ],
-          "count": 65,
-          "color": "#38bdf8"
-        }
-      ]
+      "vfx": []
     },
     {
       "id": "beat_32",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
-      "speaker": "kael",
-      "text": "Because real engineers calculate emergency friction before stepping on board.",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
+      "speaker": "lyra",
+      "text": "Your full confession was broadcast to sixty million citizens across the capital!",
       "camera": {
         "start": {
           "pos": [
-            0.6,
-            2.5,
-            4.8
+            -1.9,
+            2.05,
+            -1.2
           ],
           "lookAt": [
-            0.0,
-            1.85,
-            -1.6
+            -2.6,
+            1.7,
+            -3.8
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            -0.3,
-            2.4,
-            4.0
+            -2.1,
+            2.0,
+            -1.5
           ],
           "lookAt": [
-            0.0,
-            1.85,
-            -1.6
+            -2.6,
+            1.7,
+            -3.8
           ],
           "fov": 45
         }
@@ -3046,106 +2960,89 @@
         "kael": {
           "pos": [
             0.0,
-            0.08,
-            -1.6
+            0.02,
+            -3.8
           ],
-          "rotY": 0.15,
-          "pose": "talk",
+          "rotY": 3.14,
+          "pose": "crossedArms",
           "face": "smug"
         },
-        "knox": {
+        "sterling": {
           "pos": [
-            -3.2,
-            0.08,
-            -2.4
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.65,
-          "pose": "talk",
-          "face": "angry"
+          "rotY": 0.0,
+          "pose": "scared",
+          "face": "scared"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            3.2,
-            0.08,
-            -2.2
+            -2.6,
+            0.02,
+            -3.8
           ],
-          "rotY": -0.65,
-          "pose": "wave",
+          "rotY": 2.85,
+          "pose": "talk",
           "face": "bigSmile"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            0.0,
-            0.08,
-            -8.5
+            0.9,
+            0.02,
+            -3.6
           ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "holo_terminal",
+          "type": "chrono_verdict_core",
           "position": [
-            1.3,
-            0.95,
-            -1.3
+            0.0,
+            0.02,
+            -5.8
           ],
-          "scale": 0.55,
-          "color": "#22d3ee"
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
-      "vfx": [
-        {
-          "type": "floating_embers",
-          "center": [
-            0.0,
-            2.5,
-            -2.0
-          ],
-          "spread": [
-            14.0,
-            8.0,
-            14.0
-          ],
-          "count": 65,
-          "color": "#38bdf8"
-        }
-      ]
+      "vfx": []
     },
     {
       "id": "beat_33",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
-      "speaker": "knox",
-      "text": "No matter! My syndicate escape pod is ready on the lower deck!",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
+      "speaker": "sterling",
+      "text": "My prestige, my fortune, my entire empire is completely destroyed!",
       "camera": {
         "start": {
           "pos": [
-            -2.2,
-            2.3,
-            2.8
+            -0.5,
+            2.4,
+            -7.0
           ],
           "lookAt": [
-            -3.2,
-            1.85,
-            -2.4
+            0.0,
+            2.2,
+            -10.2
           ],
           "fov": 45
         },
         "end": {
           "pos": [
-            -1.6,
-            2.25,
-            2.2
+            -0.3,
+            2.35,
+            -7.4
           ],
           "lookAt": [
-            -3.2,
-            1.85,
-            -2.4
+            0.0,
+            2.2,
+            -10.2
           ],
           "fov": 44
         }
@@ -3154,106 +3051,89 @@
         "kael": {
           "pos": [
             0.0,
-            0.08,
-            -1.6
+            0.02,
+            -3.8
           ],
-          "rotY": 0.15,
+          "rotY": 3.14,
           "pose": "crossedArms",
-          "face": "smug"
+          "face": "yeah"
         },
-        "knox": {
+        "sterling": {
           "pos": [
-            -3.2,
-            0.08,
-            -2.4
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.65,
-          "pose": "talk",
-          "face": "angry"
+          "rotY": 0.0,
+          "pose": "scared",
+          "face": "scared"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            3.2,
-            0.08,
-            -2.2
+            -2.6,
+            0.02,
+            -3.8
           ],
-          "rotY": -0.65,
-          "pose": "crossedArms",
-          "face": "smug"
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "confused"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            0.0,
-            0.08,
-            -8.5
+            0.9,
+            0.02,
+            -3.6
           ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "holo_terminal",
+          "type": "chrono_verdict_core",
           "position": [
-            1.3,
-            0.95,
-            -1.3
+            0.0,
+            0.02,
+            -5.8
           ],
-          "scale": 0.55,
-          "color": "#22d3ee"
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
-      "vfx": [
-        {
-          "type": "floating_embers",
-          "center": [
-            0.0,
-            2.5,
-            -2.0
-          ],
-          "spread": [
-            14.0,
-            8.0,
-            14.0
-          ],
-          "count": 65,
-          "color": "#38bdf8"
-        }
-      ]
+      "vfx": []
     },
     {
       "id": "beat_34",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
       "speaker": "kael",
-      "text": "Check your encrypted radio, Knox. I redirected your live audio to Dispatch.",
+      "text": "The Chief Bailiff stepped forward and locked heavy tungsten cuffs on Sterling's wrists.",
       "camera": {
         "start": {
           "pos": [
-            0.6,
-            2.5,
-            4.8
+            0.5,
+            2.15,
+            -1.2
           ],
           "lookAt": [
             0.0,
-            1.85,
-            -1.6
+            1.8,
+            -3.8
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            -0.3,
-            2.4,
-            4.0
+            0.25,
+            2.1,
+            -1.5
           ],
           "lookAt": [
             0.0,
-            1.85,
-            -1.6
+            1.8,
+            -3.8
           ],
           "fov": 45
         }
@@ -3262,322 +3142,180 @@
         "kael": {
           "pos": [
             0.0,
-            0.08,
-            -1.6
+            0.02,
+            -3.8
           ],
-          "rotY": 0.15,
-          "pose": "talk",
-          "face": "smug"
+          "rotY": 3.14,
+          "pose": "point",
+          "face": "calmSmile"
         },
-        "knox": {
+        "sterling": {
           "pos": [
-            -3.2,
-            0.08,
-            -2.4
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.65,
-          "pose": "talk",
-          "face": "angry"
+          "rotY": 0.0,
+          "pose": "scared",
+          "face": "scared"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            3.2,
-            0.08,
-            -2.2
+            -2.6,
+            0.02,
+            -3.8
           ],
-          "rotY": -0.65,
-          "pose": "wave",
-          "face": "bigSmile"
+          "rotY": 2.85,
+          "pose": "think",
+          "face": "calmSmile"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            0.0,
-            0.08,
-            -8.5
+            0.9,
+            0.02,
+            -3.6
           ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "holo_terminal",
+          "type": "chrono_verdict_core",
           "position": [
-            1.3,
-            0.95,
-            -1.3
+            0.0,
+            0.02,
+            -5.8
           ],
-          "scale": 0.55,
-          "color": "#22d3ee"
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
-      "vfx": [
-        {
-          "type": "floating_embers",
-          "center": [
-            0.0,
-            2.5,
-            -2.0
-          ],
-          "spread": [
-            14.0,
-            8.0,
-            14.0
-          ],
-          "count": 65,
-          "color": "#38bdf8"
-        }
-      ]
+      "vfx": []
     },
     {
       "id": "beat_35",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
-      "speaker": "sora",
-      "text": "The Rail Transit Marshals have already locked down every terminal exit!",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
+      "speaker": "lyra",
+      "text": "Student Kael, you just dismantled the most corrupt tribunal in academy history.",
       "camera": {
         "start": {
           "pos": [
-            2.2,
-            2.3,
-            2.8
+            -1.9,
+            2.05,
+            -1.2
           ],
           "lookAt": [
-            3.2,
-            1.8,
-            -2.2
+            -2.6,
+            1.7,
+            -3.8
           ],
-          "fov": 45
+          "fov": 46
         },
         "end": {
           "pos": [
-            1.6,
-            2.25,
-            2.2
+            -2.1,
+            2.0,
+            -1.5
           ],
           "lookAt": [
-            3.2,
-            1.8,
-            -2.2
+            -2.6,
+            1.7,
+            -3.8
           ],
-          "fov": 44
+          "fov": 45
         }
       },
       "actors": {
         "kael": {
           "pos": [
             0.0,
-            0.08,
-            -1.6
+            0.02,
+            -3.8
           ],
-          "rotY": 0.15,
-          "pose": "crossedArms",
+          "rotY": 3.14,
+          "pose": "nod",
           "face": "smug"
         },
-        "knox": {
+        "sterling": {
           "pos": [
-            -3.2,
-            0.08,
-            -2.4
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.65,
-          "pose": "angry",
-          "face": "shocked"
+          "rotY": 0.0,
+          "pose": "scared",
+          "face": "scared"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            3.2,
-            0.08,
-            -2.2
+            -2.6,
+            0.02,
+            -3.8
           ],
-          "rotY": -0.65,
+          "rotY": 2.85,
           "pose": "talk",
           "face": "bigSmile"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            0.0,
-            0.08,
-            -8.5
+            0.9,
+            0.02,
+            -3.6
           ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "holo_terminal",
+          "type": "chrono_verdict_core",
           "position": [
-            1.3,
-            0.95,
-            -1.3
+            0.0,
+            0.02,
+            -5.8
           ],
-          "scale": 0.55,
-          "color": "#22d3ee"
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
-      "vfx": [
-        {
-          "type": "floating_embers",
-          "center": [
-            0.0,
-            2.5,
-            -2.0
-          ],
-          "spread": [
-            14.0,
-            8.0,
-            14.0
-          ],
-          "count": 65,
-          "color": "#38bdf8"
-        }
-      ]
+      "vfx": []
     },
     {
       "id": "beat_36",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
-      "speaker": "knox",
-      "text": "Wait! I have twenty million credits! We can split the bounty fifty-fifty!",
-      "camera": {
-        "start": {
-          "pos": [
-            -2.2,
-            2.3,
-            2.8
-          ],
-          "lookAt": [
-            -3.2,
-            1.85,
-            -2.4
-          ],
-          "fov": 45
-        },
-        "end": {
-          "pos": [
-            -1.6,
-            2.25,
-            2.2
-          ],
-          "lookAt": [
-            -3.2,
-            1.85,
-            -2.4
-          ],
-          "fov": 44
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.08,
-            -1.6
-          ],
-          "rotY": 0.15,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "knox": {
-          "pos": [
-            -3.2,
-            0.08,
-            -2.4
-          ],
-          "rotY": 0.65,
-          "pose": "talk",
-          "face": "scared"
-        },
-        "sora": {
-          "pos": [
-            3.2,
-            0.08,
-            -2.2
-          ],
-          "rotY": -0.65,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "plasma_breaker_core",
-          "position": [
-            0.0,
-            0.08,
-            -8.5
-          ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
-        },
-        {
-          "type": "holo_terminal",
-          "position": [
-            1.3,
-            0.95,
-            -1.3
-          ],
-          "scale": 0.55,
-          "color": "#22d3ee"
-        }
-      ],
-      "monsters": [],
-      "vfx": [
-        {
-          "type": "floating_embers",
-          "center": [
-            0.0,
-            2.5,
-            -2.0
-          ],
-          "spread": [
-            14.0,
-            8.0,
-            14.0
-          ],
-          "count": 65,
-          "color": "#38bdf8"
-        }
-      ]
-    },
-    {
-      "id": "beat_37",
-      "scene": "CyberNeonArena_Night",
-      "location": "CyberNeonArena",
+      "scene": "CourtroomInterior_Night",
+      "location": "CourtroomInterior",
       "speaker": "kael",
-      "text": "Thanks for the express ride, Knox. Maximum security is your next stop.",
+      "text": "Case dismissed, Sterling. Don't forget to pay your court fees.",
       "camera": {
         "start": {
           "pos": [
-            0.6,
-            2.5,
-            4.8
+            0.5,
+            2.15,
+            -1.2
           ],
           "lookAt": [
             0.0,
-            1.85,
-            -1.6
+            1.8,
+            -3.8
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            -0.3,
-            2.4,
-            4.0
+            0.25,
+            2.1,
+            -1.5
           ],
           "lookAt": [
             0.0,
-            1.85,
-            -1.6
+            1.8,
+            -3.8
           ],
           "fov": 45
         }
@@ -3586,75 +3324,58 @@
         "kael": {
           "pos": [
             0.0,
-            0.08,
-            -1.6
+            0.02,
+            -3.8
           ],
-          "rotY": 0.15,
+          "rotY": 3.14,
           "pose": "talk",
           "face": "smug"
         },
-        "knox": {
+        "sterling": {
           "pos": [
-            -3.2,
-            0.08,
-            -2.4
+            0.0,
+            0.72,
+            -10.2
           ],
-          "rotY": 0.65,
-          "pose": "talk",
-          "face": "angry"
+          "rotY": 0.0,
+          "pose": "scared",
+          "face": "scared"
         },
-        "sora": {
+        "lyra": {
           "pos": [
-            3.2,
-            0.08,
-            -2.2
+            -2.6,
+            0.02,
+            -3.8
           ],
-          "rotY": -0.65,
+          "rotY": 2.85,
           "pose": "wave",
           "face": "bigSmile"
         }
       },
       "sceneProps": [
         {
-          "type": "plasma_breaker_core",
+          "type": "briefcase",
           "position": [
-            0.0,
-            0.08,
-            -8.5
+            0.9,
+            0.02,
+            -3.6
           ],
-          "scale": 1.15,
-          "color": "#06b6d4",
-          "label": "overload"
+          "color": "#94a3b8",
+          "scale": 0.95
         },
         {
-          "type": "holo_terminal",
+          "type": "chrono_verdict_core",
           "position": [
-            1.3,
-            0.95,
-            -1.3
+            0.0,
+            0.02,
+            -5.8
           ],
-          "scale": 0.55,
-          "color": "#22d3ee"
+          "color": "#facc15",
+          "label": "overload",
+          "scale": 1.05
         }
       ],
-      "monsters": [],
-      "vfx": [
-        {
-          "type": "floating_embers",
-          "center": [
-            0.0,
-            2.5,
-            -2.0
-          ],
-          "spread": [
-            14.0,
-            8.0,
-            14.0
-          ],
-          "count": 65,
-          "color": "#38bdf8"
-        }
-      ]
+      "vfx": []
     }
   ]
 }
