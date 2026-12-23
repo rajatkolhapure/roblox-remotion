@@ -84,14 +84,14 @@ def generate_storyboard():
             loc = "CourtroomInterior"
             scene = "CourtroomInterior_Night" # triggers dramatic=true in DynamicStoryShort
 
-        # Positions:
+        # Positions and Rotations:
+        # Kael and Lyra face +Z (towards camera in well) with rotY ~ 0.08 / 0.15 so their faces & glowing eyes are directly visible!
         # Judge Sterling on elevated dais: [0.0, 0.72, -10.2], facing +Z (rotY = 0.0)
-        # Kael in center well: [0.0, 0.02, -3.8], facing -Z (rotY = 3.14)
-        # Lyra at defense desk: [-2.6, 0.02, -3.8], facing -Z/3/4 angle (rotY = 2.85)
+        # Kael in center well: [0.0, 0.02, -3.8], rotY = 0.08
+        # Lyra at defense desk: [-2.6, 0.02, -3.8], rotY = 0.15
         # Center-to-center distance between Kael & Lyra is 2.6 units (>= 2.6 unit rule)
         # Distance to Sterling is 6.4 units (zero clipping)
 
-        # Dynamic poses and expressions based on dialogue & speaker
         if spk == "kael":
             k_pose = "talk" if beat_num in [1, 6, 12, 18, 22, 36] else "point" if beat_num in [10, 25, 34] else "crossedArms"
             k_face = "smug" if beat_num in [1, 6, 10, 12, 18, 25, 36] else "calmSmile" if beat_num in [3, 15, 22, 34] else "yeah"
@@ -125,7 +125,7 @@ def generate_storyboard():
         actors = {
             "kael": {
                 "pos": [0.0, 0.02, -3.8],
-                "rotY": 3.14,
+                "rotY": 0.08,
                 "pose": k_pose,
                 "face": k_face
             },
@@ -137,7 +137,7 @@ def generate_storyboard():
             },
             "lyra": {
                 "pos": [-2.6, 0.02, -3.8],
-                "rotY": 2.85,
+                "rotY": 0.15,
                 "pose": ly_pose,
                 "face": ly_face
             }
@@ -145,63 +145,63 @@ def generate_storyboard():
 
         # Camera Framing - Interior Clamped inside CourtroomInterior bounds:
         # minX: -10.0, maxX: 10.0, minY: 0.9, maxY: 9.0, minZ: -10.8, maxZ: 11.4
-        # MANDATORY ACTIVE-SPEAKER RULE:
+        # ACTIVE-SPEAKER RULE (ENVIRONMENT-FIRST):
         if spk == "kael":
             if beat_num == 1:
-                # Direct hook shot framing Kael's confident stance in courtroom center well:
-                cam_start = {"pos": [0.55, 2.15, -1.1], "lookAt": [0.0, 1.8, -3.8], "fov": 46}
-                cam_end = {"pos": [0.35, 2.1, -1.5], "lookAt": [0.0, 1.8, -3.8], "fov": 45}
+                # Direct hook shot framing Kael's confident stance in center well:
+                cam_start = {"pos": [0.45, 1.95, 0.8], "lookAt": [0.0, 1.75, -3.8], "fov": 43}
+                cam_end = {"pos": [0.25, 1.92, 0.4], "lookAt": [0.0, 1.75, -3.8], "fov": 42}
             elif beat_num == 12:
                 # Core reveal two-shot from 3/4 angle:
-                cam_start = {"pos": [2.2, 2.3, -1.8], "lookAt": [0.0, 1.8, -4.8], "fov": 48}
-                cam_end = {"pos": [1.8, 2.25, -2.1], "lookAt": [0.0, 1.8, -4.8], "fov": 47}
-            elif beat_num in [25, 28]:
-                # Climax power shot looking up slightly at Kael as relic resonates:
-                cam_start = {"pos": [0.4, 1.9, -1.2], "lookAt": [0.0, 1.9, -3.8], "fov": 45}
-                cam_end = {"pos": [0.2, 1.85, -1.6], "lookAt": [0.0, 1.9, -3.8], "fov": 44}
+                cam_start = {"pos": [2.8, 2.4, -1.0], "lookAt": [0.0, 1.8, -4.8], "fov": 48}
+                cam_end = {"pos": [2.4, 2.35, -1.4], "lookAt": [0.0, 1.8, -4.8], "fov": 47}
+            elif beat_num in [25]:
+                # Climax power shot as relic resonates:
+                cam_start = {"pos": [0.4, 1.9, 0.5], "lookAt": [0.0, 1.85, -3.8], "fov": 43}
+                cam_end = {"pos": [0.2, 1.85, 0.1], "lookAt": [0.0, 1.85, -3.8], "fov": 42}
+            elif beat_num == 28:
+                # Celestial beam rising straight up:
+                cam_start = {"pos": [1.8, 2.3, 0.4], "lookAt": [0.0, 3.2, -5.8], "fov": 52}
+                cam_end = {"pos": [1.5, 2.35, 0.0], "lookAt": [0.0, 3.4, -5.8], "fov": 50}
             else:
                 # Clean medium shot framing Kael's face, glowing golden eyes, and uniform:
-                cam_start = {"pos": [0.5, 2.15, -1.2], "lookAt": [0.0, 1.8, -3.8], "fov": 46}
-                cam_end = {"pos": [0.25, 2.1, -1.5], "lookAt": [0.0, 1.8, -3.8], "fov": 45}
+                cam_start = {"pos": [0.4, 1.95, 0.6], "lookAt": [0.0, 1.75, -3.8], "fov": 42}
+                cam_end = {"pos": [0.2, 1.92, 0.2], "lookAt": [0.0, 1.75, -3.8], "fov": 41}
 
         elif spk == "sterling":
             if beat_num == 2:
-                # Accusation medium-wide framing Judge Sterling on dais behind bench:
-                cam_start = {"pos": [-0.5, 2.5, -6.6], "lookAt": [0.0, 2.4, -10.2], "fov": 46}
-                cam_end = {"pos": [-0.25, 2.55, -6.9], "lookAt": [0.0, 2.4, -10.2], "fov": 45}
+                # Accusation medium-wide framing Judge Sterling on dais over the mahogany bench:
+                cam_start = {"pos": [-0.35, 3.3, -5.8], "lookAt": [0.0, 2.85, -10.2], "fov": 45}
+                cam_end = {"pos": [-0.15, 3.25, -6.2], "lookAt": [0.0, 2.85, -10.2], "fov": 44}
             elif beat_num in [23, 24]:
                 # Panicked judge lunging forward:
-                cam_start = {"pos": [-0.4, 2.6, -7.2], "lookAt": [0.0, 2.3, -10.2], "fov": 44}
-                cam_end = {"pos": [-0.2, 2.55, -7.6], "lookAt": [0.0, 2.3, -10.2], "fov": 43}
+                cam_start = {"pos": [-0.3, 3.35, -6.0], "lookAt": [0.0, 2.8, -10.2], "fov": 43}
+                cam_end = {"pos": [-0.1, 3.3, -6.5], "lookAt": [0.0, 2.8, -10.2], "fov": 42}
             elif beat_num in [31, 33]:
                 # Ruined judge pleading for asylum:
-                cam_start = {"pos": [-0.5, 2.4, -7.0], "lookAt": [0.0, 2.2, -10.2], "fov": 45}
-                cam_end = {"pos": [-0.3, 2.35, -7.4], "lookAt": [0.0, 2.2, -10.2], "fov": 44}
+                cam_start = {"pos": [-0.35, 3.2, -6.4], "lookAt": [0.0, 2.75, -10.2], "fov": 44}
+                cam_end = {"pos": [-0.15, 3.15, -6.8], "lookAt": [0.0, 2.75, -10.2], "fov": 43}
             else:
-                # Standard medium shot framing Judge Sterling at judicial bench:
-                cam_start = {"pos": [-0.45, 2.5, -6.8], "lookAt": [0.0, 2.4, -10.2], "fov": 46}
-                cam_end = {"pos": [-0.25, 2.52, -7.1], "lookAt": [0.0, 2.4, -10.2], "fov": 45}
+                # Standard medium shot looking over the mahogany bench:
+                cam_start = {"pos": [-0.35, 3.25, -6.2], "lookAt": [0.0, 2.85, -10.2], "fov": 44}
+                cam_end = {"pos": [-0.15, 3.20, -6.6], "lookAt": [0.0, 2.85, -10.2], "fov": 43}
 
         else: # lyra
             if beat_num in [4, 8]:
                 # Lyra warning Kael beside the defense desk:
-                cam_start = {"pos": [-2.0, 2.05, -1.2], "lookAt": [-2.6, 1.7, -3.8], "fov": 46}
-                cam_end = {"pos": [-2.2, 2.0, -1.5], "lookAt": [-2.6, 1.7, -3.8], "fov": 45}
+                cam_start = {"pos": [-2.1, 1.95, 0.8], "lookAt": [-2.6, 1.75, -3.8], "fov": 43}
+                cam_end = {"pos": [-2.3, 1.92, 0.4], "lookAt": [-2.6, 1.75, -3.8], "fov": 42}
             elif beat_num in [13, 16]:
                 # Lyra reacting to the spinning gimbal rings:
-                cam_start = {"pos": [-1.8, 2.1, -1.3], "lookAt": [-2.4, 1.7, -4.2], "fov": 47}
-                cam_end = {"pos": [-2.0, 2.05, -1.6], "lookAt": [-2.4, 1.7, -4.2], "fov": 46}
+                cam_start = {"pos": [-1.9, 2.1, 0.4], "lookAt": [-2.2, 1.75, -4.6], "fov": 46}
+                cam_end = {"pos": [-2.1, 2.05, 0.0], "lookAt": [-2.2, 1.75, -4.6], "fov": 45}
             elif beat_num in [19, 20]:
                 # Lyra pointing up at the projected hologram:
-                cam_start = {"pos": [-1.9, 2.0, -1.2], "lookAt": [-2.6, 1.75, -3.8], "fov": 46}
-                cam_end = {"pos": [-2.1, 1.95, -1.5], "lookAt": [-2.6, 1.75, -3.8], "fov": 45}
-            elif beat_num in [32, 35]:
-                # Victorious celebration:
-                cam_start = {"pos": [-1.9, 2.05, -1.2], "lookAt": [-2.6, 1.7, -3.8], "fov": 46}
-                cam_end = {"pos": [-2.1, 2.0, -1.5], "lookAt": [-2.6, 1.7, -3.8], "fov": 45}
+                cam_start = {"pos": [-2.0, 2.0, 0.5], "lookAt": [-2.6, 1.8, -3.8], "fov": 43}
+                cam_end = {"pos": [-2.2, 1.95, 0.1], "lookAt": [-2.6, 1.8, -3.8], "fov": 42}
             else:
-                cam_start = {"pos": [-2.0, 2.05, -1.2], "lookAt": [-2.6, 1.7, -3.8], "fov": 46}
-                cam_end = {"pos": [-2.2, 2.0, -1.5], "lookAt": [-2.6, 1.7, -3.8], "fov": 45}
+                cam_start = {"pos": [-2.2, 1.95, 0.6], "lookAt": [-2.6, 1.75, -3.8], "fov": 42}
+                cam_end = {"pos": [-2.4, 1.92, 0.2], "lookAt": [-2.6, 1.75, -3.8], "fov": 41}
 
         # Scene Props for Beat:
         # Briefcase unlatched in beat 10
