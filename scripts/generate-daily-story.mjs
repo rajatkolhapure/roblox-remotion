@@ -1038,7 +1038,12 @@ STRICT RULES:
 3. Main Character ("mc") MUST be confident, happy, clever, and expressive (smug, bigSmile, yeah, calmSmile, closedSmile, laugh). Give MC "bevelStyle": "crisp" (distinct silhouette from rounded side/background characters).
    - ALWAYS alternate speakers cleanly between "mc" and "rival" (or "ally") so viewers know who is talking, and include at least 3-4 "establishingWide" 2-shots so BOTH characters are clearly seen together!
    - Keep "wearingShades": false unless the story explicitly needs sunglasses so eyes stay expressive and readable.
-4. SIMPLE, EASY ENGLISH ONLY: Short, punchy words teens say out loud. NO complex formal vocabulary.
+4. SIMPLE, EVERYDAY REAL-WORLD ENGLISH ONLY (ZERO SCI-FI JARGON):
+   - Write like a normal teenager talking out loud (5th-7th grade reading level, short clear sentences).
+   - BANNED WORDS (never use these or similar sci-fi technobabble): chrono, quantum, plasma, vortex, conduit, gimbal, polarity, velocity, calibrate, calibrated, alloy, syndicate, arrestor, damping, chassis, electromagnetic, cybernetic, nanotech, fusion, reactor, override, protocol, credits, enforcer droid.
+   - Use everyday words anyone instantly understands: phone, key, door, car, train, locker, money, cash, camera, receipt, boss, teacher, friend, lie, button, switch, secret, wire, brake.
+   - BAD: "I calibrated the plasma core to invert engine polarity into a quantum vortex."
+   - GOOD: "I grabbed my spare key, unlocked the back door, and turned off the power."
 5. CHARACTER DESIGN:
    - Define ${charIdsDesc}.
    - Every character MUST have "archetype" (${VALID_ARCHETYPES.join(', ')}), varied "outfit" (${VALID_OUTFITS.join(', ')}), "hair" (${VALID_HAIRS.join(', ')}), optional "hatPath" (${VALID_HATS.slice(0, 14).join(', ')}), and "heightScale" (0.92 to 1.08).
@@ -1163,6 +1168,15 @@ Return ONLY valid JSON matching this structure (no markdown fences):
         }
 
         const parsed = parseGeminiJson(rawText);
+        const bannedJargonRe = /\b(chrono\w*|quantum|plasma|vortex|conduit|gimbal|polarity|velocity|calibrat\w*|alloy|syndicate|arrestor|damping|chassis|electromagnetic|cybernetic|nanotech|fusion|reactor|override|protocol|enforcer droid\w*|inverse arc|credits)\b/gi;
+        const allText = [parsed?.title || '', ...(Array.isArray(parsed?.beats) ? parsed.beats.map((b) => b?.text || '') : [])].join(' ');
+        const jargonHits = [...new Set((allText.match(bannedJargonRe) || []).map((w) => w.toLowerCase()))];
+        if (jargonHits.length > 0 && attempt < maxAttemptsPerModel - 1) {
+          throw new Error(`Rejected sci-fi jargon (${jargonHits.join(', ')}) — regenerating in plain everyday English`);
+        }
+        if (jargonHits.length > 0) {
+          console.warn(`Warning: final attempt still contained jargon words: ${jargonHits.join(', ')}`);
+        }
         return buildFilesFromGenerated(parsed, genre, startLocation, options);
       } catch (err) {
         lastErr = `Gemini request/validation error for ${model}: ${err?.message || err}`;

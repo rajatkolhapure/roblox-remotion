@@ -50,6 +50,13 @@ Follow EVERY one of these rules on every single Short without exception:
    - **Mandatory ~9s + Interior Still Check**: Before running a full MP4 render, inspect a preview still at **~9s (`~frame 270`, around beat 3–4)** **plus every interior shot** to guarantee zero wall occlusion.
 9. **Always `am_adam` Helium & Slightly Fast Voice**:
    - Always synthesize narration and dialogue with Kokoro **`am_adam`**, slightly sped up and helium-pitched (`--voice am_adam --base-speed 1.02 --pitch-factor 1.35`).
+10. **PLAIN, EVERYDAY ENGLISH ONLY (NO "Chrono" / Sci-Fi Technobabble)**:
+    - Write like a real teenager talking to a friend—short, punchy, crystal-clear sentences at a **5th–7th grade reading level**.
+    - **STRICTLY BAN** made-up sci-fi jargon, fake physics, and overly dramatic futuristic words: `chrono`, `quantum`, `plasma`, `vortex`, `conduit`, `gimbal`, `polarity`, `velocity`, `calibrated`, `alloy`, `syndicate`, `arrestor`, `damping`, `chassis`, `electromagnetic`, `cybernetic`, `nanotech`, `fusion`, `reactor`, `override`, `inverse arc`, `credits`, `enforcer droids`, `protocol`, `matrix`.
+    - **Default to grounded, relatable real-world plots** (school drama, fake friends, strict bosses, bullies, leaked texts, rich snobs, stolen credit, pranks, secrets).
+    - *BAD*: `"Behold the experimental Plasma Breaker Core, fully calibrated to invert engine polarity into a reverse quantum vortex."`
+    - *GOOD*: `"I pulled out a pocket battery, plugged it into the train wires, and hit the brakes."`
+    - Even if a story uses a fantasy/superpower twist, keep every single noun and explanation dead simple (like `red eyes`, `gold key`, `giant worm`, `fire`, `rain`, `haystack`, `needle`).
 
 ---
 
