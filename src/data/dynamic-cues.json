@@ -1,8 +1,8 @@
 {
   "fps": 30,
   "sampleRate": 24000,
-  "durationInSeconds": 131.662,
-  "durationInFrames": 3950,
+  "durationInSeconds": 130.467,
+  "durationInFrames": 3915,
   "voiceStyle": "am_adam_helium",
   "voice": "am_adam",
   "baseSpeed": 0.94,
@@ -12,1710 +12,1706 @@
       "id": "beat_1",
       "scene": "hook",
       "speaker": "kael",
-      "text": "Conductor Knox locked the Midnight Express and laughed in my face.",
+      "text": "Judge Sterling slammed his gavel and demanded my immediate expulsion.",
       "startFrame": 6,
-      "endFrame": 89,
+      "endFrame": 106,
       "startSec": 0.2,
-      "endSec": 2.953
+      "endSec": 3.534
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "knox",
-      "text": "This four-hundred-mile-an-hour bullet train is on a runaway collision course!",
-      "startFrame": 93,
-      "endFrame": 202,
-      "startSec": 3.113,
-      "endSec": 6.741
+      "speaker": "sterling",
+      "text": "Student Kael, you are caught red-handed stealing the sacred Chrono Verdict Core!",
+      "startFrame": 111,
+      "endFrame": 217,
+      "startSec": 3.695,
+      "endSec": 7.249
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "knox",
-      "text": "Every manual override switch in this locomotive is welded with diamond alloy!",
-      "startFrame": 207,
-      "endFrame": 331,
-      "startSec": 6.901,
-      "endSec": 11.041
+      "speaker": "kael",
+      "text": "I stood in the center of the grand municipal courtroom, completely unbothered.",
+      "startFrame": 222,
+      "endFrame": 329,
+      "startSec": 7.409,
+      "endSec": 10.955
     },
     {
       "id": "beat_4",
       "scene": "hook",
-      "speaker": "sora",
-      "text": "Kael, look at the route monitor! We are rocketing toward the canyon terminal!",
-      "startFrame": 336,
-      "endFrame": 428,
-      "startSec": 11.201,
-      "endSec": 14.259
+      "speaker": "lyra",
+      "text": "Kael, look at the judicial bench! Sterling forged sixty counts of contraband!",
+      "startFrame": 333,
+      "endFrame": 440,
+      "startSec": 11.115,
+      "endSec": 14.664
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "kael",
-      "text": "Relax, Sora. Knox forgot who engineered this train's magnetic power grid.",
-      "startFrame": 433,
-      "endFrame": 540,
-      "startSec": 14.419,
-      "endSec": 17.999
+      "speaker": "sterling",
+      "text": "Surrender your academy insignia, or my armored bailiffs will lock you in chains!",
+      "startFrame": 445,
+      "endFrame": 564,
+      "startSec": 14.824,
+      "endSec": 18.803
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "knox",
-      "text": "Keep dreaming, academy boy! The syndicate wired me twenty million credits!",
-      "startFrame": 545,
-      "endFrame": 658,
-      "startSec": 18.159,
-      "endSec": 21.928
+      "speaker": "kael",
+      "text": "Chains? You should have read subsection four of the Imperial Charter, Judge.",
+      "startFrame": 569,
+      "endFrame": 662,
+      "startSec": 18.963,
+      "endSec": 22.076
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "speaker": "knox",
-      "text": "I am jumping into the escape pod and leaving you to vaporize!",
-      "startFrame": 663,
-      "endFrame": 756,
-      "startSec": 22.088,
-      "endSec": 25.197
+      "speaker": "sterling",
+      "text": "Silence! No academy student outranks the High Magistrate of the Central Tribunal!",
+      "startFrame": 667,
+      "endFrame": 788,
+      "startSec": 22.236,
+      "endSec": 26.283
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "sora",
-      "text": "The emergency brake levers are completely severed from the master console!",
-      "startFrame": 761,
-      "endFrame": 858,
-      "startSec": 25.357,
-      "endSec": 28.612
+      "speaker": "lyra",
+      "text": "His armored bailiffs are sealing the heavy brass exit doors right now!",
+      "startFrame": 793,
+      "endFrame": 884,
+      "startSec": 26.443,
+      "endSec": 29.479
     },
     {
       "id": "beat_9",
       "scene": "escalation",
-      "speaker": "kael",
-      "text": "Manual brake levers are for amateurs. Step back and give me room.",
-      "startFrame": 863,
-      "endFrame": 952,
-      "startSec": 28.772,
-      "endSec": 31.723
+      "speaker": "sterling",
+      "text": "Hand over the contraband! A common prodigy has no right to celestial relics!",
+      "startFrame": 889,
+      "endFrame": 1010,
+      "startSec": 29.639,
+      "endSec": 33.659
     },
     {
       "id": "beat_10",
       "scene": "escalation",
       "speaker": "kael",
-      "text": "I unlatched my reinforced titanium case right in the center aisle.",
-      "startFrame": 956,
-      "endFrame": 1055,
-      "startSec": 31.883,
-      "endSec": 35.164
+      "text": "I unlatched my reinforced silver briefcase directly in the center aisle.",
+      "startFrame": 1015,
+      "endFrame": 1113,
+      "startSec": 33.819,
+      "endSec": 37.097
     },
     {
       "id": "beat_11",
       "scene": "escalation",
-      "speaker": "knox",
-      "text": "What is inside that metal box? You cannot patch severed brake lines!",
-      "startFrame": 1060,
-      "endFrame": 1164,
-      "startSec": 35.324,
-      "endSec": 38.786
+      "speaker": "sterling",
+      "text": "What is that glowing apparatus? That toy cannot override my municipal seal!",
+      "startFrame": 1118,
+      "endFrame": 1231,
+      "startSec": 37.257,
+      "endSec": 41.045
     },
     {
       "id": "beat_12",
       "scene": "escalation",
       "speaker": "kael",
-      "text": "Behold the experimental Plasma Breaker Core, fully calibrated and primed.",
-      "startFrame": 1168,
-      "endFrame": 1279,
-      "startSec": 38.946,
-      "endSec": 42.626
+      "text": "This is not an override, Sterling. This is the authentic Chrono Verdict Core.",
+      "startFrame": 1236,
+      "endFrame": 1345,
+      "startSec": 41.205,
+      "endSec": 44.821
     },
     {
       "id": "beat_13",
       "scene": "escalation",
-      "speaker": "sora",
-      "text": "Woah! That tri-ring fusion core radiates pure electromagnetic power!",
-      "startFrame": 1284,
-      "endFrame": 1377,
-      "startSec": 42.786,
-      "endSec": 45.901
+      "speaker": "lyra",
+      "text": "Woah! Look at the counter-rotating celestial gimbal rings locking into place!",
+      "startFrame": 1349,
+      "endFrame": 1445,
+      "startSec": 44.981,
+      "endSec": 48.177
     },
     {
       "id": "beat_14",
-      "scene": "confrontation",
-      "speaker": "knox",
-      "text": "Security enforcer droids, seize that reactor before he touches the floor conduit!",
-      "startFrame": 1382,
-      "endFrame": 1506,
-      "startSec": 46.061,
-      "endSec": 50.215
+      "scene": "escalation",
+      "speaker": "sterling",
+      "text": "Guards, seize that unauthorized contraption before it synchronizes!",
+      "startFrame": 1450,
+      "endFrame": 1547,
+      "startSec": 48.337,
+      "endSec": 51.577
     },
     {
       "id": "beat_15",
-      "scene": "confrontation",
-      "speaker": "sora",
-      "text": "Kael, watch out! Heavy shock baton droids are storming the aisle!",
-      "startFrame": 1511,
-      "endFrame": 1601,
-      "startSec": 50.375,
-      "endSec": 53.359
+      "scene": "escalation",
+      "speaker": "kael",
+      "text": "The core pulsed with blinding gold energy, throwing the bailiffs backward.",
+      "startFrame": 1552,
+      "endFrame": 1650,
+      "startSec": 51.737,
+      "endSec": 55.01
     },
     {
       "id": "beat_16",
-      "scene": "confrontation",
-      "speaker": "kael",
-      "text": "A standard rail droid cannot withstand thirty thousand volts of inverse arc.",
-      "startFrame": 1606,
-      "endFrame": 1708,
-      "startSec": 53.519,
-      "endSec": 56.93
+      "scene": "escalation",
+      "speaker": "lyra",
+      "text": "The entire courtroom floor is lighting up with celestial judgment runes!",
+      "startFrame": 1655,
+      "endFrame": 1749,
+      "startSec": 55.17,
+      "endSec": 58.306
     },
     {
       "id": "beat_17",
       "scene": "confrontation",
-      "speaker": "kael",
-      "text": "I activated the outer magnetic gimbal rings with a single touch.",
-      "startFrame": 1713,
-      "endFrame": 1804,
-      "startSec": 57.09,
-      "endSec": 60.121
+      "speaker": "sterling",
+      "text": "This is illegal interference! I am the supreme law of this academy district!",
+      "startFrame": 1754,
+      "endFrame": 1867,
+      "startSec": 58.466,
+      "endSec": 62.223
     },
     {
       "id": "beat_18",
       "scene": "confrontation",
-      "speaker": "sora",
-      "text": "The entire carriage ceiling is glowing electric cyan!",
-      "startFrame": 1808,
-      "endFrame": 1883,
-      "startSec": 60.281,
-      "endSec": 62.777
+      "speaker": "kael",
+      "text": "Then explain why the core is projecting your secret encrypted ledger, Sterling.",
+      "startFrame": 1871,
+      "endFrame": 1977,
+      "startSec": 62.383,
+      "endSec": 65.9
     },
     {
       "id": "beat_19",
       "scene": "confrontation",
-      "speaker": "knox",
-      "text": "Fire shock charges immediately! Do not let him bridge the primary circuit!",
-      "startFrame": 1888,
-      "endFrame": 1996,
-      "startSec": 62.937,
-      "endSec": 66.531
+      "speaker": "lyra",
+      "text": "Look at the holographic projection beaming above the magistrate's dais!",
+      "startFrame": 1982,
+      "endFrame": 2071,
+      "startSec": 66.06,
+      "endSec": 69.036
     },
     {
       "id": "beat_20",
       "scene": "confrontation",
-      "speaker": "kael",
-      "text": "Sora, hold onto the safety handrail and brace for reverse velocity.",
-      "startFrame": 2001,
-      "endFrame": 2100,
-      "startSec": 66.691,
-      "endSec": 69.995
+      "speaker": "lyra",
+      "text": "Sterling took fifty million credits from the shadow syndicate to frame Kael!",
+      "startFrame": 2076,
+      "endFrame": 2172,
+      "startSec": 69.196,
+      "endSec": 72.406
     },
     {
       "id": "beat_21",
-      "scene": "climax",
-      "speaker": "kael",
-      "text": "I slammed the Plasma Breaker directly into the main track conduit!",
-      "startFrame": 2105,
-      "endFrame": 2192,
-      "startSec": 70.155,
-      "endSec": 73.06
+      "scene": "confrontation",
+      "speaker": "sterling",
+      "text": "Those records are forged lies! Shut that accursed relic down immediately!",
+      "startFrame": 2177,
+      "endFrame": 2289,
+      "startSec": 72.566,
+      "endSec": 76.293
     },
     {
       "id": "beat_22",
-      "scene": "climax",
-      "speaker": "sora",
-      "text": "Blinding electromagnetic lightning is ripping across the outside windows!",
-      "startFrame": 2197,
-      "endFrame": 2301,
-      "startSec": 73.22,
-      "endSec": 76.717
+      "scene": "confrontation",
+      "speaker": "kael",
+      "text": "The Chrono Core cannot lie. It records every frequency spoken in this hall.",
+      "startFrame": 2294,
+      "endFrame": 2406,
+      "startSec": 76.453,
+      "endSec": 80.196
     },
     {
       "id": "beat_23",
-      "scene": "climax",
-      "speaker": "knox",
-      "text": "My ignition console just fried! What happened to the throttle controls?!",
-      "startFrame": 2306,
-      "endFrame": 2417,
-      "startSec": 76.877,
-      "endSec": 80.564
+      "scene": "confrontation",
+      "speaker": "sterling",
+      "text": "I will smash that glowing machine into scrap metal with my own hands!",
+      "startFrame": 2411,
+      "endFrame": 2509,
+      "startSec": 80.356,
+      "endSec": 83.621
     },
     {
       "id": "beat_24",
-      "scene": "climax",
+      "scene": "confrontation",
       "speaker": "kael",
-      "text": "The engine polarity is inverted into a massive reverse quantum vortex.",
-      "startFrame": 2422,
-      "endFrame": 2530,
-      "startSec": 80.724,
-      "endSec": 84.317
+      "text": "Sterling lunged across his mahogany bench in complete, unhinged panic.",
+      "startFrame": 2513,
+      "endFrame": 2622,
+      "startSec": 83.781,
+      "endSec": 87.388
     },
     {
       "id": "beat_25",
       "scene": "climax",
       "speaker": "kael",
-      "text": "The express train shattered the tunnel barrier and surged into the neon sky terminal!",
-      "startFrame": 2534,
-      "endFrame": 2646,
-      "startSec": 84.477,
-      "endSec": 88.21
+      "text": "I snapped my fingers and triggered the relic's maximum verdict resonance.",
+      "startFrame": 2626,
+      "endFrame": 2726,
+      "startSec": 87.548,
+      "endSec": 90.858
     },
     {
       "id": "beat_26",
       "scene": "climax",
-      "speaker": "sora",
-      "text": "Look at the terminal platform ahead! The magnetic arrestor rails are deploying!",
-      "startFrame": 2651,
-      "endFrame": 2754,
-      "startSec": 88.37,
-      "endSec": 91.803
+      "speaker": "lyra",
+      "text": "The golden balance scales are swinging into absolute, divine equilibrium!",
+      "startFrame": 2731,
+      "endFrame": 2831,
+      "startSec": 91.018,
+      "endSec": 94.357
     },
     {
       "id": "beat_27",
       "scene": "climax",
-      "speaker": "knox",
-      "text": "We are approaching at fatal speed! Those arrestor clamps will tear us in half!",
-      "startFrame": 2759,
-      "endFrame": 2874,
-      "startSec": 91.963,
-      "endSec": 95.793
+      "speaker": "sterling",
+      "text": "No! My judicial badge is disintegrating into worthless ash!",
+      "startFrame": 2836,
+      "endFrame": 2924,
+      "startSec": 94.517,
+      "endSec": 97.475
     },
     {
       "id": "beat_28",
       "scene": "climax",
       "speaker": "kael",
-      "text": "Not with my plasma damping field shielding the entire hull chassis.",
-      "startFrame": 2879,
-      "endFrame": 2972,
-      "startSec": 95.953,
-      "endSec": 99.082
+      "text": "The central spire unleashed a soaring beam of celestial justice straight through the roof.",
+      "startFrame": 2929,
+      "endFrame": 3038,
+      "startSec": 97.635,
+      "endSec": 101.265
     },
     {
       "id": "beat_29",
-      "scene": "reversal",
-      "speaker": "kael",
-      "text": "Massive kinetic clamps locked onto the glowing rails with thunderous force.",
-      "startFrame": 2977,
-      "endFrame": 3076,
-      "startSec": 99.242,
-      "endSec": 102.517
+      "scene": "climax",
+      "speaker": "lyra",
+      "text": "The High Grand Inquisitor's emblem is manifesting above the tribunal!",
+      "startFrame": 3043,
+      "endFrame": 3138,
+      "startSec": 101.425,
+      "endSec": 104.609
     },
     {
       "id": "beat_30",
-      "scene": "reversal",
-      "speaker": "sora",
-      "text": "The speedometer dropped from four hundred straight to zero in two seconds!",
-      "startFrame": 3080,
-      "endFrame": 3169,
-      "startSec": 102.677,
-      "endSec": 105.623
+      "scene": "climax",
+      "speaker": "kael",
+      "text": "The Grand Inquisitor's imperial decree echoed across every speaker in the city.",
+      "startFrame": 3143,
+      "endFrame": 3257,
+      "startSec": 104.769,
+      "endSec": 108.557
     },
     {
       "id": "beat_31",
-      "scene": "reversal",
-      "speaker": "knox",
-      "text": "We stopped?! How did a student survive a four-hundred-mile terminal crash?!",
-      "startFrame": 3173,
-      "endFrame": 3275,
-      "startSec": 105.783,
-      "endSec": 109.179
+      "scene": "finale",
+      "speaker": "sterling",
+      "text": "Inquisitor, wait! This student hacked my terminal! Grant me asylum!",
+      "startFrame": 3262,
+      "endFrame": 3355,
+      "startSec": 108.717,
+      "endSec": 111.833
     },
     {
       "id": "beat_32",
-      "scene": "reversal",
-      "speaker": "kael",
-      "text": "Because real engineers calculate emergency friction before stepping on board.",
-      "startFrame": 3280,
-      "endFrame": 3388,
-      "startSec": 109.339,
-      "endSec": 112.921
+      "scene": "finale",
+      "speaker": "lyra",
+      "text": "Your full confession was broadcast to sixty million citizens across the capital!",
+      "startFrame": 3360,
+      "endFrame": 3462,
+      "startSec": 111.993,
+      "endSec": 115.408
     },
     {
       "id": "beat_33",
       "scene": "finale",
-      "speaker": "knox",
-      "text": "No matter! My syndicate escape pod is ready on the lower deck!",
-      "startFrame": 3392,
-      "endFrame": 3482,
-      "startSec": 113.081,
-      "endSec": 116.062
+      "speaker": "sterling",
+      "text": "My prestige, my fortune, my entire empire is completely destroyed!",
+      "startFrame": 3467,
+      "endFrame": 3580,
+      "startSec": 115.568,
+      "endSec": 119.317
     },
     {
       "id": "beat_34",
       "scene": "finale",
       "speaker": "kael",
-      "text": "Check your encrypted radio, Knox. I redirected your live audio to Dispatch.",
-      "startFrame": 3487,
-      "endFrame": 3601,
-      "startSec": 116.222,
-      "endSec": 120.043
+      "text": "The Chief Bailiff stepped forward and locked heavy tungsten cuffs on Sterling's wrists.",
+      "startFrame": 3584,
+      "endFrame": 3693,
+      "startSec": 119.477,
+      "endSec": 123.113
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "sora",
-      "text": "The Rail Transit Marshals have already locked down every terminal exit!",
-      "startFrame": 3606,
-      "endFrame": 3701,
-      "startSec": 120.203,
-      "endSec": 123.354
+      "speaker": "lyra",
+      "text": "Student Kael, you just dismantled the most corrupt tribunal in academy history.",
+      "startFrame": 3698,
+      "endFrame": 3799,
+      "startSec": 123.273,
+      "endSec": 126.623
     },
     {
       "id": "beat_36",
       "scene": "finale",
-      "speaker": "knox",
-      "text": "Wait! I have twenty million credits! We can split the bounty fifty-fifty!",
-      "startFrame": 3705,
-      "endFrame": 3810,
-      "startSec": 123.514,
-      "endSec": 127.012
-    },
-    {
-      "id": "beat_37",
-      "scene": "finale",
       "speaker": "kael",
-      "text": "Thanks for the express ride, Knox. Maximum security is your next stop.",
-      "startFrame": 3815,
-      "endFrame": 3920,
-      "startSec": 127.172,
-      "endSec": 130.652
+      "text": "Case dismissed, Sterling. Don't forget to pay your court fees.",
+      "startFrame": 3803,
+      "endFrame": 3884,
+      "startSec": 126.783,
+      "endSec": 129.457
     }
   ],
   "captions": [
     {
-      "text": "Conductor Knox",
+      "text": "Judge Sterling",
       "startFrame": 6,
-      "endFrame": 25,
+      "endFrame": 28,
       "highlight": false
     },
     {
-      "text": "locked the",
-      "startFrame": 25,
-      "endFrame": 38,
+      "text": "slammed his",
+      "startFrame": 28,
+      "endFrame": 44,
       "highlight": false
     },
     {
-      "text": "Midnight",
-      "startFrame": 38,
-      "endFrame": 50,
+      "text": "gavel and",
+      "startFrame": 44,
+      "endFrame": 58,
       "highlight": false
     },
     {
-      "text": "Express and",
-      "startFrame": 50,
-      "endFrame": 65,
+      "text": "demanded my",
+      "startFrame": 58,
+      "endFrame": 74,
       "highlight": false
     },
     {
-      "text": "laughed in",
-      "startFrame": 65,
-      "endFrame": 78,
-      "highlight": false
-    },
-    {
-      "text": "my face.",
-      "startFrame": 78,
+      "text": "immediate",
+      "startFrame": 74,
       "endFrame": 89,
       "highlight": false
     },
     {
-      "text": "This",
-      "startFrame": 93,
-      "endFrame": 100,
+      "text": "expulsion.",
+      "startFrame": 89,
+      "endFrame": 106,
       "highlight": false
     },
     {
-      "text": "four-hundred-mile-an-hour",
-      "startFrame": 100,
-      "endFrame": 140,
+      "text": "Student Kael,",
+      "startFrame": 111,
+      "endFrame": 129,
       "highlight": false
     },
     {
-      "text": "bullet train",
-      "startFrame": 140,
-      "endFrame": 157,
+      "text": "you are",
+      "startFrame": 129,
+      "endFrame": 139,
       "highlight": false
     },
     {
-      "text": "is on a",
-      "startFrame": 157,
-      "endFrame": 165,
+      "text": "caught",
+      "startFrame": 139,
+      "endFrame": 148,
       "highlight": false
     },
     {
-      "text": "runaway",
-      "startFrame": 165,
-      "endFrame": 177,
+      "text": "red-handed",
+      "startFrame": 148,
+      "endFrame": 163,
       "highlight": false
     },
     {
-      "text": "collision",
-      "startFrame": 177,
-      "endFrame": 191,
+      "text": "stealing the",
+      "startFrame": 163,
+      "endFrame": 180,
       "highlight": false
     },
     {
-      "text": "course!",
-      "startFrame": 191,
-      "endFrame": 202,
+      "text": "sacred Chrono",
+      "startFrame": 180,
+      "endFrame": 199,
       "highlight": false
     },
     {
-      "text": "Every manual",
-      "startFrame": 207,
-      "endFrame": 228,
+      "text": "Verdict Core!",
+      "startFrame": 199,
+      "endFrame": 217,
       "highlight": false
     },
     {
-      "text": "override switch",
-      "startFrame": 228,
-      "endFrame": 254,
+      "text": "I stood",
+      "startFrame": 222,
+      "endFrame": 232,
       "highlight": false
     },
     {
-      "text": "in this",
-      "startFrame": 254,
+      "text": "in the center",
+      "startFrame": 232,
+      "endFrame": 249,
+      "highlight": false
+    },
+    {
+      "text": "of the grand",
+      "startFrame": 249,
       "endFrame": 265,
       "highlight": false
     },
     {
-      "text": "locomotive is",
+      "text": "municipal",
       "startFrame": 265,
-      "endFrame": 288,
+      "endFrame": 279,
       "highlight": false
     },
     {
-      "text": "welded with",
-      "startFrame": 288,
-      "endFrame": 307,
+      "text": "courtroom,",
+      "startFrame": 279,
+      "endFrame": 295,
       "highlight": false
     },
     {
-      "text": "diamond alloy!",
-      "startFrame": 307,
-      "endFrame": 331,
+      "text": "completely",
+      "startFrame": 295,
+      "endFrame": 311,
+      "highlight": false
+    },
+    {
+      "text": "unbothered.",
+      "startFrame": 311,
+      "endFrame": 329,
       "highlight": false
     },
     {
       "text": "Kael, look",
-      "startFrame": 336,
-      "endFrame": 349,
+      "startFrame": 333,
+      "endFrame": 348,
       "highlight": false
     },
     {
-      "text": "at the route",
-      "startFrame": 349,
-      "endFrame": 363,
+      "text": "at the judicial",
+      "startFrame": 348,
+      "endFrame": 369,
       "highlight": false
     },
     {
-      "text": "monitor! We",
-      "startFrame": 363,
-      "endFrame": 377,
+      "text": "bench! Sterling",
+      "startFrame": 369,
+      "endFrame": 392,
       "highlight": false
     },
     {
-      "text": "are rocketing",
-      "startFrame": 377,
-      "endFrame": 394,
+      "text": "forged sixty",
+      "startFrame": 392,
+      "endFrame": 409,
       "highlight": false
     },
     {
-      "text": "toward the",
-      "startFrame": 394,
-      "endFrame": 407,
+      "text": "counts of",
+      "startFrame": 409,
+      "endFrame": 422,
       "highlight": false
     },
     {
-      "text": "canyon",
-      "startFrame": 407,
-      "endFrame": 415,
+      "text": "contraband!",
+      "startFrame": 422,
+      "endFrame": 440,
       "highlight": false
     },
     {
-      "text": "terminal!",
-      "startFrame": 415,
-      "endFrame": 428,
-      "highlight": false
-    },
-    {
-      "text": "Relax, Sora.",
-      "startFrame": 433,
-      "endFrame": 451,
-      "highlight": false
-    },
-    {
-      "text": "Knox forgot",
-      "startFrame": 451,
+      "text": "Surrender your",
+      "startFrame": 445,
       "endFrame": 468,
       "highlight": false
     },
     {
-      "text": "who engineered",
+      "text": "academy",
       "startFrame": 468,
-      "endFrame": 491,
+      "endFrame": 480,
       "highlight": false
     },
     {
-      "text": "this train's",
-      "startFrame": 491,
-      "endFrame": 509,
+      "text": "insignia, or",
+      "startFrame": 480,
+      "endFrame": 499,
       "highlight": false
     },
     {
-      "text": "magnetic power",
-      "startFrame": 509,
-      "endFrame": 531,
+      "text": "my armored",
+      "startFrame": 499,
+      "endFrame": 515,
       "highlight": false
     },
     {
-      "text": "grid.",
-      "startFrame": 531,
-      "endFrame": 540,
+      "text": "bailiffs will",
+      "startFrame": 515,
+      "endFrame": 536,
       "highlight": false
     },
     {
-      "text": "Keep dreaming,",
-      "startFrame": 545,
-      "endFrame": 568,
+      "text": "lock you",
+      "startFrame": 536,
+      "endFrame": 548,
       "highlight": false
     },
     {
-      "text": "academy boy!",
-      "startFrame": 568,
-      "endFrame": 587,
+      "text": "in chains!",
+      "startFrame": 548,
+      "endFrame": 564,
       "highlight": false
     },
     {
-      "text": "The syndicate",
-      "startFrame": 587,
-      "endFrame": 608,
+      "text": "Chains? You",
+      "startFrame": 569,
+      "endFrame": 583,
       "highlight": false
     },
     {
-      "text": "wired me",
-      "startFrame": 608,
-      "endFrame": 621,
+      "text": "should have",
+      "startFrame": 583,
+      "endFrame": 598,
       "highlight": false
     },
     {
-      "text": "twenty million",
-      "startFrame": 621,
-      "endFrame": 644,
+      "text": "read subsection",
+      "startFrame": 598,
+      "endFrame": 618,
       "highlight": false
     },
     {
-      "text": "credits!",
-      "startFrame": 644,
-      "endFrame": 658,
+      "text": "four of",
+      "startFrame": 618,
+      "endFrame": 626,
       "highlight": false
     },
     {
-      "text": "I am",
-      "startFrame": 663,
-      "endFrame": 668,
+      "text": "the Imperial",
+      "startFrame": 626,
+      "endFrame": 642,
       "highlight": false
     },
     {
-      "text": "jumping into",
-      "startFrame": 668,
-      "endFrame": 689,
+      "text": "Charter, Judge.",
+      "startFrame": 642,
+      "endFrame": 662,
       "highlight": false
     },
     {
-      "text": "the escape pod",
-      "startFrame": 689,
-      "endFrame": 711,
+      "text": "Silence! No",
+      "startFrame": 667,
+      "endFrame": 684,
       "highlight": false
     },
     {
-      "text": "and leaving you",
-      "startFrame": 711,
-      "endFrame": 735,
+      "text": "academy student",
+      "startFrame": 684,
+      "endFrame": 709,
       "highlight": false
     },
     {
-      "text": "to vaporize!",
-      "startFrame": 735,
-      "endFrame": 756,
+      "text": "outranks the",
+      "startFrame": 709,
+      "endFrame": 728,
       "highlight": false
     },
     {
-      "text": "The emergency",
-      "startFrame": 761,
-      "endFrame": 779,
+      "text": "High Magistrate",
+      "startFrame": 728,
+      "endFrame": 752,
       "highlight": false
     },
     {
-      "text": "brake levers",
-      "startFrame": 779,
-      "endFrame": 796,
+      "text": "of the Central",
+      "startFrame": 752,
+      "endFrame": 773,
       "highlight": false
     },
     {
-      "text": "are completely",
-      "startFrame": 796,
-      "endFrame": 816,
+      "text": "Tribunal!",
+      "startFrame": 773,
+      "endFrame": 788,
       "highlight": false
     },
     {
-      "text": "severed from",
-      "startFrame": 816,
-      "endFrame": 832,
+      "text": "His armored",
+      "startFrame": 793,
+      "endFrame": 809,
       "highlight": false
     },
     {
-      "text": "the master",
-      "startFrame": 832,
-      "endFrame": 846,
+      "text": "bailiffs are",
+      "startFrame": 809,
+      "endFrame": 826,
       "highlight": false
     },
     {
-      "text": "console!",
-      "startFrame": 846,
-      "endFrame": 858,
+      "text": "sealing the",
+      "startFrame": 826,
+      "endFrame": 841,
       "highlight": false
     },
     {
-      "text": "Manual brake",
-      "startFrame": 863,
-      "endFrame": 881,
+      "text": "heavy brass",
+      "startFrame": 841,
+      "endFrame": 857,
       "highlight": false
     },
     {
-      "text": "levers are",
-      "startFrame": 881,
-      "endFrame": 896,
+      "text": "exit doors",
+      "startFrame": 857,
+      "endFrame": 870,
       "highlight": false
     },
     {
-      "text": "for amateurs.",
-      "startFrame": 896,
-      "endFrame": 916,
+      "text": "right now!",
+      "startFrame": 870,
+      "endFrame": 884,
       "highlight": false
     },
     {
-      "text": "Step back",
-      "startFrame": 916,
-      "endFrame": 929,
+      "text": "Hand over",
+      "startFrame": 889,
+      "endFrame": 904,
       "highlight": false
     },
     {
-      "text": "and give me",
-      "startFrame": 929,
-      "endFrame": 943,
+      "text": "the contraband! A",
+      "startFrame": 904,
+      "endFrame": 933,
       "highlight": false
     },
     {
-      "text": "room.",
-      "startFrame": 943,
-      "endFrame": 952,
+      "text": "common prodigy",
+      "startFrame": 933,
+      "endFrame": 957,
+      "highlight": false
+    },
+    {
+      "text": "has no",
+      "startFrame": 957,
+      "endFrame": 966,
+      "highlight": false
+    },
+    {
+      "text": "right to",
+      "startFrame": 966,
+      "endFrame": 980,
+      "highlight": false
+    },
+    {
+      "text": "celestial",
+      "startFrame": 980,
+      "endFrame": 997,
+      "highlight": false
+    },
+    {
+      "text": "relics!",
+      "startFrame": 997,
+      "endFrame": 1010,
       "highlight": false
     },
     {
       "text": "I unlatched",
-      "startFrame": 956,
-      "endFrame": 974,
+      "startFrame": 1015,
+      "endFrame": 1030,
       "highlight": false
     },
     {
       "text": "my reinforced",
-      "startFrame": 974,
-      "endFrame": 995,
+      "startFrame": 1030,
+      "endFrame": 1049,
       "highlight": false
     },
     {
-      "text": "titanium case",
-      "startFrame": 995,
-      "endFrame": 1016,
+      "text": "silver",
+      "startFrame": 1049,
+      "endFrame": 1059,
       "highlight": false
     },
     {
-      "text": "right in",
-      "startFrame": 1016,
-      "endFrame": 1029,
+      "text": "briefcase",
+      "startFrame": 1059,
+      "endFrame": 1073,
       "highlight": false
     },
     {
-      "text": "the center aisle.",
-      "startFrame": 1029,
-      "endFrame": 1055,
-      "highlight": false
-    },
-    {
-      "text": "What is",
-      "startFrame": 1060,
-      "endFrame": 1071,
-      "highlight": false
-    },
-    {
-      "text": "inside that",
-      "startFrame": 1071,
+      "text": "directly in",
+      "startFrame": 1073,
       "endFrame": 1089,
       "highlight": false
     },
     {
-      "text": "metal box?",
+      "text": "the center aisle.",
       "startFrame": 1089,
-      "endFrame": 1105,
+      "endFrame": 1113,
       "highlight": false
     },
     {
-      "text": "You cannot",
-      "startFrame": 1105,
-      "endFrame": 1122,
+      "text": "What is",
+      "startFrame": 1118,
+      "endFrame": 1128,
       "highlight": false
     },
     {
-      "text": "patch severed",
-      "startFrame": 1122,
-      "endFrame": 1144,
+      "text": "that glowing",
+      "startFrame": 1128,
+      "endFrame": 1148,
       "highlight": false
     },
     {
-      "text": "brake lines!",
-      "startFrame": 1144,
-      "endFrame": 1164,
+      "text": "apparatus? That",
+      "startFrame": 1148,
+      "endFrame": 1173,
       "highlight": false
     },
     {
-      "text": "Behold the",
-      "startFrame": 1168,
-      "endFrame": 1184,
+      "text": "toy cannot",
+      "startFrame": 1173,
+      "endFrame": 1189,
       "highlight": false
     },
     {
-      "text": "experimental",
-      "startFrame": 1184,
-      "endFrame": 1205,
+      "text": "override my",
+      "startFrame": 1189,
+      "endFrame": 1206,
       "highlight": false
     },
     {
-      "text": "Plasma Breaker",
-      "startFrame": 1205,
-      "endFrame": 1227,
+      "text": "municipal seal!",
+      "startFrame": 1206,
+      "endFrame": 1231,
       "highlight": false
     },
     {
-      "text": "Core, fully",
-      "startFrame": 1227,
-      "endFrame": 1244,
+      "text": "This is",
+      "startFrame": 1236,
+      "endFrame": 1246,
       "highlight": false
     },
     {
-      "text": "calibrated and",
-      "startFrame": 1244,
-      "endFrame": 1267,
+      "text": "not an override,",
+      "startFrame": 1246,
+      "endFrame": 1270,
       "highlight": false
     },
     {
-      "text": "primed.",
-      "startFrame": 1267,
-      "endFrame": 1279,
+      "text": "Sterling. This",
+      "startFrame": 1270,
+      "endFrame": 1291,
       "highlight": false
     },
     {
-      "text": "Woah! That",
-      "startFrame": 1284,
-      "endFrame": 1298,
+      "text": "is the authentic",
+      "startFrame": 1291,
+      "endFrame": 1315,
       "highlight": false
     },
     {
-      "text": "tri-ring fusion",
-      "startFrame": 1298,
-      "endFrame": 1319,
+      "text": "Chrono Verdict",
+      "startFrame": 1315,
+      "endFrame": 1336,
       "highlight": false
     },
     {
-      "text": "core radiates",
-      "startFrame": 1319,
-      "endFrame": 1338,
+      "text": "Core.",
+      "startFrame": 1336,
+      "endFrame": 1345,
       "highlight": false
     },
     {
-      "text": "pure",
-      "startFrame": 1338,
-      "endFrame": 1344,
+      "text": "Woah! Look",
+      "startFrame": 1349,
+      "endFrame": 1362,
       "highlight": false
     },
     {
-      "text": "electromagnetic",
-      "startFrame": 1344,
-      "endFrame": 1368,
+      "text": "at the",
+      "startFrame": 1362,
+      "endFrame": 1369,
       "highlight": false
     },
     {
-      "text": "power!",
-      "startFrame": 1368,
-      "endFrame": 1377,
+      "text": "counter-rotating",
+      "startFrame": 1369,
+      "endFrame": 1392,
       "highlight": false
     },
     {
-      "text": "Security",
-      "startFrame": 1382,
-      "endFrame": 1396,
+      "text": "celestial",
+      "startFrame": 1392,
+      "endFrame": 1405,
       "highlight": false
     },
     {
-      "text": "enforcer",
-      "startFrame": 1396,
-      "endFrame": 1410,
+      "text": "gimbal rings",
+      "startFrame": 1405,
+      "endFrame": 1421,
       "highlight": false
     },
     {
-      "text": "droids, seize",
-      "startFrame": 1410,
-      "endFrame": 1432,
+      "text": "locking into",
+      "startFrame": 1421,
+      "endFrame": 1437,
       "highlight": false
     },
     {
-      "text": "that reactor",
-      "startFrame": 1432,
-      "endFrame": 1451,
+      "text": "place!",
+      "startFrame": 1437,
+      "endFrame": 1445,
       "highlight": false
     },
     {
-      "text": "before he",
-      "startFrame": 1451,
-      "endFrame": 1465,
+      "text": "Guards, seize",
+      "startFrame": 1450,
+      "endFrame": 1470,
       "highlight": false
     },
     {
-      "text": "touches the",
-      "startFrame": 1465,
-      "endFrame": 1483,
+      "text": "that",
+      "startFrame": 1470,
+      "endFrame": 1476,
       "highlight": false
     },
     {
-      "text": "floor conduit!",
-      "startFrame": 1483,
-      "endFrame": 1506,
+      "text": "unauthorized",
+      "startFrame": 1476,
+      "endFrame": 1495,
       "highlight": false
     },
     {
-      "text": "Kael, watch",
-      "startFrame": 1511,
-      "endFrame": 1528,
+      "text": "contraption",
+      "startFrame": 1495,
+      "endFrame": 1513,
       "highlight": false
     },
     {
-      "text": "out! Heavy",
-      "startFrame": 1528,
-      "endFrame": 1542,
+      "text": "before it",
+      "startFrame": 1513,
+      "endFrame": 1526,
       "highlight": false
     },
     {
-      "text": "shock baton",
-      "startFrame": 1542,
-      "endFrame": 1558,
+      "text": "synchronizes!",
+      "startFrame": 1526,
+      "endFrame": 1547,
       "highlight": false
     },
     {
-      "text": "droids are",
-      "startFrame": 1558,
-      "endFrame": 1573,
+      "text": "The core pulsed",
+      "startFrame": 1552,
+      "endFrame": 1572,
       "highlight": false
     },
     {
-      "text": "storming the",
-      "startFrame": 1573,
-      "endFrame": 1591,
+      "text": "with blinding",
+      "startFrame": 1572,
+      "endFrame": 1590,
       "highlight": false
     },
     {
-      "text": "aisle!",
-      "startFrame": 1591,
-      "endFrame": 1601,
+      "text": "gold energy,",
+      "startFrame": 1590,
+      "endFrame": 1607,
       "highlight": false
     },
     {
-      "text": "A standard rail",
-      "startFrame": 1606,
-      "endFrame": 1626,
+      "text": "throwing the",
+      "startFrame": 1607,
+      "endFrame": 1624,
       "highlight": false
     },
     {
-      "text": "droid cannot",
-      "startFrame": 1626,
-      "endFrame": 1643,
+      "text": "bailiffs",
+      "startFrame": 1624,
+      "endFrame": 1636,
       "highlight": false
     },
     {
-      "text": "withstand",
-      "startFrame": 1643,
-      "endFrame": 1658,
-      "highlight": false
-    },
-    {
-      "text": "thirty thousand",
-      "startFrame": 1658,
-      "endFrame": 1680,
-      "highlight": false
-    },
-    {
-      "text": "volts of",
-      "startFrame": 1680,
-      "endFrame": 1691,
-      "highlight": false
-    },
-    {
-      "text": "inverse arc.",
-      "startFrame": 1691,
-      "endFrame": 1708,
-      "highlight": false
-    },
-    {
-      "text": "I activated",
-      "startFrame": 1713,
-      "endFrame": 1730,
-      "highlight": false
-    },
-    {
-      "text": "the outer",
-      "startFrame": 1730,
-      "endFrame": 1743,
-      "highlight": false
-    },
-    {
-      "text": "magnetic gimbal",
-      "startFrame": 1743,
-      "endFrame": 1767,
-      "highlight": false
-    },
-    {
-      "text": "rings with",
-      "startFrame": 1767,
-      "endFrame": 1782,
-      "highlight": false
-    },
-    {
-      "text": "a single touch.",
-      "startFrame": 1782,
-      "endFrame": 1804,
+      "text": "backward.",
+      "startFrame": 1636,
+      "endFrame": 1650,
       "highlight": false
     },
     {
       "text": "The entire",
-      "startFrame": 1808,
-      "endFrame": 1823,
+      "startFrame": 1655,
+      "endFrame": 1669,
       "highlight": false
     },
     {
-      "text": "carriage",
-      "startFrame": 1823,
-      "endFrame": 1836,
+      "text": "courtroom floor",
+      "startFrame": 1669,
+      "endFrame": 1690,
       "highlight": false
     },
     {
-      "text": "ceiling is",
-      "startFrame": 1836,
+      "text": "is lighting up",
+      "startFrame": 1690,
+      "endFrame": 1708,
+      "highlight": false
+    },
+    {
+      "text": "with celestial",
+      "startFrame": 1708,
+      "endFrame": 1728,
+      "highlight": false
+    },
+    {
+      "text": "judgment runes!",
+      "startFrame": 1728,
+      "endFrame": 1749,
+      "highlight": false
+    },
+    {
+      "text": "This is",
+      "startFrame": 1754,
+      "endFrame": 1765,
+      "highlight": false
+    },
+    {
+      "text": "illegal",
+      "startFrame": 1765,
+      "endFrame": 1777,
+      "highlight": false
+    },
+    {
+      "text": "interference! I",
+      "startFrame": 1777,
+      "endFrame": 1802,
+      "highlight": false
+    },
+    {
+      "text": "am the",
+      "startFrame": 1802,
+      "endFrame": 1810,
+      "highlight": false
+    },
+    {
+      "text": "supreme law",
+      "startFrame": 1810,
+      "endFrame": 1828,
+      "highlight": false
+    },
+    {
+      "text": "of this academy",
+      "startFrame": 1828,
       "endFrame": 1851,
       "highlight": false
     },
     {
-      "text": "glowing",
+      "text": "district!",
       "startFrame": 1851,
-      "endFrame": 1862,
+      "endFrame": 1867,
       "highlight": false
     },
     {
-      "text": "electric cyan!",
-      "startFrame": 1862,
-      "endFrame": 1883,
+      "text": "Then explain",
+      "startFrame": 1871,
+      "endFrame": 1889,
       "highlight": false
     },
     {
-      "text": "Fire shock",
-      "startFrame": 1888,
-      "endFrame": 1904,
+      "text": "why the",
+      "startFrame": 1889,
+      "endFrame": 1898,
       "highlight": false
     },
     {
-      "text": "charges",
-      "startFrame": 1904,
-      "endFrame": 1915,
+      "text": "core is",
+      "startFrame": 1898,
+      "endFrame": 1907,
       "highlight": false
     },
     {
-      "text": "immediately! Do",
-      "startFrame": 1915,
-      "endFrame": 1939,
+      "text": "projecting your",
+      "startFrame": 1907,
+      "endFrame": 1929,
       "highlight": false
     },
     {
-      "text": "not let him",
-      "startFrame": 1939,
-      "endFrame": 1955,
-      "highlight": false
-    },
-    {
-      "text": "bridge the",
-      "startFrame": 1955,
-      "endFrame": 1970,
-      "highlight": false
-    },
-    {
-      "text": "primary",
-      "startFrame": 1970,
-      "endFrame": 1982,
-      "highlight": false
-    },
-    {
-      "text": "circuit!",
-      "startFrame": 1982,
-      "endFrame": 1996,
-      "highlight": false
-    },
-    {
-      "text": "Sora, hold",
-      "startFrame": 2001,
-      "endFrame": 2016,
-      "highlight": false
-    },
-    {
-      "text": "onto the",
-      "startFrame": 2016,
-      "endFrame": 2029,
-      "highlight": false
-    },
-    {
-      "text": "safety handrail",
-      "startFrame": 2029,
-      "endFrame": 2053,
-      "highlight": false
-    },
-    {
-      "text": "and brace for",
-      "startFrame": 2053,
-      "endFrame": 2072,
-      "highlight": false
-    },
-    {
-      "text": "reverse",
-      "startFrame": 2072,
-      "endFrame": 2084,
-      "highlight": false
-    },
-    {
-      "text": "velocity.",
-      "startFrame": 2084,
-      "endFrame": 2100,
-      "highlight": false
-    },
-    {
-      "text": "I slammed",
-      "startFrame": 2105,
-      "endFrame": 2117,
-      "highlight": false
-    },
-    {
-      "text": "the Plasma",
-      "startFrame": 2117,
-      "endFrame": 2131,
-      "highlight": false
-    },
-    {
-      "text": "Breaker",
-      "startFrame": 2131,
-      "endFrame": 2142,
-      "highlight": false
-    },
-    {
-      "text": "directly into",
-      "startFrame": 2142,
-      "endFrame": 2161,
-      "highlight": false
-    },
-    {
-      "text": "the main track",
-      "startFrame": 2161,
-      "endFrame": 2179,
-      "highlight": false
-    },
-    {
-      "text": "conduit!",
-      "startFrame": 2179,
-      "endFrame": 2192,
-      "highlight": false
-    },
-    {
-      "text": "Blinding",
-      "startFrame": 2197,
-      "endFrame": 2210,
-      "highlight": false
-    },
-    {
-      "text": "electromagnetic",
-      "startFrame": 2210,
-      "endFrame": 2234,
-      "highlight": false
-    },
-    {
-      "text": "lightning is",
-      "startFrame": 2234,
-      "endFrame": 2251,
-      "highlight": false
-    },
-    {
-      "text": "ripping across",
-      "startFrame": 2251,
-      "endFrame": 2272,
-      "highlight": false
-    },
-    {
-      "text": "the outside",
-      "startFrame": 2272,
-      "endFrame": 2289,
-      "highlight": false
-    },
-    {
-      "text": "windows!",
-      "startFrame": 2289,
-      "endFrame": 2301,
-      "highlight": false
-    },
-    {
-      "text": "My ignition",
-      "startFrame": 2306,
-      "endFrame": 2324,
-      "highlight": false
-    },
-    {
-      "text": "console just",
-      "startFrame": 2324,
-      "endFrame": 2344,
-      "highlight": false
-    },
-    {
-      "text": "fried! What",
-      "startFrame": 2344,
-      "endFrame": 2362,
-      "highlight": false
-    },
-    {
-      "text": "happened to",
-      "startFrame": 2362,
-      "endFrame": 2379,
-      "highlight": false
-    },
-    {
-      "text": "the throttle",
-      "startFrame": 2379,
-      "endFrame": 2399,
-      "highlight": false
-    },
-    {
-      "text": "controls?!",
-      "startFrame": 2399,
-      "endFrame": 2417,
-      "highlight": false
-    },
-    {
-      "text": "The engine",
-      "startFrame": 2422,
-      "endFrame": 2438,
-      "highlight": false
-    },
-    {
-      "text": "polarity is",
-      "startFrame": 2438,
-      "endFrame": 2456,
-      "highlight": false
-    },
-    {
-      "text": "inverted into",
-      "startFrame": 2456,
-      "endFrame": 2477,
-      "highlight": false
-    },
-    {
-      "text": "a massive reverse",
-      "startFrame": 2477,
-      "endFrame": 2504,
-      "highlight": false
-    },
-    {
-      "text": "quantum vortex.",
-      "startFrame": 2504,
-      "endFrame": 2530,
-      "highlight": false
-    },
-    {
-      "text": "The express train",
-      "startFrame": 2534,
-      "endFrame": 2558,
-      "highlight": false
-    },
-    {
-      "text": "shattered the",
-      "startFrame": 2558,
-      "endFrame": 2576,
-      "highlight": false
-    },
-    {
-      "text": "tunnel barrier",
-      "startFrame": 2576,
-      "endFrame": 2597,
-      "highlight": false
-    },
-    {
-      "text": "and surged into",
-      "startFrame": 2597,
-      "endFrame": 2617,
-      "highlight": false
-    },
-    {
-      "text": "the neon sky",
-      "startFrame": 2617,
-      "endFrame": 2632,
-      "highlight": false
-    },
-    {
-      "text": "terminal!",
-      "startFrame": 2632,
-      "endFrame": 2646,
-      "highlight": false
-    },
-    {
-      "text": "Look at",
-      "startFrame": 2651,
-      "endFrame": 2660,
-      "highlight": false
-    },
-    {
-      "text": "the terminal",
-      "startFrame": 2660,
-      "endFrame": 2677,
-      "highlight": false
-    },
-    {
-      "text": "platform ahead!",
-      "startFrame": 2677,
-      "endFrame": 2698,
-      "highlight": false
-    },
-    {
-      "text": "The magnetic",
-      "startFrame": 2698,
-      "endFrame": 2715,
-      "highlight": false
-    },
-    {
-      "text": "arrestor rails",
-      "startFrame": 2715,
-      "endFrame": 2734,
-      "highlight": false
-    },
-    {
-      "text": "are deploying!",
-      "startFrame": 2734,
-      "endFrame": 2754,
-      "highlight": false
-    },
-    {
-      "text": "We are",
-      "startFrame": 2759,
-      "endFrame": 2768,
-      "highlight": false
-    },
-    {
-      "text": "approaching at",
-      "startFrame": 2768,
-      "endFrame": 2791,
-      "highlight": false
-    },
-    {
-      "text": "fatal speed!",
-      "startFrame": 2791,
-      "endFrame": 2810,
-      "highlight": false
-    },
-    {
-      "text": "Those arrestor",
-      "startFrame": 2810,
-      "endFrame": 2833,
-      "highlight": false
-    },
-    {
-      "text": "clamps will",
-      "startFrame": 2833,
-      "endFrame": 2851,
-      "highlight": false
-    },
-    {
-      "text": "tear us",
-      "startFrame": 2851,
-      "endFrame": 2861,
-      "highlight": false
-    },
-    {
-      "text": "in half!",
-      "startFrame": 2861,
-      "endFrame": 2874,
-      "highlight": false
-    },
-    {
-      "text": "Not with my",
-      "startFrame": 2879,
-      "endFrame": 2893,
-      "highlight": false
-    },
-    {
-      "text": "plasma damping",
-      "startFrame": 2893,
-      "endFrame": 2915,
-      "highlight": false
-    },
-    {
-      "text": "field shielding",
-      "startFrame": 2915,
-      "endFrame": 2938,
-      "highlight": false
-    },
-    {
-      "text": "the entire hull",
-      "startFrame": 2938,
-      "endFrame": 2959,
-      "highlight": false
-    },
-    {
-      "text": "chassis.",
-      "startFrame": 2959,
-      "endFrame": 2972,
-      "highlight": false
-    },
-    {
-      "text": "Massive kinetic",
-      "startFrame": 2977,
-      "endFrame": 2998,
-      "highlight": false
-    },
-    {
-      "text": "clamps locked",
-      "startFrame": 2998,
-      "endFrame": 3017,
-      "highlight": false
-    },
-    {
-      "text": "onto the",
-      "startFrame": 3017,
-      "endFrame": 3027,
-      "highlight": false
-    },
-    {
-      "text": "glowing rails",
-      "startFrame": 3027,
-      "endFrame": 3045,
-      "highlight": false
-    },
-    {
-      "text": "with thunderous",
-      "startFrame": 3045,
-      "endFrame": 3066,
-      "highlight": false
-    },
-    {
-      "text": "force.",
-      "startFrame": 3066,
-      "endFrame": 3076,
-      "highlight": false
-    },
-    {
-      "text": "The speedometer",
-      "startFrame": 3080,
-      "endFrame": 3100,
-      "highlight": false
-    },
-    {
-      "text": "dropped from",
-      "startFrame": 3100,
-      "endFrame": 3115,
-      "highlight": false
-    },
-    {
-      "text": "four hundred",
-      "startFrame": 3115,
-      "endFrame": 3131,
-      "highlight": false
-    },
-    {
-      "text": "straight to",
-      "startFrame": 3131,
-      "endFrame": 3145,
-      "highlight": false
-    },
-    {
-      "text": "zero in",
-      "startFrame": 3145,
-      "endFrame": 3153,
-      "highlight": false
-    },
-    {
-      "text": "two seconds!",
-      "startFrame": 3153,
-      "endFrame": 3169,
-      "highlight": false
-    },
-    {
-      "text": "We stopped?!",
-      "startFrame": 3173,
-      "endFrame": 3190,
-      "highlight": false
-    },
-    {
-      "text": "How did",
-      "startFrame": 3190,
-      "endFrame": 3200,
-      "highlight": false
-    },
-    {
-      "text": "a student survive",
-      "startFrame": 3200,
-      "endFrame": 3223,
-      "highlight": false
-    },
-    {
-      "text": "a",
-      "startFrame": 3223,
-      "endFrame": 3226,
-      "highlight": false
-    },
-    {
-      "text": "four-hundred-mile",
-      "startFrame": 3226,
-      "endFrame": 3252,
-      "highlight": false
-    },
-    {
-      "text": "terminal",
-      "startFrame": 3252,
-      "endFrame": 3265,
-      "highlight": false
-    },
-    {
-      "text": "crash?!",
-      "startFrame": 3265,
-      "endFrame": 3275,
-      "highlight": false
-    },
-    {
-      "text": "Because real",
-      "startFrame": 3280,
-      "endFrame": 3298,
-      "highlight": false
-    },
-    {
-      "text": "engineers",
-      "startFrame": 3298,
-      "endFrame": 3312,
-      "highlight": false
-    },
-    {
-      "text": "calculate",
-      "startFrame": 3312,
-      "endFrame": 3326,
-      "highlight": false
-    },
-    {
-      "text": "emergency",
-      "startFrame": 3326,
-      "endFrame": 3340,
-      "highlight": false
-    },
-    {
-      "text": "friction before",
-      "startFrame": 3340,
-      "endFrame": 3362,
-      "highlight": false
-    },
-    {
-      "text": "stepping on",
-      "startFrame": 3362,
-      "endFrame": 3378,
-      "highlight": false
-    },
-    {
-      "text": "board.",
-      "startFrame": 3378,
-      "endFrame": 3388,
-      "highlight": false
-    },
-    {
-      "text": "No matter!",
-      "startFrame": 3392,
-      "endFrame": 3408,
-      "highlight": false
-    },
-    {
-      "text": "My syndicate",
-      "startFrame": 3408,
-      "endFrame": 3427,
-      "highlight": false
-    },
-    {
-      "text": "escape pod",
-      "startFrame": 3427,
-      "endFrame": 3443,
-      "highlight": false
-    },
-    {
-      "text": "is ready on",
-      "startFrame": 3443,
-      "endFrame": 3459,
-      "highlight": false
-    },
-    {
-      "text": "the lower deck!",
-      "startFrame": 3459,
-      "endFrame": 3482,
-      "highlight": false
-    },
-    {
-      "text": "Check your",
-      "startFrame": 3487,
-      "endFrame": 3503,
+      "text": "secret",
+      "startFrame": 1929,
+      "endFrame": 1938,
       "highlight": false
     },
     {
       "text": "encrypted",
-      "startFrame": 3503,
-      "endFrame": 3519,
+      "startFrame": 1938,
+      "endFrame": 1952,
       "highlight": false
     },
     {
-      "text": "radio, Knox.",
-      "startFrame": 3519,
-      "endFrame": 3539,
+      "text": "ledger,",
+      "startFrame": 1952,
+      "endFrame": 1963,
       "highlight": false
     },
     {
-      "text": "I redirected",
-      "startFrame": 3539,
-      "endFrame": 3558,
+      "text": "Sterling.",
+      "startFrame": 1963,
+      "endFrame": 1977,
       "highlight": false
     },
     {
-      "text": "your live",
-      "startFrame": 3558,
-      "endFrame": 3573,
+      "text": "Look at",
+      "startFrame": 1982,
+      "endFrame": 1990,
       "highlight": false
     },
     {
-      "text": "audio to",
-      "startFrame": 3573,
-      "endFrame": 3585,
+      "text": "the holographic",
+      "startFrame": 1990,
+      "endFrame": 2011,
       "highlight": false
     },
     {
-      "text": "Dispatch.",
-      "startFrame": 3585,
-      "endFrame": 3601,
+      "text": "projection",
+      "startFrame": 2011,
+      "endFrame": 2025,
       "highlight": false
     },
     {
-      "text": "The Rail Transit",
+      "text": "beaming above",
+      "startFrame": 2025,
+      "endFrame": 2042,
+      "highlight": false
+    },
+    {
+      "text": "the",
+      "startFrame": 2042,
+      "endFrame": 2047,
+      "highlight": false
+    },
+    {
+      "text": "magistrate's",
+      "startFrame": 2047,
+      "endFrame": 2064,
+      "highlight": false
+    },
+    {
+      "text": "dais!",
+      "startFrame": 2064,
+      "endFrame": 2071,
+      "highlight": false
+    },
+    {
+      "text": "Sterling took",
+      "startFrame": 2076,
+      "endFrame": 2094,
+      "highlight": false
+    },
+    {
+      "text": "fifty million",
+      "startFrame": 2094,
+      "endFrame": 2111,
+      "highlight": false
+    },
+    {
+      "text": "credits from",
+      "startFrame": 2111,
+      "endFrame": 2128,
+      "highlight": false
+    },
+    {
+      "text": "the shadow",
+      "startFrame": 2128,
+      "endFrame": 2141,
+      "highlight": false
+    },
+    {
+      "text": "syndicate to",
+      "startFrame": 2141,
+      "endFrame": 2157,
+      "highlight": false
+    },
+    {
+      "text": "frame Kael!",
+      "startFrame": 2157,
+      "endFrame": 2172,
+      "highlight": false
+    },
+    {
+      "text": "Those records",
+      "startFrame": 2177,
+      "endFrame": 2198,
+      "highlight": false
+    },
+    {
+      "text": "are forged lies!",
+      "startFrame": 2198,
+      "endFrame": 2223,
+      "highlight": false
+    },
+    {
+      "text": "Shut that",
+      "startFrame": 2223,
+      "endFrame": 2237,
+      "highlight": false
+    },
+    {
+      "text": "accursed relic",
+      "startFrame": 2237,
+      "endFrame": 2260,
+      "highlight": false
+    },
+    {
+      "text": "down",
+      "startFrame": 2260,
+      "endFrame": 2267,
+      "highlight": false
+    },
+    {
+      "text": "immediately!",
+      "startFrame": 2267,
+      "endFrame": 2289,
+      "highlight": false
+    },
+    {
+      "text": "The Chrono Core",
+      "startFrame": 2294,
+      "endFrame": 2317,
+      "highlight": false
+    },
+    {
+      "text": "cannot lie.",
+      "startFrame": 2317,
+      "endFrame": 2335,
+      "highlight": false
+    },
+    {
+      "text": "It records",
+      "startFrame": 2335,
+      "endFrame": 2351,
+      "highlight": false
+    },
+    {
+      "text": "every frequency",
+      "startFrame": 2351,
+      "endFrame": 2376,
+      "highlight": false
+    },
+    {
+      "text": "spoken in",
+      "startFrame": 2376,
+      "endFrame": 2390,
+      "highlight": false
+    },
+    {
+      "text": "this hall.",
+      "startFrame": 2390,
+      "endFrame": 2406,
+      "highlight": false
+    },
+    {
+      "text": "I will",
+      "startFrame": 2411,
+      "endFrame": 2419,
+      "highlight": false
+    },
+    {
+      "text": "smash that",
+      "startFrame": 2419,
+      "endFrame": 2435,
+      "highlight": false
+    },
+    {
+      "text": "glowing machine",
+      "startFrame": 2435,
+      "endFrame": 2459,
+      "highlight": false
+    },
+    {
+      "text": "into scrap",
+      "startFrame": 2459,
+      "endFrame": 2474,
+      "highlight": false
+    },
+    {
+      "text": "metal with",
+      "startFrame": 2474,
+      "endFrame": 2490,
+      "highlight": false
+    },
+    {
+      "text": "my own hands!",
+      "startFrame": 2490,
+      "endFrame": 2509,
+      "highlight": false
+    },
+    {
+      "text": "Sterling lunged",
+      "startFrame": 2513,
+      "endFrame": 2538,
+      "highlight": false
+    },
+    {
+      "text": "across his",
+      "startFrame": 2538,
+      "endFrame": 2554,
+      "highlight": false
+    },
+    {
+      "text": "mahogany bench",
+      "startFrame": 2554,
+      "endFrame": 2577,
+      "highlight": false
+    },
+    {
+      "text": "in complete,",
+      "startFrame": 2577,
+      "endFrame": 2597,
+      "highlight": false
+    },
+    {
+      "text": "unhinged panic.",
+      "startFrame": 2597,
+      "endFrame": 2622,
+      "highlight": false
+    },
+    {
+      "text": "I snapped",
+      "startFrame": 2626,
+      "endFrame": 2639,
+      "highlight": false
+    },
+    {
+      "text": "my fingers and",
+      "startFrame": 2639,
+      "endFrame": 2658,
+      "highlight": false
+    },
+    {
+      "text": "triggered the",
+      "startFrame": 2658,
+      "endFrame": 2677,
+      "highlight": false
+    },
+    {
+      "text": "relic's maximum",
+      "startFrame": 2677,
+      "endFrame": 2699,
+      "highlight": false
+    },
+    {
+      "text": "verdict",
+      "startFrame": 2699,
+      "endFrame": 2710,
+      "highlight": false
+    },
+    {
+      "text": "resonance.",
+      "startFrame": 2710,
+      "endFrame": 2726,
+      "highlight": false
+    },
+    {
+      "text": "The golden",
+      "startFrame": 2731,
+      "endFrame": 2745,
+      "highlight": false
+    },
+    {
+      "text": "balance scales",
+      "startFrame": 2745,
+      "endFrame": 2765,
+      "highlight": false
+    },
+    {
+      "text": "are swinging into",
+      "startFrame": 2765,
+      "endFrame": 2788,
+      "highlight": false
+    },
+    {
+      "text": "absolute,",
+      "startFrame": 2788,
+      "endFrame": 2803,
+      "highlight": false
+    },
+    {
+      "text": "divine",
+      "startFrame": 2803,
+      "endFrame": 2812,
+      "highlight": false
+    },
+    {
+      "text": "equilibrium!",
+      "startFrame": 2812,
+      "endFrame": 2831,
+      "highlight": false
+    },
+    {
+      "text": "No! My",
+      "startFrame": 2836,
+      "endFrame": 2844,
+      "highlight": false
+    },
+    {
+      "text": "judicial badge",
+      "startFrame": 2844,
+      "endFrame": 2867,
+      "highlight": false
+    },
+    {
+      "text": "is",
+      "startFrame": 2867,
+      "endFrame": 2870,
+      "highlight": false
+    },
+    {
+      "text": "disintegrating",
+      "startFrame": 2870,
+      "endFrame": 2895,
+      "highlight": false
+    },
+    {
+      "text": "into worthless",
+      "startFrame": 2895,
+      "endFrame": 2917,
+      "highlight": false
+    },
+    {
+      "text": "ash!",
+      "startFrame": 2917,
+      "endFrame": 2924,
+      "highlight": false
+    },
+    {
+      "text": "The central spire",
+      "startFrame": 2929,
+      "endFrame": 2950,
+      "highlight": false
+    },
+    {
+      "text": "unleashed a",
+      "startFrame": 2950,
+      "endFrame": 2964,
+      "highlight": false
+    },
+    {
+      "text": "soaring beam",
+      "startFrame": 2964,
+      "endFrame": 2980,
+      "highlight": false
+    },
+    {
+      "text": "of celestial",
+      "startFrame": 2980,
+      "endFrame": 2996,
+      "highlight": false
+    },
+    {
+      "text": "justice",
+      "startFrame": 2996,
+      "endFrame": 3005,
+      "highlight": false
+    },
+    {
+      "text": "straight",
+      "startFrame": 3005,
+      "endFrame": 3017,
+      "highlight": false
+    },
+    {
+      "text": "through the",
+      "startFrame": 3017,
+      "endFrame": 3031,
+      "highlight": false
+    },
+    {
+      "text": "roof.",
+      "startFrame": 3031,
+      "endFrame": 3038,
+      "highlight": false
+    },
+    {
+      "text": "The High Grand",
+      "startFrame": 3043,
+      "endFrame": 3062,
+      "highlight": false
+    },
+    {
+      "text": "Inquisitor's",
+      "startFrame": 3062,
+      "endFrame": 3081,
+      "highlight": false
+    },
+    {
+      "text": "emblem is",
+      "startFrame": 3081,
+      "endFrame": 3094,
+      "highlight": false
+    },
+    {
+      "text": "manifesting",
+      "startFrame": 3094,
+      "endFrame": 3111,
+      "highlight": false
+    },
+    {
+      "text": "above the",
+      "startFrame": 3111,
+      "endFrame": 3124,
+      "highlight": false
+    },
+    {
+      "text": "tribunal!",
+      "startFrame": 3124,
+      "endFrame": 3138,
+      "highlight": false
+    },
+    {
+      "text": "The Grand",
+      "startFrame": 3143,
+      "endFrame": 3156,
+      "highlight": false
+    },
+    {
+      "text": "Inquisitor's",
+      "startFrame": 3156,
+      "endFrame": 3176,
+      "highlight": false
+    },
+    {
+      "text": "imperial decree",
+      "startFrame": 3176,
+      "endFrame": 3200,
+      "highlight": false
+    },
+    {
+      "text": "echoed across",
+      "startFrame": 3200,
+      "endFrame": 3220,
+      "highlight": false
+    },
+    {
+      "text": "every speaker",
+      "startFrame": 3220,
+      "endFrame": 3240,
+      "highlight": false
+    },
+    {
+      "text": "in the city.",
+      "startFrame": 3240,
+      "endFrame": 3257,
+      "highlight": false
+    },
+    {
+      "text": "Inquisitor,",
+      "startFrame": 3262,
+      "endFrame": 3279,
+      "highlight": false
+    },
+    {
+      "text": "wait! This",
+      "startFrame": 3279,
+      "endFrame": 3294,
+      "highlight": false
+    },
+    {
+      "text": "student hacked",
+      "startFrame": 3294,
+      "endFrame": 3315,
+      "highlight": false
+    },
+    {
+      "text": "my terminal!",
+      "startFrame": 3315,
+      "endFrame": 3332,
+      "highlight": false
+    },
+    {
+      "text": "Grant me",
+      "startFrame": 3332,
+      "endFrame": 3344,
+      "highlight": false
+    },
+    {
+      "text": "asylum!",
+      "startFrame": 3344,
+      "endFrame": 3355,
+      "highlight": false
+    },
+    {
+      "text": "Your full",
+      "startFrame": 3360,
+      "endFrame": 3372,
+      "highlight": false
+    },
+    {
+      "text": "confession was",
+      "startFrame": 3372,
+      "endFrame": 3391,
+      "highlight": false
+    },
+    {
+      "text": "broadcast to",
+      "startFrame": 3391,
+      "endFrame": 3407,
+      "highlight": false
+    },
+    {
+      "text": "sixty million",
+      "startFrame": 3407,
+      "endFrame": 3425,
+      "highlight": false
+    },
+    {
+      "text": "citizens across",
+      "startFrame": 3425,
+      "endFrame": 3446,
+      "highlight": false
+    },
+    {
+      "text": "the capital!",
+      "startFrame": 3446,
+      "endFrame": 3462,
+      "highlight": false
+    },
+    {
+      "text": "My prestige, my",
+      "startFrame": 3467,
+      "endFrame": 3493,
+      "highlight": false
+    },
+    {
+      "text": "fortune, my",
+      "startFrame": 3493,
+      "endFrame": 3512,
+      "highlight": false
+    },
+    {
+      "text": "entire empire",
+      "startFrame": 3512,
+      "endFrame": 3536,
+      "highlight": false
+    },
+    {
+      "text": "is completely",
+      "startFrame": 3536,
+      "endFrame": 3560,
+      "highlight": false
+    },
+    {
+      "text": "destroyed!",
+      "startFrame": 3560,
+      "endFrame": 3580,
+      "highlight": false
+    },
+    {
+      "text": "The Chief Bailiff",
+      "startFrame": 3584,
+      "endFrame": 3606,
+      "highlight": false
+    },
+    {
+      "text": "stepped forward",
       "startFrame": 3606,
-      "endFrame": 3628,
+      "endFrame": 3626,
       "highlight": false
     },
     {
-      "text": "Marshals have",
-      "startFrame": 3628,
-      "endFrame": 3646,
+      "text": "and locked heavy",
+      "startFrame": 3626,
+      "endFrame": 3647,
       "highlight": false
     },
     {
-      "text": "already locked",
-      "startFrame": 3646,
-      "endFrame": 3667,
+      "text": "tungsten cuffs",
+      "startFrame": 3647,
+      "endFrame": 3666,
       "highlight": false
     },
     {
-      "text": "down every",
-      "startFrame": 3667,
-      "endFrame": 3680,
+      "text": "on Sterling's",
+      "startFrame": 3666,
+      "endFrame": 3683,
       "highlight": false
     },
     {
-      "text": "terminal exit!",
-      "startFrame": 3680,
-      "endFrame": 3701,
+      "text": "wrists.",
+      "startFrame": 3683,
+      "endFrame": 3693,
       "highlight": false
     },
     {
-      "text": "Wait! I",
-      "startFrame": 3705,
+      "text": "Student Kael,",
+      "startFrame": 3698,
       "endFrame": 3716,
       "highlight": false
     },
     {
-      "text": "have twenty",
+      "text": "you just",
       "startFrame": 3716,
-      "endFrame": 3733,
+      "endFrame": 3726,
       "highlight": false
     },
     {
-      "text": "million",
-      "startFrame": 3733,
-      "endFrame": 3744,
+      "text": "dismantled the",
+      "startFrame": 3726,
+      "endFrame": 3745,
       "highlight": false
     },
     {
-      "text": "credits! We",
-      "startFrame": 3744,
-      "endFrame": 3761,
+      "text": "most corrupt",
+      "startFrame": 3745,
+      "endFrame": 3762,
       "highlight": false
     },
     {
-      "text": "can split",
-      "startFrame": 3761,
-      "endFrame": 3775,
+      "text": "tribunal in",
+      "startFrame": 3762,
+      "endFrame": 3777,
       "highlight": false
     },
     {
-      "text": "the bounty",
-      "startFrame": 3775,
-      "endFrame": 3790,
+      "text": "academy",
+      "startFrame": 3777,
+      "endFrame": 3787,
       "highlight": false
     },
     {
-      "text": "fifty-fifty!",
-      "startFrame": 3790,
-      "endFrame": 3810,
+      "text": "history.",
+      "startFrame": 3787,
+      "endFrame": 3799,
       "highlight": false
     },
     {
-      "text": "Thanks for",
-      "startFrame": 3815,
-      "endFrame": 3831,
+      "text": "Case dismissed,",
+      "startFrame": 3803,
+      "endFrame": 3825,
       "highlight": false
     },
     {
-      "text": "the express ride,",
-      "startFrame": 3831,
+      "text": "Sterling. Don't",
+      "startFrame": 3825,
+      "endFrame": 3846,
+      "highlight": false
+    },
+    {
+      "text": "forget to",
+      "startFrame": 3846,
       "endFrame": 3858,
       "highlight": false
     },
     {
-      "text": "Knox. Maximum",
+      "text": "pay your",
       "startFrame": 3858,
-      "endFrame": 3879,
+      "endFrame": 3869,
       "highlight": false
     },
     {
-      "text": "security is",
-      "startFrame": 3879,
-      "endFrame": 3897,
-      "highlight": false
-    },
-    {
-      "text": "your next",
-      "startFrame": 3897,
-      "endFrame": 3911,
-      "highlight": false
-    },
-    {
-      "text": "stop.",
-      "startFrame": 3911,
-      "endFrame": 3920,
+      "text": "court fees.",
+      "startFrame": 3869,
+      "endFrame": 3884,
       "highlight": false
     }
   ]
