@@ -1,7 +1,7 @@
 {
-  "title": "Conductor Knox Locked The Midnight Express But Forgot My Plasma Breaker",
+  "title": "Judge Sterling Smashed His Gavel But Forgot My Chrono Core",
   "captionStyle": "classic_pop",
-  "timeOfDay": "night",
+  "timeOfDay": "day",
   "voiceStyle": "am_adam_helium",
   "storyTone": "dramatic_twist",
   "cameraStyle": "dynamic",
@@ -10,87 +10,87 @@
       "id": "beat_1",
       "scene": "hook",
       "speaker": "kael",
-      "text": "Conductor Knox locked the Midnight Express and laughed in my face.",
-      "sfx": "boom",
+      "text": "Judge Sterling slammed his gavel and demanded my immediate expulsion.",
+      "sfx": "gavel",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "knox",
-      "text": "This four-hundred-mile-an-hour bullet train is on a runaway collision course!",
-      "sfx": "thud",
+      "speaker": "sterling",
+      "text": "Student Kael, you are caught red-handed stealing the sacred Chrono Verdict Core!",
+      "sfx": "boom",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "knox",
-      "text": "Every manual override switch in this locomotive is welded with diamond alloy!",
-      "sfx": "pop",
-      "pitchBoost": 0.96
+      "speaker": "kael",
+      "text": "I stood in the center of the grand municipal courtroom, completely unbothered.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_4",
       "scene": "hook",
-      "speaker": "sora",
-      "text": "Kael, look at the route monitor! We are rocketing toward the canyon terminal!",
+      "speaker": "lyra",
+      "text": "Kael, look at the judicial bench! Sterling forged sixty counts of contraband!",
       "sfx": "warn_beep",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "kael",
-      "text": "Relax, Sora. Knox forgot who engineered this train's magnetic power grid.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
+      "speaker": "sterling",
+      "text": "Surrender your academy insignia, or my armored bailiffs will lock you in chains!",
+      "sfx": "thud",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "knox",
-      "text": "Keep dreaming, academy boy! The syndicate wired me twenty million credits!",
-      "sfx": "siren_short",
-      "pitchBoost": 0.96
+      "speaker": "kael",
+      "text": "Chains? You should have read subsection four of the Imperial Charter, Judge.",
+      "sfx": "pop",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "speaker": "knox",
-      "text": "I am jumping into the escape pod and leaving you to vaporize!",
-      "sfx": "thud",
+      "speaker": "sterling",
+      "text": "Silence! No academy student outranks the High Magistrate of the Central Tribunal!",
+      "sfx": "gavel",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "sora",
-      "text": "The emergency brake levers are completely severed from the master console!",
+      "speaker": "lyra",
+      "text": "His armored bailiffs are sealing the heavy brass exit doors right now!",
       "sfx": "alarm",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_9",
       "scene": "escalation",
-      "speaker": "kael",
-      "text": "Manual brake levers are for amateurs. Step back and give me room.",
-      "sfx": "soft_drop",
-      "pitchBoost": 1.02
+      "speaker": "sterling",
+      "text": "Hand over the contraband! A common prodigy has no right to celestial relics!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_10",
       "scene": "escalation",
       "speaker": "kael",
-      "text": "I unlatched my reinforced titanium case right in the center aisle.",
+      "text": "I unlatched my reinforced silver briefcase directly in the center aisle.",
       "sfx": "tick",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_11",
       "scene": "escalation",
-      "speaker": "knox",
-      "text": "What is inside that metal box? You cannot patch severed brake lines!",
+      "speaker": "sterling",
+      "text": "What is that glowing apparatus? That toy cannot override my municipal seal!",
       "sfx": "warn_beep",
       "pitchBoost": 0.96
     },
@@ -98,207 +98,199 @@
       "id": "beat_12",
       "scene": "escalation",
       "speaker": "kael",
-      "text": "Behold the experimental Plasma Breaker Core, fully calibrated and primed.",
-      "sfx": "finale_swell",
+      "text": "This is not an override, Sterling. This is the authentic Chrono Verdict Core.",
+      "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_13",
       "scene": "escalation",
-      "speaker": "sora",
-      "text": "Woah! That tri-ring fusion core radiates pure electromagnetic power!",
-      "sfx": "chime",
+      "speaker": "lyra",
+      "text": "Woah! Look at the counter-rotating celestial gimbal rings locking into place!",
+      "sfx": "pop",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_14",
-      "scene": "confrontation",
-      "speaker": "knox",
-      "text": "Security enforcer droids, seize that reactor before he touches the floor conduit!",
-      "sfx": "alarm_mayor",
+      "scene": "escalation",
+      "speaker": "sterling",
+      "text": "Guards, seize that unauthorized contraption before it synchronizes!",
+      "sfx": "thud",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_15",
-      "scene": "confrontation",
-      "speaker": "sora",
-      "text": "Kael, watch out! Heavy shock baton droids are storming the aisle!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.04
-    },
-    {
-      "id": "beat_16",
-      "scene": "confrontation",
+      "scene": "escalation",
       "speaker": "kael",
-      "text": "A standard rail droid cannot withstand thirty thousand volts of inverse arc.",
+      "text": "The core pulsed with blinding gold energy, throwing the bailiffs backward.",
       "sfx": "boom",
       "pitchBoost": 1.02
     },
     {
-      "id": "beat_17",
-      "scene": "confrontation",
-      "speaker": "kael",
-      "text": "I activated the outer magnetic gimbal rings with a single touch.",
-      "sfx": "scan",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_18",
-      "scene": "confrontation",
-      "speaker": "sora",
-      "text": "The entire carriage ceiling is glowing electric cyan!",
+      "id": "beat_16",
+      "scene": "escalation",
+      "speaker": "lyra",
+      "text": "The entire courtroom floor is lighting up with celestial judgment runes!",
       "sfx": "chime",
       "pitchBoost": 1.04
     },
     {
+      "id": "beat_17",
+      "scene": "confrontation",
+      "speaker": "sterling",
+      "text": "This is illegal interference! I am the supreme law of this academy district!",
+      "sfx": "gavel",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_18",
+      "scene": "confrontation",
+      "speaker": "kael",
+      "text": "Then explain why the core is projecting your secret encrypted ledger, Sterling.",
+      "sfx": "soft_drop",
+      "pitchBoost": 1.02
+    },
+    {
       "id": "beat_19",
       "scene": "confrontation",
-      "speaker": "knox",
-      "text": "Fire shock charges immediately! Do not let him bridge the primary circuit!",
-      "sfx": "siren_short",
-      "pitchBoost": 0.96
+      "speaker": "lyra",
+      "text": "Look at the holographic projection beaming above the magistrate's dais!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_20",
       "scene": "confrontation",
+      "speaker": "lyra",
+      "text": "Sterling took fifty million credits from the shadow syndicate to frame Kael!",
+      "sfx": "scan",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_21",
+      "scene": "confrontation",
+      "speaker": "sterling",
+      "text": "Those records are forged lies! Shut that accursed relic down immediately!",
+      "sfx": "alarm_mayor",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_22",
+      "scene": "confrontation",
       "speaker": "kael",
-      "text": "Sora, hold onto the safety handrail and brace for reverse velocity.",
+      "text": "The Chrono Core cannot lie. It records every frequency spoken in this hall.",
       "sfx": "tick",
       "pitchBoost": 1.02
     },
     {
-      "id": "beat_21",
-      "scene": "climax",
-      "speaker": "kael",
-      "text": "I slammed the Plasma Breaker directly into the main track conduit!",
-      "sfx": "boom",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_22",
-      "scene": "climax",
-      "speaker": "sora",
-      "text": "Blinding electromagnetic lightning is ripping across the outside windows!",
-      "sfx": "finale_swell",
-      "pitchBoost": 1.04
-    },
-    {
       "id": "beat_23",
-      "scene": "climax",
-      "speaker": "knox",
-      "text": "My ignition console just fried! What happened to the throttle controls?!",
-      "sfx": "siren_full",
+      "scene": "confrontation",
+      "speaker": "sterling",
+      "text": "I will smash that glowing machine into scrap metal with my own hands!",
+      "sfx": "thud",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_24",
-      "scene": "climax",
+      "scene": "confrontation",
       "speaker": "kael",
-      "text": "The engine polarity is inverted into a massive reverse quantum vortex.",
-      "sfx": "scan",
+      "text": "Sterling lunged across his mahogany bench in complete, unhinged panic.",
+      "sfx": "boom",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_25",
       "scene": "climax",
       "speaker": "kael",
-      "text": "The express train shattered the tunnel barrier and surged into the neon sky terminal!",
-      "sfx": "boom",
+      "text": "I snapped my fingers and triggered the relic's maximum verdict resonance.",
+      "sfx": "pop",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_26",
       "scene": "climax",
-      "speaker": "sora",
-      "text": "Look at the terminal platform ahead! The magnetic arrestor rails are deploying!",
+      "speaker": "lyra",
+      "text": "The golden balance scales are swinging into absolute, divine equilibrium!",
       "sfx": "chime",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_27",
       "scene": "climax",
-      "speaker": "knox",
-      "text": "We are approaching at fatal speed! Those arrestor clamps will tear us in half!",
-      "sfx": "alarm",
-      "pitchBoost": 0.94
+      "speaker": "sterling",
+      "text": "No! My judicial badge is disintegrating into worthless ash!",
+      "sfx": "warn_beep",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_28",
       "scene": "climax",
       "speaker": "kael",
-      "text": "Not with my plasma damping field shielding the entire hull chassis.",
-      "sfx": "finale_swell",
+      "text": "The central spire unleashed a soaring beam of celestial justice straight through the roof.",
+      "sfx": "boom",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_29",
-      "scene": "reversal",
-      "speaker": "kael",
-      "text": "Massive kinetic clamps locked onto the glowing rails with thunderous force.",
-      "sfx": "thud",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_30",
-      "scene": "reversal",
-      "speaker": "sora",
-      "text": "The speedometer dropped from four hundred straight to zero in two seconds!",
+      "scene": "climax",
+      "speaker": "lyra",
+      "text": "The High Grand Inquisitor's emblem is manifesting above the tribunal!",
       "sfx": "chime",
       "pitchBoost": 1.04
     },
     {
+      "id": "beat_30",
+      "scene": "climax",
+      "speaker": "kael",
+      "text": "The Grand Inquisitor's imperial decree echoed across every speaker in the city.",
+      "sfx": "siren_full",
+      "pitchBoost": 1.02
+    },
+    {
       "id": "beat_31",
-      "scene": "reversal",
-      "speaker": "knox",
-      "text": "We stopped?! How did a student survive a four-hundred-mile terminal crash?!",
-      "sfx": "pop",
+      "scene": "finale",
+      "speaker": "sterling",
+      "text": "Inquisitor, wait! This student hacked my terminal! Grant me asylum!",
+      "sfx": "thud",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_32",
-      "scene": "reversal",
-      "speaker": "kael",
-      "text": "Because real engineers calculate emergency friction before stepping on board.",
-      "sfx": "soft_drop",
-      "pitchBoost": 1.02
+      "scene": "finale",
+      "speaker": "lyra",
+      "text": "Your full confession was broadcast to sixty million citizens across the capital!",
+      "sfx": "pop",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_33",
       "scene": "finale",
-      "speaker": "knox",
-      "text": "No matter! My syndicate escape pod is ready on the lower deck!",
-      "sfx": "siren_short",
+      "speaker": "sterling",
+      "text": "My prestige, my fortune, my entire empire is completely destroyed!",
+      "sfx": "boom",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_34",
       "scene": "finale",
       "speaker": "kael",
-      "text": "Check your encrypted radio, Knox. I redirected your live audio to Dispatch.",
-      "sfx": "scan",
+      "text": "The Chief Bailiff stepped forward and locked heavy tungsten cuffs on Sterling's wrists.",
+      "sfx": "cuffs",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "sora",
-      "text": "The Rail Transit Marshals have already locked down every terminal exit!",
-      "sfx": "finale_swell",
+      "speaker": "lyra",
+      "text": "Student Kael, you just dismantled the most corrupt tribunal in academy history.",
+      "sfx": "chime",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_36",
       "scene": "finale",
-      "speaker": "knox",
-      "text": "Wait! I have twenty million credits! We can split the bounty fifty-fifty!",
-      "sfx": "cuffs",
-      "pitchBoost": 0.94
-    },
-    {
-      "id": "beat_37",
-      "scene": "finale",
       "speaker": "kael",
-      "text": "Thanks for the express ride, Knox. Maximum security is your next stop.",
+      "text": "Case dismissed, Sterling. Don't forget to pay your court fees.",
       "sfx": "finale_swell",
       "pitchBoost": 1.02
     }

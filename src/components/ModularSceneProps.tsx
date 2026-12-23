@@ -21,6 +21,7 @@ import {
 import {MoltenAnvilCore} from './MoltenAnvilCore';
 import {PrismaticSingularityCore} from './PrismaticSingularityCore';
 import {PlasmaBreakerCore} from './PlasmaBreakerCore';
+import {ChronoVerdictRelic} from './ChronoVerdictRelic';
 
 export type HeroModularPropType =
   | 'haystack_mountain'
@@ -33,7 +34,8 @@ export type HeroModularPropType =
   | 'shop_stall'
   | 'molten_anvil_core'
   | 'prismatic_singularity_core'
-  | 'plasma_breaker_core';
+  | 'plasma_breaker_core'
+  | 'chrono_verdict_core';
 
 export type ModularPropType =
   | StoryPropType
@@ -85,6 +87,7 @@ export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
   'molten_anvil_core',
   'prismatic_singularity_core',
   'plasma_breaker_core',
+  'chrono_verdict_core',
 ];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
@@ -706,6 +709,18 @@ const renderHeroModularProp = (
           coreColor={spec.color || '#06b6d4'}
           plasmaGlow={spec.label || '#38bdf8'}
           overload={spec.label === 'overload' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 20)}
+        />
+      );
+    case 'chrono_verdict_core':
+      return (
+        <ChronoVerdictRelic
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          coreColor={spec.color || '#facc15'}
+          glowColor={spec.label || '#38bdf8'}
+          overload={spec.label === 'overload' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 24)}
         />
       );
     default:

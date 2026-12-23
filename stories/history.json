@@ -178,5 +178,23 @@
       "human"
     ],
     "title": "Conductor Knox Locked The Midnight Express But Forgot My Plasma Breaker"
+  },
+  {
+    "timestamp": "2026-12-23T03:40:00.000Z",
+    "genre": "academy_tribunal",
+    "startLocation": "CourtroomInterior_Day",
+    "locationsUsed": [
+      "CourtroomInterior_Day",
+      "CourtroomInterior_Night"
+    ],
+    "presetsUsed": [
+      "Hero_GoldEye_Prodigy",
+      "CEO_Sterling",
+      "Hero_GreenEye_Ally"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Judge Sterling Smashed His Gavel But Forgot My Chrono Core"
   }
 ]
