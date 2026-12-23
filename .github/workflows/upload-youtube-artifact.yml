@@ -1,0 +1,83 @@
+name: Upload Artifact to YouTube Shorts
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: 'GitHub Actions run ID containing the roblox-short-<run_id> artifact'
+        type: string
+        required: true
+      artifact_name:
+        description: 'Artifact name (defaults to roblox-short-<source_run_id>)'
+        type: string
+        required: false
+        default: ''
+      metadata_ref:
+        description: 'Git ref/SHA containing src/data/dynamic-storyboard.json (defaults to current ref)'
+        type: string
+        required: false
+        default: ''
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  upload-youtube:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Download rendered MP4 artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ github.event.inputs.artifact_name || format('roblox-short-{0}', github.event.inputs.source_run_id) }}
+          path: out
+          run-id: ${{ github.event.inputs.source_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Verify MP4 and restore storyboard metadata
+        env:
+          METADATA_REF: ${{ github.event.inputs.metadata_ref }}
+        run: |
+          ls -lh out/dynamic-story.mp4
+          test -s out/dynamic-story.mp4
+          if [ -n "$METADATA_REF" ]; then
+            git show "${METADATA_REF}:src/data/dynamic-storyboard.json" > src/data/dynamic-storyboard.json
+          fi
+          node -e '
+            const fs = require("fs");
+            const sb = JSON.parse(fs.readFileSync("src/data/dynamic-storyboard.json", "utf8"));
+            console.log("Storyboard title:", sb.title);
+          '
+
+      - name: Upload to YouTube Shorts
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_PRIVACY_STATUS: ${{ vars.YOUTUBE_PRIVACY_STATUS || 'public' }}
+          VIDEO_PATH: out/dynamic-story.mp4
+          STORYBOARD_PATH: src/data/dynamic-storyboard.json
+        run: |
+          set -o pipefail
+          node scripts/upload-youtube.mjs 2>&1 | tee /tmp/youtube-upload.log
+          YT_URL=$(grep -oE 'https://youtube\.com/shorts/[A-Za-z0-9_-]+' /tmp/youtube-upload.log | tail -n1 || true)
+          if [ -n "$YT_URL" ]; then
+            echo "### YouTube Shorts Upload Complete" >> "$GITHUB_STEP_SUMMARY"
+            echo "URL: $YT_URL" >> "$GITHUB_STEP_SUMMARY"
+            echo "::notice::Uploaded YouTube Short: $YT_URL"
+          else
+            echo "::error::Upload finished but no YouTube Shorts URL found in output."
+            exit 1
+          fi
