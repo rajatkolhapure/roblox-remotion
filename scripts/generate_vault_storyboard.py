@@ -118,7 +118,7 @@ def generate_vault_storyboard():
             # Hallway width X in [-5.4, 5.4], Z in [-26, 20].
             # Kael at locker: [1.6, 0.02, -4.0], facing slightly toward Rex
             # Rex confronting: [-1.4, 0.02, -4.0], facing Kael (dist = 3.0 units)
-            # Vance: [0.0, 0.02, -7.0], facing down hall toward Kael & Rex (dist = 3.3 units)
+            # Vance: [0.0, 0.02, -7.2], facing down hall toward Kael & Rex (dist = 3.5 units)
             # Lyra: [3.4, 0.02, -2.0], facing center (dist to Kael = 2.69 units)
             # Spacing rule >= 2.6 units strictly maintained!
 
@@ -165,35 +165,35 @@ def generate_vault_storyboard():
             actors = {
                 "kael": {"pos": [1.6, 0.02, -4.0], "rotY": -0.35, "pose": k_pose, "face": k_face},
                 "rex": {"pos": [-1.4, 0.02, -4.0], "rotY": 0.35, "pose": r_pose, "face": r_face},
-                "vance": {"pos": [0.0, 0.02, -7.0], "rotY": 0.0, "pose": v_pose, "face": v_face},
+                "vance": {"pos": [0.0, 0.02, -7.2], "rotY": 0.0, "pose": v_pose, "face": v_face},
                 "lyra": {"pos": [3.4, 0.02, -2.0], "rotY": -0.5, "pose": l_pose, "face": l_face}
             }
 
             # Camera in SchoolHallway (clamped inside bounds minX:-4.5, maxX:4.5, minY:0.8, maxY:6.6, minZ:-24.8, maxZ:19.0)
             if spk == "rex":
-                # Active speaker cut: Medium shot framing Rex at locker
-                cam_start = {"pos": [-1.2, 1.85, 0.2], "lookAt": [-1.4, 1.65, -4.0], "fov": 43}
-                cam_end = {"pos": [-1.3, 1.82, -0.2], "lookAt": [-1.4, 1.65, -4.0], "fov": 42}
+                # Active speaker cut: Medium shot framing Rex at locker with proper headroom
+                cam_start = {"pos": [-1.2, 1.85, -0.6], "lookAt": [-1.4, 1.65, -4.0], "fov": 44}
+                cam_end = {"pos": [-1.3, 1.82, -1.0], "lookAt": [-1.4, 1.65, -4.0], "fov": 43}
             elif spk == "kael":
-                # Active speaker cut: Full/medium shot framing Kael with glowing blue eyes & navy uniform
-                cam_start = {"pos": [1.4, 1.85, 0.2], "lookAt": [1.6, 1.65, -4.0], "fov": 43}
-                cam_end = {"pos": [1.5, 1.82, -0.2], "lookAt": [1.6, 1.65, -4.0], "fov": 42}
+                # Active speaker cut: Full/medium shot framing Kael with glowing blue eyes & navy uniform with headroom
+                cam_start = {"pos": [1.4, 1.85, -0.6], "lookAt": [1.6, 1.65, -4.0], "fov": 44}
+                cam_end = {"pos": [1.5, 1.82, -1.0], "lookAt": [1.6, 1.65, -4.0], "fov": 43}
             elif spk == "vance":
                 # Active speaker cut: Corridor shot framing Principal Vance approaching
-                cam_start = {"pos": [0.0, 2.05, -2.2], "lookAt": [0.0, 1.75, -7.0], "fov": 45}
-                cam_end = {"pos": [0.0, 2.0, -2.6], "lookAt": [0.0, 1.75, -7.0], "fov": 44}
+                cam_start = {"pos": [0.0, 2.05, -2.8], "lookAt": [0.0, 1.75, -7.2], "fov": 45}
+                cam_end = {"pos": [0.0, 2.0, -3.2], "lookAt": [0.0, 1.75, -7.2], "fov": 44}
             else: # lyra
                 # Active speaker cut: Medium shot framing Lyra speaking up
-                cam_start = {"pos": [2.6, 1.8, 1.8], "lookAt": [3.4, 1.6, -2.0], "fov": 43}
-                cam_end = {"pos": [2.8, 1.78, 1.4], "lookAt": [3.4, 1.6, -2.0], "fov": 42}
+                cam_start = {"pos": [2.6, 1.8, 1.6], "lookAt": [3.4, 1.6, -2.0], "fov": 43}
+                cam_end = {"pos": [2.8, 1.78, 1.2], "lookAt": [3.4, 1.6, -2.0], "fov": 42}
 
         elif beat_num <= 18:
             # === ACT 2: PRINCIPAL'S OFFICE (INTERROGATION) ===
             # Office bounds minX:-9.0, maxX:9.0, minZ:-8.6, maxZ:9.5
-            # Desk is at z = -4.3. Vance sits/stands behind desk at [0.0, 0.02, -5.8], rotY: 0.0
-            # Kael stands in front of desk at [-1.2, 0.02, -1.8], rotY: 0.15
-            # Rex stands at [1.8, 0.02, -1.8], rotY: -0.2 (dist to Kael = 3.0 units)
-            # Lyra stands at [-3.8, 0.02, -1.0], rotY: 0.35 (dist to Kael = 2.72 units)
+            # Desk is at z = -4.3. Vance stands behind desk at [0.0, 0.02, -5.8], rotY: 0.0
+            # Kael stands in front on left at [-2.4, 0.02, -1.4], rotY: 0.2
+            # Rex stands on right at [2.4, 0.02, -1.4], rotY: -0.2 (dist to Kael = 4.8 units! ZERO center occlusion!)
+            # Lyra stands at [-4.8, 0.02, 0.4], rotY: 0.45 (dist to Kael = 3.0 units)
             # Spacing >= 2.6 units strictly maintained!
 
             if spk == "vance":
@@ -237,38 +237,39 @@ def generate_vault_storyboard():
                 l_face = "woah"
 
             actors = {
-                "kael": {"pos": [-1.2, 0.02, -1.8], "rotY": 0.15, "pose": k_pose, "face": k_face},
-                "rex": {"pos": [1.8, 0.02, -1.8], "rotY": -0.2, "pose": r_pose, "face": r_face},
+                "kael": {"pos": [-2.4, 0.02, -1.4], "rotY": 0.2, "pose": k_pose, "face": k_face},
+                "rex": {"pos": [2.4, 0.02, -1.4], "rotY": -0.2, "pose": r_pose, "face": r_face},
                 "vance": {"pos": [0.0, 0.02, -5.8], "rotY": 0.0, "pose": v_pose, "face": v_face},
-                "lyra": {"pos": [-3.8, 0.02, -1.0], "rotY": 0.35, "pose": l_pose, "face": l_face}
+                "lyra": {"pos": [-4.8, 0.02, 0.4], "rotY": 0.45, "pose": l_pose, "face": l_face}
             }
 
             # Camera in PrincipalsOffice (clamped inside bounds minX:-9.0, maxX:9.0, minY:0.9, maxY:7.4, minZ:-8.6, maxZ:9.5)
             if spk == "vance":
-                # Looking across executive mahogany desk at Vance
-                cam_start = {"pos": [0.0, 2.1, -1.2], "lookAt": [0.0, 1.8, -5.8], "fov": 43}
-                cam_end = {"pos": [0.0, 2.05, -1.6], "lookAt": [0.0, 1.8, -5.8], "fov": 42}
+                # Clear view down the center carpet directly to Vance behind desk (zero foreground occlusion!)
+                cam_start = {"pos": [0.0, 2.1, 0.5], "lookAt": [0.0, 1.8, -5.8], "fov": 43}
+                cam_end = {"pos": [0.0, 2.05, 0.1], "lookAt": [0.0, 1.8, -5.8], "fov": 42}
             elif spk == "rex":
                 # Framing Rex in designer suit
-                cam_start = {"pos": [1.6, 1.95, 2.2], "lookAt": [1.8, 1.65, -1.8], "fov": 43}
-                cam_end = {"pos": [1.7, 1.92, 1.8], "lookAt": [1.8, 1.65, -1.8], "fov": 42}
+                cam_start = {"pos": [2.0, 1.95, 1.8], "lookAt": [2.4, 1.65, -1.4], "fov": 43}
+                cam_end = {"pos": [2.1, 1.92, 1.4], "lookAt": [2.4, 1.65, -1.4], "fov": 42}
             elif spk == "kael":
                 # Framing Kael's confident stance and blue glowing eye power
-                cam_start = {"pos": [-1.0, 1.95, 2.2], "lookAt": [-1.2, 1.65, -1.8], "fov": 43}
-                cam_end = {"pos": [-1.1, 1.92, 1.8], "lookAt": [-1.2, 1.65, -1.8], "fov": 42}
+                cam_start = {"pos": [-2.0, 1.95, 1.8], "lookAt": [-2.4, 1.65, -1.4], "fov": 43}
+                cam_end = {"pos": [-2.1, 1.92, 1.4], "lookAt": [-2.4, 1.65, -1.4], "fov": 42}
             else: # lyra
                 # Framing Lyra presenting digital logs
-                cam_start = {"pos": [-3.2, 1.95, 2.6], "lookAt": [-3.8, 1.65, -1.0], "fov": 43}
-                cam_end = {"pos": [-3.3, 1.92, 2.2], "lookAt": [-3.8, 1.65, -1.0], "fov": 42}
+                cam_start = {"pos": [-3.8, 1.9, 3.4], "lookAt": [-4.8, 1.65, 0.4], "fov": 43}
+                cam_end = {"pos": [-4.0, 1.88, 3.0], "lookAt": [-4.8, 1.65, 0.4], "fov": 42}
 
         else:
             # === ACT 3 & 4: THE TITAN VAULT SAFE REVEAL & CLIMAX ===
-            # The Titan Vault Safe is located on the right side of the office at [4.5, 0.02, -3.6], rotY: -0.4
-            # Kael moves to inspect/unlock it: [2.2, 0.02, -3.0], rotY: 0.95 (facing vault)
-            # Rex is standing nervously nearby: [0.0, 0.02, -1.2], rotY: 0.65 (dist to Kael = 2.84 units)
-            # Vance moves to the side of the desk: [3.2, 0.02, -5.6], rotY: 0.15 (dist to Kael = 2.78 units, dist to vault = 2.38 units)
-            # Lyra is at [-2.8, 0.02, -1.4], rotY: 0.5 (dist to Rex = 2.80 units)
-            # Center-to-center spacing >= 2.6 units strictly maintained!
+            # The Titan Vault Safe is positioned in the open center-right carpet area at:
+            # [2.5, 0.02, 0.2], rotation: [0, -0.5, 0] (COMPLETELY CLEAR of guest chairs and desks!)
+            # Kael stands beside safe: [0.8, 0.02, 0.0], rotY: 1.1 (facing safe)
+            # Rex stands on left side: [-1.8, 0.02, 0.8], rotY: 0.65 (dist to Kael = 2.72 units)
+            # Vance stands in front of desk: [0.0, 0.02, -2.8], rotY: 0.2 (dist to Kael = 2.91 units)
+            # Lyra stands back left: [-3.8, 0.02, 2.6], rotY: 0.5 (dist to Rex = 2.69 units)
+            # Spacing >= 2.6 units strictly maintained!
 
             if spk == "kael":
                 k_pose = "point" if beat_num in [20, 25, 36] else "talk" if beat_num in [22, 29, 32] else "crossedArms"
@@ -311,46 +312,46 @@ def generate_vault_storyboard():
                 l_face = "woah" if beat_num == 26 else "bigSmile"
 
             actors = {
-                "kael": {"pos": [2.2, 0.02, -3.0], "rotY": 0.95, "pose": k_pose, "face": k_face},
-                "rex": {"pos": [0.0, 0.02, -1.2], "rotY": 0.65, "pose": r_pose, "face": r_face},
-                "vance": {"pos": [3.2, 0.02, -5.6], "rotY": 0.15, "pose": v_pose, "face": v_face},
-                "lyra": {"pos": [-2.8, 0.02, -1.4], "rotY": 0.5, "pose": l_pose, "face": l_face}
+                "kael": {"pos": [0.8, 0.02, 0.0], "rotY": 1.1, "pose": k_pose, "face": k_face},
+                "rex": {"pos": [-1.8, 0.02, 0.8], "rotY": 0.65, "pose": r_pose, "face": r_face},
+                "vance": {"pos": [0.0, 0.02, -2.8], "rotY": 0.2, "pose": v_pose, "face": v_face},
+                "lyra": {"pos": [-3.8, 0.02, 2.6], "rotY": 0.5, "pose": l_pose, "face": l_face}
             }
 
-            # Camera for Vault Act (clamped inside bounds minX:-9.0, maxX:9.0, minY:0.9, maxY:7.4, minZ:-8.6, maxZ:9.5)
+            # Camera for Vault Act (100% CLEAR OF CHAIRS & WALLS)
             if beat_num in [22, 24, 25]:
                 # Hero setpiece reveal: 3/4 medium-wide framing the Titan Vault Safe door opening and Kael
-                cam_start = {"pos": [2.6, 2.15, -0.2], "lookAt": [4.5, 1.8, -3.6], "fov": 46}
-                cam_end = {"pos": [2.8, 2.12, -0.6], "lookAt": [4.5, 1.8, -3.6], "fov": 45}
+                cam_start = {"pos": [0.2, 2.05, 3.2], "lookAt": [2.5, 1.75, 0.2], "fov": 46}
+                cam_end = {"pos": [0.3, 2.02, 2.8], "lookAt": [2.5, 1.75, 0.2], "fov": 45}
             elif beat_num in [26, 27]:
-                # Close evidence reveal on the velvet tray / watch
-                cam_start = {"pos": [3.4, 2.2, -1.8], "lookAt": [4.3, 2.45, -3.5], "fov": 41}
-                cam_end = {"pos": [3.5, 2.18, -2.1], "lookAt": [4.3, 2.45, -3.5], "fov": 40}
+                # Close evidence reveal on the velvet tray / watch inside open vault
+                cam_start = {"pos": [1.6, 2.35, 1.6], "lookAt": [2.4, 2.45, 0.2], "fov": 40}
+                cam_end = {"pos": [1.7, 2.32, 1.3], "lookAt": [2.4, 2.45, 0.2], "fov": 39}
             elif beat_num in [32, 33]:
-                # Smartboard projection reveal (above desk)
-                cam_start = {"pos": [1.2, 2.1, 1.2], "lookAt": [1.5, 2.2, -4.0], "fov": 48}
-                cam_end = {"pos": [1.4, 2.05, 0.8], "lookAt": [1.5, 2.2, -4.0], "fov": 47}
+                # Smartboard projection reveal (looking across office)
+                cam_start = {"pos": [-0.4, 2.1, 2.8], "lookAt": [0.0, 2.4, -4.3], "fov": 48}
+                cam_end = {"pos": [-0.2, 2.05, 2.4], "lookAt": [0.0, 2.4, -4.3], "fov": 47}
             elif spk == "kael":
                 # Active speaker cut: Kael in command beside safe
-                cam_start = {"pos": [2.0, 1.95, 0.8], "lookAt": [2.2, 1.65, -3.0], "fov": 43}
-                cam_end = {"pos": [2.1, 1.92, 0.4], "lookAt": [2.2, 1.65, -3.0], "fov": 42}
+                cam_start = {"pos": [0.6, 1.85, 2.6], "lookAt": [0.8, 1.65, 0.0], "fov": 43}
+                cam_end = {"pos": [0.7, 1.82, 2.2], "lookAt": [0.8, 1.65, 0.0], "fov": 42}
             elif spk == "rex":
-                # Active speaker cut: Terrified / desperate Rex caught red-handed
-                cam_start = {"pos": [-0.1, 1.95, 2.6], "lookAt": [0.0, 1.65, -1.2], "fov": 43}
-                cam_end = {"pos": [0.0, 1.92, 2.2], "lookAt": [0.0, 1.65, -1.2], "fov": 42}
+                # Active speaker cut: Terrified Rex caught red-handed
+                cam_start = {"pos": [-1.6, 1.85, 3.6], "lookAt": [-1.8, 1.65, 0.8], "fov": 43}
+                cam_end = {"pos": [-1.5, 1.82, 3.2], "lookAt": [-1.8, 1.65, 0.8], "fov": 42}
             elif spk == "vance":
                 # Active speaker cut: Principal Vance delivering the suspension decree
-                cam_start = {"pos": [2.8, 2.05, -2.0], "lookAt": [3.2, 1.8, -5.6], "fov": 43}
-                cam_end = {"pos": [2.9, 2.0, -2.4], "lookAt": [3.2, 1.8, -5.6], "fov": 42}
+                cam_start = {"pos": [0.0, 2.05, 0.2], "lookAt": [0.0, 1.75, -2.8], "fov": 43}
+                cam_end = {"pos": [0.0, 2.0, -0.2], "lookAt": [0.0, 1.75, -2.8], "fov": 42}
             else: # lyra
                 # Active speaker cut: Lyra pointing out the micro-camera
-                cam_start = {"pos": [-2.2, 1.95, 2.4], "lookAt": [-2.8, 1.65, -1.4], "fov": 43}
-                cam_end = {"pos": [-2.3, 1.92, 2.0], "lookAt": [-2.8, 1.65, -1.4], "fov": 42}
+                cam_start = {"pos": [-3.4, 1.85, 5.2], "lookAt": [-3.8, 1.65, 2.6], "fov": 43}
+                cam_end = {"pos": [-3.5, 1.82, 4.8], "lookAt": [-3.8, 1.65, 2.6], "fov": 42}
 
         # Scene Props:
         beat_props = []
         if beat_num <= 8:
-            # Hallway props: briefcase with stolen cash envelopes, locker bank
+            # Hallway props: briefcase with stolen cash envelopes
             beat_props.append({
                 "type": "briefcase",
                 "position": [-0.8, 0.02, -3.8],
@@ -362,16 +363,16 @@ def generate_vault_storyboard():
             # Unlocked from Beat 22 onwards
             beat_props.append({
                 "type": "titan_vault_safe",
-                "position": [4.5, 0.02, -3.6],
-                "rotation": [0, -0.4, 0],
+                "position": [2.5, 0.02, 0.2],
+                "rotation": [0, -0.5, 0],
                 "scale": 1.05,
                 "label": "open" if beat_num >= 22 else "#38bdf8"
             })
             if beat_num >= 32:
-                # Projected hologram / smartboard receipt
+                # Projected hologram / evidence
                 beat_props.append({
                     "type": "briefcase",
-                    "position": [1.8, 0.02, -1.8],
+                    "position": [-1.8, 0.02, 0.8],
                     "color": "#d97706",
                     "scale": 0.9
                 })
@@ -382,7 +383,7 @@ def generate_vault_storyboard():
             # Vault unlocking scan glow
             beat_vfx.append({
                 "type": "magic_sigil",
-                "center": [4.5, 0.08, -3.6],
+                "center": [2.5, 0.08, 0.2],
                 "color": "#38bdf8",
                 "scale": 1.2
             })
@@ -390,7 +391,7 @@ def generate_vault_storyboard():
             # Diamond watch shine / aura
             beat_vfx.append({
                 "type": "aura_ribbon",
-                "center": [4.3, 2.45, -3.5],
+                "center": [2.4, 2.45, 0.2],
                 "color": "#facc15",
                 "scale": 0.8
             })
@@ -398,7 +399,7 @@ def generate_vault_storyboard():
             # Smartboard recording projection beam
             beat_vfx.append({
                 "type": "magic_sigil",
-                "center": [1.5, 3.2, -4.0],
+                "center": [0.0, 3.2, -4.3],
                 "color": "#38bdf8",
                 "scale": 1.5
             })
@@ -406,7 +407,7 @@ def generate_vault_storyboard():
             # Finale triumph sparks
             beat_vfx.append({
                 "type": "floating_embers",
-                "center": [2.2, 1.8, -3.0],
+                "center": [0.8, 1.8, 0.0],
                 "color": "#38bdf8",
                 "count": 30
             })
