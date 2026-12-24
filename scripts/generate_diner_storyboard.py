@@ -236,8 +236,8 @@ def generate_diner_storyboard():
             # Camera in Act 3 & 4
             if beat_num in [20, 23, 25, 26, 28]:
                 # Towering Jukebox Vault reveal showing open vault chamber, gold deed, and spinning turntable
-                cam_start = {"pos": [-5.6, 2.05, -2.0], "lookAt": [-8.8, 2.0, -8.0], "fov": 45}
-                cam_end = {"pos": [-6.0, 2.0, -2.8], "lookAt": [-8.8, 2.0, -8.0], "fov": 44}
+                cam_start = {"pos": [-6.6, 2.1, -4.6], "lookAt": [-8.8, 2.05, -8.0], "fov": 48}
+                cam_end = {"pos": [-7.0, 2.05, -5.2], "lookAt": [-8.8, 2.05, -8.0], "fov": 46}
             elif spk == "ren":
                 # Frame Ren cleanly in open aisle with glowing Jukebox in background
                 cam_start = {"pos": [-4.2, 1.95, -0.8], "lookAt": [-5.2, 1.6, -4.2], "fov": 44}
