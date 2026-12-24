@@ -40,8 +40,8 @@ export const TitanVaultSafe: React.FC<TitanVaultSafeProps> = ({
 
   // Wheel spin when unlocked or pulsing
   const wheelRotZ = unlocked ? Math.PI * 2.2 : Math.sin(frame * 0.05) * 0.15;
-  // Door swing angle: closed = 0, open = 1.55 rad (flush against right casing)
-  const doorAngle = unlocked ? 1.55 : 0;
+  // Door swing angle: closed = 0, open = -1.65 rad (flush against right casing exterior)
+  const doorAngle = unlocked ? -1.65 : 0;
   // Blinking red recording LED
   const recBlink = Math.sin(frame * 0.2) > 0 ? 3.0 : 0.4;
   // Scanner glow pulse
@@ -118,7 +118,7 @@ export const TitanVaultSafe: React.FC<TitanVaultSafeProps> = ({
 
       {/* Interior Cavity (Visible when open) */}
       <mesh geometry={interiorCutoutGeom} position={[0, 1.76, 0.12]}>
-        <meshStandardMaterial color="#090d16" roughness={0.7} metalness={0.4} side={THREE.BackSide} />
+        <meshStandardMaterial color="#1e293b" roughness={0.35} metalness={0.6} side={THREE.BackSide} />
       </mesh>
 
       {/* Interior Warm LED Ceiling Strip */}
@@ -127,9 +127,27 @@ export const TitanVaultSafe: React.FC<TitanVaultSafeProps> = ({
         <meshStandardMaterial
           color="#fef08a"
           emissive="#fef08a"
-          emissiveIntensity={unlocked ? 2.5 : 0.8}
+          emissiveIntensity={unlocked ? 3.5 : 0.8}
         />
       </mesh>
+
+      {/* Dedicated Interior Illumination (brilliantly lights shelves, cash stacks, gold bars, and watch) */}
+      {unlocked && (
+        <>
+          <pointLight
+            position={[0, 2.2, 0.5]}
+            intensity={18.0}
+            distance={7.0}
+            color="#fffbeb"
+          />
+          <pointLight
+            position={[-0.15, 2.65, 0.25]}
+            intensity={12.0}
+            distance={3.5}
+            color="#ffffff"
+          />
+        </>
+      )}
 
       {/* Interior Shelves & Contents */}
       <group position={[0, 0, 0.1]}>

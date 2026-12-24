@@ -320,13 +320,13 @@ def generate_vault_storyboard():
 
             # Camera for Vault Act (100% CLEAR OF CHAIRS, WALLS, AND OPEN DOOR)
             if beat_num in [22, 24, 25]:
-                # Hero setpiece reveal: 3/4 medium-wide framing the open Titan Vault Safe and Kael
-                cam_start = {"pos": [0.6, 2.1, 3.0], "lookAt": [3.2, 1.8, -0.6], "fov": 45}
-                cam_end = {"pos": [0.8, 2.05, 2.6], "lookAt": [3.2, 1.8, -0.6], "fov": 44}
+                # Hero setpiece reveal: direct clear framing into open Titan Vault Safe and Kael
+                cam_start = {"pos": [2.2, 2.0, 2.4], "lookAt": [3.2, 1.8, -0.6], "fov": 45}
+                cam_end = {"pos": [2.4, 1.95, 2.0], "lookAt": [3.2, 1.8, -0.6], "fov": 44}
             elif beat_num in [26, 27]:
-                # Close evidence reveal on the velvet tray / watch inside open vault
-                cam_start = {"pos": [2.2, 2.35, 1.4], "lookAt": [3.1, 2.45, -0.6], "fov": 38}
-                cam_end = {"pos": [2.3, 2.32, 1.1], "lookAt": [3.1, 2.45, -0.6], "fov": 37}
+                # Close evidence reveal directly on the velvet tray / watch inside open vault
+                cam_start = {"pos": [2.8, 2.5, 0.9], "lookAt": [3.1, 2.5, -0.55], "fov": 36}
+                cam_end = {"pos": [2.85, 2.48, 0.7], "lookAt": [3.1, 2.5, -0.55], "fov": 35}
             elif beat_num in [32, 33]:
                 # Smartboard projection reveal (looking across office)
                 cam_start = {"pos": [-0.4, 2.1, 2.8], "lookAt": [0.0, 2.4, -4.3], "fov": 48}
@@ -368,7 +368,7 @@ def generate_vault_storyboard():
             beat_props.append({
                 "type": "titan_vault_safe",
                 "position": [3.2, 0.02, -0.6],
-                "rotation": [0, -0.4, 0],
+                "rotation": [0, -0.2, 0],
                 "scale": 1.05,
                 "label": "open" if beat_num >= 22 else "#38bdf8"
             })
