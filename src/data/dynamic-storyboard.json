@@ -1,23 +1,23 @@
 {
   "version": "1.0",
-  "title": "Judge Sterling Smashed His Gavel But Forgot My Chrono Core",
+  "title": "Billionaire Rex Framed Me For Cracking The School Vault",
   "captionStyle": "classic_pop",
   "characters": [
     {
       "id": "kael",
       "name": "Kael",
-      "presetId": "Hero_GoldEye_Prodigy",
+      "presetId": "Hero_BlueEye_Academy",
       "outfit": "School_Blazer_Girl",
-      "hair": "Brown_Floof",
-      "skinColor": "#F2CCA8",
+      "hair": "Black_Messy_Anime",
+      "skinColor": "#F5DEC9",
       "archetype": "human",
       "heightScale": 1.0,
       "wearingShades": false,
       "bevelStyle": "crisp",
       "heroUniform": "academy_navy",
-      "eyeColorPower": "#facc15",
+      "eyeColorPower": "#38bdf8",
       "heroAccessory": {
-        "emblem": "star",
+        "emblem": "eye",
         "cuffColor": "#f8fafc"
       },
       "details": {
@@ -25,24 +25,45 @@
       }
     },
     {
-      "id": "sterling",
-      "name": "Judge Sterling",
-      "presetId": "CEO_Sterling",
+      "id": "rex",
+      "name": "Billionaire Rex",
+      "presetId": "Billionaire_Kid_Rex",
       "outfit": "Mayor_Tuxedo",
       "hair": "Brown_Floof",
-      "skinColor": "#F5DEC9",
+      "skinColor": "#F2CCA8",
       "archetype": "human",
-      "heightScale": 1.04,
+      "heightScale": 1.02,
       "wearingShades": false,
       "bevelStyle": "rounded",
-      "accentColor": "#d4af37",
+      "accentColor": "#f59e0b",
+      "outfitTrim": {
+        "collar": true,
+        "belt": true,
+        "cuffs": true
+      },
+      "details": {
+        "watch": true,
+        "pocketSquare": true
+      }
+    },
+    {
+      "id": "vance",
+      "name": "Principal Vance",
+      "presetId": "Principal_Vance",
+      "outfit": "Mayor_Tuxedo",
+      "hair": "Bacon_Brown",
+      "skinColor": "#F5DEC9",
+      "archetype": "human",
+      "heightScale": 1.05,
+      "wearingShades": false,
+      "bevelStyle": "rounded",
+      "accentColor": "#92400e",
       "outfitTrim": {
         "collar": true,
         "belt": true
       },
       "details": {
-        "watch": true,
-        "pocketSquare": true
+        "watch": true
       }
     },
     {
@@ -56,45 +77,47 @@
       "heightScale": 0.98,
       "wearingShades": false,
       "bevelStyle": "crisp",
+      "heroUniform": "academy_navy",
       "eyeColorPower": "#4ade80",
-      "accentColor": "#4ade80",
-      "outfitTrim": {
-        "collar": true,
-        "cuffs": true
+      "heroAccessory": {
+        "cuffColor": "#f8fafc"
+      },
+      "details": {
+        "watch": true
       }
     }
   ],
   "beats": [
     {
       "id": "beat_1",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "kael",
-      "text": "Judge Sterling slammed his gavel and demanded my immediate expulsion.",
+      "scene": "SchoolHallway_Day",
+      "location": "SchoolHallway",
+      "speaker": "rex",
+      "text": "Billionaire Rex kicked my locker open, waving fifty grand in stolen cash.",
       "camera": {
         "start": {
           "pos": [
-            0.45,
-            1.95,
-            0.8
+            -1.2,
+            1.85,
+            0.2
           ],
           "lookAt": [
-            0.0,
-            1.75,
-            -3.8
+            -1.4,
+            1.65,
+            -4.0
           ],
           "fov": 43
         },
         "end": {
           "pos": [
-            0.25,
-            1.92,
-            0.4
+            -1.3,
+            1.82,
+            -0.2
           ],
           "lookAt": [
-            0.0,
-            1.75,
-            -3.8
+            -1.4,
+            1.65,
+            -4.0
           ],
           "fov": 42
         }
@@ -102,68 +125,179 @@
       "actors": {
         "kael": {
           "pos": [
-            0.0,
+            1.6,
             0.02,
-            -3.8
+            -4.0
           ],
-          "rotY": 0.08,
-          "pose": "talk",
+          "rotY": -0.35,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "rex": {
+          "pos": [
+            -1.4,
+            0.02,
+            -4.0
+          ],
+          "rotY": 0.35,
+          "pose": "point",
           "face": "smug"
         },
-        "sterling": {
+        "vance": {
           "pos": [
             0.0,
-            0.72,
-            -10.2
+            0.02,
+            -7.0
           ],
           "rotY": 0.0,
-          "pose": "angry",
+          "pose": "idle",
           "face": "angry"
         },
         "lyra": {
           "pos": [
-            -2.6,
+            3.4,
+            0.02,
+            -2.0
+          ],
+          "rotY": -0.5,
+          "pose": "shocked",
+          "face": "ohMy"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            -0.8,
             0.02,
             -3.8
           ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "calmSmile"
+          "color": "#1e293b",
+          "scale": 0.95
         }
-      },
-      "sceneProps": [],
+      ],
       "vfx": []
     },
     {
       "id": "beat_2",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "Student Kael, you are caught red-handed stealing the sacred Chrono Verdict Core!",
+      "scene": "SchoolHallway_Day",
+      "location": "SchoolHallway",
+      "speaker": "rex",
+      "text": "Principal Vance, look at this! Kael cracked the school titan vault last night!",
       "camera": {
         "start": {
           "pos": [
-            -0.35,
-            3.3,
-            -5.8
+            -1.2,
+            1.85,
+            0.2
+          ],
+          "lookAt": [
+            -1.4,
+            1.65,
+            -4.0
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            -1.3,
+            1.82,
+            -0.2
+          ],
+          "lookAt": [
+            -1.4,
+            1.65,
+            -4.0
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            1.6,
+            0.02,
+            -4.0
+          ],
+          "rotY": -0.35,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            -1.4,
+            0.02,
+            -4.0
+          ],
+          "rotY": 0.35,
+          "pose": "point",
+          "face": "angry"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -7.0
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            3.4,
+            0.02,
+            -2.0
+          ],
+          "rotY": -0.5,
+          "pose": "shocked",
+          "face": "ohMy"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            -0.8,
+            0.02,
+            -3.8
+          ],
+          "color": "#1e293b",
+          "scale": 0.95
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_3",
+      "scene": "SchoolHallway_Day",
+      "location": "SchoolHallway",
+      "speaker": "vance",
+      "text": "Kael! That safe held the entire senior scholarship fund! You are expelled!",
+      "camera": {
+        "start": {
+          "pos": [
+            0.0,
+            2.05,
+            -2.2
           ],
           "lookAt": [
             0.0,
-            2.85,
-            -10.2
+            1.75,
+            -7.0
           ],
           "fov": 45
         },
         "end": {
           "pos": [
-            -0.15,
-            3.25,
-            -6.2
+            0.0,
+            2.0,
+            -2.6
           ],
           "lookAt": [
             0.0,
-            2.85,
-            -10.2
+            1.75,
+            -7.0
           ],
           "fov": 44
         }
@@ -171,19 +305,29 @@
       "actors": {
         "kael": {
           "pos": [
-            0.0,
+            1.6,
             0.02,
-            -3.8
+            -4.0
           ],
-          "rotY": 0.08,
+          "rotY": -0.35,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "sterling": {
+        "rex": {
+          "pos": [
+            -1.4,
+            0.02,
+            -4.0
+          ],
+          "rotY": 0.35,
+          "pose": "smug",
+          "face": "smug"
+        },
+        "vance": {
           "pos": [
             0.0,
-            0.72,
-            -10.2
+            0.02,
+            -7.0
           ],
           "rotY": 0.0,
           "pose": "talk",
@@ -191,275 +335,89 @@
         },
         "lyra": {
           "pos": [
-            -2.6,
+            3.4,
             0.02,
-            -3.8
+            -2.0
           ],
-          "rotY": 0.15,
+          "rotY": -0.5,
           "pose": "shocked",
-          "face": "ohMy"
+          "face": "scared"
         }
       },
-      "sceneProps": [],
-      "vfx": []
-    },
-    {
-      "id": "beat_3",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "kael",
-      "text": "I stood in the center of the grand municipal courtroom, completely unbothered.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.4,
-            1.95,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            0.2,
-            1.92,
-            0.2
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            -0.8,
             0.02,
             -3.8
           ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "calmSmile"
+          "color": "#1e293b",
+          "scale": 0.95
         }
-      },
-      "sceneProps": [],
+      ],
       "vfx": []
     },
     {
       "id": "beat_4",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "lyra",
-      "text": "Kael, look at the judicial bench! Sterling forged sixty counts of contraband!",
-      "camera": {
-        "start": {
-          "pos": [
-            -2.1,
-            1.95,
-            0.8
-          ],
-          "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            -2.3,
-            1.92,
-            0.4
-          ],
-          "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "talk",
-          "face": "woah"
-        }
-      },
-      "sceneProps": [],
-      "vfx": []
-    },
-    {
-      "id": "beat_5",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "Surrender your academy insignia, or my armored bailiffs will lock you in chains!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.35,
-            3.25,
-            -6.2
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -0.15,
-            3.2,
-            -6.6
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "shocked",
-          "face": "ohMy"
-        }
-      },
-      "sceneProps": [],
-      "vfx": []
-    },
-    {
-      "id": "beat_6",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
+      "scene": "SchoolHallway_Day",
+      "location": "SchoolHallway",
       "speaker": "kael",
-      "text": "Chains? You should have read subsection four of the Imperial Charter, Judge.",
+      "text": "I stood by my locker with my arms crossed, completely unbothered.",
       "camera": {
         "start": {
           "pos": [
-            0.4,
-            1.95,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            0.2,
-            1.92,
+            1.4,
+            1.85,
             0.2
           ],
           "lookAt": [
-            0.0,
-            1.75,
-            -3.8
+            1.6,
+            1.65,
+            -4.0
           ],
-          "fov": 41
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            1.5,
+            1.82,
+            -0.2
+          ],
+          "lookAt": [
+            1.6,
+            1.65,
+            -4.0
+          ],
+          "fov": 42
         }
       },
       "actors": {
         "kael": {
           "pos": [
-            0.0,
+            1.6,
             0.02,
-            -3.8
+            -4.0
           ],
-          "rotY": 0.08,
-          "pose": "talk",
+          "rotY": -0.35,
+          "pose": "crossedArms",
           "face": "smug"
         },
-        "sterling": {
+        "rex": {
+          "pos": [
+            -1.4,
+            0.02,
+            -4.0
+          ],
+          "rotY": 0.35,
+          "pose": "angry",
+          "face": "hmph"
+        },
+        "vance": {
           "pos": [
             0.0,
-            0.72,
-            -10.2
+            0.02,
+            -7.0
           ],
           "rotY": 0.0,
           "pose": "angry",
@@ -467,288 +425,12 @@
         },
         "lyra": {
           "pos": [
-            -2.6,
+            3.4,
             0.02,
-            -3.8
+            -2.0
           ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [],
-      "vfx": []
-    },
-    {
-      "id": "beat_7",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "Silence! No academy student outranks the High Magistrate of the Central Tribunal!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.35,
-            3.25,
-            -6.2
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -0.15,
-            3.2,
-            -6.6
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "confused"
-        }
-      },
-      "sceneProps": [],
-      "vfx": []
-    },
-    {
-      "id": "beat_8",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "lyra",
-      "text": "His armored bailiffs are sealing the heavy brass exit doors right now!",
-      "camera": {
-        "start": {
-          "pos": [
-            -2.1,
-            1.95,
-            0.8
-          ],
-          "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            -2.3,
-            1.92,
-            0.4
-          ],
-          "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "talk",
-          "face": "shocked"
-        }
-      },
-      "sceneProps": [],
-      "vfx": []
-    },
-    {
-      "id": "beat_9",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "Hand over the contraband! A common prodigy has no right to celestial relics!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.35,
-            3.25,
-            -6.2
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -0.15,
-            3.2,
-            -6.6
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "confused"
-        }
-      },
-      "sceneProps": [],
-      "vfx": []
-    },
-    {
-      "id": "beat_10",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "kael",
-      "text": "I unlatched my reinforced silver briefcase directly in the center aisle.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.4,
-            1.95,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            0.2,
-            1.92,
-            0.2
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "point",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
+          "rotY": -0.5,
+          "pose": "calmSmile",
           "face": "calmSmile"
         }
       },
@@ -756,137 +438,2635 @@
         {
           "type": "briefcase",
           "position": [
-            0.9,
+            -0.8,
+            0.02,
+            -3.8
+          ],
+          "color": "#1e293b",
+          "scale": 0.95
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_5",
+      "scene": "SchoolHallway_Day",
+      "location": "SchoolHallway",
+      "speaker": "lyra",
+      "text": "Wait! Kael was in the computer lab helping me finish our engineering project!",
+      "camera": {
+        "start": {
+          "pos": [
+            2.6,
+            1.8,
+            1.8
+          ],
+          "lookAt": [
+            3.4,
+            1.6,
+            -2.0
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            2.8,
+            1.78,
+            1.4
+          ],
+          "lookAt": [
+            3.4,
+            1.6,
+            -2.0
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            1.6,
+            0.02,
+            -4.0
+          ],
+          "rotY": -0.35,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "rex": {
+          "pos": [
+            -1.4,
+            0.02,
+            -4.0
+          ],
+          "rotY": 0.35,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -7.0
+          ],
+          "rotY": 0.0,
+          "pose": "shocked",
+          "face": "confused"
+        },
+        "lyra": {
+          "pos": [
+            3.4,
+            0.02,
+            -2.0
+          ],
+          "rotY": -0.5,
+          "pose": "talk",
+          "face": "woah"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            -0.8,
+            0.02,
+            -3.8
+          ],
+          "color": "#1e293b",
+          "scale": 0.95
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_6",
+      "scene": "SchoolHallway_Day",
+      "location": "SchoolHallway",
+      "speaker": "rex",
+      "text": "Quiet, Lyra! Only a master locksmith could spin that heavy titanium dial!",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.2,
+            1.85,
+            0.2
+          ],
+          "lookAt": [
+            -1.4,
+            1.65,
+            -4.0
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            -1.3,
+            1.82,
+            -0.2
+          ],
+          "lookAt": [
+            -1.4,
+            1.65,
+            -4.0
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            1.6,
+            0.02,
+            -4.0
+          ],
+          "rotY": -0.35,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            -1.4,
+            0.02,
+            -4.0
+          ],
+          "rotY": 0.35,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -7.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            3.4,
+            0.02,
+            -2.0
+          ],
+          "rotY": -0.5,
+          "pose": "shocked",
+          "face": "ohMy"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            -0.8,
+            0.02,
+            -3.8
+          ],
+          "color": "#1e293b",
+          "scale": 0.95
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_7",
+      "scene": "SchoolHallway_Day",
+      "location": "SchoolHallway",
+      "speaker": "vance",
+      "text": "March into my office right now, Kael, before I call the sheriff!",
+      "camera": {
+        "start": {
+          "pos": [
+            0.0,
+            2.05,
+            -2.2
+          ],
+          "lookAt": [
+            0.0,
+            1.75,
+            -7.0
+          ],
+          "fov": 45
+        },
+        "end": {
+          "pos": [
+            0.0,
+            2.0,
+            -2.6
+          ],
+          "lookAt": [
+            0.0,
+            1.75,
+            -7.0
+          ],
+          "fov": 44
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            1.6,
+            0.02,
+            -4.0
+          ],
+          "rotY": -0.35,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            -1.4,
+            0.02,
+            -4.0
+          ],
+          "rotY": 0.35,
+          "pose": "smug",
+          "face": "smug"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -7.0
+          ],
+          "rotY": 0.0,
+          "pose": "point",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            3.4,
+            0.02,
+            -2.0
+          ],
+          "rotY": -0.5,
+          "pose": "shocked",
+          "face": "scared"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            -0.8,
+            0.02,
+            -3.8
+          ],
+          "color": "#1e293b",
+          "scale": 0.95
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_8",
+      "scene": "SchoolHallway_Day",
+      "location": "SchoolHallway",
+      "speaker": "kael",
+      "text": "Lead the way, Principal. Let us see who really cracked the safe.",
+      "camera": {
+        "start": {
+          "pos": [
+            1.4,
+            1.85,
+            0.2
+          ],
+          "lookAt": [
+            1.6,
+            1.65,
+            -4.0
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            1.5,
+            1.82,
+            -0.2
+          ],
+          "lookAt": [
+            1.6,
+            1.65,
+            -4.0
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            1.6,
+            0.02,
+            -4.0
+          ],
+          "rotY": -0.35,
+          "pose": "walk",
+          "face": "yeah"
+        },
+        "rex": {
+          "pos": [
+            -1.4,
+            0.02,
+            -4.0
+          ],
+          "rotY": 0.35,
+          "pose": "angry",
+          "face": "hmph"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -7.0
+          ],
+          "rotY": 0.0,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            3.4,
+            0.02,
+            -2.0
+          ],
+          "rotY": -0.5,
+          "pose": "calmSmile",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "briefcase",
+          "position": [
+            -0.8,
+            0.02,
+            -3.8
+          ],
+          "color": "#1e293b",
+          "scale": 0.95
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_9",
+      "scene": "PrincipalsOffice_Day",
+      "location": "PrincipalsOffice",
+      "speaker": "vance",
+      "text": "Sit down, Kael. Rex's father donated that titanium safe to protect this school.",
+      "camera": {
+        "start": {
+          "pos": [
+            0.0,
+            2.1,
+            -1.2
+          ],
+          "lookAt": [
+            0.0,
+            1.8,
+            -5.8
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            0.0,
+            2.05,
+            -1.6
+          ],
+          "lookAt": [
+            0.0,
+            1.8,
+            -5.8
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            -1.2,
+            0.02,
+            -1.8
+          ],
+          "rotY": 0.15,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            1.8,
+            0.02,
+            -1.8
+          ],
+          "rotY": -0.2,
+          "pose": "smug",
+          "face": "smug"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -3.8,
+            0.02,
+            -1.0
+          ],
+          "rotY": 0.35,
+          "pose": "idle",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
             0.02,
             -3.6
           ],
-          "color": "#94a3b8",
-          "scale": 0.95
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_10",
+      "scene": "PrincipalsOffice_Day",
+      "location": "PrincipalsOffice",
+      "speaker": "rex",
+      "text": "Admit it, Kael. You picked the lock and stuffed the envelopes in your bag.",
+      "camera": {
+        "start": {
+          "pos": [
+            1.6,
+            1.95,
+            2.2
+          ],
+          "lookAt": [
+            1.8,
+            1.65,
+            -1.8
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            1.7,
+            1.92,
+            1.8
+          ],
+          "lookAt": [
+            1.8,
+            1.65,
+            -1.8
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            -1.2,
+            0.02,
+            -1.8
+          ],
+          "rotY": 0.15,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "rex": {
+          "pos": [
+            1.8,
+            0.02,
+            -1.8
+          ],
+          "rotY": -0.2,
+          "pose": "point",
+          "face": "smug"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -3.8,
+            0.02,
+            -1.0
+          ],
+          "rotY": 0.35,
+          "pose": "think",
+          "face": "confused"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
         }
       ],
       "vfx": []
     },
     {
       "id": "beat_11",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "What is that glowing apparatus? That toy cannot override my municipal seal!",
+      "scene": "PrincipalsOffice_Day",
+      "location": "PrincipalsOffice",
+      "speaker": "kael",
+      "text": "That safe has eight motorized deadbolts and a digital keypad, Rex.",
       "camera": {
         "start": {
           "pos": [
-            -0.35,
-            3.25,
-            -6.2
+            -1.0,
+            1.95,
+            2.2
           ],
           "lookAt": [
-            0.0,
-            2.85,
-            -10.2
+            -1.2,
+            1.65,
+            -1.8
           ],
-          "fov": 44
+          "fov": 43
         },
         "end": {
           "pos": [
-            -0.15,
-            3.2,
-            -6.6
+            -1.1,
+            1.92,
+            1.8
           ],
           "lookAt": [
-            0.0,
-            2.85,
-            -10.2
+            -1.2,
+            1.65,
+            -1.8
           ],
-          "fov": 43
+          "fov": 42
         }
       },
       "actors": {
         "kael": {
           "pos": [
-            0.0,
+            -1.2,
             0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
+            -1.8
           ],
           "rotY": 0.15,
-          "pose": "think",
-          "face": "confused"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
+          "pose": "talk",
+          "face": "smug"
         },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
+        "rex": {
+          "pos": [
+            1.8,
+            0.02,
+            -1.8
+          ],
+          "rotY": -0.2,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "vance": {
+          "pos": [
             0.0,
             0.02,
             -5.8
           ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -3.8,
+            0.02,
+            -1.0
+          ],
+          "rotY": 0.35,
+          "pose": "calmSmile",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
         }
       ],
       "vfx": []
     },
     {
       "id": "beat_12",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
+      "scene": "PrincipalsOffice_Day",
+      "location": "PrincipalsOffice",
       "speaker": "kael",
-      "text": "This is not an override, Sterling. This is the authentic Chrono Verdict Core.",
+      "text": "You cannot pick that with a paperclip. It requires a personal six-digit pin.",
       "camera": {
         "start": {
           "pos": [
-            2.8,
-            2.4,
+            -1.0,
+            1.95,
+            2.2
+          ],
+          "lookAt": [
+            -1.2,
+            1.65,
+            -1.8
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            -1.1,
+            1.92,
+            1.8
+          ],
+          "lookAt": [
+            -1.2,
+            1.65,
+            -1.8
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            -1.2,
+            0.02,
+            -1.8
+          ],
+          "rotY": 0.15,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "rex": {
+          "pos": [
+            1.8,
+            0.02,
+            -1.8
+          ],
+          "rotY": -0.2,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -3.8,
+            0.02,
             -1.0
+          ],
+          "rotY": 0.35,
+          "pose": "calmSmile",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_13",
+      "scene": "PrincipalsOffice_Day",
+      "location": "PrincipalsOffice",
+      "speaker": "vance",
+      "text": "Stop stalling, boy! Hand over the master key code right now!",
+      "camera": {
+        "start": {
+          "pos": [
+            0.0,
+            2.1,
+            -1.2
           ],
           "lookAt": [
             0.0,
             1.8,
-            -4.8
+            -5.8
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            0.0,
+            2.05,
+            -1.6
+          ],
+          "lookAt": [
+            0.0,
+            1.8,
+            -5.8
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            -1.2,
+            0.02,
+            -1.8
+          ],
+          "rotY": 0.15,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            1.8,
+            0.02,
+            -1.8
+          ],
+          "rotY": -0.2,
+          "pose": "smug",
+          "face": "smug"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "rotY": 0.0,
+          "pose": "point",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -3.8,
+            0.02,
+            -1.0
+          ],
+          "rotY": 0.35,
+          "pose": "idle",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_14",
+      "scene": "PrincipalsOffice_Day",
+      "location": "PrincipalsOffice",
+      "speaker": "lyra",
+      "text": "Principal Vance, look at the security camera logs from midnight.",
+      "camera": {
+        "start": {
+          "pos": [
+            -3.2,
+            1.95,
+            2.6
+          ],
+          "lookAt": [
+            -3.8,
+            1.65,
+            -1.0
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            -3.3,
+            1.92,
+            2.2
+          ],
+          "lookAt": [
+            -3.8,
+            1.65,
+            -1.0
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            -1.2,
+            0.02,
+            -1.8
+          ],
+          "rotY": 0.15,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "rex": {
+          "pos": [
+            1.8,
+            0.02,
+            -1.8
+          ],
+          "rotY": -0.2,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "confused"
+        },
+        "lyra": {
+          "pos": [
+            -3.8,
+            0.02,
+            -1.0
+          ],
+          "rotY": 0.35,
+          "pose": "point",
+          "face": "woah"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_15",
+      "scene": "PrincipalsOffice_Day",
+      "location": "PrincipalsOffice",
+      "speaker": "rex",
+      "text": "The hallway camera was cut at eleven! There are no logs, loser!",
+      "camera": {
+        "start": {
+          "pos": [
+            1.6,
+            1.95,
+            2.2
+          ],
+          "lookAt": [
+            1.8,
+            1.65,
+            -1.8
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            1.7,
+            1.92,
+            1.8
+          ],
+          "lookAt": [
+            1.8,
+            1.65,
+            -1.8
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            -1.2,
+            0.02,
+            -1.8
+          ],
+          "rotY": 0.15,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "rex": {
+          "pos": [
+            1.8,
+            0.02,
+            -1.8
+          ],
+          "rotY": -0.2,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -3.8,
+            0.02,
+            -1.0
+          ],
+          "rotY": 0.35,
+          "pose": "think",
+          "face": "confused"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_16",
+      "scene": "PrincipalsOffice_Day",
+      "location": "PrincipalsOffice",
+      "speaker": "kael",
+      "text": "The hallway camera was cut, Rex. But who built the titan vault?",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.0,
+            1.95,
+            2.2
+          ],
+          "lookAt": [
+            -1.2,
+            1.65,
+            -1.8
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            -1.1,
+            1.92,
+            1.8
+          ],
+          "lookAt": [
+            -1.2,
+            1.65,
+            -1.8
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            -1.2,
+            0.02,
+            -1.8
+          ],
+          "rotY": 0.15,
+          "pose": "talk",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            1.8,
+            0.02,
+            -1.8
+          ],
+          "rotY": -0.2,
+          "pose": "angry",
+          "face": "confused"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -3.8,
+            0.02,
+            -1.0
+          ],
+          "rotY": 0.35,
+          "pose": "calmSmile",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_17",
+      "scene": "PrincipalsOffice_Day",
+      "location": "PrincipalsOffice",
+      "speaker": "vance",
+      "text": "What does that have to do with fifty thousand stolen dollars?!",
+      "camera": {
+        "start": {
+          "pos": [
+            0.0,
+            2.1,
+            -1.2
+          ],
+          "lookAt": [
+            0.0,
+            1.8,
+            -5.8
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            0.0,
+            2.05,
+            -1.6
+          ],
+          "lookAt": [
+            0.0,
+            1.8,
+            -5.8
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            -1.2,
+            0.02,
+            -1.8
+          ],
+          "rotY": 0.15,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            1.8,
+            0.02,
+            -1.8
+          ],
+          "rotY": -0.2,
+          "pose": "smug",
+          "face": "smug"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "rotY": 0.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -3.8,
+            0.02,
+            -1.0
+          ],
+          "rotY": 0.35,
+          "pose": "idle",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_18",
+      "scene": "PrincipalsOffice_Day",
+      "location": "PrincipalsOffice",
+      "speaker": "kael",
+      "text": "I built the safe software for my senior design thesis, Principal.",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.0,
+            1.95,
+            2.2
+          ],
+          "lookAt": [
+            -1.2,
+            1.65,
+            -1.8
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            -1.1,
+            1.92,
+            1.8
+          ],
+          "lookAt": [
+            -1.2,
+            1.65,
+            -1.8
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            -1.2,
+            0.02,
+            -1.8
+          ],
+          "rotY": 0.15,
+          "pose": "point",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            1.8,
+            0.02,
+            -1.8
+          ],
+          "rotY": -0.2,
+          "pose": "shocked",
+          "face": "confused"
+        },
+        "vance": {
+          "pos": [
+            0.0,
+            0.02,
+            -5.8
+          ],
+          "rotY": 0.0,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -3.8,
+            0.02,
+            -1.0
+          ],
+          "rotY": 0.35,
+          "pose": "calmSmile",
+          "face": "bigSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_19",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "rex",
+      "text": "You are bluffing! My dad bought that vault from a private firm!",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.1,
+            1.95,
+            2.6
+          ],
+          "lookAt": [
+            0.0,
+            1.65,
+            -1.2
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            0.0,
+            1.92,
+            2.2
+          ],
+          "lookAt": [
+            0.0,
+            1.65,
+            -1.2
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "think",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_20",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "kael",
+      "text": "Check the serial badge on the vault door. It has my logo on it.",
+      "camera": {
+        "start": {
+          "pos": [
+            2.0,
+            1.95,
+            0.8
+          ],
+          "lookAt": [
+            2.2,
+            1.65,
+            -3.0
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            2.1,
+            1.92,
+            0.4
+          ],
+          "lookAt": [
+            2.2,
+            1.65,
+            -3.0
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "point",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "calmSmile",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_21",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "vance",
+      "text": "Enough talk! We are opening the vault right now to verify the contents!",
+      "camera": {
+        "start": {
+          "pos": [
+            2.8,
+            2.05,
+            -2.0
+          ],
+          "lookAt": [
+            3.2,
+            1.8,
+            -5.6
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            2.9,
+            2.0,
+            -2.4
+          ],
+          "lookAt": [
+            3.2,
+            1.8,
+            -5.6
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "shocked",
+          "face": "ohMy"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "calmSmile",
+          "face": "bigSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "#38bdf8"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_22",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "kael",
+      "text": "I tapped three keys on my phone, and the titanium wheel spun open.",
+      "camera": {
+        "start": {
+          "pos": [
+            2.6,
+            2.15,
+            -0.2
+          ],
+          "lookAt": [
+            4.5,
+            1.8,
+            -3.6
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            2.8,
+            2.12,
+            -0.6
+          ],
+          "lookAt": [
+            4.5,
+            1.8,
+            -3.6
+          ],
+          "fov": 45
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "talk",
+          "face": "calmSmile"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "angry",
+          "face": "hmph"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "calmSmile",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
+        }
+      ],
+      "vfx": [
+        {
+          "type": "magic_sigil",
+          "center": [
+            4.5,
+            0.08,
+            -3.6
+          ],
+          "color": "#38bdf8",
+          "scale": 1.2
+        }
+      ]
+    },
+    {
+      "id": "beat_23",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "rex",
+      "text": "Wait, no! Do not open that door! The alarm might go off!",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.1,
+            1.95,
+            2.6
+          ],
+          "lookAt": [
+            0.0,
+            1.65,
+            -1.2
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            0.0,
+            1.92,
+            2.2
+          ],
+          "lookAt": [
+            0.0,
+            1.65,
+            -1.2
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "shocked",
+          "face": "ohMy"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "shocked",
+          "face": "woah"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
+        }
+      ],
+      "vfx": [
+        {
+          "type": "magic_sigil",
+          "center": [
+            4.5,
+            0.08,
+            -3.6
+          ],
+          "color": "#38bdf8",
+          "scale": 1.2
+        }
+      ]
+    },
+    {
+      "id": "beat_24",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "vance",
+      "text": "Good grief! The cash shelves are completely empty!",
+      "camera": {
+        "start": {
+          "pos": [
+            2.6,
+            2.15,
+            -0.2
+          ],
+          "lookAt": [
+            4.5,
+            1.8,
+            -3.6
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            2.8,
+            2.12,
+            -0.6
+          ],
+          "lookAt": [
+            4.5,
+            1.8,
+            -3.6
+          ],
+          "fov": 45
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "shocked",
+          "face": "ohMy"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "talk",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "shocked",
+          "face": "woah"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_25",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "kael",
+      "text": "Not completely empty, Principal. Look at the top metal shelf.",
+      "camera": {
+        "start": {
+          "pos": [
+            2.6,
+            2.15,
+            -0.2
+          ],
+          "lookAt": [
+            4.5,
+            1.8,
+            -3.6
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            2.8,
+            2.12,
+            -0.6
+          ],
+          "lookAt": [
+            4.5,
+            1.8,
+            -3.6
+          ],
+          "fov": 45
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "point",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "calmSmile",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_26",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "lyra",
+      "text": "There is a solid gold watch sitting on the velvet tray!",
+      "camera": {
+        "start": {
+          "pos": [
+            3.4,
+            2.2,
+            -1.8
+          ],
+          "lookAt": [
+            4.3,
+            2.45,
+            -3.5
+          ],
+          "fov": 41
+        },
+        "end": {
+          "pos": [
+            3.5,
+            2.18,
+            -2.1
+          ],
+          "lookAt": [
+            4.3,
+            2.45,
+            -3.5
+          ],
+          "fov": 40
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "point",
+          "face": "woah"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
+        }
+      ],
+      "vfx": [
+        {
+          "type": "aura_ribbon",
+          "center": [
+            4.3,
+            2.45,
+            -3.5
+          ],
+          "color": "#facc15",
+          "scale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "beat_27",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "vance",
+      "text": "That is a custom diamond watch with the initials R. R. engraved on it!",
+      "camera": {
+        "start": {
+          "pos": [
+            3.4,
+            2.2,
+            -1.8
+          ],
+          "lookAt": [
+            4.3,
+            2.45,
+            -3.5
+          ],
+          "fov": 41
+        },
+        "end": {
+          "pos": [
+            3.5,
+            2.18,
+            -2.1
+          ],
+          "lookAt": [
+            4.3,
+            2.45,
+            -3.5
+          ],
+          "fov": 40
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "talk",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "calmSmile",
+          "face": "bigSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
+        }
+      ],
+      "vfx": [
+        {
+          "type": "aura_ribbon",
+          "center": [
+            4.3,
+            2.45,
+            -3.5
+          ],
+          "color": "#facc15",
+          "scale": 0.8
+        }
+      ]
+    },
+    {
+      "id": "beat_28",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "rex",
+      "text": "That is mine! I dropped it when I was... inspecting the hinges!",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.1,
+            1.95,
+            2.6
+          ],
+          "lookAt": [
+            0.0,
+            1.65,
+            -1.2
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            0.0,
+            1.92,
+            2.2
+          ],
+          "lookAt": [
+            0.0,
+            1.65,
+            -1.2
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "think",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_29",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "kael",
+      "text": "At midnight? While wearing a black ski mask, Rex?",
+      "camera": {
+        "start": {
+          "pos": [
+            2.0,
+            1.95,
+            0.8
+          ],
+          "lookAt": [
+            2.2,
+            1.65,
+            -3.0
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            2.1,
+            1.92,
+            0.4
+          ],
+          "lookAt": [
+            2.2,
+            1.65,
+            -3.0
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "talk",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "calmSmile",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_30",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "rex",
+      "text": "You have zero proof I was here at midnight, Kael!",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.1,
+            1.95,
+            2.6
+          ],
+          "lookAt": [
+            0.0,
+            1.65,
+            -1.2
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            0.0,
+            1.92,
+            2.2
+          ],
+          "lookAt": [
+            0.0,
+            1.65,
+            -1.2
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "angry",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "think",
+          "face": "calmSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_31",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "lyra",
+      "text": "Actually, the safe has an internal four-K micro lens right above the dial.",
+      "camera": {
+        "start": {
+          "pos": [
+            -2.2,
+            1.95,
+            2.4
+          ],
+          "lookAt": [
+            -2.8,
+            1.65,
+            -1.4
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            -2.3,
+            1.92,
+            2.0
+          ],
+          "lookAt": [
+            -2.8,
+            1.65,
+            -1.4
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kael": {
+          "pos": [
+            2.2,
+            0.02,
+            -3.0
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "rex": {
+          "pos": [
+            0.0,
+            0.02,
+            -1.2
+          ],
+          "rotY": 0.65,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "vance": {
+          "pos": [
+            3.2,
+            0.02,
+            -5.6
+          ],
+          "rotY": 0.15,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "point",
+          "face": "bigSmile"
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "titan_vault_safe",
+          "position": [
+            4.5,
+            0.02,
+            -3.6
+          ],
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
+        }
+      ],
+      "vfx": []
+    },
+    {
+      "id": "beat_32",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "kael",
+      "text": "I hit one button, and the smartboard projected the full midnight recording.",
+      "camera": {
+        "start": {
+          "pos": [
+            1.2,
+            2.1,
+            1.2
+          ],
+          "lookAt": [
+            1.5,
+            2.2,
+            -4.0
           ],
           "fov": 48
         },
         "end": {
           "pos": [
-            2.4,
-            2.35,
-            -1.4
+            1.4,
+            2.05,
+            0.8
           ],
           "lookAt": [
-            0.0,
-            1.8,
-            -4.8
+            1.5,
+            2.2,
+            -4.0
           ],
           "fov": 47
         }
@@ -894,2488 +3074,537 @@
       "actors": {
         "kael": {
           "pos": [
-            0.0,
+            2.2,
             0.02,
-            -3.8
+            -3.0
           ],
-          "rotY": 0.08,
+          "rotY": 0.95,
           "pose": "talk",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_13",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "lyra",
-      "text": "Woah! Look at the counter-rotating celestial gimbal rings locking into place!",
-      "camera": {
-        "start": {
-          "pos": [
-            -1.9,
-            2.1,
-            0.4
-          ],
-          "lookAt": [
-            -2.2,
-            1.75,
-            -4.6
-          ],
-          "fov": 46
-        },
-        "end": {
-          "pos": [
-            -2.1,
-            2.05,
-            0.0
-          ],
-          "lookAt": [
-            -2.2,
-            1.75,
-            -4.6
-          ],
-          "fov": 45
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "talk",
-          "face": "woah"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_14",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "Guards, seize that unauthorized contraption before it synchronizes!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.35,
-            3.25,
-            -6.2
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -0.15,
-            3.2,
-            -6.6
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "shocked",
-          "face": "ohMy"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_15",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "kael",
-      "text": "The core pulsed with blinding gold energy, throwing the bailiffs backward.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.4,
-            1.95,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            0.2,
-            1.92,
-            0.2
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "shocked",
-          "face": "woah"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": [
-        {
-          "type": "aura_ribbon",
-          "center": [
-            0.0,
-            2.0,
-            -5.8
-          ],
-          "color": "#facc15",
-          "scale": 1.2
-        },
-        {
-          "type": "magic_sigil",
-          "center": [
-            0.0,
-            0.05,
-            -5.8
-          ],
-          "color": "#38bdf8",
-          "scale": 1.4
-        }
-      ]
-    },
-    {
-      "id": "beat_16",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "lyra",
-      "text": "The entire courtroom floor is lighting up with celestial judgment runes!",
-      "camera": {
-        "start": {
-          "pos": [
-            -1.9,
-            2.1,
-            0.4
-          ],
-          "lookAt": [
-            -2.2,
-            1.75,
-            -4.6
-          ],
-          "fov": 46
-        },
-        "end": {
-          "pos": [
-            -2.1,
-            2.05,
-            0.0
-          ],
-          "lookAt": [
-            -2.2,
-            1.75,
-            -4.6
-          ],
-          "fov": 45
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "talk",
-          "face": "woah"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": [
-        {
-          "type": "aura_ribbon",
-          "center": [
-            0.0,
-            2.0,
-            -5.8
-          ],
-          "color": "#facc15",
-          "scale": 1.2
-        },
-        {
-          "type": "magic_sigil",
-          "center": [
-            0.0,
-            0.05,
-            -5.8
-          ],
-          "color": "#38bdf8",
-          "scale": 1.4
-        }
-      ]
-    },
-    {
-      "id": "beat_17",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "This is illegal interference! I am the supreme law of this academy district!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.35,
-            3.25,
-            -6.2
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -0.15,
-            3.2,
-            -6.6
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "confused"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_18",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "kael",
-      "text": "Then explain why the core is projecting your secret encrypted ledger, Sterling.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.4,
-            1.95,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            0.2,
-            1.92,
-            0.2
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": [
-        {
-          "type": "magic_sigil",
-          "center": [
-            0.0,
-            3.8,
-            -5.8
-          ],
-          "color": "#38bdf8",
-          "scale": 1.6
-        }
-      ]
-    },
-    {
-      "id": "beat_19",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "lyra",
-      "text": "Look at the holographic projection beaming above the magistrate's dais!",
-      "camera": {
-        "start": {
-          "pos": [
-            -2.0,
-            2.0,
-            0.5
-          ],
-          "lookAt": [
-            -2.6,
-            1.8,
-            -3.8
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            -2.2,
-            1.95,
-            0.1
-          ],
-          "lookAt": [
-            -2.6,
-            1.8,
-            -3.8
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "talk",
-          "face": "shocked"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": [
-        {
-          "type": "magic_sigil",
-          "center": [
-            0.0,
-            3.8,
-            -5.8
-          ],
-          "color": "#38bdf8",
-          "scale": 1.6
-        }
-      ]
-    },
-    {
-      "id": "beat_20",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "lyra",
-      "text": "Sterling took fifty million credits from the shadow syndicate to frame Kael!",
-      "camera": {
-        "start": {
-          "pos": [
-            -2.0,
-            2.0,
-            0.5
-          ],
-          "lookAt": [
-            -2.6,
-            1.8,
-            -3.8
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            -2.2,
-            1.95,
-            0.1
-          ],
-          "lookAt": [
-            -2.6,
-            1.8,
-            -3.8
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "talk",
-          "face": "shocked"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": [
-        {
-          "type": "magic_sigil",
-          "center": [
-            0.0,
-            3.8,
-            -5.8
-          ],
-          "color": "#38bdf8",
-          "scale": 1.6
-        }
-      ]
-    },
-    {
-      "id": "beat_21",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "Those records are forged lies! Shut that accursed relic down immediately!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.35,
-            3.25,
-            -6.2
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -0.15,
-            3.2,
-            -6.6
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "confused"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_22",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "kael",
-      "text": "The Chrono Core cannot lie. It records every frequency spoken in this hall.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.4,
-            1.95,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            0.2,
-            1.92,
-            0.2
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "talk",
-          "face": "calmSmile"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_23",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "I will smash that glowing machine into scrap metal with my own hands!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.3,
-            3.35,
-            -6.0
-          ],
-          "lookAt": [
-            0.0,
-            2.8,
-            -10.2
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            -0.1,
-            3.3,
-            -6.5
-          ],
-          "lookAt": [
-            0.0,
-            2.8,
-            -10.2
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "point",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "shocked",
-          "face": "scared"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_24",
-      "scene": "CourtroomInterior_Day",
-      "location": "CourtroomInterior",
-      "speaker": "kael",
-      "text": "Sterling lunged across his mahogany bench in complete, unhinged panic.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.4,
-            1.95,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            0.2,
-            1.92,
-            0.2
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
           "face": "yeah"
         },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "#38bdf8",
-          "scale": 1.05
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_25",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
-      "speaker": "kael",
-      "text": "I snapped my fingers and triggered the relic's maximum verdict resonance.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.4,
-            1.9,
-            0.5
-          ],
-          "lookAt": [
-            0.0,
-            1.85,
-            -3.8
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            0.2,
-            1.85,
-            0.1
-          ],
-          "lookAt": [
-            0.0,
-            1.85,
-            -3.8
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
+        "rex": {
           "pos": [
             0.0,
             0.02,
-            -3.8
+            -1.2
           ],
-          "rotY": 0.08,
-          "pose": "point",
-          "face": "smug"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "shocked",
-          "face": "woah"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
-        }
-      ],
-      "vfx": [
-        {
-          "type": "aura_ribbon",
-          "center": [
-            0.0,
-            2.2,
-            -5.8
-          ],
-          "color": "#facc15",
-          "scale": 1.6
-        },
-        {
-          "type": "lightning",
-          "start": [
-            0.0,
-            8.5,
-            -5.8
-          ],
-          "end": [
-            0.0,
-            2.2,
-            -5.8
-          ],
-          "coreColor": "#fef08a",
-          "glowColor": "#38bdf8",
-          "intensity": 2.2
-        },
-        {
-          "type": "floating_embers",
-          "center": [
-            0.0,
-            2.0,
-            -5.8
-          ],
-          "color": "#facc15",
-          "count": 25
-        }
-      ]
-    },
-    {
-      "id": "beat_26",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
-      "speaker": "lyra",
-      "text": "The golden balance scales are swinging into absolute, divine equilibrium!",
-      "camera": {
-        "start": {
-          "pos": [
-            -2.2,
-            1.95,
-            0.6
-          ],
-          "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            -2.4,
-            1.92,
-            0.2
-          ],
-          "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
-          ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "yeah"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
+          "rotY": 0.65,
           "pose": "scared",
           "face": "scared"
         },
-        "lyra": {
+        "vance": {
           "pos": [
-            -2.6,
+            3.2,
             0.02,
-            -3.8
+            -5.6
           ],
           "rotY": 0.15,
-          "pose": "talk",
-          "face": "woah"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
-        }
-      ],
-      "vfx": [
-        {
-          "type": "aura_ribbon",
-          "center": [
-            0.0,
-            2.2,
-            -5.8
-          ],
-          "color": "#facc15",
-          "scale": 1.6
-        },
-        {
-          "type": "lightning",
-          "start": [
-            0.0,
-            8.5,
-            -5.8
-          ],
-          "end": [
-            0.0,
-            2.2,
-            -5.8
-          ],
-          "coreColor": "#fef08a",
-          "glowColor": "#38bdf8",
-          "intensity": 2.2
-        },
-        {
-          "type": "floating_embers",
-          "center": [
-            0.0,
-            2.0,
-            -5.8
-          ],
-          "color": "#facc15",
-          "count": 25
-        }
-      ]
-    },
-    {
-      "id": "beat_27",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "No! My judicial badge is disintegrating into worthless ash!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.35,
-            3.25,
-            -6.2
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -0.15,
-            3.2,
-            -6.6
-          ],
-          "lookAt": [
-            0.0,
-            2.85,
-            -10.2
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "yeah"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "point",
+          "pose": "shocked",
           "face": "shocked"
         },
         "lyra": {
           "pos": [
-            -2.6,
+            -2.8,
             0.02,
-            -3.8
+            -1.4
           ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "confused"
+          "rotY": 0.5,
+          "pose": "calmSmile",
+          "face": "calmSmile"
         }
       },
       "sceneProps": [
         {
-          "type": "briefcase",
+          "type": "titan_vault_safe",
           "position": [
-            0.9,
+            4.5,
             0.02,
             -3.6
           ],
-          "color": "#94a3b8",
-          "scale": 0.95
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
         },
         {
-          "type": "chrono_verdict_core",
+          "type": "briefcase",
           "position": [
-            0.0,
+            1.8,
             0.02,
-            -5.8
+            -1.8
           ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
+          "color": "#d97706",
+          "scale": 0.9
         }
       ],
       "vfx": [
         {
-          "type": "aura_ribbon",
+          "type": "magic_sigil",
           "center": [
-            0.0,
-            2.2,
-            -5.8
-          ],
-          "color": "#facc15",
-          "scale": 1.6
-        },
-        {
-          "type": "lightning",
-          "start": [
-            0.0,
-            8.5,
-            -5.8
-          ],
-          "end": [
-            0.0,
-            2.2,
-            -5.8
-          ],
-          "coreColor": "#fef08a",
-          "glowColor": "#38bdf8",
-          "intensity": 2.2
-        },
-        {
-          "type": "floating_embers",
-          "center": [
-            0.0,
-            2.0,
-            -5.8
-          ],
-          "color": "#facc15",
-          "count": 25
-        }
-      ]
-    },
-    {
-      "id": "beat_28",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
-      "speaker": "kael",
-      "text": "The central spire unleashed a soaring beam of celestial justice straight through the roof.",
-      "camera": {
-        "start": {
-          "pos": [
-            1.8,
-            2.3,
-            0.4
-          ],
-          "lookAt": [
-            0.0,
-            3.2,
-            -5.8
-          ],
-          "fov": 52
-        },
-        "end": {
-          "pos": [
             1.5,
-            2.35,
-            0.0
-          ],
-          "lookAt": [
-            0.0,
-            3.4,
-            -5.8
-          ],
-          "fov": 50
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "yeah"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
-        }
-      ],
-      "vfx": [
-        {
-          "type": "aura_ribbon",
-          "center": [
-            0.0,
-            2.2,
-            -5.8
-          ],
-          "color": "#facc15",
-          "scale": 1.6
-        },
-        {
-          "type": "lightning",
-          "start": [
-            0.0,
-            8.5,
-            -5.8
-          ],
-          "end": [
-            0.0,
-            2.2,
-            -5.8
-          ],
-          "coreColor": "#fef08a",
-          "glowColor": "#38bdf8",
-          "intensity": 2.2
-        },
-        {
-          "type": "floating_embers",
-          "center": [
-            0.0,
-            2.0,
-            -5.8
-          ],
-          "color": "#facc15",
-          "count": 25
-        }
-      ]
-    },
-    {
-      "id": "beat_29",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
-      "speaker": "lyra",
-      "text": "The High Grand Inquisitor's emblem is manifesting above the tribunal!",
-      "camera": {
-        "start": {
-          "pos": [
-            -2.2,
-            1.95,
-            0.6
-          ],
-          "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            -2.4,
-            1.92,
-            0.2
-          ],
-          "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
-          ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "yeah"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "talk",
-          "face": "woah"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
-        }
-      ],
-      "vfx": [
-        {
-          "type": "magic_sigil",
-          "center": [
-            0.0,
-            5.0,
-            -8.2
-          ],
-          "color": "#f59e0b",
-          "scale": 2.0
-        }
-      ]
-    },
-    {
-      "id": "beat_30",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
-      "speaker": "kael",
-      "text": "The Grand Inquisitor's imperial decree echoed across every speaker in the city.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.4,
-            1.95,
-            0.6
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            0.2,
-            1.92,
-            0.2
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -3.8
-          ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "yeah"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
-        }
-      ],
-      "vfx": [
-        {
-          "type": "magic_sigil",
-          "center": [
-            0.0,
-            5.0,
-            -8.2
-          ],
-          "color": "#f59e0b",
-          "scale": 2.0
-        }
-      ]
-    },
-    {
-      "id": "beat_31",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "Inquisitor, wait! This student hacked my terminal! Grant me asylum!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.35,
             3.2,
-            -6.4
+            -4.0
           ],
-          "lookAt": [
-            0.0,
-            2.75,
-            -10.2
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -0.15,
-            3.15,
-            -6.8
-          ],
-          "lookAt": [
-            0.0,
-            2.75,
-            -10.2
-          ],
-          "fov": 43
+          "color": "#38bdf8",
+          "scale": 1.5
         }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "yeah"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "confused"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
-        }
-      ],
-      "vfx": []
+      ]
     },
     {
-      "id": "beat_32",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
-      "speaker": "lyra",
-      "text": "Your full confession was broadcast to sixty million citizens across the capital!",
+      "id": "beat_33",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "vance",
+      "text": "Rex! The video shows you stuffing the cash into your designer backpack!",
       "camera": {
         "start": {
           "pos": [
-            -2.2,
-            1.95,
-            0.6
+            1.2,
+            2.1,
+            1.2
           ],
           "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
+            1.5,
+            2.2,
+            -4.0
           ],
-          "fov": 42
+          "fov": 48
         },
         "end": {
           "pos": [
-            -2.4,
-            1.92,
-            0.2
+            1.4,
+            2.05,
+            0.8
           ],
           "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
+            1.5,
+            2.2,
+            -4.0
           ],
-          "fov": 41
+          "fov": 47
         }
       },
       "actors": {
         "kael": {
           "pos": [
-            0.0,
+            2.2,
             0.02,
-            -3.8
+            -3.0
           ],
-          "rotY": 0.08,
+          "rotY": 0.95,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "sterling": {
+        "rex": {
           "pos": [
             0.0,
-            0.72,
-            -10.2
+            0.02,
+            -1.2
           ],
-          "rotY": 0.0,
+          "rotY": 0.65,
           "pose": "scared",
           "face": "scared"
         },
-        "lyra": {
+        "vance": {
           "pos": [
-            -2.6,
+            3.2,
             0.02,
-            -3.8
+            -5.6
           ],
           "rotY": 0.15,
           "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "point",
           "face": "bigSmile"
         }
       },
       "sceneProps": [
         {
-          "type": "briefcase",
+          "type": "titan_vault_safe",
           "position": [
-            0.9,
+            4.5,
             0.02,
             -3.6
           ],
-          "color": "#94a3b8",
-          "scale": 0.95
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
         },
         {
-          "type": "chrono_verdict_core",
+          "type": "briefcase",
           "position": [
-            0.0,
+            1.8,
             0.02,
-            -5.8
+            -1.8
           ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
+          "color": "#d97706",
+          "scale": 0.9
         }
       ],
-      "vfx": []
-    },
-    {
-      "id": "beat_33",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
-      "speaker": "sterling",
-      "text": "My prestige, my fortune, my entire empire is completely destroyed!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.35,
+      "vfx": [
+        {
+          "type": "magic_sigil",
+          "center": [
+            1.5,
             3.2,
-            -6.4
+            -4.0
           ],
-          "lookAt": [
-            0.0,
-            2.75,
-            -10.2
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -0.15,
-            3.15,
-            -6.8
-          ],
-          "lookAt": [
-            0.0,
-            2.75,
-            -10.2
-          ],
-          "fov": 43
+          "color": "#38bdf8",
+          "scale": 1.5
         }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            0.0,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.08,
-          "pose": "crossedArms",
-          "face": "yeah"
-        },
-        "sterling": {
-          "pos": [
-            0.0,
-            0.72,
-            -10.2
-          ],
-          "rotY": 0.0,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "lyra": {
-          "pos": [
-            -2.6,
-            0.02,
-            -3.8
-          ],
-          "rotY": 0.15,
-          "pose": "think",
-          "face": "confused"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            0.9,
-            0.02,
-            -3.6
-          ],
-          "color": "#94a3b8",
-          "scale": 0.95
-        },
-        {
-          "type": "chrono_verdict_core",
-          "position": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
-        }
-      ],
-      "vfx": []
+      ]
     },
     {
       "id": "beat_34",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
-      "speaker": "kael",
-      "text": "The Chief Bailiff stepped forward and locked heavy tungsten cuffs on Sterling's wrists.",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "rex",
+      "text": "No! Vance, my father will pull all funding if you report this!",
       "camera": {
         "start": {
           "pos": [
-            0.4,
+            -0.1,
             1.95,
-            0.6
+            2.6
           ],
           "lookAt": [
             0.0,
-            1.75,
-            -3.8
+            1.65,
+            -1.2
           ],
-          "fov": 42
+          "fov": 43
         },
         "end": {
           "pos": [
-            0.2,
+            0.0,
             1.92,
-            0.2
+            2.2
           ],
           "lookAt": [
             0.0,
-            1.75,
-            -3.8
+            1.65,
+            -1.2
           ],
-          "fov": 41
+          "fov": 42
         }
       },
       "actors": {
         "kael": {
           "pos": [
-            0.0,
+            2.2,
             0.02,
-            -3.8
+            -3.0
           ],
-          "rotY": 0.08,
-          "pose": "point",
-          "face": "calmSmile"
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
         },
-        "sterling": {
+        "rex": {
           "pos": [
             0.0,
-            0.72,
-            -10.2
+            0.02,
+            -1.2
           ],
-          "rotY": 0.0,
+          "rotY": 0.65,
           "pose": "scared",
           "face": "scared"
         },
-        "lyra": {
+        "vance": {
           "pos": [
-            -2.6,
+            3.2,
             0.02,
-            -3.8
+            -5.6
           ],
           "rotY": 0.15,
-          "pose": "think",
-          "face": "calmSmile"
+          "pose": "angry",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "shocked",
+          "face": "woah"
         }
       },
       "sceneProps": [
         {
-          "type": "briefcase",
+          "type": "titan_vault_safe",
           "position": [
-            0.9,
+            4.5,
             0.02,
             -3.6
           ],
-          "color": "#94a3b8",
-          "scale": 0.95
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
         },
         {
-          "type": "chrono_verdict_core",
+          "type": "briefcase",
           "position": [
-            0.0,
+            1.8,
             0.02,
-            -5.8
+            -1.8
           ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
+          "color": "#d97706",
+          "scale": 0.9
         }
       ],
       "vfx": []
     },
     {
       "id": "beat_35",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
-      "speaker": "lyra",
-      "text": "Student Kael, you just dismantled the most corrupt tribunal in academy history.",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
+      "speaker": "vance",
+      "text": "Hand over your student badge, Rex! You are suspended for life!",
       "camera": {
         "start": {
           "pos": [
-            -2.2,
-            1.95,
-            0.6
+            2.8,
+            2.05,
+            -2.0
           ],
           "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
+            3.2,
+            1.8,
+            -5.6
           ],
-          "fov": 42
+          "fov": 43
         },
         "end": {
           "pos": [
-            -2.4,
-            1.92,
-            0.2
+            2.9,
+            2.0,
+            -2.4
           ],
           "lookAt": [
-            -2.6,
-            1.75,
-            -3.8
+            3.2,
+            1.8,
+            -5.6
           ],
-          "fov": 41
+          "fov": 42
         }
       },
       "actors": {
         "kael": {
           "pos": [
-            0.0,
+            2.2,
             0.02,
-            -3.8
+            -3.0
           ],
-          "rotY": 0.08,
-          "pose": "nod",
+          "rotY": 0.95,
+          "pose": "crossedArms",
           "face": "smug"
         },
-        "sterling": {
+        "rex": {
           "pos": [
             0.0,
-            0.72,
-            -10.2
+            0.02,
+            -1.2
           ],
-          "rotY": 0.0,
+          "rotY": 0.65,
           "pose": "scared",
           "face": "scared"
         },
-        "lyra": {
+        "vance": {
           "pos": [
-            -2.6,
+            3.2,
             0.02,
-            -3.8
+            -5.6
           ],
           "rotY": 0.15,
-          "pose": "talk",
+          "pose": "point",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "calmSmile",
           "face": "bigSmile"
         }
       },
       "sceneProps": [
         {
-          "type": "briefcase",
+          "type": "titan_vault_safe",
           "position": [
-            0.9,
+            4.5,
             0.02,
             -3.6
           ],
-          "color": "#94a3b8",
-          "scale": 0.95
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
         },
         {
-          "type": "chrono_verdict_core",
+          "type": "briefcase",
           "position": [
-            0.0,
+            1.8,
             0.02,
-            -5.8
+            -1.8
           ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
+          "color": "#d97706",
+          "scale": 0.9
         }
       ],
-      "vfx": []
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            2.2,
+            1.8,
+            -3.0
+          ],
+          "color": "#38bdf8",
+          "count": 30
+        }
+      ]
     },
     {
       "id": "beat_36",
-      "scene": "CourtroomInterior_Night",
-      "location": "CourtroomInterior",
+      "scene": "PrincipalsOffice_Night",
+      "location": "PrincipalsOffice",
       "speaker": "kael",
-      "text": "Case dismissed, Sterling. Don't forget to pay your court fees.",
+      "text": "Next time you try to frame me, Rex, make sure I did not build the lock.",
       "camera": {
         "start": {
           "pos": [
-            0.4,
+            2.0,
             1.95,
-            0.6
+            0.8
           ],
           "lookAt": [
-            0.0,
-            1.75,
-            -3.8
+            2.2,
+            1.65,
+            -3.0
           ],
-          "fov": 42
+          "fov": 43
         },
         "end": {
           "pos": [
-            0.2,
+            2.1,
             1.92,
-            0.2
+            0.4
           ],
           "lookAt": [
-            0.0,
-            1.75,
-            -3.8
+            2.2,
+            1.65,
+            -3.0
           ],
-          "fov": 41
+          "fov": 42
         }
       },
       "actors": {
         "kael": {
           "pos": [
-            0.0,
+            2.2,
             0.02,
-            -3.8
+            -3.0
           ],
-          "rotY": 0.08,
-          "pose": "talk",
+          "rotY": 0.95,
+          "pose": "point",
           "face": "smug"
         },
-        "sterling": {
+        "rex": {
           "pos": [
             0.0,
-            0.72,
-            -10.2
+            0.02,
+            -1.2
           ],
-          "rotY": 0.0,
+          "rotY": 0.65,
           "pose": "scared",
           "face": "scared"
         },
-        "lyra": {
+        "vance": {
           "pos": [
-            -2.6,
+            3.2,
             0.02,
-            -3.8
+            -5.6
           ],
           "rotY": 0.15,
-          "pose": "wave",
+          "pose": "talk",
+          "face": "angry"
+        },
+        "lyra": {
+          "pos": [
+            -2.8,
+            0.02,
+            -1.4
+          ],
+          "rotY": 0.5,
+          "pose": "bigSmile",
           "face": "bigSmile"
         }
       },
       "sceneProps": [
         {
-          "type": "briefcase",
+          "type": "titan_vault_safe",
           "position": [
-            0.9,
+            4.5,
             0.02,
             -3.6
           ],
-          "color": "#94a3b8",
-          "scale": 0.95
+          "rotation": [
+            0,
+            -0.4,
+            0
+          ],
+          "scale": 1.05,
+          "label": "open"
         },
         {
-          "type": "chrono_verdict_core",
+          "type": "briefcase",
           "position": [
-            0.0,
+            1.8,
             0.02,
-            -5.8
+            -1.8
           ],
-          "color": "#facc15",
-          "label": "overload",
-          "scale": 1.05
+          "color": "#d97706",
+          "scale": 0.9
         }
       ],
-      "vfx": []
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            2.2,
+            1.8,
+            -3.0
+          ],
+          "color": "#38bdf8",
+          "count": 30
+        }
+      ]
     }
   ]
 }
