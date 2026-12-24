@@ -216,5 +216,24 @@
       "human"
     ],
     "title": "Billionaire Rex Framed Me For Cracking The School Vault"
+  },
+  {
+    "timestamp": "2026-12-24T19:25:00.000Z",
+    "genre": "teen_outsmart",
+    "startLocation": "RetroDiner_Day",
+    "locationsUsed": [
+      "RetroDiner_Day",
+      "RetroDiner_Night"
+    ],
+    "presetsUsed": [
+      "Hero_Blindfold_Academy",
+      "VIP_Heir_Julian",
+      "Diner_Server_Ruby",
+      "Head_Chef_Marco"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Billionaire Julian Bought My Diner But Forgot The Jukebox Safe"
   }
 ]

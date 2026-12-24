@@ -23,6 +23,7 @@ import {PrismaticSingularityCore} from './PrismaticSingularityCore';
 import {PlasmaBreakerCore} from './PlasmaBreakerCore';
 import {ChronoVerdictRelic} from './ChronoVerdictRelic';
 import {TitanVaultSafe} from './TitanVaultSafe';
+import {GrandJukeboxVault} from './GrandJukeboxVault';
 
 export type HeroModularPropType =
   | 'haystack_mountain'
@@ -37,7 +38,8 @@ export type HeroModularPropType =
   | 'prismatic_singularity_core'
   | 'plasma_breaker_core'
   | 'chrono_verdict_core'
-  | 'titan_vault_safe';
+  | 'titan_vault_safe'
+  | 'grand_jukebox_vault';
 
 export type ModularPropType =
   | StoryPropType
@@ -91,6 +93,7 @@ export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
   'plasma_breaker_core',
   'chrono_verdict_core',
   'titan_vault_safe',
+  'grand_jukebox_vault',
 ];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
@@ -737,6 +740,18 @@ const renderHeroModularProp = (
           glowColor={spec.label || '#38bdf8'}
           unlocked={spec.label === 'unlocked' || spec.label === 'open' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 22)}
           showWatch={true}
+        />
+      );
+    case 'grand_jukebox_vault':
+      return (
+        <GrandJukeboxVault
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          coreColor={spec.color || '#7c2d12'}
+          glowColor={spec.label || '#f43f5e'}
+          unlocked={spec.label === 'unlocked' || spec.label === 'open' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 24)}
         />
       );
     default:

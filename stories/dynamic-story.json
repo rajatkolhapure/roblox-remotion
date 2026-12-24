@@ -1,5 +1,5 @@
 {
-  "title": "Billionaire Rex Framed Me For Cracking The School Vault",
+  "title": "Billionaire Julian Bought My Diner But Forgot The Jukebox Safe",
   "captionStyle": "classic_pop",
   "timeOfDay": "day",
   "voiceStyle": "am_adam_helium",
@@ -9,288 +9,288 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "rex",
-      "text": "Billionaire Rex kicked my locker open, waving fifty grand in stolen cash.",
+      "speaker": "julian",
+      "text": "Billionaire Julian bought my family diner just to kick me out.",
       "sfx": "boom",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "rex",
-      "text": "Principal Vance, look at this! Kael cracked the school titan vault last night!",
-      "sfx": "warn_beep",
+      "speaker": "julian",
+      "text": "He slammed fifty stacks of cash onto the counter and smirked.",
+      "sfx": "thud",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "vance",
-      "text": "Kael! That safe held the entire senior scholarship fund! You are expelled!",
-      "sfx": "thud",
-      "pitchBoost": 0.96
+      "speaker": "julian",
+      "text": "Pack your apron, Ren! This whole block is getting bulldozed tomorrow!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_4",
       "scene": "hook",
-      "speaker": "kael",
-      "text": "I stood by my locker with my arms crossed, completely unbothered.",
+      "speaker": "ren",
+      "text": "I leaned against the red booth and calmly finished my strawberry milkshake.",
       "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "lyra",
-      "text": "Wait! Kael was in the computer lab helping me finish our engineering project!",
+      "speaker": "ruby",
+      "text": "Julian, you cannot do that! Ren's grandfather founded this diner fifty years ago!",
       "sfx": "pop",
-      "pitchBoost": 1.05
+      "pitchBoost": 1.06
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "rex",
-      "text": "Quiet, Lyra! Only a master locksmith could spin that heavy titanium dial!",
+      "speaker": "julian",
+      "text": "Fifty years ago does not matter when I hold the signed city lease!",
       "sfx": "warn_beep",
       "pitchBoost": 1.04
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "speaker": "vance",
-      "text": "March into my office right now, Kael, before I call the sheriff!",
+      "speaker": "marco",
+      "text": "Julian paid me three times my salary to take over the kitchen!",
       "sfx": "thud",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "kael",
-      "text": "Lead the way, Principal. Let us see who really cracked the safe.",
-      "sfx": "pop",
+      "speaker": "ren",
+      "text": "I adjusted my silver blindfold, smiling as Julian waved his fake paper.",
+      "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_9",
-      "scene": "interrogation",
-      "speaker": "vance",
-      "text": "Sit down, Kael. Rex's father donated that titanium safe to protect this school.",
-      "sfx": "thud",
-      "pitchBoost": 0.96
+      "scene": "escalation",
+      "speaker": "julian",
+      "text": "Why are you smiling? You have ten seconds before security drags you out!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_10",
-      "scene": "interrogation",
-      "speaker": "rex",
-      "text": "Admit it, Kael. You picked the lock and stuffed the envelopes in your bag.",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.04
+      "scene": "escalation",
+      "speaker": "ren",
+      "text": "Because your flashy contract is missing the only signature that actually counts.",
+      "sfx": "scan",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_11",
-      "scene": "interrogation",
-      "speaker": "kael",
-      "text": "That safe has eight motorized deadbolts and a digital keypad, Rex.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
+      "scene": "escalation",
+      "speaker": "julian",
+      "text": "What signature? My lawyers filed the paperwork with the city hall this morning!",
+      "sfx": "thud",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_12",
-      "scene": "interrogation",
-      "speaker": "kael",
-      "text": "You cannot pick that with a paperclip. It requires a personal six-digit pin.",
+      "scene": "escalation",
+      "speaker": "ruby",
+      "text": "Wait, Ren, what are you talking about? His paperwork looks completely real!",
       "sfx": "pop",
-      "pitchBoost": 1.02
+      "pitchBoost": 1.06
     },
     {
       "id": "beat_13",
-      "scene": "interrogation",
-      "speaker": "vance",
-      "text": "Stop stalling, boy! Hand over the master key code right now!",
-      "sfx": "boom",
-      "pitchBoost": 0.96
+      "scene": "escalation",
+      "speaker": "ren",
+      "text": "Look at the back corner, Julian. That four-meter antique jukebox isn't just for music.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_14",
-      "scene": "interrogation",
-      "speaker": "lyra",
-      "text": "Principal Vance, look at the security camera logs from midnight.",
-      "sfx": "scan",
-      "pitchBoost": 1.05
+      "scene": "escalation",
+      "speaker": "julian",
+      "text": "That dusty chrome junk? My demolition crew is crushing it into scrap metal!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_15",
-      "scene": "interrogation",
-      "speaker": "rex",
-      "text": "The hallway camera was cut at eleven! There are no logs, loser!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.04
+      "scene": "escalation",
+      "speaker": "marco",
+      "text": "Wait, Julian, do not touch that machine! The old owner warned me about it!",
+      "sfx": "thud",
+      "pitchBoost": 0.96
     },
     {
       "id": "beat_16",
-      "scene": "turning_point",
-      "speaker": "kael",
-      "text": "The hallway camera was cut, Rex. But who built the titan vault?",
-      "sfx": "chime",
-      "pitchBoost": 1.02
+      "scene": "escalation",
+      "speaker": "julian",
+      "text": "Move aside, Marco! Nobody tells me what I can smash on my property!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_17",
-      "scene": "turning_point",
-      "speaker": "vance",
-      "text": "What does that have to do with fifty thousand stolen dollars?!",
-      "sfx": "thud",
-      "pitchBoost": 0.96
+      "scene": "confrontation",
+      "speaker": "ren",
+      "text": "I stood up from my stool, holding a single polished silver coin.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_18",
-      "scene": "turning_point",
-      "speaker": "kael",
-      "text": "I built the safe software for my senior design thesis, Principal.",
+      "scene": "confrontation",
+      "speaker": "julian",
+      "text": "What is that coin going to do, buy you one last sad song?",
       "sfx": "pop",
-      "pitchBoost": 1.02
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_19",
-      "scene": "vault_reveal",
-      "speaker": "rex",
-      "text": "You are bluffing! My dad bought that vault from a private firm!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.04
+      "scene": "confrontation",
+      "speaker": "ren",
+      "text": "I flipped the coin across the diner counter, straight into the jukebox slot.",
+      "sfx": "soft_drop",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_20",
-      "scene": "vault_reveal",
-      "speaker": "kael",
-      "text": "Check the serial badge on the vault door. It has my logo on it.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
+      "scene": "confrontation",
+      "speaker": "ruby",
+      "text": "The silver coin clicked, and the rainbow neon tubes began to hum!",
+      "sfx": "scan",
+      "pitchBoost": 1.06
     },
     {
       "id": "beat_21",
-      "scene": "vault_reveal",
-      "speaker": "vance",
-      "text": "Enough talk! We are opening the vault right now to verify the contents!",
-      "sfx": "thud",
-      "pitchBoost": 0.96
-    },
-    {
-      "id": "beat_22",
-      "scene": "vault_reveal",
-      "speaker": "kael",
-      "text": "I tapped three keys on my phone, and the titanium wheel spun open.",
-      "sfx": "scan",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_23",
-      "scene": "vault_reveal",
-      "speaker": "rex",
-      "text": "Wait, no! Do not open that door! The alarm might go off!",
-      "sfx": "alarm",
-      "pitchBoost": 1.04
-    },
-    {
-      "id": "beat_24",
-      "scene": "vault_reveal",
-      "speaker": "vance",
-      "text": "Good grief! The cash shelves are completely empty!",
-      "sfx": "boom",
-      "pitchBoost": 0.96
-    },
-    {
-      "id": "beat_25",
-      "scene": "evidence_climax",
-      "speaker": "kael",
-      "text": "Not completely empty, Principal. Look at the top metal shelf.",
-      "sfx": "pop",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_26",
-      "scene": "evidence_climax",
-      "speaker": "lyra",
-      "text": "There is a solid gold watch sitting on the velvet tray!",
-      "sfx": "chime",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_27",
-      "scene": "evidence_climax",
-      "speaker": "vance",
-      "text": "That is a custom diamond watch with the initials R. R. engraved on it!",
-      "sfx": "boom",
-      "pitchBoost": 0.96
-    },
-    {
-      "id": "beat_28",
-      "scene": "evidence_climax",
-      "speaker": "rex",
-      "text": "That is mine! I dropped it when I was... inspecting the hinges!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.04
-    },
-    {
-      "id": "beat_29",
-      "scene": "twist_receipt",
-      "speaker": "kael",
-      "text": "At midnight? While wearing a black ski mask, Rex?",
-      "sfx": "pop",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_30",
-      "scene": "twist_receipt",
-      "speaker": "rex",
-      "text": "You have zero proof I was here at midnight, Kael!",
-      "sfx": "thud",
-      "pitchBoost": 1.04
-    },
-    {
-      "id": "beat_31",
-      "scene": "twist_receipt",
-      "speaker": "lyra",
-      "text": "Actually, the safe has an internal four-K micro lens right above the dial.",
-      "sfx": "scan",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_32",
-      "scene": "twist_receipt",
-      "speaker": "kael",
-      "text": "I hit one button, and the smartboard projected the full midnight recording.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_33",
-      "scene": "finale",
-      "speaker": "vance",
-      "text": "Rex! The video shows you stuffing the cash into your designer backpack!",
-      "sfx": "boom",
-      "pitchBoost": 0.96
-    },
-    {
-      "id": "beat_34",
-      "scene": "finale",
-      "speaker": "rex",
-      "text": "No! Vance, my father will pull all funding if you report this!",
+      "scene": "climax",
+      "speaker": "julian",
+      "text": "Security, smash that machine right now! Cut the diner power cables immediately!",
       "sfx": "siren_short",
       "pitchBoost": 1.04
     },
     {
+      "id": "beat_22",
+      "scene": "climax",
+      "speaker": "marco",
+      "text": "The power is completely off, but the jukebox is glowing even brighter!",
+      "sfx": "warn_beep",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_23",
+      "scene": "climax",
+      "speaker": "ren",
+      "text": "Heavy brass gears began grinding as the front chrome arch unlocked.",
+      "sfx": "thud",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "beat_24",
+      "scene": "climax",
+      "speaker": "julian",
+      "text": "No! What is inside that thing? That was never on the floor plan!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_25",
+      "scene": "reveal",
+      "speaker": "ruby",
+      "text": "The entire jukebox front swung open like a heavy steel bank vault!",
+      "sfx": "boom",
+      "pitchBoost": 1.06
+    },
+    {
+      "id": "beat_26",
+      "scene": "reveal",
+      "speaker": "ren",
+      "text": "Inside sat the original solid gold deed, sealed by the state governor.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "beat_27",
+      "scene": "reveal",
+      "speaker": "julian",
+      "text": "That deed is ancient history! My digital lease overrides any piece of paper!",
+      "sfx": "thud",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_28",
+      "scene": "reveal",
+      "speaker": "ren",
+      "text": "Then let us listen to the audio recording spinning on the vintage turntable.",
+      "sfx": "scan",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "beat_29",
+      "scene": "twist_receipt",
+      "speaker": "julian",
+      "text": "Stop that record! Do not play that speaker in front of everyone!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_30",
+      "scene": "twist_receipt",
+      "speaker": "ruby",
+      "text": "Julian's own voice echoed through the diner speakers, bragging about forging the deed!",
+      "sfx": "boom",
+      "pitchBoost": 1.06
+    },
+    {
+      "id": "beat_31",
+      "scene": "twist_receipt",
+      "speaker": "marco",
+      "text": "Julian, you lied to me! You forged the mayor's signature on the sale!",
+      "sfx": "thud",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_32",
+      "scene": "twist_receipt",
+      "speaker": "julian",
+      "text": "That tape is edited! Turn off the sound before the whole street hears!",
+      "sfx": "siren_short",
+      "pitchBoost": 1.04
+    },
+    {
+      "id": "beat_33",
+      "scene": "finale",
+      "speaker": "ren",
+      "text": "Too late, Julian. The audio just broadcasted over the diner roof radio antenna.",
+      "sfx": "scan",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "beat_34",
+      "scene": "finale",
+      "speaker": "ruby",
+      "text": "Look outside the window! The city police cruisers are already pulling up!",
+      "sfx": "siren_full",
+      "pitchBoost": 1.06
+    },
+    {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "vance",
-      "text": "Hand over your student badge, Rex! You are suspended for life!",
+      "speaker": "julian",
+      "text": "Ren, please! I will wire you two million dollars to delete that tape!",
       "sfx": "cuffs",
-      "pitchBoost": 0.96
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_36",
       "scene": "finale",
-      "speaker": "kael",
-      "text": "Next time you try to frame me, Rex, make sure I did not build the lock.",
+      "speaker": "ren",
+      "text": "Keep your money, Julian. You are banned from my diner for life.",
       "sfx": "finale_swell",
       "pitchBoost": 1.02
     }

@@ -272,6 +272,8 @@ const BarStool: React.FC<{position: [number, number, number]}> = ({position}) =>
 export interface RetroDinerProps {
   /** Subtle late-night neon mood */
   night?: boolean;
+  /** Hide built-in background jukebox when using custom hero jukebox vault */
+  hideDefaultJukebox?: boolean;
 }
 
 /**
@@ -280,7 +282,7 @@ export interface RetroDinerProps {
  * milkshake/coffee machines & pastry dome, cozy red vinyl booths, glowing arched jukebox,
  * framed vintage wall art, and neon OPEN / DINER signs.
  */
-export const RetroDiner: React.FC<RetroDinerProps> = ({night = false}) => {
+export const RetroDiner: React.FC<RetroDinerProps> = ({night = false, hideDefaultJukebox = false}) => {
   const frame = useCurrentFrame();
   const floorTex = useMemo(() => makeCheckeredFloorTexture(), []);
   const dinerSignTex = useMemo(() => makeNeonSignTexture('DINER', '#f43f5e'), []);
@@ -654,46 +656,48 @@ export const RetroDiner: React.FC<RetroDinerProps> = ({night = false}) => {
       <DinerBooth position={[9.0, 0, 3.2]} side={1} />
 
       {/* Glowing Arched Retro Jukebox (back-left corner, grounded on y = 0) */}
-      <group position={[-9.1, 0, -8.3]} rotation={[0, 0.55, 0]}>
-        <RBox args={[2.0, 2.7, 1.25]} radius={0.2} position={[0, 1.35, 0]}>
-          <NoiseMaterial kind="wood" color="#7c2d12" roughness={0.48} />
-        </RBox>
-        {/* Rounded cathedral arch crown */}
-        <mesh position={[0, 2.7, 0]} rotation={[Math.PI / 2, 0, 0]} castShadow>
-          <cylinderGeometry args={[1.0, 1.0, 1.25, 20, 1, false, Math.PI / 2, Math.PI]} />
-          <NoiseMaterial kind="wood" color="#7c2d12" roughness={0.48} />
-        </mesh>
-        {/* Glowing neon arch trim tube */}
-        <mesh position={[0, 2.7, 0.62]}>
-          <torusGeometry args={[0.92, 0.08, 10, 24, Math.PI]} />
-          <meshStandardMaterial
-            color="#fbcfe8"
-            emissive="#f43f5e"
-            emissiveIntensity={1.5 * pulse}
-          />
-        </mesh>
-        {/* Glowing selection display window */}
-        <RBox args={[1.54, 1.15, 0.14]} radius={0.12} position={[0, 2.28, 0.6]} castShadow={false}>
-          <meshStandardMaterial
-            color="#fbcfe8"
-            emissive="#f43f5e"
-            emissiveIntensity={1.2 * pulse}
-          />
-        </RBox>
-        {/* Glowing cyan speaker grille panel + chrome louvers */}
-        <RBox args={[1.5, 1.12, 0.12]} radius={0.1} position={[0, 0.96, 0.6]} castShadow={false}>
-          <meshStandardMaterial
-            color="#cffafe"
-            emissive="#06b6d4"
-            emissiveIntensity={1.15 * pulse}
-          />
-        </RBox>
-        {[0.66, 0.96, 1.26].map((gy) => (
-          <RBox key={gy} args={[1.52, 0.07, 0.16]} radius={0.08} position={[0, gy, 0.63]} castShadow={false}>
-            <NoiseMaterial kind="metal" color="#e2e8f0" metalness={0.86} roughness={0.2} />
+      {!hideDefaultJukebox && (
+        <group position={[-9.1, 0, -8.3]} rotation={[0, 0.55, 0]}>
+          <RBox args={[2.0, 2.7, 1.25]} radius={0.2} position={[0, 1.35, 0]}>
+            <NoiseMaterial kind="wood" color="#7c2d12" roughness={0.48} />
           </RBox>
-        ))}
-      </group>
+          {/* Rounded cathedral arch crown */}
+          <mesh position={[0, 2.7, 0]} rotation={[Math.PI / 2, 0, 0]} castShadow>
+            <cylinderGeometry args={[1.0, 1.0, 1.25, 20, 1, false, Math.PI / 2, Math.PI]} />
+            <NoiseMaterial kind="wood" color="#7c2d12" roughness={0.48} />
+          </mesh>
+          {/* Glowing neon arch trim tube */}
+          <mesh position={[0, 2.7, 0.62]}>
+            <torusGeometry args={[0.92, 0.08, 10, 24, Math.PI]} />
+            <meshStandardMaterial
+              color="#fbcfe8"
+              emissive="#f43f5e"
+              emissiveIntensity={1.5 * pulse}
+            />
+          </mesh>
+          {/* Glowing selection display window */}
+          <RBox args={[1.54, 1.15, 0.14]} radius={0.12} position={[0, 2.28, 0.6]} castShadow={false}>
+            <meshStandardMaterial
+              color="#fbcfe8"
+              emissive="#f43f5e"
+              emissiveIntensity={1.2 * pulse}
+            />
+          </RBox>
+          {/* Glowing cyan speaker grille panel + chrome louvers */}
+          <RBox args={[1.5, 1.12, 0.12]} radius={0.1} position={[0, 0.96, 0.6]} castShadow={false}>
+            <meshStandardMaterial
+              color="#cffafe"
+              emissive="#06b6d4"
+              emissiveIntensity={1.15 * pulse}
+            />
+          </RBox>
+          {[0.66, 0.96, 1.26].map((gy) => (
+            <RBox key={gy} args={[1.52, 0.07, 0.16]} radius={0.08} position={[0, gy, 0.63]} castShadow={false}>
+              <NoiseMaterial kind="metal" color="#e2e8f0" metalness={0.86} roughness={0.2} />
+            </RBox>
+          ))}
+        </group>
+      )}
 
       {/* Vintage Framed Wall Art with CanvasTexture Posters along Side Walls */}
       {([-1, 1] as const).map((side) =>

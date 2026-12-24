@@ -605,7 +605,7 @@ export const DynamicStoryShort: React.FC = () => {
         {location === 'PrincipalsOffice' && <PrincipalsOffice dimmed={skyMode === 'night' || skyMode === 'sunset' || isAlert} />}
         {location === 'CourtroomInterior' && <CourtroomInterior dramatic={isAlert || skyMode === 'night'} />}
         {location === 'CyberNeonArena' && <CyberNeonArena mood={skyMode === 'sunset' ? 'sunset' : skyMode === 'day' ? 'day' : 'night'} />}
-        {location === 'RetroDiner' && <RetroDiner night={skyMode === 'night'} />}
+        {location === 'RetroDiner' && <RetroDiner night={skyMode === 'night'} hideDefaultJukebox={true} />}
 
         {/* === AI MODULAR SCENE PROPS === */}
         <ModularSceneProps props={mergedProps} currentBeatIndex={safeBeatIdx} />
