@@ -265,7 +265,7 @@ jobs:
     needs: [prepare, render-chunk]
     if: always() && (needs.render-chunk.result == 'success' || (github.event_name == 'workflow_dispatch' && contains(github.event.inputs.options_json, 'reuse_run_id') && (fromJson(github.event.inputs.options_json).reuse_run_id || '') != ''))
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 35
 
     steps:
       - name: Checkout repository
@@ -314,9 +314,9 @@ jobs:
           TARGET_RUN_ID="${{ steps.parse-options.outputs.target_run_id }}"
           ls -v artifacts/chunk-${TARGET_RUN_ID}-*/chunk-*.mp4 | sed "s|^|file '|;s|$|'|" > chunks.txt
           cat chunks.txt
-          ffmpeg -y -f concat -safe 0 -i chunks.txt \
+          ffmpeg -y -threads 0 -f concat -safe 0 -i chunks.txt \
             -i "artifacts/render-bundle-${TARGET_RUN_ID}/public/audio/dynamic-story.wav" \
-            -vf "scale=1080:1920:flags=lanczos" \
+            -vf "scale=1080:1920:flags=bicubic" \
             -c:v libx264 -preset veryfast -crf 21 \
             -c:a aac -b:a 192k -shortest \
             out/dynamic-story.mp4
