@@ -154,8 +154,8 @@ def generate_diner_storyboard():
             actors = {
                 "ren": {"pos": [-4.0, 0.02, -3.2], "rotY": 0.8, "pose": r_pose, "face": r_face},
                 "julian": {"pos": [-1.0, 0.02, -3.4], "rotY": 0.35, "pose": j_pose, "face": j_face},
-                "ruby": {"pos": [-1.4, 0.02, -7.8], "rotY": 0.2, "pose": rb_pose, "face": rb_face},
-                "marco": {"pos": [2.2, 0.02, -7.8], "rotY": -0.3, "pose": m_pose, "face": m_face}
+                "ruby": {"pos": [-1.4, 0.52, -7.8], "rotY": 0.2, "pose": rb_pose, "face": rb_face},
+                "marco": {"pos": [2.2, 0.52, -7.8], "rotY": -0.3, "pose": m_pose, "face": m_face}
             }
 
             # Camera in RetroDiner (clamped inside bounds minX:-10.2, maxX:10.2, minY:0.9, maxY:7.4, minZ:-9.4, maxZ:10.4)
@@ -172,12 +172,12 @@ def generate_diner_storyboard():
                     cam_end = {"pos": [-4.15, 1.85, 0.9], "lookAt": [-4.0, 1.58, -3.2], "fov": 42}
             elif spk == "ruby":
                 # Frame Ruby over the counter from clear angle without Julian in front
-                cam_start = {"pos": [-1.4, 2.05, -5.0], "lookAt": [-1.4, 1.65, -7.8], "fov": 44}
-                cam_end = {"pos": [-1.4, 2.02, -5.5], "lookAt": [-1.4, 1.65, -7.8], "fov": 43}
+                cam_start = {"pos": [-1.4, 2.2, -4.5], "lookAt": [-1.4, 1.95, -7.8], "fov": 43}
+                cam_end = {"pos": [-1.4, 2.18, -4.8], "lookAt": [-1.4, 1.95, -7.8], "fov": 42}
             else: # marco
                 # Frame Marco over kitchen pass with clear sightline
-                cam_start = {"pos": [2.0, 2.25, -4.8], "lookAt": [2.2, 1.7, -7.8], "fov": 44}
-                cam_end = {"pos": [2.0, 2.22, -5.2], "lookAt": [2.2, 1.7, -7.8], "fov": 43}
+                cam_start = {"pos": [2.2, 2.2, -4.5], "lookAt": [2.2, 1.95, -7.8], "fov": 43}
+                cam_end = {"pos": [2.2, 2.18, -4.8], "lookAt": [2.2, 1.95, -7.8], "fov": 42}
 
         else:
             # === ACT 3 & 4: NIGHTTIME JUKEBOX SAFE REVEAL & CLIMAX ===
@@ -229,8 +229,8 @@ def generate_diner_storyboard():
             actors = {
                 "ren": {"pos": [-5.2, 0.02, -4.2], "rotY": 1.0, "pose": r_pose, "face": r_face},
                 "julian": {"pos": [-1.2, 0.02, -4.0], "rotY": -1.5, "pose": j_pose, "face": j_face},
-                "ruby": {"pos": [-3.2, 0.02, -7.8], "rotY": 0.4, "pose": rb_pose, "face": rb_face},
-                "marco": {"pos": [1.8, 0.02, -7.8], "rotY": -0.45, "pose": m_pose, "face": m_face}
+                "ruby": {"pos": [-3.2, 0.52, -7.8], "rotY": 0.4, "pose": rb_pose, "face": rb_face},
+                "marco": {"pos": [1.8, 0.52, -7.8], "rotY": -0.45, "pose": m_pose, "face": m_face}
             }
 
             # Camera in Act 3 & 4
@@ -248,12 +248,12 @@ def generate_diner_storyboard():
                 cam_end = {"pos": [-1.5, 1.92, -1.2], "lookAt": [-1.2, 1.6, -4.0], "fov": 43}
             elif spk == "ruby":
                 # Frame Ruby behind counter
-                cam_start = {"pos": [-3.2, 2.05, -5.2], "lookAt": [-3.2, 1.65, -7.8], "fov": 44}
-                cam_end = {"pos": [-3.2, 2.02, -5.6], "lookAt": [-3.2, 1.65, -7.8], "fov": 43}
+                cam_start = {"pos": [-3.2, 2.2, -4.5], "lookAt": [-3.2, 1.95, -7.8], "fov": 43}
+                cam_end = {"pos": [-3.2, 2.18, -4.8], "lookAt": [-3.2, 1.95, -7.8], "fov": 42}
             else: # marco
                 # Frame Chef Marco confronting Julian
-                cam_start = {"pos": [1.8, 2.25, -4.8], "lookAt": [1.8, 1.7, -7.8], "fov": 44}
-                cam_end = {"pos": [1.8, 2.22, -5.2], "lookAt": [1.8, 1.7, -7.8], "fov": 43}
+                cam_start = {"pos": [1.8, 2.2, -4.5], "lookAt": [1.8, 1.95, -7.8], "fov": 43}
+                cam_end = {"pos": [1.8, 2.18, -4.8], "lookAt": [1.8, 1.95, -7.8], "fov": 42}
 
         # Props active on this beat:
         is_vault_open = (beat_num >= 25)
@@ -268,7 +268,7 @@ def generate_diner_storyboard():
             },
             {
                 "type": "briefcase",
-                "position": [-1.8, 1.93, -6.1],
+                "position": [0.6, 1.93, -6.1],
                 "rotation": [0, 0.2, 0],
                 "scale": 0.85,
                 "color": "#16a34a"
