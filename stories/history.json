@@ -196,5 +196,25 @@
       "human"
     ],
     "title": "Judge Sterling Smashed His Gavel But Forgot My Chrono Core"
+  },
+  {
+    "timestamp": "2026-12-24T03:45:00.000Z",
+    "genre": "teen_outsmart",
+    "startLocation": "SchoolHallway_Day",
+    "locationsUsed": [
+      "SchoolHallway_Day",
+      "PrincipalsOffice_Day",
+      "PrincipalsOffice_Night"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "Billionaire_Kid_Rex",
+      "Principal_Vance",
+      "Hero_GreenEye_Ally"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Billionaire Rex Framed Me For Cracking The School Vault"
   }
 ]

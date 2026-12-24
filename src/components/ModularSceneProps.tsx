@@ -22,6 +22,7 @@ import {MoltenAnvilCore} from './MoltenAnvilCore';
 import {PrismaticSingularityCore} from './PrismaticSingularityCore';
 import {PlasmaBreakerCore} from './PlasmaBreakerCore';
 import {ChronoVerdictRelic} from './ChronoVerdictRelic';
+import {TitanVaultSafe} from './TitanVaultSafe';
 
 export type HeroModularPropType =
   | 'haystack_mountain'
@@ -35,7 +36,8 @@ export type HeroModularPropType =
   | 'molten_anvil_core'
   | 'prismatic_singularity_core'
   | 'plasma_breaker_core'
-  | 'chrono_verdict_core';
+  | 'chrono_verdict_core'
+  | 'titan_vault_safe';
 
 export type ModularPropType =
   | StoryPropType
@@ -88,6 +90,7 @@ export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
   'prismatic_singularity_core',
   'plasma_breaker_core',
   'chrono_verdict_core',
+  'titan_vault_safe',
 ];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
@@ -721,6 +724,19 @@ const renderHeroModularProp = (
           coreColor={spec.color || '#facc15'}
           glowColor={spec.label || '#38bdf8'}
           overload={spec.label === 'overload' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 24)}
+        />
+      );
+    case 'titan_vault_safe':
+      return (
+        <TitanVaultSafe
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          coreColor={spec.color || '#334155'}
+          glowColor={spec.label || '#38bdf8'}
+          unlocked={spec.label === 'unlocked' || spec.label === 'open' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 22)}
+          showWatch={true}
         />
       );
     default:
