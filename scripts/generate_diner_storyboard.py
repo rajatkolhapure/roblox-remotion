@@ -92,7 +92,7 @@ def generate_diner_storyboard():
         text = b['text']
         
         # Location mapping:
-        # Beats 1-18: RetroDiner_Day (bright daylight streaming through windows)
+        # Beats 1-18: RetroDiner_Day (daylight streaming through windows)
         # Beats 19-36: RetroDiner_Night (neon lit mood with pulsing jukebox arches)
         if beat_num <= 18:
             loc = "RetroDiner"
@@ -106,8 +106,8 @@ def generate_diner_storyboard():
         # Poses & Faces logic
         if beat_num <= 16:
             # === ACT 1 & 2: DAYTIME COUNTER CONFRONTATION ===
-            # Ren at booth/counter: [-4.0, 0.02, -3.2], rotY: 0.8 (dist to Julian = 3.01)
-            # Julian in front of counter: [-1.0, 0.02, -3.4], rotY: -2.0
+            # Ren at booth: [-4.0, 0.02, -3.2], rotY: 0.8 (dist to Julian = 3.01)
+            # Julian confronting: [-1.0, 0.02, -3.4], rotY: 0.35 (facing Ren & camera!)
             # Ruby behind counter: [-1.4, 0.02, -7.8], rotY: 0.2 (dist to Julian = 4.42)
             # Marco behind pass: [2.2, 0.02, -7.8], rotY: -0.3
             
@@ -153,34 +153,37 @@ def generate_diner_storyboard():
 
             actors = {
                 "ren": {"pos": [-4.0, 0.02, -3.2], "rotY": 0.8, "pose": r_pose, "face": r_face},
-                "julian": {"pos": [-1.0, 0.02, -3.4], "rotY": -2.0, "pose": j_pose, "face": j_face},
+                "julian": {"pos": [-1.0, 0.02, -3.4], "rotY": 0.35, "pose": j_pose, "face": j_face},
                 "ruby": {"pos": [-1.4, 0.02, -7.8], "rotY": 0.2, "pose": rb_pose, "face": rb_face},
                 "marco": {"pos": [2.2, 0.02, -7.8], "rotY": -0.3, "pose": m_pose, "face": m_face}
             }
 
             # Camera in RetroDiner (clamped inside bounds minX:-10.2, maxX:10.2, minY:0.9, maxY:7.4, minZ:-9.4, maxZ:10.4)
             if spk == "julian":
-                cam_start = {"pos": [-1.2, 1.88, 1.2], "lookAt": [-1.0, 1.58, -3.4], "fov": 44}
-                cam_end = {"pos": [-1.25, 1.85, 0.7], "lookAt": [-1.0, 1.58, -3.4], "fov": 43}
+                # Active speaker cut: Frame Julian facing forward/Ren, clear sightline
+                cam_start = {"pos": [-0.6, 1.88, 1.0], "lookAt": [-1.0, 1.55, -3.4], "fov": 43}
+                cam_end = {"pos": [-0.7, 1.85, 0.5], "lookAt": [-1.0, 1.55, -3.4], "fov": 42}
             elif spk == "ren":
                 if beat_num == 13: # Pointing to back corner jukebox
-                    cam_start = {"pos": [-3.2, 2.05, 0.4], "lookAt": [-6.0, 1.8, -6.0], "fov": 46}
-                    cam_end = {"pos": [-3.5, 2.0, -0.2], "lookAt": [-6.0, 1.8, -6.0], "fov": 45}
+                    cam_start = {"pos": [-3.2, 1.95, 0.8], "lookAt": [-4.8, 1.65, -4.8], "fov": 46}
+                    cam_end = {"pos": [-3.4, 1.9, 0.2], "lookAt": [-4.8, 1.65, -4.8], "fov": 45}
                 else:
                     cam_start = {"pos": [-4.2, 1.88, 1.4], "lookAt": [-4.0, 1.58, -3.2], "fov": 43}
                     cam_end = {"pos": [-4.15, 1.85, 0.9], "lookAt": [-4.0, 1.58, -3.2], "fov": 42}
             elif spk == "ruby":
-                cam_start = {"pos": [-1.4, 2.15, -2.8], "lookAt": [-1.4, 1.7, -7.8], "fov": 44}
-                cam_end = {"pos": [-1.4, 2.1, -3.4], "lookAt": [-1.4, 1.7, -7.8], "fov": 43}
+                # Frame Ruby over the counter from clear angle without Julian in front
+                cam_start = {"pos": [-1.4, 2.05, -5.0], "lookAt": [-1.4, 1.65, -7.8], "fov": 44}
+                cam_end = {"pos": [-1.4, 2.02, -5.5], "lookAt": [-1.4, 1.65, -7.8], "fov": 43}
             else: # marco
-                cam_start = {"pos": [2.2, 2.15, -2.8], "lookAt": [2.2, 1.7, -7.8], "fov": 44}
-                cam_end = {"pos": [2.2, 2.1, -3.4], "lookAt": [2.2, 1.7, -7.8], "fov": 43}
+                # Frame Marco over kitchen pass with clear sightline
+                cam_start = {"pos": [2.0, 2.25, -4.8], "lookAt": [2.2, 1.7, -7.8], "fov": 44}
+                cam_end = {"pos": [2.0, 2.22, -5.2], "lookAt": [2.2, 1.7, -7.8], "fov": 43}
 
         else:
             # === ACT 3 & 4: NIGHTTIME JUKEBOX SAFE REVEAL & CLIMAX ===
-            # Ren at Jukebox Vault: [-6.4, 0.02, -6.6], rotY: 0.95
-            # Julian turned toward Ren & Jukebox: [-2.0, 0.02, -4.6], rotY: -1.1 (dist = 4.83 units!)
-            # Ruby behind counter: [-3.2, 0.02, -7.8], rotY: 0.4 (dist = 3.41 units)
+            # Ren at open floor near Jukebox: [-5.2, 0.02, -4.2], rotY: 1.0 (facing Julian & camera)
+            # Julian confronting: [-1.2, 0.02, -4.0], rotY: -1.5 (facing Ren & Jukebox, dist = 4.0 units!)
+            # Ruby behind counter: [-3.2, 0.02, -7.8], rotY: 0.4
             # Marco at kitchen pass: [1.8, 0.02, -7.8], rotY: -0.45
             
             if spk == "ren":
@@ -224,37 +227,35 @@ def generate_diner_storyboard():
                 m_face = "angry" if beat_num == 31 else "shocked"
 
             actors = {
-                "ren": {"pos": [-6.4, 0.02, -6.6], "rotY": 0.95, "pose": r_pose, "face": r_face},
-                "julian": {"pos": [-2.0, 0.02, -4.6], "rotY": -1.1, "pose": j_pose, "face": j_face},
+                "ren": {"pos": [-5.2, 0.02, -4.2], "rotY": 1.0, "pose": r_pose, "face": r_face},
+                "julian": {"pos": [-1.2, 0.02, -4.0], "rotY": -1.5, "pose": j_pose, "face": j_face},
                 "ruby": {"pos": [-3.2, 0.02, -7.8], "rotY": 0.4, "pose": rb_pose, "face": rb_face},
                 "marco": {"pos": [1.8, 0.02, -7.8], "rotY": -0.45, "pose": m_pose, "face": m_face}
             }
 
             # Camera in Act 3 & 4
-            if beat_num in [20, 23, 25, 26]:
-                # Towering Jukebox Vault reveal
-                cam_start = {"pos": [-4.8, 2.3, -3.2], "lookAt": [-8.8, 2.4, -8.0], "fov": 46}
-                cam_end = {"pos": [-5.4, 2.25, -4.0], "lookAt": [-8.8, 2.4, -8.0], "fov": 45}
+            if beat_num in [20, 23, 25, 26, 28]:
+                # Towering Jukebox Vault reveal showing open vault chamber, gold deed, and spinning turntable
+                cam_start = {"pos": [-3.0, 2.15, -1.8], "lookAt": [-7.8, 2.0, -7.2], "fov": 48}
+                cam_end = {"pos": [-3.6, 2.1, -2.4], "lookAt": [-7.8, 2.0, -7.2], "fov": 46}
             elif spk == "ren":
-                # Frame Ren with glowing Jukebox in background
-                cam_start = {"pos": [-5.4, 2.05, -2.4], "lookAt": [-6.4, 1.65, -6.6], "fov": 45}
-                cam_end = {"pos": [-5.6, 2.0, -3.0], "lookAt": [-6.4, 1.65, -6.6], "fov": 44}
+                # Frame Ren cleanly in open aisle with glowing Jukebox in background
+                cam_start = {"pos": [-4.2, 1.95, -0.8], "lookAt": [-5.2, 1.6, -4.2], "fov": 44}
+                cam_end = {"pos": [-4.4, 1.9, -1.4], "lookAt": [-5.2, 1.6, -4.2], "fov": 43}
             elif spk == "julian":
-                # Frame panicking/angry Julian
-                cam_start = {"pos": [-2.1, 1.95, -0.2], "lookAt": [-2.0, 1.6, -4.6], "fov": 44}
-                cam_end = {"pos": [-2.15, 1.92, -0.7], "lookAt": [-2.0, 1.6, -4.6], "fov": 43}
+                # Frame panicking/angry Julian in open aisle
+                cam_start = {"pos": [-1.4, 1.95, -0.6], "lookAt": [-1.2, 1.6, -4.0], "fov": 44}
+                cam_end = {"pos": [-1.5, 1.92, -1.2], "lookAt": [-1.2, 1.6, -4.0], "fov": 43}
             elif spk == "ruby":
                 # Frame Ruby behind counter
-                cam_start = {"pos": [-3.0, 2.15, -3.0], "lookAt": [-3.2, 1.7, -7.8], "fov": 44}
-                cam_end = {"pos": [-3.1, 2.1, -3.6], "lookAt": [-3.2, 1.7, -7.8], "fov": 43}
+                cam_start = {"pos": [-3.2, 2.05, -5.2], "lookAt": [-3.2, 1.65, -7.8], "fov": 44}
+                cam_end = {"pos": [-3.2, 2.02, -5.6], "lookAt": [-3.2, 1.65, -7.8], "fov": 43}
             else: # marco
                 # Frame Chef Marco confronting Julian
-                cam_start = {"pos": [1.8, 2.15, -3.0], "lookAt": [1.8, 1.7, -7.8], "fov": 44}
-                cam_end = {"pos": [1.8, 2.1, -3.6], "lookAt": [1.8, 1.7, -7.8], "fov": 43}
+                cam_start = {"pos": [1.8, 2.25, -4.8], "lookAt": [1.8, 1.7, -7.8], "fov": 44}
+                cam_end = {"pos": [1.8, 2.22, -5.2], "lookAt": [1.8, 1.7, -7.8], "fov": 43}
 
         # Props active on this beat:
-        # Grand Jukebox Vault sits at [-8.8, 0.02, -8.0], rotY: 0.55
-        # Vault opens on beat 25+
         is_vault_open = (beat_num >= 25)
         scene_props = [
             {
@@ -332,7 +333,7 @@ def generate_diner_storyboard():
     with open('src/data/dynamic-storyboard.json', 'w') as f:
         json.dump(storyboard, f, indent=2)
 
-    print(f"Generated storyboard with {len(storyboard_beats)} beats!")
+    print(f"Generated optimized storyboard with {len(storyboard_beats)} beats!")
 
 if __name__ == '__main__':
     generate_diner_storyboard()
