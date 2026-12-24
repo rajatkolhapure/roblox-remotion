@@ -1,12 +1,12 @@
 {
   "version": "1.0",
-  "title": "Billionaire Rex Framed Me For Cracking The School Vault",
+  "title": "Billionaire Julian Bought My Diner But Forgot The Jukebox Safe",
   "captionStyle": "classic_pop",
   "characters": [
     {
-      "id": "kael",
-      "name": "Kael",
-      "presetId": "Hero_BlueEye_Academy",
+      "id": "ren",
+      "name": "Ren",
+      "presetId": "Hero_Blindfold_Academy",
       "outfit": "School_Blazer_Girl",
       "hair": "Black_Messy_Anime",
       "skinColor": "#F5DEC9",
@@ -15,8 +15,10 @@
       "wearingShades": false,
       "bevelStyle": "crisp",
       "heroUniform": "academy_navy",
-      "eyeColorPower": "#38bdf8",
+      "eyeColorPower": "#f1f5f9",
       "heroAccessory": {
+        "blindfold": true,
+        "blindfoldColor": "#f1f5f9",
         "emblem": "eye",
         "cuffColor": "#f8fafc"
       },
@@ -25,20 +27,19 @@
       }
     },
     {
-      "id": "rex",
-      "name": "Billionaire Rex",
-      "presetId": "Billionaire_Kid_Rex",
-      "outfit": "Mayor_Tuxedo",
-      "hair": "Brown_Floof",
+      "id": "julian",
+      "name": "Billionaire Julian",
+      "presetId": "VIP_Heir_Julian",
+      "outfit": "Businessman_Suit",
+      "hair": "Blonde",
       "skinColor": "#F2CCA8",
       "archetype": "human",
-      "heightScale": 1.02,
+      "heightScale": 1.03,
       "wearingShades": false,
       "bevelStyle": "rounded",
-      "accentColor": "#f59e0b",
+      "accentColor": "#7c3aed",
       "outfitTrim": {
         "collar": true,
-        "belt": true,
         "cuffs": true
       },
       "details": {
@@ -47,3564 +48,4462 @@
       }
     },
     {
-      "id": "vance",
-      "name": "Principal Vance",
-      "presetId": "Principal_Vance",
-      "outfit": "Mayor_Tuxedo",
-      "hair": "Bacon_Brown",
-      "skinColor": "#F5DEC9",
-      "archetype": "human",
-      "heightScale": 1.05,
-      "wearingShades": false,
-      "bevelStyle": "rounded",
-      "accentColor": "#92400e",
-      "outfitTrim": {
-        "collar": true,
-        "belt": true
-      },
-      "details": {
-        "watch": true
-      }
-    },
-    {
-      "id": "lyra",
-      "name": "Lyra",
-      "presetId": "Hero_GreenEye_Ally",
-      "outfit": "School_Cardigan",
-      "hair": "Cute_Girl",
+      "id": "ruby",
+      "name": "Ruby",
+      "presetId": "Diner_Server_Ruby",
+      "outfit": "Waiter_Vest",
+      "hair": "Blonde_Bob",
       "skinColor": "#F2CCA8",
       "archetype": "human",
       "heightScale": 0.98,
       "wearingShades": false,
-      "bevelStyle": "crisp",
-      "heroUniform": "academy_navy",
-      "eyeColorPower": "#4ade80",
-      "heroAccessory": {
-        "cuffColor": "#f8fafc"
-      },
-      "details": {
-        "watch": true
+      "bevelStyle": "rounded",
+      "accentColor": "#e11d48",
+      "outfitTrim": {
+        "cuffs": true
+      }
+    },
+    {
+      "id": "marco",
+      "name": "Chef Marco",
+      "presetId": "Head_Chef_Marco",
+      "outfit": "Chef_Checkered",
+      "hair": "Brown_Floof",
+      "skinColor": "#E6B891",
+      "archetype": "human",
+      "heightScale": 1.02,
+      "wearingShades": false,
+      "bevelStyle": "rounded",
+      "accentColor": "#ef4444",
+      "outfitTrim": {
+        "collar": true,
+        "cuffs": true
       }
     }
   ],
   "beats": [
     {
       "id": "beat_1",
-      "scene": "SchoolHallway_Day",
-      "location": "SchoolHallway",
-      "speaker": "rex",
-      "text": "Billionaire Rex kicked my locker open, waving fifty grand in stolen cash.",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "julian",
+      "text": "Billionaire Julian bought my family diner just to kick me out.",
       "camera": {
         "start": {
           "pos": [
             -1.2,
-            1.85,
-            -0.6
-          ],
-          "lookAt": [
-            -1.4,
-            1.65,
-            -4.0
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -1.3,
-            1.82,
-            -1.0
-          ],
-          "lookAt": [
-            -1.4,
-            1.65,
-            -4.0
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.6,
-            0.02,
-            -4.0
-          ],
-          "rotY": -0.35,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "rex": {
-          "pos": [
-            -1.4,
-            0.02,
-            -4.0
-          ],
-          "rotY": 0.35,
-          "pose": "point",
-          "face": "smug"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -7.2
-          ],
-          "rotY": 0.0,
-          "pose": "idle",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            3.4,
-            0.02,
-            -2.0
-          ],
-          "rotY": -0.5,
-          "pose": "shocked",
-          "face": "ohMy"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            -0.8,
-            0.02,
-            -3.8
-          ],
-          "color": "#1e293b",
-          "scale": 0.95
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_2",
-      "scene": "SchoolHallway_Day",
-      "location": "SchoolHallway",
-      "speaker": "rex",
-      "text": "Principal Vance, look at this! Kael cracked the school titan vault last night!",
-      "camera": {
-        "start": {
-          "pos": [
-            -1.2,
-            1.85,
-            -0.6
-          ],
-          "lookAt": [
-            -1.4,
-            1.65,
-            -4.0
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -1.3,
-            1.82,
-            -1.0
-          ],
-          "lookAt": [
-            -1.4,
-            1.65,
-            -4.0
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.6,
-            0.02,
-            -4.0
-          ],
-          "rotY": -0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.4,
-            0.02,
-            -4.0
-          ],
-          "rotY": 0.35,
-          "pose": "point",
-          "face": "angry"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -7.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            3.4,
-            0.02,
-            -2.0
-          ],
-          "rotY": -0.5,
-          "pose": "shocked",
-          "face": "ohMy"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            -0.8,
-            0.02,
-            -3.8
-          ],
-          "color": "#1e293b",
-          "scale": 0.95
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_3",
-      "scene": "SchoolHallway_Day",
-      "location": "SchoolHallway",
-      "speaker": "vance",
-      "text": "Kael! That safe held the entire senior scholarship fund! You are expelled!",
-      "camera": {
-        "start": {
-          "pos": [
-            0.0,
-            2.05,
-            -2.8
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -7.2
-          ],
-          "fov": 45
-        },
-        "end": {
-          "pos": [
-            0.0,
-            2.0,
-            -3.2
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -7.2
-          ],
-          "fov": 44
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.6,
-            0.02,
-            -4.0
-          ],
-          "rotY": -0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.4,
-            0.02,
-            -4.0
-          ],
-          "rotY": 0.35,
-          "pose": "smug",
-          "face": "smug"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -7.2
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            3.4,
-            0.02,
-            -2.0
-          ],
-          "rotY": -0.5,
-          "pose": "shocked",
-          "face": "scared"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            -0.8,
-            0.02,
-            -3.8
-          ],
-          "color": "#1e293b",
-          "scale": 0.95
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_4",
-      "scene": "SchoolHallway_Day",
-      "location": "SchoolHallway",
-      "speaker": "kael",
-      "text": "I stood by my locker with my arms crossed, completely unbothered.",
-      "camera": {
-        "start": {
-          "pos": [
-            1.4,
-            1.85,
-            -0.6
-          ],
-          "lookAt": [
-            1.6,
-            1.65,
-            -4.0
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            1.5,
-            1.82,
-            -1.0
-          ],
-          "lookAt": [
-            1.6,
-            1.65,
-            -4.0
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.6,
-            0.02,
-            -4.0
-          ],
-          "rotY": -0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.4,
-            0.02,
-            -4.0
-          ],
-          "rotY": 0.35,
-          "pose": "angry",
-          "face": "hmph"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -7.2
-          ],
-          "rotY": 0.0,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            3.4,
-            0.02,
-            -2.0
-          ],
-          "rotY": -0.5,
-          "pose": "calmSmile",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            -0.8,
-            0.02,
-            -3.8
-          ],
-          "color": "#1e293b",
-          "scale": 0.95
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_5",
-      "scene": "SchoolHallway_Day",
-      "location": "SchoolHallway",
-      "speaker": "lyra",
-      "text": "Wait! Kael was in the computer lab helping me finish our engineering project!",
-      "camera": {
-        "start": {
-          "pos": [
-            2.6,
-            1.8,
-            1.6
-          ],
-          "lookAt": [
-            3.4,
-            1.6,
-            -2.0
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            2.8,
-            1.78,
+            1.88,
             1.2
           ],
           "lookAt": [
-            3.4,
-            1.6,
-            -2.0
+            -1.0,
+            1.58,
+            -3.4
           ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.6,
-            0.02,
-            -4.0
-          ],
-          "rotY": -0.35,
-          "pose": "crossedArms",
-          "face": "calmSmile"
+          "fov": 44
         },
-        "rex": {
+        "end": {
           "pos": [
-            -1.4,
-            0.02,
-            -4.0
+            -1.25,
+            1.85,
+            0.7
           ],
-          "rotY": 0.35,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -7.2
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
           ],
-          "rotY": 0.0,
-          "pose": "shocked",
-          "face": "confused"
-        },
-        "lyra": {
-          "pos": [
-            3.4,
-            0.02,
-            -2.0
-          ],
-          "rotY": -0.5,
-          "pose": "talk",
-          "face": "woah"
+          "fov": 43
         }
       },
       "sceneProps": [
         {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
           "type": "briefcase",
           "position": [
-            -0.8,
-            0.02,
-            -3.8
+            -1.8,
+            1.93,
+            -6.1
           ],
-          "color": "#1e293b",
-          "scale": 0.95
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": []
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "point",
+          "face": "smug"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "idle",
+          "face": "scared"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
     },
     {
-      "id": "beat_6",
-      "scene": "SchoolHallway_Day",
-      "location": "SchoolHallway",
-      "speaker": "rex",
-      "text": "Quiet, Lyra! Only a master locksmith could spin that heavy titanium dial!",
+      "id": "beat_2",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "julian",
+      "text": "He slammed fifty stacks of cash onto the counter and smirked.",
       "camera": {
         "start": {
           "pos": [
             -1.2,
-            1.85,
-            -0.6
+            1.88,
+            1.2
           ],
           "lookAt": [
-            -1.4,
-            1.65,
-            -4.0
+            -1.0,
+            1.58,
+            -3.4
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            -1.3,
-            1.82,
-            -1.0
+            -1.25,
+            1.85,
+            0.7
           ],
           "lookAt": [
-            -1.4,
-            1.65,
-            -4.0
+            -1.0,
+            1.58,
+            -3.4
           ],
           "fov": 43
         }
       },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.6,
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
             0.02,
-            -4.0
+            -8.0
           ],
-          "rotY": -0.35,
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
           "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "talk",
           "face": "smug"
         },
-        "rex": {
+        "ruby": {
           "pos": [
             -1.4,
             0.02,
-            -4.0
+            -7.8
           ],
-          "rotY": 0.35,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -7.2
-          ],
-          "rotY": 0.0,
+          "rotY": 0.2,
           "pose": "idle",
-          "face": "angry"
+          "face": "scared"
         },
-        "lyra": {
+        "marco": {
           "pos": [
-            3.4,
+            2.2,
             0.02,
-            -2.0
+            -7.8
           ],
-          "rotY": -0.5,
-          "pose": "shocked",
-          "face": "ohMy"
+          "rotY": -0.3,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_3",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "julian",
+      "text": "Pack your apron, Ren! This whole block is getting bulldozed tomorrow!",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.2,
+            1.88,
+            1.2
+          ],
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -1.25,
+            1.85,
+            0.7
+          ],
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 43
         }
       },
       "sceneProps": [
         {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
           "type": "briefcase",
           "position": [
-            -0.8,
-            0.02,
-            -3.8
+            -1.8,
+            1.93,
+            -6.1
           ],
-          "color": "#1e293b",
-          "scale": 0.95
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": []
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "point",
+          "face": "angry"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "shocked",
+          "face": "ohMy"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_4",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "ren",
+      "text": "I leaned against the red booth and calmly finished my strawberry milkshake.",
+      "camera": {
+        "start": {
+          "pos": [
+            -4.2,
+            1.88,
+            1.4
+          ],
+          "lookAt": [
+            -4.0,
+            1.58,
+            -3.2
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            -4.15,
+            1.85,
+            0.9
+          ],
+          "lookAt": [
+            -4.0,
+            1.58,
+            -3.2
+          ],
+          "fov": 42
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "idle",
+          "face": "hmph"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "calmSmile",
+          "face": "confused"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "think",
+          "face": "confused"
+        }
+      }
+    },
+    {
+      "id": "beat_5",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "ruby",
+      "text": "Julian, you cannot do that! Ren's grandfather founded this diner fifty years ago!",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.4,
+            2.15,
+            -2.8
+          ],
+          "lookAt": [
+            -1.4,
+            1.7,
+            -7.8
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -1.4,
+            2.1,
+            -3.4
+          ],
+          "lookAt": [
+            -1.4,
+            1.7,
+            -7.8
+          ],
+          "fov": 43
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "smug",
+          "face": "smug"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "point",
+          "face": "angry"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "shocked",
+          "face": "ohMy"
+        }
+      }
+    },
+    {
+      "id": "beat_6",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "julian",
+      "text": "Fifty years ago does not matter when I hold the signed city lease!",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.2,
+            1.88,
+            1.2
+          ],
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -1.25,
+            1.85,
+            0.7
+          ],
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 43
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "idle",
+          "face": "scared"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
     },
     {
       "id": "beat_7",
-      "scene": "SchoolHallway_Day",
-      "location": "SchoolHallway",
-      "speaker": "vance",
-      "text": "March into my office right now, Kael, before I call the sheriff!",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "marco",
+      "text": "Julian paid me three times my salary to take over the kitchen!",
       "camera": {
         "start": {
           "pos": [
-            0.0,
-            2.05,
+            2.2,
+            2.15,
             -2.8
           ],
           "lookAt": [
-            0.0,
-            1.75,
-            -7.2
+            2.2,
+            1.7,
+            -7.8
           ],
-          "fov": 45
+          "fov": 44
         },
         "end": {
           "pos": [
-            0.0,
-            2.0,
+            2.2,
+            2.1,
+            -3.4
+          ],
+          "lookAt": [
+            2.2,
+            1.7,
+            -7.8
+          ],
+          "fov": 43
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
             -3.2
           ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -7.2
-          ],
-          "fov": 44
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.6,
-            0.02,
-            -4.0
-          ],
-          "rotY": -0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.4,
-            0.02,
-            -4.0
-          ],
-          "rotY": 0.35,
-          "pose": "smug",
-          "face": "smug"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -7.2
-          ],
-          "rotY": 0.0,
-          "pose": "point",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            3.4,
-            0.02,
-            -2.0
-          ],
-          "rotY": -0.5,
-          "pose": "shocked",
-          "face": "scared"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            -0.8,
-            0.02,
-            -3.8
-          ],
-          "color": "#1e293b",
-          "scale": 0.95
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": []
-    },
-    {
-      "id": "beat_8",
-      "scene": "SchoolHallway_Day",
-      "location": "SchoolHallway",
-      "speaker": "kael",
-      "text": "Lead the way, Principal. Let us see who really cracked the safe.",
-      "camera": {
-        "start": {
-          "pos": [
-            1.4,
-            1.85,
-            -0.6
-          ],
-          "lookAt": [
-            1.6,
-            1.65,
-            -4.0
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            1.5,
-            1.82,
-            -1.0
-          ],
-          "lookAt": [
-            1.6,
-            1.65,
-            -4.0
-          ],
-          "fov": 43
-        }
-      },
       "actors": {
-        "kael": {
-          "pos": [
-            1.6,
-            0.02,
-            -4.0
-          ],
-          "rotY": -0.35,
-          "pose": "walk",
-          "face": "yeah"
-        },
-        "rex": {
-          "pos": [
-            -1.4,
-            0.02,
-            -4.0
-          ],
-          "rotY": 0.35,
-          "pose": "angry",
-          "face": "hmph"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -7.2
-          ],
-          "rotY": 0.0,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            3.4,
-            0.02,
-            -2.0
-          ],
-          "rotY": -0.5,
-          "pose": "calmSmile",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "briefcase",
-          "position": [
-            -0.8,
-            0.02,
-            -3.8
-          ],
-          "color": "#1e293b",
-          "scale": 0.95
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_9",
-      "scene": "PrincipalsOffice_Day",
-      "location": "PrincipalsOffice",
-      "speaker": "vance",
-      "text": "Sit down, Kael. Rex's father donated that titanium safe to protect this school.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.0,
-            2.1,
-            0.5
-          ],
-          "lookAt": [
-            0.0,
-            1.8,
-            -5.8
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            0.0,
-            2.05,
-            0.1
-          ],
-          "lookAt": [
-            0.0,
-            1.8,
-            -5.8
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            -2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": -0.2,
-          "pose": "smug",
-          "face": "smug"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -4.8,
-            0.02,
-            0.4
-          ],
-          "rotY": 0.45,
-          "pose": "idle",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_10",
-      "scene": "PrincipalsOffice_Day",
-      "location": "PrincipalsOffice",
-      "speaker": "rex",
-      "text": "Admit it, Kael. You picked the lock and stuffed the envelopes in your bag.",
-      "camera": {
-        "start": {
-          "pos": [
-            2.0,
-            1.95,
-            1.8
-          ],
-          "lookAt": [
-            2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            2.1,
-            1.92,
-            1.4
-          ],
-          "lookAt": [
-            2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            -2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "rex": {
-          "pos": [
-            2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": -0.2,
-          "pose": "point",
-          "face": "smug"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -4.8,
-            0.02,
-            0.4
-          ],
-          "rotY": 0.45,
-          "pose": "think",
-          "face": "confused"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_11",
-      "scene": "PrincipalsOffice_Day",
-      "location": "PrincipalsOffice",
-      "speaker": "kael",
-      "text": "That safe has eight motorized deadbolts and a digital keypad, Rex.",
-      "camera": {
-        "start": {
-          "pos": [
-            -2.0,
-            1.95,
-            1.8
-          ],
-          "lookAt": [
-            -2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            -2.1,
-            1.92,
-            1.4
-          ],
-          "lookAt": [
-            -2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            -2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": 0.2,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": -0.2,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -4.8,
-            0.02,
-            0.4
-          ],
-          "rotY": 0.45,
-          "pose": "calmSmile",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_12",
-      "scene": "PrincipalsOffice_Day",
-      "location": "PrincipalsOffice",
-      "speaker": "kael",
-      "text": "You cannot pick that with a paperclip. It requires a personal six-digit pin.",
-      "camera": {
-        "start": {
-          "pos": [
-            -2.0,
-            1.95,
-            1.8
-          ],
-          "lookAt": [
-            -2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            -2.1,
-            1.92,
-            1.4
-          ],
-          "lookAt": [
-            -2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            -2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "rex": {
-          "pos": [
-            2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": -0.2,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -4.8,
-            0.02,
-            0.4
-          ],
-          "rotY": 0.45,
-          "pose": "calmSmile",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_13",
-      "scene": "PrincipalsOffice_Day",
-      "location": "PrincipalsOffice",
-      "speaker": "vance",
-      "text": "Stop stalling, boy! Hand over the master key code right now!",
-      "camera": {
-        "start": {
-          "pos": [
-            0.0,
-            2.1,
-            0.5
-          ],
-          "lookAt": [
-            0.0,
-            1.8,
-            -5.8
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            0.0,
-            2.05,
-            0.1
-          ],
-          "lookAt": [
-            0.0,
-            1.8,
-            -5.8
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            -2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": -0.2,
-          "pose": "smug",
-          "face": "smug"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "rotY": 0.0,
-          "pose": "point",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -4.8,
-            0.02,
-            0.4
-          ],
-          "rotY": 0.45,
-          "pose": "idle",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_14",
-      "scene": "PrincipalsOffice_Day",
-      "location": "PrincipalsOffice",
-      "speaker": "lyra",
-      "text": "Principal Vance, look at the security camera logs from midnight.",
-      "camera": {
-        "start": {
-          "pos": [
-            -3.8,
-            1.9,
-            3.4
-          ],
-          "lookAt": [
-            -4.8,
-            1.65,
-            0.4
-          ],
-          "fov": 43
-        },
-        "end": {
+        "ren": {
           "pos": [
             -4.0,
-            1.88,
-            3.0
-          ],
-          "lookAt": [
-            -4.8,
-            1.65,
-            0.4
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            -2.4,
             0.02,
-            -1.4
+            -3.2
           ],
-          "rotY": 0.2,
+          "rotY": 0.8,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rex": {
+        "julian": {
           "pos": [
-            2.4,
+            -1.0,
             0.02,
-            -1.4
+            -3.4
           ],
-          "rotY": -0.2,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "confused"
-        },
-        "lyra": {
-          "pos": [
-            -4.8,
-            0.02,
-            0.4
-          ],
-          "rotY": 0.45,
-          "pose": "point",
-          "face": "woah"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_15",
-      "scene": "PrincipalsOffice_Day",
-      "location": "PrincipalsOffice",
-      "speaker": "rex",
-      "text": "The hallway camera was cut at eleven! There are no logs, loser!",
-      "camera": {
-        "start": {
-          "pos": [
-            2.0,
-            1.95,
-            1.8
-          ],
-          "lookAt": [
-            2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            2.1,
-            1.92,
-            1.4
-          ],
-          "lookAt": [
-            2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            -2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "rex": {
-          "pos": [
-            2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": -0.2,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -4.8,
-            0.02,
-            0.4
-          ],
-          "rotY": 0.45,
-          "pose": "think",
-          "face": "confused"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_16",
-      "scene": "PrincipalsOffice_Day",
-      "location": "PrincipalsOffice",
-      "speaker": "kael",
-      "text": "The hallway camera was cut, Rex. But who built the titan vault?",
-      "camera": {
-        "start": {
-          "pos": [
-            -2.0,
-            1.95,
-            1.8
-          ],
-          "lookAt": [
-            -2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            -2.1,
-            1.92,
-            1.4
-          ],
-          "lookAt": [
-            -2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            -2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": 0.2,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": -0.2,
-          "pose": "angry",
-          "face": "confused"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -4.8,
-            0.02,
-            0.4
-          ],
-          "rotY": 0.45,
-          "pose": "calmSmile",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_17",
-      "scene": "PrincipalsOffice_Day",
-      "location": "PrincipalsOffice",
-      "speaker": "vance",
-      "text": "What does that have to do with fifty thousand stolen dollars?!",
-      "camera": {
-        "start": {
-          "pos": [
-            0.0,
-            2.1,
-            0.5
-          ],
-          "lookAt": [
-            0.0,
-            1.8,
-            -5.8
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            0.0,
-            2.05,
-            0.1
-          ],
-          "lookAt": [
-            0.0,
-            1.8,
-            -5.8
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            -2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": 0.2,
+          "rotY": -2.0,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "rex": {
+        "ruby": {
           "pos": [
-            2.4,
+            -1.4,
             0.02,
-            -1.4
-          ],
-          "rotY": -0.2,
-          "pose": "smug",
-          "face": "smug"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "rotY": 0.0,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -4.8,
-            0.02,
-            0.4
-          ],
-          "rotY": 0.45,
-          "pose": "idle",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_18",
-      "scene": "PrincipalsOffice_Day",
-      "location": "PrincipalsOffice",
-      "speaker": "kael",
-      "text": "I built the safe software for my senior design thesis, Principal.",
-      "camera": {
-        "start": {
-          "pos": [
-            -2.0,
-            1.95,
-            1.8
-          ],
-          "lookAt": [
-            -2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            -2.1,
-            1.92,
-            1.4
-          ],
-          "lookAt": [
-            -2.4,
-            1.65,
-            -1.4
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            -2.4,
-            0.02,
-            -1.4
+            -7.8
           ],
           "rotY": 0.2,
-          "pose": "point",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            2.4,
-            0.02,
-            -1.4
-          ],
-          "rotY": -0.2,
-          "pose": "shocked",
-          "face": "confused"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -5.8
-          ],
-          "rotY": 0.0,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -4.8,
-            0.02,
-            0.4
-          ],
-          "rotY": 0.45,
-          "pose": "calmSmile",
-          "face": "bigSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_19",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "rex",
-      "text": "You are bluffing! My dad bought that vault from a private firm!",
-      "camera": {
-        "start": {
-          "pos": [
-            -1.6,
-            1.85,
-            3.6
-          ],
-          "lookAt": [
-            -1.8,
-            1.65,
-            0.8
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            -1.5,
-            1.82,
-            3.2
-          ],
-          "lookAt": [
-            -1.8,
-            1.65,
-            0.8
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "think",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_20",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "kael",
-      "text": "Check the serial badge on the vault door. It has my logo on it.",
-      "camera": {
-        "start": {
-          "pos": [
-            0.8,
-            1.85,
-            2.6
-          ],
-          "lookAt": [
-            1.0,
-            1.65,
-            -0.2
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            0.9,
-            1.82,
-            2.2
-          ],
-          "lookAt": [
-            1.0,
-            1.65,
-            -0.2
-          ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "point",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "calmSmile",
-          "face": "calmSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "#38bdf8"
-        }
-      ],
-      "vfx": []
-    },
-    {
-      "id": "beat_21",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "vance",
-      "text": "Enough talk! We are opening the vault right now to verify the contents!",
-      "camera": {
-        "start": {
-          "pos": [
-            0.0,
-            2.05,
-            0.2
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -2.8
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            0.0,
-            2.0,
-            -0.2
-          ],
-          "lookAt": [
-            0.0,
-            1.75,
-            -2.8
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
           "pose": "shocked",
           "face": "ohMy"
         },
-        "vance": {
+        "marco": {
           "pos": [
-            0.0,
+            2.2,
             0.02,
-            -2.8
+            -7.8
           ],
-          "rotY": 0.2,
+          "rotY": -0.3,
           "pose": "talk",
           "face": "angry"
-        },
-        "lyra": {
+        }
+      }
+    },
+    {
+      "id": "beat_8",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "ren",
+      "text": "I adjusted my silver blindfold, smiling as Julian waved his fake paper.",
+      "camera": {
+        "start": {
           "pos": [
-            -3.8,
-            0.02,
-            2.6
+            -4.2,
+            1.88,
+            1.4
           ],
-          "rotY": 0.5,
-          "pose": "calmSmile",
-          "face": "bigSmile"
+          "lookAt": [
+            -4.0,
+            1.58,
+            -3.2
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            -4.15,
+            1.85,
+            0.9
+          ],
+          "lookAt": [
+            -4.0,
+            1.58,
+            -3.2
+          ],
+          "fov": 42
         }
       },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
-          "label": "#38bdf8"
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": []
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "idle",
+          "face": "angry"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "calmSmile",
+          "face": "happy"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "think",
+          "face": "confused"
+        }
+      }
     },
     {
-      "id": "beat_22",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "kael",
-      "text": "I tapped three keys on my phone, and the titanium wheel spun open.",
+      "id": "beat_9",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "julian",
+      "text": "Why are you smiling? You have ten seconds before security drags you out!",
       "camera": {
         "start": {
           "pos": [
-            1.8,
-            1.9,
-            2.6
+            -1.2,
+            1.88,
+            1.2
           ],
           "lookAt": [
-            2.1,
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -1.25,
+            1.85,
+            0.7
+          ],
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 43
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "point",
+          "face": "angry"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "shocked",
+          "face": "ohMy"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_10",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "ren",
+      "text": "Because your flashy contract is missing the only signature that actually counts.",
+      "camera": {
+        "start": {
+          "pos": [
+            -4.2,
+            1.88,
+            1.4
+          ],
+          "lookAt": [
+            -4.0,
+            1.58,
+            -3.2
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            -4.15,
+            1.85,
+            0.9
+          ],
+          "lookAt": [
+            -4.0,
+            1.58,
+            -3.2
+          ],
+          "fov": 42
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "talk",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "angry",
+          "face": "shocked"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "calmSmile",
+          "face": "happy"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "think",
+          "face": "confused"
+        }
+      }
+    },
+    {
+      "id": "beat_11",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "julian",
+      "text": "What signature? My lawyers filed the paperwork with the city hall this morning!",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.2,
+            1.88,
+            1.2
+          ],
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -1.25,
+            1.85,
+            0.7
+          ],
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 43
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "talk",
+          "face": "angry"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "idle",
+          "face": "scared"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_12",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "ruby",
+      "text": "Wait, Ren, what are you talking about? His paperwork looks completely real!",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.4,
+            2.15,
+            -2.8
+          ],
+          "lookAt": [
+            -1.4,
             1.7,
-            -0.4
+            -7.8
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -1.4,
+            2.1,
+            -3.4
+          ],
+          "lookAt": [
+            -1.4,
+            1.7,
+            -7.8
+          ],
+          "fov": 43
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "smug",
+          "face": "smug"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "talk",
+          "face": "woah"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "shocked",
+          "face": "ohMy"
+        }
+      }
+    },
+    {
+      "id": "beat_13",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "ren",
+      "text": "Look at the back corner, Julian. That four-meter antique jukebox isn't just for music.",
+      "camera": {
+        "start": {
+          "pos": [
+            -3.2,
+            2.05,
+            0.4
+          ],
+          "lookAt": [
+            -6.0,
+            1.8,
+            -6.0
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            1.9,
-            1.88,
-            2.3
+            -3.5,
+            2.0,
+            -0.2
           ],
           "lookAt": [
-            2.1,
-            1.7,
-            -0.4
+            -6.0,
+            1.8,
+            -6.0
           ],
           "fov": 45
         }
       },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
             0.02,
-            -0.2
+            -8.0
           ],
-          "rotY": 0.9,
-          "pose": "talk",
-          "face": "calmSmile"
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
         },
-        "rex": {
-          "pos": [
+        {
+          "type": "briefcase",
+          "position": [
             -1.8,
-            0.02,
-            0.8
+            1.93,
+            -6.1
           ],
-          "rotY": 0.65,
-          "pose": "angry",
-          "face": "hmph"
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
         },
-        "vance": {
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
           "pos": [
-            0.0,
+            -4.0,
             0.02,
-            -2.8
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "point",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "angry",
+          "face": "shocked"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
           ],
           "rotY": 0.2,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
           "pose": "calmSmile",
-          "face": "calmSmile"
+          "face": "confused"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "think",
+          "face": "confused"
+        }
+      }
+    },
+    {
+      "id": "beat_14",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "julian",
+      "text": "That dusty chrome junk? My demolition crew is crushing it into scrap metal!",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.2,
+            1.88,
+            1.2
+          ],
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -1.25,
+            1.85,
+            0.7
+          ],
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 43
         }
       },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
-          "label": "open"
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "point",
+          "face": "angry"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "idle",
+          "face": "scared"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_15",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "marco",
+      "text": "Wait, Julian, do not touch that machine! The old owner warned me about it!",
+      "camera": {
+        "start": {
+          "pos": [
+            2.2,
+            2.15,
+            -2.8
+          ],
+          "lookAt": [
+            2.2,
+            1.7,
+            -7.8
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            2.2,
+            2.1,
+            -3.4
+          ],
+          "lookAt": [
+            2.2,
+            1.7,
+            -7.8
+          ],
+          "fov": 43
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "shocked",
+          "face": "ohMy"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "point",
+          "face": "shocked"
+        }
+      }
+    },
+    {
+      "id": "beat_16",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "julian",
+      "text": "Move aside, Marco! Nobody tells me what I can smash on my property!",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.2,
+            1.88,
+            1.2
+          ],
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -1.25,
+            1.85,
+            0.7
+          ],
+          "lookAt": [
+            -1.0,
+            1.58,
+            -3.4
+          ],
+          "fov": 43
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -4.0,
+            0.02,
+            -3.2
+          ],
+          "rotY": 0.8,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -1.0,
+            0.02,
+            -3.4
+          ],
+          "rotY": -2.0,
+          "pose": "point",
+          "face": "angry"
+        },
+        "ruby": {
+          "pos": [
+            -1.4,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.2,
+          "pose": "idle",
+          "face": "scared"
+        },
+        "marco": {
+          "pos": [
+            2.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.3,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_17",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "ren",
+      "text": "I stood up from my stool, holding a single polished silver coin.",
+      "camera": {
+        "start": {
+          "pos": [
+            -5.4,
+            2.05,
+            -2.4
+          ],
+          "lookAt": [
+            -6.4,
+            1.65,
+            -6.6
+          ],
+          "fov": 45
+        },
+        "end": {
+          "pos": [
+            -5.6,
+            2.0,
+            -3.0
+          ],
+          "lookAt": [
+            -6.4,
+            1.65,
+            -6.6
+          ],
+          "fov": 44
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "point",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "angry",
+          "face": "hmph"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "shocked",
+          "face": "woah"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "think",
+          "face": "shocked"
+        }
+      }
+    },
+    {
+      "id": "beat_18",
+      "scene": "RetroDiner_Day",
+      "location": "RetroDiner",
+      "mood": "day",
+      "speaker": "julian",
+      "text": "What is that coin going to do, buy you one last sad song?",
+      "camera": {
+        "start": {
+          "pos": [
+            -2.1,
+            1.95,
+            -0.2
+          ],
+          "lookAt": [
+            -2.0,
+            1.6,
+            -4.6
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -2.15,
+            1.92,
+            -0.7
+          ],
+          "lookAt": [
+            -2.0,
+            1.6,
+            -4.6
+          ],
+          "fov": 43
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "point",
+          "face": "angry"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "bigSmile",
+          "face": "happy"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_19",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "ren",
+      "text": "I flipped the coin across the diner counter, straight into the jukebox slot.",
+      "camera": {
+        "start": {
+          "pos": [
+            -5.4,
+            2.05,
+            -2.4
+          ],
+          "lookAt": [
+            -6.4,
+            1.65,
+            -6.6
+          ],
+          "fov": 45
+        },
+        "end": {
+          "pos": [
+            -5.6,
+            2.0,
+            -3.0
+          ],
+          "lookAt": [
+            -6.4,
+            1.65,
+            -6.6
+          ],
+          "fov": 44
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "point",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "angry",
+          "face": "hmph"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "shocked",
+          "face": "woah"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "think",
+          "face": "shocked"
+        }
+      }
+    },
+    {
+      "id": "beat_20",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "ruby",
+      "text": "The silver coin clicked, and the rainbow neon tubes began to hum!",
+      "camera": {
+        "start": {
+          "pos": [
+            -4.8,
+            2.3,
+            -3.2
+          ],
+          "lookAt": [
+            -8.8,
+            2.4,
+            -8.0
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -5.4,
+            2.25,
+            -4.0
+          ],
+          "lookAt": [
+            -8.8,
+            2.4,
+            -8.0
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "point",
+          "face": "woah"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "shocked",
+          "face": "shocked"
+        }
+      },
       "vfx": [
         {
           "type": "magic_sigil",
-          "center": [
-            2.5,
+          "position": [
+            -8.8,
             0.08,
-            0.2
+            -8.0
           ],
-          "color": "#38bdf8",
-          "scale": 1.2
+          "radius": 2.8,
+          "color": "#f43f5e",
+          "verticalBeam": false
+        }
+      ]
+    },
+    {
+      "id": "beat_21",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "julian",
+      "text": "Security, smash that machine right now! Cut the diner power cables immediately!",
+      "camera": {
+        "start": {
+          "pos": [
+            -2.1,
+            1.95,
+            -0.2
+          ],
+          "lookAt": [
+            -2.0,
+            1.6,
+            -4.6
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -2.15,
+            1.92,
+            -0.7
+          ],
+          "lookAt": [
+            -2.0,
+            1.6,
+            -4.6
+          ],
+          "fov": 43
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "point",
+          "face": "angry"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "shocked",
+          "face": "woah"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "angry",
+          "face": "angry"
+        }
+      }
+    },
+    {
+      "id": "beat_22",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "marco",
+      "text": "The power is completely off, but the jukebox is glowing even brighter!",
+      "camera": {
+        "start": {
+          "pos": [
+            1.8,
+            2.15,
+            -3.0
+          ],
+          "lookAt": [
+            1.8,
+            1.7,
+            -7.8
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            1.8,
+            2.1,
+            -3.6
+          ],
+          "lookAt": [
+            1.8,
+            1.7,
+            -7.8
+          ],
+          "fov": 43
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "bigSmile",
+          "face": "bigSmile"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "talk",
+          "face": "shocked"
+        }
+      },
+      "vfx": [
+        {
+          "type": "magic_sigil",
+          "position": [
+            -8.8,
+            0.08,
+            -8.0
+          ],
+          "radius": 2.8,
+          "color": "#f43f5e",
+          "verticalBeam": false
         }
       ]
     },
     {
       "id": "beat_23",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "rex",
-      "text": "Wait, no! Do not open that door! The alarm might go off!",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "ren",
+      "text": "Heavy brass gears began grinding as the front chrome arch unlocked.",
       "camera": {
         "start": {
           "pos": [
-            -1.6,
-            1.85,
-            3.6
+            -4.8,
+            2.3,
+            -3.2
           ],
           "lookAt": [
-            -1.8,
-            1.65,
-            0.8
+            -8.8,
+            2.4,
+            -8.0
           ],
-          "fov": 43
+          "fov": 46
         },
         "end": {
           "pos": [
-            -1.5,
-            1.82,
-            3.2
+            -5.4,
+            2.25,
+            -4.0
           ],
           "lookAt": [
-            -1.8,
-            1.65,
-            0.8
+            -8.8,
+            2.4,
+            -8.0
           ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "shocked",
-          "face": "ohMy"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "shocked",
-          "face": "woah"
+          "fov": 45
         }
       },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
-          "label": "open"
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "yeah"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "angry",
+          "face": "hmph"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "shocked",
+          "face": "woah"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "think",
+          "face": "shocked"
+        }
+      },
       "vfx": [
         {
           "type": "magic_sigil",
-          "center": [
-            2.5,
+          "position": [
+            -8.8,
             0.08,
-            0.2
+            -8.0
           ],
-          "color": "#38bdf8",
-          "scale": 1.2
+          "radius": 2.8,
+          "color": "#f43f5e",
+          "verticalBeam": false
         }
       ]
     },
     {
       "id": "beat_24",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "vance",
-      "text": "Good grief! The cash shelves are completely empty!",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "julian",
+      "text": "No! What is inside that thing? That was never on the floor plan!",
       "camera": {
         "start": {
           "pos": [
-            2.2,
+            -2.1,
             1.95,
-            2.4
+            -0.2
           ],
           "lookAt": [
-            3.2,
-            1.8,
-            -0.6
+            -2.0,
+            1.6,
+            -4.6
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            2.3,
+            -2.15,
             1.92,
-            2.1
+            -0.7
           ],
           "lookAt": [
-            3.2,
-            1.8,
-            -0.6
+            -2.0,
+            1.6,
+            -4.6
           ],
           "fov": 43
         }
       },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "shocked",
-          "face": "ohMy"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "talk",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "shocked",
-          "face": "woah"
-        }
-      },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
-          "label": "open"
+          "color": "#7c2d12",
+          "label": "closed"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": []
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "talk",
+          "face": "shocked"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "shocked",
+          "face": "woah"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "angry",
+          "face": "angry"
+        }
+      }
     },
     {
       "id": "beat_25",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "kael",
-      "text": "Not completely empty, Principal. Look at the top metal shelf.",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "ruby",
+      "text": "The entire jukebox front swung open like a heavy steel bank vault!",
       "camera": {
         "start": {
           "pos": [
-            1.6,
-            1.95,
-            2.4
+            -4.8,
+            2.3,
+            -3.2
           ],
           "lookAt": [
+            -8.8,
             2.4,
-            1.9,
-            -0.4
+            -8.0
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -5.4,
+            2.25,
+            -4.0
+          ],
+          "lookAt": [
+            -8.8,
+            2.4,
+            -8.0
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "open"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "point",
+          "face": "woah"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "shocked",
+          "face": "shocked"
+        }
+      }
+    },
+    {
+      "id": "beat_26",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "ren",
+      "text": "Inside sat the original solid gold deed, sealed by the state governor.",
+      "camera": {
+        "start": {
+          "pos": [
+            -4.8,
+            2.3,
+            -3.2
+          ],
+          "lookAt": [
+            -8.8,
+            2.4,
+            -8.0
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -5.4,
+            2.25,
+            -4.0
+          ],
+          "lookAt": [
+            -8.8,
+            2.4,
+            -8.0
+          ],
+          "fov": 45
+        }
+      },
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
+            0.02,
+            -8.0
+          ],
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "open"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "yeah"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "angry",
+          "face": "hmph"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "shocked",
+          "face": "woah"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "think",
+          "face": "shocked"
+        }
+      }
+    },
+    {
+      "id": "beat_27",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "julian",
+      "text": "That deed is ancient history! My digital lease overrides any piece of paper!",
+      "camera": {
+        "start": {
+          "pos": [
+            -2.1,
+            1.95,
+            -0.2
+          ],
+          "lookAt": [
+            -2.0,
+            1.6,
+            -4.6
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            1.7,
+            -2.15,
             1.92,
-            2.1
+            -0.7
           ],
           "lookAt": [
-            2.4,
-            1.9,
-            -0.4
+            -2.0,
+            1.6,
+            -4.6
           ],
           "fov": 43
         }
       },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "point",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "calmSmile",
-          "face": "calmSmile"
-        }
-      },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
+          "color": "#7c2d12",
           "label": "open"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": []
-    },
-    {
-      "id": "beat_26",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "lyra",
-      "text": "There is a solid gold watch sitting on the velvet tray!",
-      "camera": {
-        "start": {
-          "pos": [
-            2.9,
-            2.5,
-            1.4
-          ],
-          "lookAt": [
-            3.1,
-            2.5,
-            -0.55
-          ],
-          "fov": 38
-        },
-        "end": {
-          "pos": [
-            2.95,
-            2.48,
-            1.2
-          ],
-          "lookAt": [
-            3.1,
-            2.5,
-            -0.55
-          ],
-          "fov": 37
-        }
-      },
       "actors": {
-        "kael": {
+        "ren": {
           "pos": [
-            1.0,
+            -6.4,
             0.02,
-            -0.2
+            -6.6
           ],
-          "rotY": 0.9,
+          "rotY": 0.95,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "rex": {
+        "julian": {
           "pos": [
-            -1.8,
+            -2.0,
             0.02,
-            0.8
+            -4.6
           ],
-          "rotY": 0.65,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
+          "rotY": -1.1,
           "pose": "point",
-          "face": "woah"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "open"
-        }
-      ],
-      "vfx": [
-        {
-          "type": "aura_ribbon",
-          "center": [
-            2.4,
-            2.45,
-            0.2
-          ],
-          "color": "#facc15",
-          "scale": 0.8
-        }
-      ]
-    },
-    {
-      "id": "beat_27",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "vance",
-      "text": "That is a custom diamond watch with the initials R. R. engraved on it!",
-      "camera": {
-        "start": {
-          "pos": [
-            2.9,
-            2.5,
-            1.4
-          ],
-          "lookAt": [
-            3.1,
-            2.5,
-            -0.55
-          ],
-          "fov": 38
+          "face": "angry"
         },
-        "end": {
+        "ruby": {
           "pos": [
-            2.95,
-            2.48,
-            1.2
-          ],
-          "lookAt": [
-            3.1,
-            2.5,
-            -0.55
-          ],
-          "fov": 37
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
+            -3.2,
             0.02,
-            -0.2
+            -7.8
           ],
-          "rotY": 0.9,
-          "pose": "crossedArms",
-          "face": "smug"
+          "rotY": 0.4,
+          "pose": "bigSmile",
+          "face": "happy"
         },
-        "rex": {
+        "marco": {
           "pos": [
-            -1.8,
+            1.8,
             0.02,
-            0.8
+            -7.8
           ],
-          "rotY": 0.65,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "talk",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "calmSmile",
-          "face": "bigSmile"
+          "rotY": -0.45,
+          "pose": "angry",
+          "face": "angry"
         }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "open"
-        }
-      ],
-      "vfx": [
-        {
-          "type": "aura_ribbon",
-          "center": [
-            2.4,
-            2.45,
-            0.2
-          ],
-          "color": "#facc15",
-          "scale": 0.8
-        }
-      ]
+      }
     },
     {
       "id": "beat_28",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "rex",
-      "text": "That is mine! I dropped it when I was... inspecting the hinges!",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "ren",
+      "text": "Then let us listen to the audio recording spinning on the vintage turntable.",
       "camera": {
         "start": {
           "pos": [
-            -1.6,
-            1.85,
-            3.6
+            -5.4,
+            2.05,
+            -2.4
           ],
           "lookAt": [
-            -1.8,
+            -6.4,
             1.65,
-            0.8
+            -6.6
           ],
-          "fov": 43
+          "fov": 45
         },
         "end": {
           "pos": [
-            -1.5,
-            1.82,
-            3.2
+            -5.6,
+            2.0,
+            -3.0
           ],
           "lookAt": [
-            -1.8,
+            -6.4,
             1.65,
-            0.8
+            -6.6
           ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "think",
-          "face": "calmSmile"
+          "fov": 44
         }
       },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
+          "color": "#7c2d12",
           "label": "open"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": []
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "point",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "angry",
+          "face": "hmph"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "shocked",
+          "face": "woah"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "think",
+          "face": "shocked"
+        }
+      }
     },
     {
       "id": "beat_29",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "kael",
-      "text": "At midnight? While wearing a black ski mask, Rex?",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "julian",
+      "text": "Stop that record! Do not play that speaker in front of everyone!",
       "camera": {
         "start": {
           "pos": [
-            0.8,
-            1.85,
-            2.6
-          ],
-          "lookAt": [
-            1.0,
-            1.65,
+            -2.1,
+            1.95,
             -0.2
           ],
-          "fov": 42
+          "lookAt": [
+            -2.0,
+            1.6,
+            -4.6
+          ],
+          "fov": 44
         },
         "end": {
           "pos": [
-            0.9,
-            1.82,
-            2.2
+            -2.15,
+            1.92,
+            -0.7
           ],
           "lookAt": [
-            1.0,
-            1.65,
-            -0.2
+            -2.0,
+            1.6,
+            -4.6
           ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "calmSmile",
-          "face": "calmSmile"
+          "fov": 43
         }
       },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
+          "color": "#7c2d12",
           "label": "open"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": []
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "point",
+          "face": "shocked"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "bigSmile",
+          "face": "happy"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "angry",
+          "face": "angry"
+        }
+      }
     },
     {
       "id": "beat_30",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "rex",
-      "text": "You have zero proof I was here at midnight, Kael!",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "ruby",
+      "text": "Julian's own voice echoed through the diner speakers, bragging about forging the deed!",
       "camera": {
         "start": {
           "pos": [
-            -1.6,
-            1.85,
-            3.6
+            -3.0,
+            2.15,
+            -3.0
           ],
           "lookAt": [
-            -1.8,
-            1.65,
-            0.8
+            -3.2,
+            1.7,
+            -7.8
           ],
-          "fov": 43
+          "fov": 44
         },
         "end": {
           "pos": [
-            -1.5,
-            1.82,
-            3.2
+            -3.1,
+            2.1,
+            -3.6
           ],
           "lookAt": [
-            -1.8,
-            1.65,
-            0.8
+            -3.2,
+            1.7,
+            -7.8
           ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "think",
-          "face": "calmSmile"
+          "fov": 43
         }
       },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
+          "color": "#7c2d12",
           "label": "open"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": []
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "talk",
+          "face": "bigSmile"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "shocked",
+          "face": "shocked"
+        }
+      }
     },
     {
       "id": "beat_31",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "lyra",
-      "text": "Actually, the safe has an internal four-K micro lens right above the dial.",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "marco",
+      "text": "Julian, you lied to me! You forged the mayor's signature on the sale!",
       "camera": {
         "start": {
           "pos": [
-            -3.4,
-            1.85,
-            5.2
+            1.8,
+            2.15,
+            -3.0
           ],
           "lookAt": [
-            -3.8,
-            1.65,
-            2.6
+            1.8,
+            1.7,
+            -7.8
           ],
-          "fov": 43
+          "fov": 44
         },
         "end": {
           "pos": [
-            -3.5,
-            1.82,
-            4.8
+            1.8,
+            2.1,
+            -3.6
           ],
           "lookAt": [
-            -3.8,
-            1.65,
-            2.6
+            1.8,
+            1.7,
+            -7.8
           ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "point",
-          "face": "bigSmile"
+          "fov": 43
         }
       },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
+          "color": "#7c2d12",
           "label": "open"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": []
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "bigSmile",
+          "face": "bigSmile"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "point",
+          "face": "angry"
+        }
+      }
     },
     {
       "id": "beat_32",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "kael",
-      "text": "I hit one button, and the smartboard projected the full midnight recording.",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "julian",
+      "text": "That tape is edited! Turn off the sound before the whole street hears!",
       "camera": {
         "start": {
           "pos": [
-            -0.4,
-            2.1,
-            2.8
+            -2.1,
+            1.95,
+            -0.2
           ],
           "lookAt": [
-            0.0,
-            2.4,
-            -4.3
+            -2.0,
+            1.6,
+            -4.6
           ],
-          "fov": 48
+          "fov": 44
         },
         "end": {
           "pos": [
-            -0.2,
-            2.05,
-            2.4
+            -2.15,
+            1.92,
+            -0.7
           ],
           "lookAt": [
-            0.0,
-            2.4,
-            -4.3
+            -2.0,
+            1.6,
+            -4.6
           ],
-          "fov": 47
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "talk",
-          "face": "yeah"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "calmSmile",
-          "face": "calmSmile"
+          "fov": 43
         }
       },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
+          "color": "#7c2d12",
           "label": "open"
         },
         {
           "type": "briefcase",
           "position": [
             -1.8,
-            0.02,
-            0.8
+            1.93,
+            -6.1
           ],
-          "color": "#d97706",
-          "scale": 0.9
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": [
-        {
-          "type": "magic_sigil",
-          "center": [
-            0.0,
-            3.2,
-            -4.3
-          ],
-          "color": "#38bdf8",
-          "scale": 1.5
-        }
-      ]
-    },
-    {
-      "id": "beat_33",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "vance",
-      "text": "Rex! The video shows you stuffing the cash into your designer backpack!",
-      "camera": {
-        "start": {
-          "pos": [
-            -0.4,
-            2.1,
-            2.8
-          ],
-          "lookAt": [
-            0.0,
-            2.4,
-            -4.3
-          ],
-          "fov": 48
-        },
-        "end": {
-          "pos": [
-            -0.2,
-            2.05,
-            2.4
-          ],
-          "lookAt": [
-            0.0,
-            2.4,
-            -4.3
-          ],
-          "fov": 47
-        }
-      },
       "actors": {
-        "kael": {
+        "ren": {
           "pos": [
-            1.0,
+            -6.4,
             0.02,
-            -0.2
+            -6.6
           ],
-          "rotY": 0.9,
+          "rotY": 0.95,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "rex": {
+        "julian": {
           "pos": [
-            -1.8,
+            -2.0,
             0.02,
-            0.8
+            -4.6
           ],
-          "rotY": 0.65,
+          "rotY": -1.1,
           "pose": "scared",
           "face": "scared"
         },
-        "vance": {
+        "ruby": {
           "pos": [
-            0.0,
+            -3.2,
             0.02,
-            -2.8
+            -7.8
           ],
-          "rotY": 0.2,
-          "pose": "talk",
-          "face": "angry"
+          "rotY": 0.4,
+          "pose": "bigSmile",
+          "face": "happy"
         },
-        "lyra": {
+        "marco": {
           "pos": [
-            -3.8,
+            1.8,
             0.02,
-            2.6
+            -7.8
           ],
-          "rotY": 0.5,
-          "pose": "point",
-          "face": "bigSmile"
+          "rotY": -0.45,
+          "pose": "angry",
+          "face": "angry"
+        }
+      }
+    },
+    {
+      "id": "beat_33",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "ren",
+      "text": "Too late, Julian. The audio just broadcasted over the diner roof radio antenna.",
+      "camera": {
+        "start": {
+          "pos": [
+            -5.4,
+            2.05,
+            -2.4
+          ],
+          "lookAt": [
+            -6.4,
+            1.65,
+            -6.6
+          ],
+          "fov": 45
+        },
+        "end": {
+          "pos": [
+            -5.6,
+            2.0,
+            -3.0
+          ],
+          "lookAt": [
+            -6.4,
+            1.65,
+            -6.6
+          ],
+          "fov": 44
         }
       },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
+          "color": "#7c2d12",
           "label": "open"
         },
         {
           "type": "briefcase",
           "position": [
             -1.8,
-            0.02,
-            0.8
+            1.93,
+            -6.1
           ],
-          "color": "#d97706",
-          "scale": 0.9
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "bigSmile",
+          "face": "bigSmile"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "talk",
+          "face": "angry"
+        }
+      },
       "vfx": [
         {
-          "type": "magic_sigil",
-          "center": [
-            0.0,
-            3.2,
-            -4.3
+          "type": "aura_ribbon",
+          "position": [
+            -8.8,
+            3.8,
+            -8.0
           ],
+          "radius": 2.2,
           "color": "#38bdf8",
-          "scale": 1.5
+          "strands": 3,
+          "height": 2.5
         }
       ]
     },
     {
       "id": "beat_34",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "rex",
-      "text": "No! Vance, my father will pull all funding if you report this!",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "ruby",
+      "text": "Look outside the window! The city police cruisers are already pulling up!",
       "camera": {
         "start": {
           "pos": [
-            -1.6,
-            1.85,
-            3.6
+            -3.0,
+            2.15,
+            -3.0
           ],
           "lookAt": [
-            -1.8,
-            1.65,
-            0.8
+            -3.2,
+            1.7,
+            -7.8
           ],
-          "fov": 43
+          "fov": 44
         },
         "end": {
           "pos": [
-            -1.5,
-            1.82,
-            3.2
+            -3.1,
+            2.1,
+            -3.6
           ],
           "lookAt": [
-            -1.8,
-            1.65,
-            0.8
+            -3.2,
+            1.7,
+            -7.8
           ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.9,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "shocked",
-          "face": "woah"
+          "fov": 43
         }
       },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
+          "color": "#7c2d12",
           "label": "open"
         },
         {
           "type": "briefcase",
           "position": [
             -1.8,
-            0.02,
-            0.8
+            1.93,
+            -6.1
           ],
-          "color": "#d97706",
-          "scale": 0.9
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": []
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "point",
+          "face": "bigSmile"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "shocked",
+          "face": "shocked"
+        }
+      },
+      "vfx": [
+        {
+          "type": "aura_ribbon",
+          "position": [
+            -8.8,
+            3.8,
+            -8.0
+          ],
+          "radius": 2.2,
+          "color": "#38bdf8",
+          "strands": 3,
+          "height": 2.5
+        }
+      ]
     },
     {
       "id": "beat_35",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "vance",
-      "text": "Hand over your student badge, Rex! You are suspended for life!",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "julian",
+      "text": "Ren, please! I will wire you two million dollars to delete that tape!",
       "camera": {
         "start": {
           "pos": [
-            0.0,
-            2.05,
-            0.2
+            -2.1,
+            1.95,
+            -0.2
           ],
           "lookAt": [
-            0.0,
-            1.75,
-            -2.8
+            -2.0,
+            1.6,
+            -4.6
           ],
-          "fov": 43
+          "fov": 44
         },
         "end": {
           "pos": [
-            0.0,
-            2.0,
-            -0.2
+            -2.15,
+            1.92,
+            -0.7
           ],
           "lookAt": [
-            0.0,
-            1.75,
-            -2.8
+            -2.0,
+            1.6,
+            -4.6
           ],
-          "fov": 42
+          "fov": 43
         }
       },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
+      "sceneProps": [
+        {
+          "type": "grand_jukebox_vault",
+          "position": [
+            -8.8,
             0.02,
-            -0.2
+            -8.0
           ],
-          "rotY": 0.9,
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "scale": 1.05,
+          "color": "#7c2d12",
+          "label": "open"
+        },
+        {
+          "type": "briefcase",
+          "position": [
+            -1.8,
+            1.93,
+            -6.1
+          ],
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
+        }
+      ],
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
+          ],
+          "rotY": 0.95,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "rex": {
+        "julian": {
           "pos": [
-            -1.8,
+            -2.0,
             0.02,
-            0.8
+            -4.6
           ],
-          "rotY": 0.65,
+          "rotY": -1.1,
           "pose": "scared",
           "face": "scared"
         },
-        "vance": {
+        "ruby": {
           "pos": [
-            0.0,
+            -3.2,
             0.02,
-            -2.8
+            -7.8
           ],
-          "rotY": 0.2,
-          "pose": "point",
-          "face": "angry"
+          "rotY": 0.4,
+          "pose": "bigSmile",
+          "face": "happy"
         },
-        "lyra": {
+        "marco": {
           "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "calmSmile",
-          "face": "bigSmile"
-        }
-      },
-      "sceneProps": [
-        {
-          "type": "titan_vault_safe",
-          "position": [
-            3.2,
-            0.02,
-            -0.6
-          ],
-          "rotation": [
-            0,
-            -0.2,
-            0
-          ],
-          "scale": 1.05,
-          "label": "open"
-        },
-        {
-          "type": "briefcase",
-          "position": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "color": "#d97706",
-          "scale": 0.9
-        }
-      ],
-      "vfx": [
-        {
-          "type": "floating_embers",
-          "center": [
-            0.8,
             1.8,
-            0.0
+            0.02,
+            -7.8
           ],
-          "color": "#38bdf8",
-          "count": 30
+          "rotY": -0.45,
+          "pose": "angry",
+          "face": "angry"
         }
-      ]
+      }
     },
     {
       "id": "beat_36",
-      "scene": "PrincipalsOffice_Night",
-      "location": "PrincipalsOffice",
-      "speaker": "kael",
-      "text": "Next time you try to frame me, Rex, make sure I did not build the lock.",
+      "scene": "RetroDiner_Night",
+      "location": "RetroDiner",
+      "mood": "night",
+      "speaker": "ren",
+      "text": "Keep your money, Julian. You are banned from my diner for life.",
       "camera": {
         "start": {
           "pos": [
-            1.0,
-            1.85,
-            2.6
+            -5.4,
+            2.05,
+            -2.4
           ],
           "lookAt": [
-            1.0,
+            -6.4,
             1.65,
-            -0.2
+            -6.6
           ],
-          "fov": 42
+          "fov": 45
         },
         "end": {
           "pos": [
-            1.0,
-            1.82,
-            2.2
+            -5.6,
+            2.0,
+            -3.0
           ],
           "lookAt": [
-            1.0,
+            -6.4,
             1.65,
-            -0.2
+            -6.6
           ],
-          "fov": 41
-        }
-      },
-      "actors": {
-        "kael": {
-          "pos": [
-            1.0,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.1,
-          "pose": "point",
-          "face": "smug"
-        },
-        "rex": {
-          "pos": [
-            -1.8,
-            0.02,
-            0.8
-          ],
-          "rotY": 0.65,
-          "pose": "scared",
-          "face": "scared"
-        },
-        "vance": {
-          "pos": [
-            0.0,
-            0.02,
-            -2.8
-          ],
-          "rotY": 0.2,
-          "pose": "talk",
-          "face": "angry"
-        },
-        "lyra": {
-          "pos": [
-            -3.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.5,
-          "pose": "bigSmile",
-          "face": "bigSmile"
+          "fov": 44
         }
       },
       "sceneProps": [
         {
-          "type": "titan_vault_safe",
+          "type": "grand_jukebox_vault",
           "position": [
-            3.2,
+            -8.8,
             0.02,
-            -0.6
+            -8.0
           ],
           "rotation": [
             0,
-            -0.2,
+            0.55,
             0
           ],
           "scale": 1.05,
+          "color": "#7c2d12",
           "label": "open"
         },
         {
           "type": "briefcase",
           "position": [
             -1.8,
-            0.02,
-            0.8
+            1.93,
+            -6.1
           ],
-          "color": "#d97706",
-          "scale": 0.9
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": 0.85,
+          "color": "#16a34a"
+        },
+        {
+          "type": "trophy_cup",
+          "position": [
+            -3.8,
+            1.74,
+            -3.2
+          ],
+          "scale": 0.45,
+          "color": "#f43f5e"
         }
       ],
-      "vfx": [
-        {
-          "type": "floating_embers",
-          "center": [
-            0.8,
-            1.8,
-            0.0
+      "actors": {
+        "ren": {
+          "pos": [
+            -6.4,
+            0.02,
+            -6.6
           ],
-          "color": "#38bdf8",
-          "count": 30
+          "rotY": 0.95,
+          "pose": "crossedArms",
+          "face": "yeah"
+        },
+        "julian": {
+          "pos": [
+            -2.0,
+            0.02,
+            -4.6
+          ],
+          "rotY": -1.1,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "ruby": {
+          "pos": [
+            -3.2,
+            0.02,
+            -7.8
+          ],
+          "rotY": 0.4,
+          "pose": "bigSmile",
+          "face": "bigSmile"
+        },
+        "marco": {
+          "pos": [
+            1.8,
+            0.02,
+            -7.8
+          ],
+          "rotY": -0.45,
+          "pose": "talk",
+          "face": "angry"
         }
-      ]
+      }
     }
   ]
 }
