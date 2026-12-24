@@ -48,9 +48,14 @@ export const TitanVaultSafe: React.FC<TitanVaultSafeProps> = ({
   const scanGlow = unlocked ? '#4ade80' : glowColor;
 
   // Cached Geometries
+  // Cached Geometries for Hollow Safe Architecture
   const plinthGeom = useMemo(() => new RoundedBoxGeometry(2.8, 0.28, 2.2, segs, 0.06), [segs]);
-  const casingGeom = useMemo(() => new RoundedBoxGeometry(2.4, 3.1, 1.8, segs, 0.1), [segs]);
-  const interiorCutoutGeom = useMemo(() => new RoundedBoxGeometry(2.0, 2.7, 1.4, segs, 0.06), [segs]);
+  const backWallGeom = useMemo(() => new RoundedBoxGeometry(2.4, 3.1, 0.2, segs, 0.04), [segs]);
+  const sideWallGeom = useMemo(() => new RoundedBoxGeometry(0.2, 3.1, 1.8, segs, 0.04), [segs]);
+  const capWallGeom = useMemo(() => new RoundedBoxGeometry(2.4, 0.2, 1.8, segs, 0.04), [segs]);
+  const framePostGeom = useMemo(() => new RoundedBoxGeometry(0.2, 2.7, 0.2, segs, 0.04), [segs]);
+  const frameHeaderGeom = useMemo(() => new RoundedBoxGeometry(2.4, 0.35, 0.2, segs, 0.04), [segs]);
+  const frameSillGeom = useMemo(() => new RoundedBoxGeometry(2.4, 0.2, 0.2, segs, 0.04), [segs]);
   const doorGeom = useMemo(() => new RoundedBoxGeometry(2.08, 2.76, 0.22, segs, 0.06), [segs]);
   const hingeGeom = useMemo(() => new THREE.CylinderGeometry(0.08, 0.08, 0.42, 12), []);
   const boltGeom = useMemo(() => new THREE.CylinderGeometry(0.055, 0.055, 0.28, 12), []);
@@ -71,10 +76,42 @@ export const TitanVaultSafe: React.FC<TitanVaultSafeProps> = ({
         <NoiseMaterial kind="metal" color="#0f172a" roughness={0.3} metalness={0.85} bumpScale={0.06} />
       </mesh>
 
-      {/* Main Vault Outer Casing */}
-      <mesh geometry={casingGeom} position={[0, 1.8, 0]} castShadow receiveShadow>
-        <NoiseMaterial kind="metal" color={coreColor} roughness={0.32} metalness={0.82} bumpScale={0.08} />
-      </mesh>
+      {/* Hollow Vault Casing Structure (leaves front opening for shelves & evidence) */}
+      <group>
+        {/* Back Wall */}
+        <mesh geometry={backWallGeom} position={[0, 1.8, -0.8]} castShadow receiveShadow>
+          <NoiseMaterial kind="metal" color={coreColor} roughness={0.32} metalness={0.82} bumpScale={0.08} />
+        </mesh>
+        {/* Left Side Wall */}
+        <mesh geometry={sideWallGeom} position={[-1.1, 1.8, 0]} castShadow receiveShadow>
+          <NoiseMaterial kind="metal" color={coreColor} roughness={0.32} metalness={0.82} bumpScale={0.08} />
+        </mesh>
+        {/* Right Side Wall */}
+        <mesh geometry={sideWallGeom} position={[1.1, 1.8, 0]} castShadow receiveShadow>
+          <NoiseMaterial kind="metal" color={coreColor} roughness={0.32} metalness={0.82} bumpScale={0.08} />
+        </mesh>
+        {/* Top Wall */}
+        <mesh geometry={capWallGeom} position={[0, 3.25, 0]} castShadow receiveShadow>
+          <NoiseMaterial kind="metal" color={coreColor} roughness={0.32} metalness={0.82} bumpScale={0.08} />
+        </mesh>
+        {/* Bottom Wall */}
+        <mesh geometry={capWallGeom} position={[0, 0.35, 0]} castShadow receiveShadow>
+          <NoiseMaterial kind="metal" color={coreColor} roughness={0.32} metalness={0.82} bumpScale={0.08} />
+        </mesh>
+        {/* Front Opening Perimeter Frame */}
+        <mesh geometry={framePostGeom} position={[-1.1, 1.75, 0.8]} castShadow>
+          <NoiseMaterial kind="metal" color={coreColor} roughness={0.32} metalness={0.82} bumpScale={0.08} />
+        </mesh>
+        <mesh geometry={framePostGeom} position={[1.1, 1.75, 0.8]} castShadow>
+          <NoiseMaterial kind="metal" color={coreColor} roughness={0.32} metalness={0.82} bumpScale={0.08} />
+        </mesh>
+        <mesh geometry={frameHeaderGeom} position={[0, 3.12, 0.8]} castShadow>
+          <NoiseMaterial kind="metal" color={coreColor} roughness={0.32} metalness={0.82} bumpScale={0.08} />
+        </mesh>
+        <mesh geometry={frameSillGeom} position={[0, 0.38, 0.8]} castShadow>
+          <NoiseMaterial kind="metal" color={coreColor} roughness={0.32} metalness={0.82} bumpScale={0.08} />
+        </mesh>
+      </group>
 
       {/* Top Header Plate / Logo Plaque */}
       <mesh position={[0, 3.15, 0.91]}>
@@ -116,10 +153,6 @@ export const TitanVaultSafe: React.FC<TitanVaultSafeProps> = ({
         </mesh>
       </group>
 
-      {/* Interior Cavity (Visible when open) */}
-      <mesh geometry={interiorCutoutGeom} position={[0, 1.76, 0.12]}>
-        <meshStandardMaterial color="#1e293b" roughness={0.35} metalness={0.6} side={THREE.BackSide} />
-      </mesh>
 
       {/* Interior Warm LED Ceiling Strip */}
       <mesh position={[0, 3.02, 0.2]}>

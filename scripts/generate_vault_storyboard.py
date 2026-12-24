@@ -321,12 +321,22 @@ def generate_vault_storyboard():
             # Camera for Vault Act (100% CLEAR OF CHAIRS, WALLS, AND OPEN DOOR)
             if beat_num in [22, 24, 25]:
                 # Hero setpiece reveal: direct clear framing into open Titan Vault Safe and Kael
-                cam_start = {"pos": [2.2, 2.0, 2.4], "lookAt": [3.2, 1.8, -0.6], "fov": 45}
-                cam_end = {"pos": [2.4, 1.95, 2.0], "lookAt": [3.2, 1.8, -0.6], "fov": 44}
+                if beat_num == 22:
+                    # Two-shot framing Kael with phone and the spinning vault wheel
+                    cam_start = {"pos": [1.8, 1.9, 2.6], "lookAt": [2.1, 1.7, -0.4], "fov": 46}
+                    cam_end = {"pos": [1.9, 1.88, 2.3], "lookAt": [2.1, 1.7, -0.4], "fov": 45}
+                elif beat_num == 24:
+                    # Direct framing into the open safe shelves
+                    cam_start = {"pos": [2.2, 1.95, 2.4], "lookAt": [3.2, 1.8, -0.6], "fov": 44}
+                    cam_end = {"pos": [2.3, 1.92, 2.1], "lookAt": [3.2, 1.8, -0.6], "fov": 43}
+                else: # 25
+                    # Kael pointing at the top shelf
+                    cam_start = {"pos": [1.6, 1.95, 2.4], "lookAt": [2.4, 1.9, -0.4], "fov": 44}
+                    cam_end = {"pos": [1.7, 1.92, 2.1], "lookAt": [2.4, 1.9, -0.4], "fov": 43}
             elif beat_num in [26, 27]:
                 # Close evidence reveal directly on the velvet tray / watch inside open vault
-                cam_start = {"pos": [2.8, 2.5, 0.9], "lookAt": [3.1, 2.5, -0.55], "fov": 36}
-                cam_end = {"pos": [2.85, 2.48, 0.7], "lookAt": [3.1, 2.5, -0.55], "fov": 35}
+                cam_start = {"pos": [2.9, 2.5, 1.4], "lookAt": [3.1, 2.5, -0.55], "fov": 38}
+                cam_end = {"pos": [2.95, 2.48, 1.2], "lookAt": [3.1, 2.5, -0.55], "fov": 37}
             elif beat_num in [32, 33]:
                 # Smartboard projection reveal (looking across office)
                 cam_start = {"pos": [-0.4, 2.1, 2.8], "lookAt": [0.0, 2.4, -4.3], "fov": 48}
