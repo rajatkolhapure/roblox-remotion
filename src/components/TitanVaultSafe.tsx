@@ -40,8 +40,8 @@ export const TitanVaultSafe: React.FC<TitanVaultSafeProps> = ({
 
   // Wheel spin when unlocked or pulsing
   const wheelRotZ = unlocked ? Math.PI * 2.2 : Math.sin(frame * 0.05) * 0.15;
-  // Door swing angle: closed = 0, open = -1.35 rad (~77 degrees)
-  const doorAngle = unlocked ? -1.35 : 0;
+  // Door swing angle: closed = 0, open = 1.55 rad (flush against right casing)
+  const doorAngle = unlocked ? 1.55 : 0;
   // Blinking red recording LED
   const recBlink = Math.sin(frame * 0.2) > 0 ? 3.0 : 0.4;
   // Scanner glow pulse
@@ -214,7 +214,7 @@ export const TitanVaultSafe: React.FC<TitanVaultSafeProps> = ({
 
       {/* Heavy Right-Hinged Vault Door */}
       {/* Pivot point at x = +1.04, z = 0.91, opens flush towards the right (+X) */}
-      <group position={[1.04, 0, 0.91]} rotation={[0, unlocked ? 1.55 : 0, 0]}>
+      <group position={[1.04, 0, 0.91]} rotation={[0, doorAngle, 0]}>
         {/* Door body center is offset to x = -1.04 from pivot */}
         <group position={[-1.04, 1.76, 0]}>
           <mesh geometry={doorGeom} castShadow receiveShadow>
