@@ -591,8 +591,8 @@ export const RetroDiner: React.FC<RetroDinerProps> = ({night = false, hideDefaul
           </mesh>
         </group>
 
-        {/* Retro Cash Register (grounded on y = 1.93) */}
-        <group position={[-1.08, 1.93, -0.05]}>
+        {/* Retro Cash Register (relocated to counter service end x = -4.5 to clear sightlines) */}
+        <group position={[-4.5, 1.93, -0.05]}>
           <RBox args={[0.92, 0.22, 0.8]} radius={0.08} position={[0, 0.11, 0]}>
             <NoiseMaterial kind="metal" color="#0f766e" metalness={0.62} roughness={0.32} />
           </RBox>
@@ -607,10 +607,10 @@ export const RetroDiner: React.FC<RetroDinerProps> = ({night = false, hideDefaul
           </RBox>
         </group>
 
-        {/* Extra Countertop Condiment Pair & Napkin Holder */}
-        <CondimentBottle position={[-2.35, 1.93, 0.34]} color="#dc2626" />
-        <CondimentBottle position={[-2.12, 1.93, 0.34]} color="#eab308" />
-        <RBox args={[0.32, 0.42, 0.24]} radius={0.08} position={[2.22, 2.14, 0.34]}>
+        {/* Extra Countertop Condiment Pair & Napkin Holder (grounded on y = 1.93, napkin holder at x = 4.5) */}
+        <CondimentBottle position={[-2.8, 1.93, 0.34]} color="#dc2626" />
+        <CondimentBottle position={[-2.57, 1.93, 0.34]} color="#eab308" />
+        <RBox args={[0.32, 0.42, 0.24]} radius={0.08} position={[4.5, 2.14, 0.34]}>
           <NoiseMaterial kind="metal" color="#cbd5e1" metalness={0.82} roughness={0.25} />
         </RBox>
       </group>
