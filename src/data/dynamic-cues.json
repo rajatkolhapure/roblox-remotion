@@ -1,8 +1,8 @@
 {
   "fps": 30,
   "sampleRate": 24000,
-  "durationInSeconds": 115.307,
-  "durationInFrames": 3460,
+  "durationInSeconds": 122.217,
+  "durationInFrames": 3667,
   "voiceStyle": "am_adam_helium",
   "voice": "am_adam",
   "baseSpeed": 0.94,
@@ -11,1677 +11,1719 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "rex",
-      "text": "Billionaire Rex kicked my locker open, waving fifty grand in stolen cash.",
+      "speaker": "julian",
+      "text": "Billionaire Julian bought my family diner just to kick me out.",
       "startFrame": 6,
-      "endFrame": 113,
+      "endFrame": 93,
       "startSec": 0.2,
-      "endSec": 3.778
+      "endSec": 3.084
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "rex",
-      "text": "Principal Vance, look at this! Kael cracked the school titan vault last night!",
-      "startFrame": 118,
-      "endFrame": 217,
-      "startSec": 3.938,
-      "endSec": 7.229
+      "speaker": "julian",
+      "text": "He slammed fifty stacks of cash onto the counter and smirked.",
+      "startFrame": 97,
+      "endFrame": 170,
+      "startSec": 3.244,
+      "endSec": 5.676
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "vance",
-      "text": "Kael! That safe held the entire senior scholarship fund! You are expelled!",
-      "startFrame": 222,
-      "endFrame": 327,
-      "startSec": 7.389,
-      "endSec": 10.903
+      "speaker": "julian",
+      "text": "Pack your apron, Ren! This whole block is getting bulldozed tomorrow!",
+      "startFrame": 175,
+      "endFrame": 264,
+      "startSec": 5.836,
+      "endSec": 8.8
     },
     {
       "id": "beat_4",
       "scene": "hook",
-      "speaker": "kael",
-      "text": "I stood by my locker with my arms crossed, completely unbothered.",
-      "startFrame": 332,
-      "endFrame": 425,
-      "startSec": 11.063,
-      "endSec": 14.155
+      "speaker": "ren",
+      "text": "I leaned against the red booth and calmly finished my strawberry milkshake.",
+      "startFrame": 269,
+      "endFrame": 364,
+      "startSec": 8.96,
+      "endSec": 12.123
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "lyra",
-      "text": "Wait! Kael was in the computer lab helping me finish our engineering project!",
-      "startFrame": 429,
-      "endFrame": 527,
-      "startSec": 14.315,
-      "endSec": 17.568
+      "speaker": "ruby",
+      "text": "Julian, you cannot do that! Ren's grandfather founded this diner fifty years ago!",
+      "startFrame": 368,
+      "endFrame": 483,
+      "startSec": 12.283,
+      "endSec": 16.112
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "rex",
-      "text": "Quiet, Lyra! Only a master locksmith could spin that heavy titanium dial!",
-      "startFrame": 532,
-      "endFrame": 640,
-      "startSec": 17.728,
-      "endSec": 21.348
+      "speaker": "julian",
+      "text": "Fifty years ago does not matter when I hold the signed city lease!",
+      "startFrame": 488,
+      "endFrame": 574,
+      "startSec": 16.272,
+      "endSec": 19.12
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "speaker": "vance",
-      "text": "March into my office right now, Kael, before I call the sheriff!",
-      "startFrame": 645,
-      "endFrame": 738,
-      "startSec": 21.508,
-      "endSec": 24.605
+      "speaker": "marco",
+      "text": "Julian paid me three times my salary to take over the kitchen!",
+      "startFrame": 578,
+      "endFrame": 668,
+      "startSec": 19.28,
+      "endSec": 22.251
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "kael",
-      "text": "Lead the way, Principal. Let us see who really cracked the safe.",
-      "startFrame": 743,
-      "endFrame": 822,
-      "startSec": 24.765,
-      "endSec": 27.409
+      "speaker": "ren",
+      "text": "I adjusted my silver blindfold, smiling as Julian waved his fake paper.",
+      "startFrame": 672,
+      "endFrame": 786,
+      "startSec": 22.411,
+      "endSec": 26.208
     },
     {
       "id": "beat_9",
-      "scene": "interrogation",
-      "speaker": "vance",
-      "text": "Sit down, Kael. Rex's father donated that titanium safe to protect this school.",
-      "startFrame": 827,
-      "endFrame": 957,
-      "startSec": 27.569,
-      "endSec": 31.901
+      "scene": "escalation",
+      "speaker": "julian",
+      "text": "Why are you smiling? You have ten seconds before security drags you out!",
+      "startFrame": 791,
+      "endFrame": 887,
+      "startSec": 26.368,
+      "endSec": 29.558
     },
     {
       "id": "beat_10",
-      "scene": "interrogation",
-      "speaker": "rex",
-      "text": "Admit it, Kael. You picked the lock and stuffed the envelopes in your bag.",
-      "startFrame": 962,
-      "endFrame": 1048,
-      "startSec": 32.061,
-      "endSec": 34.95
+      "scene": "escalation",
+      "speaker": "ren",
+      "text": "Because your flashy contract is missing the only signature that actually counts.",
+      "startFrame": 892,
+      "endFrame": 997,
+      "startSec": 29.718,
+      "endSec": 33.22
     },
     {
       "id": "beat_11",
-      "scene": "interrogation",
-      "speaker": "kael",
-      "text": "That safe has eight motorized deadbolts and a digital keypad, Rex.",
-      "startFrame": 1053,
-      "endFrame": 1149,
-      "startSec": 35.11,
-      "endSec": 38.302
+      "scene": "escalation",
+      "speaker": "julian",
+      "text": "What signature? My lawyers filed the paperwork with the city hall this morning!",
+      "startFrame": 1001,
+      "endFrame": 1100,
+      "startSec": 33.38,
+      "endSec": 36.665
     },
     {
       "id": "beat_12",
-      "scene": "interrogation",
-      "speaker": "kael",
-      "text": "You cannot pick that with a paperclip. It requires a personal six-digit pin.",
-      "startFrame": 1154,
-      "endFrame": 1265,
-      "startSec": 38.462,
-      "endSec": 42.156
+      "scene": "escalation",
+      "speaker": "ruby",
+      "text": "Wait, Ren, what are you talking about? His paperwork looks completely real!",
+      "startFrame": 1105,
+      "endFrame": 1199,
+      "startSec": 36.825,
+      "endSec": 39.965
     },
     {
       "id": "beat_13",
-      "scene": "interrogation",
-      "speaker": "vance",
-      "text": "Stop stalling, boy! Hand over the master key code right now!",
-      "startFrame": 1269,
-      "endFrame": 1363,
-      "startSec": 42.316,
-      "endSec": 45.443
+      "scene": "escalation",
+      "speaker": "ren",
+      "text": "Look at the back corner, Julian. That four-meter antique jukebox isn't just for music.",
+      "startFrame": 1204,
+      "endFrame": 1322,
+      "startSec": 40.125,
+      "endSec": 44.063
     },
     {
       "id": "beat_14",
-      "scene": "interrogation",
-      "speaker": "lyra",
-      "text": "Principal Vance, look at the security camera logs from midnight.",
-      "startFrame": 1368,
-      "endFrame": 1449,
-      "startSec": 45.603,
-      "endSec": 48.303
+      "scene": "escalation",
+      "speaker": "julian",
+      "text": "That dusty chrome junk? My demolition crew is crushing it into scrap metal!",
+      "startFrame": 1327,
+      "endFrame": 1430,
+      "startSec": 44.223,
+      "endSec": 47.664
     },
     {
       "id": "beat_15",
-      "scene": "interrogation",
-      "speaker": "rex",
-      "text": "The hallway camera was cut at eleven! There are no logs, loser!",
-      "startFrame": 1454,
-      "endFrame": 1540,
-      "startSec": 48.463,
-      "endSec": 51.323
+      "scene": "escalation",
+      "speaker": "marco",
+      "text": "Wait, Julian, do not touch that machine! The old owner warned me about it!",
+      "startFrame": 1435,
+      "endFrame": 1538,
+      "startSec": 47.824,
+      "endSec": 51.253
     },
     {
       "id": "beat_16",
-      "scene": "turning_point",
-      "speaker": "kael",
-      "text": "The hallway camera was cut, Rex. But who built the titan vault?",
-      "startFrame": 1544,
-      "endFrame": 1629,
-      "startSec": 51.483,
-      "endSec": 54.309
+      "scene": "escalation",
+      "speaker": "julian",
+      "text": "Move aside, Marco! Nobody tells me what I can smash on my property!",
+      "startFrame": 1542,
+      "endFrame": 1640,
+      "startSec": 51.413,
+      "endSec": 54.658
     },
     {
       "id": "beat_17",
-      "scene": "turning_point",
-      "speaker": "vance",
-      "text": "What does that have to do with fifty thousand stolen dollars?!",
-      "startFrame": 1634,
-      "endFrame": 1711,
-      "startSec": 54.469,
-      "endSec": 57.046
+      "scene": "confrontation",
+      "speaker": "ren",
+      "text": "I stood up from my stool, holding a single polished silver coin.",
+      "startFrame": 1645,
+      "endFrame": 1733,
+      "startSec": 54.818,
+      "endSec": 57.773
     },
     {
       "id": "beat_18",
-      "scene": "turning_point",
-      "speaker": "kael",
-      "text": "I built the safe software for my senior design thesis, Principal.",
-      "startFrame": 1716,
-      "endFrame": 1805,
-      "startSec": 57.206,
-      "endSec": 60.173
+      "scene": "confrontation",
+      "speaker": "julian",
+      "text": "What is that coin going to do, buy you one last sad song?",
+      "startFrame": 1738,
+      "endFrame": 1816,
+      "startSec": 57.933,
+      "endSec": 60.538
     },
     {
       "id": "beat_19",
-      "scene": "vault_reveal",
-      "speaker": "rex",
-      "text": "You are bluffing! My dad bought that vault from a private firm!",
-      "startFrame": 1810,
-      "endFrame": 1886,
-      "startSec": 60.333,
-      "endSec": 62.861
+      "scene": "confrontation",
+      "speaker": "ren",
+      "text": "I flipped the coin across the diner counter, straight into the jukebox slot.",
+      "startFrame": 1821,
+      "endFrame": 1918,
+      "startSec": 60.698,
+      "endSec": 63.934
     },
     {
       "id": "beat_20",
-      "scene": "vault_reveal",
-      "speaker": "kael",
-      "text": "Check the serial badge on the vault door. It has my logo on it.",
-      "startFrame": 1891,
-      "endFrame": 1981,
-      "startSec": 63.021,
-      "endSec": 66.029
+      "scene": "confrontation",
+      "speaker": "ruby",
+      "text": "The silver coin clicked, and the rainbow neon tubes began to hum!",
+      "startFrame": 1923,
+      "endFrame": 2014,
+      "startSec": 64.094,
+      "endSec": 67.134
     },
     {
       "id": "beat_21",
-      "scene": "vault_reveal",
-      "speaker": "vance",
-      "text": "Enough talk! We are opening the vault right now to verify the contents!",
-      "startFrame": 1986,
-      "endFrame": 2082,
-      "startSec": 66.189,
-      "endSec": 69.387
+      "scene": "climax",
+      "speaker": "julian",
+      "text": "Security, smash that machine right now! Cut the diner power cables immediately!",
+      "startFrame": 2019,
+      "endFrame": 2134,
+      "startSec": 67.294,
+      "endSec": 71.135
     },
     {
       "id": "beat_22",
-      "scene": "vault_reveal",
-      "speaker": "kael",
-      "text": "I tapped three keys on my phone, and the titanium wheel spun open.",
-      "startFrame": 2086,
-      "endFrame": 2181,
-      "startSec": 69.547,
-      "endSec": 72.71
+      "scene": "climax",
+      "speaker": "marco",
+      "text": "The power is completely off, but the jukebox is glowing even brighter!",
+      "startFrame": 2139,
+      "endFrame": 2242,
+      "startSec": 71.295,
+      "endSec": 74.728
     },
     {
       "id": "beat_23",
-      "scene": "vault_reveal",
-      "speaker": "rex",
-      "text": "Wait, no! Do not open that door! The alarm might go off!",
-      "startFrame": 2186,
-      "endFrame": 2265,
-      "startSec": 72.87,
-      "endSec": 75.502
+      "scene": "climax",
+      "speaker": "ren",
+      "text": "Heavy brass gears began grinding as the front chrome arch unlocked.",
+      "startFrame": 2247,
+      "endFrame": 2343,
+      "startSec": 74.888,
+      "endSec": 78.098
     },
     {
       "id": "beat_24",
-      "scene": "vault_reveal",
-      "speaker": "vance",
-      "text": "Good grief! The cash shelves are completely empty!",
-      "startFrame": 2270,
-      "endFrame": 2339,
-      "startSec": 75.662,
-      "endSec": 77.971
+      "scene": "climax",
+      "speaker": "julian",
+      "text": "No! What is inside that thing? That was never on the floor plan!",
+      "startFrame": 2348,
+      "endFrame": 2433,
+      "startSec": 78.258,
+      "endSec": 81.099
     },
     {
       "id": "beat_25",
-      "scene": "evidence_climax",
-      "speaker": "kael",
-      "text": "Not completely empty, Principal. Look at the top metal shelf.",
-      "startFrame": 2344,
-      "endFrame": 2427,
-      "startSec": 78.131,
-      "endSec": 80.893
+      "scene": "reveal",
+      "speaker": "ruby",
+      "text": "The entire jukebox front swung open like a heavy steel bank vault!",
+      "startFrame": 2438,
+      "endFrame": 2526,
+      "startSec": 81.259,
+      "endSec": 84.184
     },
     {
       "id": "beat_26",
-      "scene": "evidence_climax",
-      "speaker": "lyra",
-      "text": "There is a solid gold watch sitting on the velvet tray!",
-      "startFrame": 2432,
-      "endFrame": 2498,
-      "startSec": 81.053,
-      "endSec": 83.251
+      "scene": "reveal",
+      "speaker": "ren",
+      "text": "Inside sat the original solid gold deed, sealed by the state governor.",
+      "startFrame": 2530,
+      "endFrame": 2637,
+      "startSec": 84.344,
+      "endSec": 87.897
     },
     {
       "id": "beat_27",
-      "scene": "evidence_climax",
-      "speaker": "vance",
-      "text": "That is a custom diamond watch with the initials R. R. engraved on it!",
-      "startFrame": 2502,
-      "endFrame": 2622,
-      "startSec": 83.411,
-      "endSec": 87.41
+      "scene": "reveal",
+      "speaker": "julian",
+      "text": "That deed is ancient history! My digital lease overrides any piece of paper!",
+      "startFrame": 2642,
+      "endFrame": 2743,
+      "startSec": 88.057,
+      "endSec": 91.431
     },
     {
       "id": "beat_28",
-      "scene": "evidence_climax",
-      "speaker": "rex",
-      "text": "That is mine! I dropped it when I was... inspecting the hinges!",
-      "startFrame": 2627,
-      "endFrame": 2712,
-      "startSec": 87.57,
-      "endSec": 90.406
+      "scene": "reveal",
+      "speaker": "ren",
+      "text": "Then let us listen to the audio recording spinning on the vintage turntable.",
+      "startFrame": 2748,
+      "endFrame": 2841,
+      "startSec": 91.591,
+      "endSec": 94.688
     },
     {
       "id": "beat_29",
       "scene": "twist_receipt",
-      "speaker": "kael",
-      "text": "At midnight? While wearing a black ski mask, Rex?",
-      "startFrame": 2717,
-      "endFrame": 2782,
-      "startSec": 90.566,
-      "endSec": 92.736
+      "speaker": "julian",
+      "text": "Stop that record! Do not play that speaker in front of everyone!",
+      "startFrame": 2845,
+      "endFrame": 2926,
+      "startSec": 94.848,
+      "endSec": 97.522
     },
     {
       "id": "beat_30",
       "scene": "twist_receipt",
-      "speaker": "rex",
-      "text": "You have zero proof I was here at midnight, Kael!",
-      "startFrame": 2787,
-      "endFrame": 2845,
-      "startSec": 92.896,
-      "endSec": 94.843
+      "speaker": "ruby",
+      "text": "Julian's own voice echoed through the diner speakers, bragging about forging the deed!",
+      "startFrame": 2930,
+      "endFrame": 3045,
+      "startSec": 97.682,
+      "endSec": 101.485
     },
     {
       "id": "beat_31",
       "scene": "twist_receipt",
-      "speaker": "lyra",
-      "text": "Actually, the safe has an internal four-K micro lens right above the dial.",
-      "startFrame": 2850,
-      "endFrame": 2955,
-      "startSec": 95.003,
-      "endSec": 98.509
+      "speaker": "marco",
+      "text": "Julian, you lied to me! You forged the mayor's signature on the sale!",
+      "startFrame": 3049,
+      "endFrame": 3144,
+      "startSec": 101.645,
+      "endSec": 104.784
     },
     {
       "id": "beat_32",
       "scene": "twist_receipt",
-      "speaker": "kael",
-      "text": "I hit one button, and the smartboard projected the full midnight recording.",
-      "startFrame": 2960,
-      "endFrame": 3061,
-      "startSec": 98.669,
-      "endSec": 102.049
+      "speaker": "julian",
+      "text": "That tape is edited! Turn off the sound before the whole street hears!",
+      "startFrame": 3148,
+      "endFrame": 3233,
+      "startSec": 104.944,
+      "endSec": 107.767
     },
     {
       "id": "beat_33",
       "scene": "finale",
-      "speaker": "vance",
-      "text": "Rex! The video shows you stuffing the cash into your designer backpack!",
-      "startFrame": 3066,
-      "endFrame": 3156,
-      "startSec": 102.209,
-      "endSec": 105.212
+      "speaker": "ren",
+      "text": "Too late, Julian. The audio just broadcasted over the diner roof radio antenna.",
+      "startFrame": 3238,
+      "endFrame": 3358,
+      "startSec": 107.927,
+      "endSec": 111.948
     },
     {
       "id": "beat_34",
       "scene": "finale",
-      "speaker": "rex",
-      "text": "No! Vance, my father will pull all funding if you report this!",
-      "startFrame": 3161,
-      "endFrame": 3241,
-      "startSec": 105.372,
-      "endSec": 108.04
+      "speaker": "ruby",
+      "text": "Look outside the window! The city police cruisers are already pulling up!",
+      "startFrame": 3363,
+      "endFrame": 3452,
+      "startSec": 112.108,
+      "endSec": 115.052
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "vance",
-      "text": "Hand over your student badge, Rex! You are suspended for life!",
-      "startFrame": 3246,
-      "endFrame": 3333,
-      "startSec": 108.2,
-      "endSec": 111.099
+      "speaker": "julian",
+      "text": "Ren, please! I will wire you two million dollars to delete that tape!",
+      "startFrame": 3456,
+      "endFrame": 3547,
+      "startSec": 115.212,
+      "endSec": 118.236
     },
     {
       "id": "beat_36",
       "scene": "finale",
-      "speaker": "kael",
-      "text": "Next time you try to frame me, Rex, make sure I did not build the lock.",
-      "startFrame": 3338,
-      "endFrame": 3429,
-      "startSec": 111.259,
-      "endSec": 114.297
+      "speaker": "ren",
+      "text": "Keep your money, Julian. You are banned from my diner for life.",
+      "startFrame": 3552,
+      "endFrame": 3636,
+      "startSec": 118.396,
+      "endSec": 121.207
     }
   ],
   "captions": [
     {
-      "text": "Billionaire Rex",
+      "text": "Billionaire",
       "startFrame": 6,
-      "endFrame": 30,
+      "endFrame": 24,
       "highlight": false
     },
     {
-      "text": "kicked my",
-      "startFrame": 30,
+      "text": "Julian bought",
+      "startFrame": 24,
       "endFrame": 44,
       "highlight": false
     },
     {
-      "text": "locker open,",
+      "text": "my family diner",
       "startFrame": 44,
-      "endFrame": 63,
+      "endFrame": 66,
       "highlight": false
     },
     {
-      "text": "waving fifty",
-      "startFrame": 63,
-      "endFrame": 82,
+      "text": "just to",
+      "startFrame": 66,
+      "endFrame": 76,
       "highlight": false
     },
     {
-      "text": "grand in",
-      "startFrame": 82,
-      "endFrame": 94,
+      "text": "kick me",
+      "startFrame": 76,
+      "endFrame": 86,
       "highlight": false
     },
     {
-      "text": "stolen cash.",
-      "startFrame": 94,
-      "endFrame": 113,
+      "text": "out.",
+      "startFrame": 86,
+      "endFrame": 93,
       "highlight": false
     },
     {
-      "text": "Principal",
-      "startFrame": 118,
-      "endFrame": 132,
+      "text": "He slammed",
+      "startFrame": 97,
+      "endFrame": 110,
       "highlight": false
     },
     {
-      "text": "Vance, look",
-      "startFrame": 132,
-      "endFrame": 147,
+      "text": "fifty stacks",
+      "startFrame": 110,
+      "endFrame": 126,
       "highlight": false
     },
     {
-      "text": "at this! Kael",
-      "startFrame": 147,
-      "endFrame": 163,
+      "text": "of cash onto",
+      "startFrame": 126,
+      "endFrame": 140,
       "highlight": false
     },
     {
-      "text": "cracked the",
-      "startFrame": 163,
-      "endFrame": 178,
+      "text": "the counter and",
+      "startFrame": 140,
+      "endFrame": 159,
       "highlight": false
     },
     {
-      "text": "school titan",
-      "startFrame": 178,
-      "endFrame": 194,
+      "text": "smirked.",
+      "startFrame": 159,
+      "endFrame": 170,
       "highlight": false
     },
     {
-      "text": "vault last",
-      "startFrame": 194,
-      "endFrame": 208,
+      "text": "Pack your",
+      "startFrame": 175,
+      "endFrame": 187,
       "highlight": false
     },
     {
-      "text": "night!",
-      "startFrame": 208,
-      "endFrame": 217,
+      "text": "apron, Ren!",
+      "startFrame": 187,
+      "endFrame": 202,
       "highlight": false
     },
     {
-      "text": "Kael! That",
-      "startFrame": 222,
+      "text": "This whole",
+      "startFrame": 202,
+      "endFrame": 216,
+      "highlight": false
+    },
+    {
+      "text": "block is",
+      "startFrame": 216,
+      "endFrame": 226,
+      "highlight": false
+    },
+    {
+      "text": "getting",
+      "startFrame": 226,
       "endFrame": 237,
       "highlight": false
     },
     {
-      "text": "safe held",
+      "text": "bulldozed",
       "startFrame": 237,
       "endFrame": 250,
       "highlight": false
     },
     {
-      "text": "the entire senior",
+      "text": "tomorrow!",
       "startFrame": 250,
-      "endFrame": 275,
+      "endFrame": 264,
       "highlight": false
     },
     {
-      "text": "scholarship",
-      "startFrame": 275,
+      "text": "I leaned",
+      "startFrame": 269,
+      "endFrame": 279,
+      "highlight": false
+    },
+    {
+      "text": "against the",
+      "startFrame": 279,
       "endFrame": 294,
       "highlight": false
     },
     {
-      "text": "fund! You",
+      "text": "red booth",
       "startFrame": 294,
-      "endFrame": 307,
+      "endFrame": 306,
       "highlight": false
     },
     {
-      "text": "are expelled!",
-      "startFrame": 307,
-      "endFrame": 327,
+      "text": "and calmly",
+      "startFrame": 306,
+      "endFrame": 319,
       "highlight": false
     },
     {
-      "text": "I stood",
-      "startFrame": 332,
-      "endFrame": 342,
+      "text": "finished my",
+      "startFrame": 319,
+      "endFrame": 334,
       "highlight": false
     },
     {
-      "text": "by my",
-      "startFrame": 342,
+      "text": "strawberry",
+      "startFrame": 334,
       "endFrame": 349,
       "highlight": false
     },
     {
-      "text": "locker with",
+      "text": "milkshake.",
       "startFrame": 349,
-      "endFrame": 366,
+      "endFrame": 364,
       "highlight": false
     },
     {
-      "text": "my arms crossed,",
-      "startFrame": 366,
-      "endFrame": 389,
+      "text": "Julian, you",
+      "startFrame": 368,
+      "endFrame": 385,
       "highlight": false
     },
     {
-      "text": "completely",
-      "startFrame": 389,
-      "endFrame": 406,
+      "text": "cannot do",
+      "startFrame": 385,
+      "endFrame": 398,
       "highlight": false
     },
     {
-      "text": "unbothered.",
-      "startFrame": 406,
-      "endFrame": 425,
+      "text": "that! Ren's",
+      "startFrame": 398,
+      "endFrame": 415,
       "highlight": false
     },
     {
-      "text": "Wait! Kael",
-      "startFrame": 429,
-      "endFrame": 443,
+      "text": "grandfather",
+      "startFrame": 415,
+      "endFrame": 433,
       "highlight": false
     },
     {
-      "text": "was in the",
-      "startFrame": 443,
-      "endFrame": 455,
+      "text": "founded this",
+      "startFrame": 433,
+      "endFrame": 452,
       "highlight": false
     },
     {
-      "text": "computer lab",
-      "startFrame": 455,
-      "endFrame": 471,
+      "text": "diner fifty",
+      "startFrame": 452,
+      "endFrame": 468,
       "highlight": false
     },
     {
-      "text": "helping me",
-      "startFrame": 471,
-      "endFrame": 485,
+      "text": "years ago!",
+      "startFrame": 468,
+      "endFrame": 483,
       "highlight": false
     },
     {
-      "text": "finish our",
-      "startFrame": 485,
-      "endFrame": 499,
+      "text": "Fifty years",
+      "startFrame": 488,
+      "endFrame": 504,
       "highlight": false
     },
     {
-      "text": "engineering",
-      "startFrame": 499,
+      "text": "ago does",
+      "startFrame": 504,
       "endFrame": 515,
       "highlight": false
     },
     {
-      "text": "project!",
+      "text": "not matter when",
       "startFrame": 515,
-      "endFrame": 527,
+      "endFrame": 536,
       "highlight": false
     },
     {
-      "text": "Quiet, Lyra!",
-      "startFrame": 532,
-      "endFrame": 551,
+      "text": "I hold",
+      "startFrame": 536,
+      "endFrame": 544,
       "highlight": false
     },
     {
-      "text": "Only a",
-      "startFrame": 551,
-      "endFrame": 560,
+      "text": "the signed city",
+      "startFrame": 544,
+      "endFrame": 564,
       "highlight": false
     },
     {
-      "text": "master",
-      "startFrame": 560,
-      "endFrame": 570,
+      "text": "lease!",
+      "startFrame": 564,
+      "endFrame": 574,
       "highlight": false
     },
     {
-      "text": "locksmith could",
-      "startFrame": 570,
-      "endFrame": 595,
+      "text": "Julian paid",
+      "startFrame": 578,
+      "endFrame": 596,
       "highlight": false
     },
     {
-      "text": "spin that",
-      "startFrame": 595,
-      "endFrame": 609,
+      "text": "me three",
+      "startFrame": 596,
+      "endFrame": 608,
       "highlight": false
     },
     {
-      "text": "heavy titanium",
-      "startFrame": 609,
-      "endFrame": 632,
+      "text": "times my",
+      "startFrame": 608,
+      "endFrame": 620,
       "highlight": false
     },
     {
-      "text": "dial!",
-      "startFrame": 632,
-      "endFrame": 640,
+      "text": "salary to",
+      "startFrame": 620,
+      "endFrame": 634,
       "highlight": false
     },
     {
-      "text": "March into",
-      "startFrame": 645,
-      "endFrame": 661,
+      "text": "take over",
+      "startFrame": 634,
+      "endFrame": 648,
       "highlight": false
     },
     {
-      "text": "my office right",
-      "startFrame": 661,
-      "endFrame": 684,
+      "text": "the kitchen!",
+      "startFrame": 648,
+      "endFrame": 668,
       "highlight": false
     },
     {
-      "text": "now, Kael,",
-      "startFrame": 684,
-      "endFrame": 700,
+      "text": "I adjusted",
+      "startFrame": 672,
+      "endFrame": 689,
       "highlight": false
     },
     {
-      "text": "before I",
-      "startFrame": 700,
-      "endFrame": 712,
+      "text": "my silver",
+      "startFrame": 689,
+      "endFrame": 705,
       "highlight": false
     },
     {
-      "text": "call the",
-      "startFrame": 712,
+      "text": "blindfold,",
+      "startFrame": 705,
       "endFrame": 724,
       "highlight": false
     },
     {
-      "text": "sheriff!",
+      "text": "smiling as",
       "startFrame": 724,
-      "endFrame": 738,
+      "endFrame": 741,
       "highlight": false
     },
     {
-      "text": "Lead the",
-      "startFrame": 743,
-      "endFrame": 753,
+      "text": "Julian waved",
+      "startFrame": 741,
+      "endFrame": 762,
       "highlight": false
     },
     {
-      "text": "way, Principal.",
-      "startFrame": 753,
-      "endFrame": 774,
+      "text": "his fake paper.",
+      "startFrame": 762,
+      "endFrame": 786,
       "highlight": false
     },
     {
-      "text": "Let us",
-      "startFrame": 774,
-      "endFrame": 782,
-      "highlight": false
-    },
-    {
-      "text": "see who",
-      "startFrame": 782,
-      "endFrame": 791,
-      "highlight": false
-    },
-    {
-      "text": "really cracked",
+      "text": "Why are",
       "startFrame": 791,
-      "endFrame": 810,
+      "endFrame": 801,
       "highlight": false
     },
     {
-      "text": "the safe.",
-      "startFrame": 810,
-      "endFrame": 822,
-      "highlight": false
-    },
-    {
-      "text": "Sit down,",
-      "startFrame": 827,
-      "endFrame": 843,
-      "highlight": false
-    },
-    {
-      "text": "Kael. Rex's",
-      "startFrame": 843,
-      "endFrame": 862,
-      "highlight": false
-    },
-    {
-      "text": "father donated",
-      "startFrame": 862,
-      "endFrame": 887,
-      "highlight": false
-    },
-    {
-      "text": "that titanium",
-      "startFrame": 887,
-      "endFrame": 910,
-      "highlight": false
-    },
-    {
-      "text": "safe to",
-      "startFrame": 910,
-      "endFrame": 922,
-      "highlight": false
-    },
-    {
-      "text": "protect this",
-      "startFrame": 922,
-      "endFrame": 943,
-      "highlight": false
-    },
-    {
-      "text": "school.",
-      "startFrame": 943,
-      "endFrame": 957,
-      "highlight": false
-    },
-    {
-      "text": "Admit it,",
-      "startFrame": 962,
-      "endFrame": 973,
-      "highlight": false
-    },
-    {
-      "text": "Kael. You",
-      "startFrame": 973,
-      "endFrame": 985,
-      "highlight": false
-    },
-    {
-      "text": "picked the",
-      "startFrame": 985,
-      "endFrame": 997,
-      "highlight": false
-    },
-    {
-      "text": "lock and",
-      "startFrame": 997,
-      "endFrame": 1007,
-      "highlight": false
-    },
-    {
-      "text": "stuffed the",
-      "startFrame": 1007,
-      "endFrame": 1022,
-      "highlight": false
-    },
-    {
-      "text": "envelopes in",
-      "startFrame": 1022,
-      "endFrame": 1037,
-      "highlight": false
-    },
-    {
-      "text": "your bag.",
-      "startFrame": 1037,
-      "endFrame": 1048,
-      "highlight": false
-    },
-    {
-      "text": "That safe",
-      "startFrame": 1053,
-      "endFrame": 1067,
-      "highlight": false
-    },
-    {
-      "text": "has eight",
-      "startFrame": 1067,
-      "endFrame": 1081,
-      "highlight": false
-    },
-    {
-      "text": "motorized",
-      "startFrame": 1081,
-      "endFrame": 1096,
-      "highlight": false
-    },
-    {
-      "text": "deadbolts and",
-      "startFrame": 1096,
-      "endFrame": 1117,
-      "highlight": false
-    },
-    {
-      "text": "a digital keypad,",
-      "startFrame": 1117,
-      "endFrame": 1142,
-      "highlight": false
-    },
-    {
-      "text": "Rex.",
-      "startFrame": 1142,
-      "endFrame": 1149,
-      "highlight": false
-    },
-    {
-      "text": "You cannot",
-      "startFrame": 1154,
-      "endFrame": 1169,
-      "highlight": false
-    },
-    {
-      "text": "pick that",
-      "startFrame": 1169,
-      "endFrame": 1183,
-      "highlight": false
-    },
-    {
-      "text": "with a",
-      "startFrame": 1183,
-      "endFrame": 1192,
-      "highlight": false
-    },
-    {
-      "text": "paperclip. It",
-      "startFrame": 1192,
-      "endFrame": 1213,
-      "highlight": false
-    },
-    {
-      "text": "requires a",
-      "startFrame": 1213,
-      "endFrame": 1228,
-      "highlight": false
-    },
-    {
-      "text": "personal",
-      "startFrame": 1228,
-      "endFrame": 1242,
-      "highlight": false
-    },
-    {
-      "text": "six-digit pin.",
-      "startFrame": 1242,
-      "endFrame": 1265,
-      "highlight": false
-    },
-    {
-      "text": "Stop stalling,",
-      "startFrame": 1269,
-      "endFrame": 1294,
-      "highlight": false
-    },
-    {
-      "text": "boy! Hand",
-      "startFrame": 1294,
-      "endFrame": 1309,
-      "highlight": false
-    },
-    {
-      "text": "over the",
-      "startFrame": 1309,
-      "endFrame": 1322,
-      "highlight": false
-    },
-    {
-      "text": "master key",
-      "startFrame": 1322,
-      "endFrame": 1339,
-      "highlight": false
-    },
-    {
-      "text": "code right",
-      "startFrame": 1339,
-      "endFrame": 1356,
-      "highlight": false
-    },
-    {
-      "text": "now!",
-      "startFrame": 1356,
-      "endFrame": 1363,
-      "highlight": false
-    },
-    {
-      "text": "Principal",
-      "startFrame": 1368,
-      "endFrame": 1381,
-      "highlight": false
-    },
-    {
-      "text": "Vance, look",
-      "startFrame": 1381,
-      "endFrame": 1396,
-      "highlight": false
-    },
-    {
-      "text": "at the security",
-      "startFrame": 1396,
-      "endFrame": 1415,
-      "highlight": false
-    },
-    {
-      "text": "camera logs",
-      "startFrame": 1415,
-      "endFrame": 1430,
-      "highlight": false
-    },
-    {
-      "text": "from midnight.",
-      "startFrame": 1430,
-      "endFrame": 1449,
-      "highlight": false
-    },
-    {
-      "text": "The hallway",
-      "startFrame": 1454,
-      "endFrame": 1470,
-      "highlight": false
-    },
-    {
-      "text": "camera was",
-      "startFrame": 1470,
-      "endFrame": 1485,
-      "highlight": false
-    },
-    {
-      "text": "cut at",
-      "startFrame": 1485,
-      "endFrame": 1493,
-      "highlight": false
-    },
-    {
-      "text": "eleven! There",
-      "startFrame": 1493,
-      "endFrame": 1513,
-      "highlight": false
-    },
-    {
-      "text": "are no logs,",
-      "startFrame": 1513,
-      "endFrame": 1530,
-      "highlight": false
-    },
-    {
-      "text": "loser!",
-      "startFrame": 1530,
-      "endFrame": 1540,
-      "highlight": false
-    },
-    {
-      "text": "The hallway",
-      "startFrame": 1544,
-      "endFrame": 1561,
-      "highlight": false
-    },
-    {
-      "text": "camera was",
-      "startFrame": 1561,
-      "endFrame": 1575,
-      "highlight": false
-    },
-    {
-      "text": "cut, Rex.",
-      "startFrame": 1575,
-      "endFrame": 1589,
-      "highlight": false
-    },
-    {
-      "text": "But who built",
-      "startFrame": 1589,
-      "endFrame": 1606,
-      "highlight": false
-    },
-    {
-      "text": "the titan vault?",
-      "startFrame": 1606,
-      "endFrame": 1629,
-      "highlight": false
-    },
-    {
-      "text": "What does",
-      "startFrame": 1634,
-      "endFrame": 1646,
-      "highlight": false
-    },
-    {
-      "text": "that have",
-      "startFrame": 1646,
-      "endFrame": 1658,
-      "highlight": false
-    },
-    {
-      "text": "to do with",
-      "startFrame": 1658,
-      "endFrame": 1670,
-      "highlight": false
-    },
-    {
-      "text": "fifty thousand",
-      "startFrame": 1670,
-      "endFrame": 1689,
-      "highlight": false
-    },
-    {
-      "text": "stolen",
-      "startFrame": 1689,
-      "endFrame": 1698,
-      "highlight": false
-    },
-    {
-      "text": "dollars?!",
-      "startFrame": 1698,
-      "endFrame": 1711,
-      "highlight": false
-    },
-    {
-      "text": "I built",
-      "startFrame": 1716,
-      "endFrame": 1726,
-      "highlight": false
-    },
-    {
-      "text": "the safe software",
-      "startFrame": 1726,
-      "endFrame": 1750,
-      "highlight": false
-    },
-    {
-      "text": "for my senior",
-      "startFrame": 1750,
-      "endFrame": 1768,
-      "highlight": false
-    },
-    {
-      "text": "design thesis,",
-      "startFrame": 1768,
-      "endFrame": 1789,
-      "highlight": false
-    },
-    {
-      "text": "Principal.",
-      "startFrame": 1789,
-      "endFrame": 1805,
-      "highlight": false
-    },
-    {
-      "text": "You are",
-      "startFrame": 1810,
-      "endFrame": 1819,
-      "highlight": false
-    },
-    {
-      "text": "bluffing! My",
-      "startFrame": 1819,
-      "endFrame": 1835,
-      "highlight": false
-    },
-    {
-      "text": "dad bought",
-      "startFrame": 1835,
-      "endFrame": 1848,
-      "highlight": false
-    },
-    {
-      "text": "that vault",
-      "startFrame": 1848,
-      "endFrame": 1861,
-      "highlight": false
-    },
-    {
-      "text": "from a",
-      "startFrame": 1861,
-      "endFrame": 1868,
-      "highlight": false
-    },
-    {
-      "text": "private firm!",
-      "startFrame": 1868,
-      "endFrame": 1886,
-      "highlight": false
-    },
-    {
-      "text": "Check the",
-      "startFrame": 1891,
-      "endFrame": 1905,
-      "highlight": false
-    },
-    {
-      "text": "serial badge",
-      "startFrame": 1905,
-      "endFrame": 1925,
-      "highlight": false
-    },
-    {
-      "text": "on the vault",
-      "startFrame": 1925,
-      "endFrame": 1943,
-      "highlight": false
-    },
-    {
-      "text": "door. It",
-      "startFrame": 1943,
-      "endFrame": 1956,
-      "highlight": false
-    },
-    {
-      "text": "has my",
-      "startFrame": 1956,
-      "endFrame": 1965,
-      "highlight": false
-    },
-    {
-      "text": "logo on",
-      "startFrame": 1965,
-      "endFrame": 1975,
-      "highlight": false
-    },
-    {
-      "text": "it.",
-      "startFrame": 1975,
-      "endFrame": 1981,
-      "highlight": false
-    },
-    {
-      "text": "Enough talk!",
-      "startFrame": 1986,
-      "endFrame": 2004,
-      "highlight": false
-    },
-    {
-      "text": "We are",
-      "startFrame": 2004,
-      "endFrame": 2012,
-      "highlight": false
-    },
-    {
-      "text": "opening the",
-      "startFrame": 2012,
-      "endFrame": 2028,
-      "highlight": false
-    },
-    {
-      "text": "vault right",
-      "startFrame": 2028,
-      "endFrame": 2044,
-      "highlight": false
-    },
-    {
-      "text": "now to",
-      "startFrame": 2044,
-      "endFrame": 2052,
-      "highlight": false
-    },
-    {
-      "text": "verify the",
-      "startFrame": 2052,
-      "endFrame": 2067,
-      "highlight": false
-    },
-    {
-      "text": "contents!",
-      "startFrame": 2067,
-      "endFrame": 2082,
-      "highlight": false
-    },
-    {
-      "text": "I tapped",
-      "startFrame": 2086,
-      "endFrame": 2099,
-      "highlight": false
-    },
-    {
-      "text": "three keys",
-      "startFrame": 2099,
-      "endFrame": 2115,
-      "highlight": false
-    },
-    {
-      "text": "on my phone,",
-      "startFrame": 2115,
-      "endFrame": 2132,
-      "highlight": false
-    },
-    {
-      "text": "and the titanium",
-      "startFrame": 2132,
-      "endFrame": 2157,
-      "highlight": false
-    },
-    {
-      "text": "wheel spun",
-      "startFrame": 2157,
-      "endFrame": 2173,
-      "highlight": false
-    },
-    {
-      "text": "open.",
-      "startFrame": 2173,
-      "endFrame": 2181,
-      "highlight": false
-    },
-    {
-      "text": "Wait, no!",
-      "startFrame": 2186,
-      "endFrame": 2200,
-      "highlight": false
-    },
-    {
-      "text": "Do not",
-      "startFrame": 2200,
-      "endFrame": 2209,
-      "highlight": false
-    },
-    {
-      "text": "open that",
-      "startFrame": 2209,
-      "endFrame": 2223,
-      "highlight": false
-    },
-    {
-      "text": "door! The",
-      "startFrame": 2223,
-      "endFrame": 2237,
-      "highlight": false
-    },
-    {
-      "text": "alarm might",
-      "startFrame": 2237,
-      "endFrame": 2255,
-      "highlight": false
-    },
-    {
-      "text": "go off!",
-      "startFrame": 2255,
-      "endFrame": 2265,
-      "highlight": false
-    },
-    {
-      "text": "Good grief!",
-      "startFrame": 2270,
-      "endFrame": 2286,
-      "highlight": false
-    },
-    {
-      "text": "The cash shelves",
-      "startFrame": 2286,
-      "endFrame": 2309,
-      "highlight": false
-    },
-    {
-      "text": "are completely",
-      "startFrame": 2309,
-      "endFrame": 2329,
-      "highlight": false
-    },
-    {
-      "text": "empty!",
-      "startFrame": 2329,
-      "endFrame": 2339,
-      "highlight": false
-    },
-    {
-      "text": "Not completely",
-      "startFrame": 2344,
-      "endFrame": 2365,
-      "highlight": false
-    },
-    {
-      "text": "empty,",
-      "startFrame": 2365,
-      "endFrame": 2374,
-      "highlight": false
-    },
-    {
-      "text": "Principal. Look",
-      "startFrame": 2374,
-      "endFrame": 2397,
-      "highlight": false
-    },
-    {
-      "text": "at the top",
-      "startFrame": 2397,
-      "endFrame": 2409,
-      "highlight": false
-    },
-    {
-      "text": "metal shelf.",
-      "startFrame": 2409,
-      "endFrame": 2427,
-      "highlight": false
-    },
-    {
-      "text": "There is",
-      "startFrame": 2432,
-      "endFrame": 2442,
-      "highlight": false
-    },
-    {
-      "text": "a solid gold",
-      "startFrame": 2442,
-      "endFrame": 2457,
-      "highlight": false
-    },
-    {
-      "text": "watch sitting",
-      "startFrame": 2457,
-      "endFrame": 2474,
-      "highlight": false
-    },
-    {
-      "text": "on the velvet",
-      "startFrame": 2474,
-      "endFrame": 2490,
-      "highlight": false
-    },
-    {
-      "text": "tray!",
-      "startFrame": 2490,
-      "endFrame": 2498,
-      "highlight": false
-    },
-    {
-      "text": "That is",
-      "startFrame": 2502,
-      "endFrame": 2515,
-      "highlight": false
-    },
-    {
-      "text": "a custom diamond",
-      "startFrame": 2515,
-      "endFrame": 2544,
-      "highlight": false
-    },
-    {
-      "text": "watch with",
-      "startFrame": 2544,
-      "endFrame": 2563,
-      "highlight": false
-    },
-    {
-      "text": "the initials R.",
-      "startFrame": 2563,
-      "endFrame": 2591,
-      "highlight": false
-    },
-    {
-      "text": "R. engraved",
-      "startFrame": 2591,
-      "endFrame": 2612,
-      "highlight": false
-    },
-    {
-      "text": "on it!",
-      "startFrame": 2612,
-      "endFrame": 2622,
-      "highlight": false
-    },
-    {
-      "text": "That is",
-      "startFrame": 2627,
-      "endFrame": 2637,
-      "highlight": false
-    },
-    {
-      "text": "mine! I",
-      "startFrame": 2637,
-      "endFrame": 2647,
-      "highlight": false
-    },
-    {
-      "text": "dropped it",
-      "startFrame": 2647,
-      "endFrame": 2661,
-      "highlight": false
-    },
-    {
-      "text": "when I",
-      "startFrame": 2661,
-      "endFrame": 2670,
-      "highlight": false
-    },
-    {
-      "text": "was...",
-      "startFrame": 2670,
-      "endFrame": 2679,
-      "highlight": false
-    },
-    {
-      "text": "inspecting the",
-      "startFrame": 2679,
-      "endFrame": 2701,
-      "highlight": false
-    },
-    {
-      "text": "hinges!",
-      "startFrame": 2701,
-      "endFrame": 2712,
-      "highlight": false
-    },
-    {
-      "text": "At midnight?",
-      "startFrame": 2717,
-      "endFrame": 2734,
-      "highlight": false
-    },
-    {
-      "text": "While wearing",
-      "startFrame": 2734,
-      "endFrame": 2754,
-      "highlight": false
-    },
-    {
-      "text": "a black ski",
-      "startFrame": 2754,
-      "endFrame": 2768,
-      "highlight": false
-    },
-    {
-      "text": "mask, Rex?",
-      "startFrame": 2768,
-      "endFrame": 2782,
+      "text": "you smiling?",
+      "startFrame": 801,
+      "endFrame": 818,
       "highlight": false
     },
     {
       "text": "You have",
-      "startFrame": 2787,
+      "startFrame": 818,
+      "endFrame": 829,
+      "highlight": false
+    },
+    {
+      "text": "ten seconds",
+      "startFrame": 829,
+      "endFrame": 845,
+      "highlight": false
+    },
+    {
+      "text": "before security",
+      "startFrame": 845,
+      "endFrame": 868,
+      "highlight": false
+    },
+    {
+      "text": "drags you",
+      "startFrame": 868,
+      "endFrame": 880,
+      "highlight": false
+    },
+    {
+      "text": "out!",
+      "startFrame": 880,
+      "endFrame": 887,
+      "highlight": false
+    },
+    {
+      "text": "Because your",
+      "startFrame": 892,
+      "endFrame": 908,
+      "highlight": false
+    },
+    {
+      "text": "flashy contract",
+      "startFrame": 908,
+      "endFrame": 930,
+      "highlight": false
+    },
+    {
+      "text": "is missing the",
+      "startFrame": 930,
+      "endFrame": 948,
+      "highlight": false
+    },
+    {
+      "text": "only signature",
+      "startFrame": 948,
+      "endFrame": 968,
+      "highlight": false
+    },
+    {
+      "text": "that actually",
+      "startFrame": 968,
+      "endFrame": 986,
+      "highlight": false
+    },
+    {
+      "text": "counts.",
+      "startFrame": 986,
+      "endFrame": 997,
+      "highlight": false
+    },
+    {
+      "text": "What signature?",
+      "startFrame": 1001,
+      "endFrame": 1022,
+      "highlight": false
+    },
+    {
+      "text": "My lawyers filed",
+      "startFrame": 1022,
+      "endFrame": 1043,
+      "highlight": false
+    },
+    {
+      "text": "the paperwork",
+      "startFrame": 1043,
+      "endFrame": 1060,
+      "highlight": false
+    },
+    {
+      "text": "with the",
+      "startFrame": 1060,
+      "endFrame": 1071,
+      "highlight": false
+    },
+    {
+      "text": "city hall",
+      "startFrame": 1071,
+      "endFrame": 1082,
+      "highlight": false
+    },
+    {
+      "text": "this morning!",
+      "startFrame": 1082,
+      "endFrame": 1100,
+      "highlight": false
+    },
+    {
+      "text": "Wait, Ren,",
+      "startFrame": 1105,
+      "endFrame": 1118,
+      "highlight": false
+    },
+    {
+      "text": "what are",
+      "startFrame": 1118,
+      "endFrame": 1128,
+      "highlight": false
+    },
+    {
+      "text": "you talking",
+      "startFrame": 1128,
+      "endFrame": 1143,
+      "highlight": false
+    },
+    {
+      "text": "about? His",
+      "startFrame": 1143,
+      "endFrame": 1156,
+      "highlight": false
+    },
+    {
+      "text": "paperwork looks",
+      "startFrame": 1156,
+      "endFrame": 1177,
+      "highlight": false
+    },
+    {
+      "text": "completely",
+      "startFrame": 1177,
+      "endFrame": 1192,
+      "highlight": false
+    },
+    {
+      "text": "real!",
+      "startFrame": 1192,
+      "endFrame": 1199,
+      "highlight": false
+    },
+    {
+      "text": "Look at",
+      "startFrame": 1204,
+      "endFrame": 1213,
+      "highlight": false
+    },
+    {
+      "text": "the back corner,",
+      "startFrame": 1213,
+      "endFrame": 1236,
+      "highlight": false
+    },
+    {
+      "text": "Julian. That",
+      "startFrame": 1236,
+      "endFrame": 1254,
+      "highlight": false
+    },
+    {
+      "text": "four-meter",
+      "startFrame": 1254,
+      "endFrame": 1270,
+      "highlight": false
+    },
+    {
+      "text": "antique jukebox",
+      "startFrame": 1270,
+      "endFrame": 1293,
+      "highlight": false
+    },
+    {
+      "text": "isn't just",
+      "startFrame": 1293,
+      "endFrame": 1307,
+      "highlight": false
+    },
+    {
+      "text": "for music.",
+      "startFrame": 1307,
+      "endFrame": 1322,
+      "highlight": false
+    },
+    {
+      "text": "That dusty",
+      "startFrame": 1327,
+      "endFrame": 1341,
+      "highlight": false
+    },
+    {
+      "text": "chrome junk?",
+      "startFrame": 1341,
+      "endFrame": 1359,
+      "highlight": false
+    },
+    {
+      "text": "My demolition",
+      "startFrame": 1359,
+      "endFrame": 1379,
+      "highlight": false
+    },
+    {
+      "text": "crew is",
+      "startFrame": 1379,
+      "endFrame": 1389,
+      "highlight": false
+    },
+    {
+      "text": "crushing it",
+      "startFrame": 1389,
+      "endFrame": 1405,
+      "highlight": false
+    },
+    {
+      "text": "into scrap",
+      "startFrame": 1405,
+      "endFrame": 1420,
+      "highlight": false
+    },
+    {
+      "text": "metal!",
+      "startFrame": 1420,
+      "endFrame": 1430,
+      "highlight": false
+    },
+    {
+      "text": "Wait, Julian,",
+      "startFrame": 1435,
+      "endFrame": 1455,
+      "highlight": false
+    },
+    {
+      "text": "do not",
+      "startFrame": 1455,
+      "endFrame": 1463,
+      "highlight": false
+    },
+    {
+      "text": "touch that",
+      "startFrame": 1463,
+      "endFrame": 1479,
+      "highlight": false
+    },
+    {
+      "text": "machine! The",
+      "startFrame": 1479,
+      "endFrame": 1497,
+      "highlight": false
+    },
+    {
+      "text": "old owner",
+      "startFrame": 1497,
+      "endFrame": 1511,
+      "highlight": false
+    },
+    {
+      "text": "warned me",
+      "startFrame": 1511,
+      "endFrame": 1524,
+      "highlight": false
+    },
+    {
+      "text": "about it!",
+      "startFrame": 1524,
+      "endFrame": 1538,
+      "highlight": false
+    },
+    {
+      "text": "Move aside,",
+      "startFrame": 1542,
+      "endFrame": 1560,
+      "highlight": false
+    },
+    {
+      "text": "Marco! Nobody",
+      "startFrame": 1560,
+      "endFrame": 1581,
+      "highlight": false
+    },
+    {
+      "text": "tells me",
+      "startFrame": 1581,
+      "endFrame": 1594,
+      "highlight": false
+    },
+    {
+      "text": "what I",
+      "startFrame": 1594,
+      "endFrame": 1603,
+      "highlight": false
+    },
+    {
+      "text": "can smash",
+      "startFrame": 1603,
+      "endFrame": 1617,
+      "highlight": false
+    },
+    {
+      "text": "on my property!",
+      "startFrame": 1617,
+      "endFrame": 1640,
+      "highlight": false
+    },
+    {
+      "text": "I stood",
+      "startFrame": 1645,
+      "endFrame": 1655,
+      "highlight": false
+    },
+    {
+      "text": "up from",
+      "startFrame": 1655,
+      "endFrame": 1665,
+      "highlight": false
+    },
+    {
+      "text": "my stool, holding",
+      "startFrame": 1665,
+      "endFrame": 1690,
+      "highlight": false
+    },
+    {
+      "text": "a single polished",
+      "startFrame": 1690,
+      "endFrame": 1715,
+      "highlight": false
+    },
+    {
+      "text": "silver coin.",
+      "startFrame": 1715,
+      "endFrame": 1733,
+      "highlight": false
+    },
+    {
+      "text": "What is",
+      "startFrame": 1738,
+      "endFrame": 1748,
+      "highlight": false
+    },
+    {
+      "text": "that coin",
+      "startFrame": 1748,
+      "endFrame": 1762,
+      "highlight": false
+    },
+    {
+      "text": "going to",
+      "startFrame": 1762,
+      "endFrame": 1774,
+      "highlight": false
+    },
+    {
+      "text": "do, buy",
+      "startFrame": 1774,
+      "endFrame": 1785,
+      "highlight": false
+    },
+    {
+      "text": "you one",
+      "startFrame": 1785,
+      "endFrame": 1795,
+      "highlight": false
+    },
+    {
+      "text": "last sad",
+      "startFrame": 1795,
+      "endFrame": 1807,
+      "highlight": false
+    },
+    {
+      "text": "song?",
+      "startFrame": 1807,
+      "endFrame": 1816,
+      "highlight": false
+    },
+    {
+      "text": "I flipped",
+      "startFrame": 1821,
+      "endFrame": 1833,
+      "highlight": false
+    },
+    {
+      "text": "the coin across",
+      "startFrame": 1833,
+      "endFrame": 1853,
+      "highlight": false
+    },
+    {
+      "text": "the diner",
+      "startFrame": 1853,
+      "endFrame": 1865,
+      "highlight": false
+    },
+    {
+      "text": "counter,",
+      "startFrame": 1865,
+      "endFrame": 1877,
+      "highlight": false
+    },
+    {
+      "text": "straight into",
+      "startFrame": 1877,
+      "endFrame": 1895,
+      "highlight": false
+    },
+    {
+      "text": "the jukebox slot.",
+      "startFrame": 1895,
+      "endFrame": 1918,
+      "highlight": false
+    },
+    {
+      "text": "The silver coin",
+      "startFrame": 1923,
+      "endFrame": 1945,
+      "highlight": false
+    },
+    {
+      "text": "clicked, and",
+      "startFrame": 1945,
+      "endFrame": 1963,
+      "highlight": false
+    },
+    {
+      "text": "the rainbow neon",
+      "startFrame": 1963,
+      "endFrame": 1987,
+      "highlight": false
+    },
+    {
+      "text": "tubes began",
+      "startFrame": 1987,
+      "endFrame": 2004,
+      "highlight": false
+    },
+    {
+      "text": "to hum!",
+      "startFrame": 2004,
+      "endFrame": 2014,
+      "highlight": false
+    },
+    {
+      "text": "Security, smash",
+      "startFrame": 2019,
+      "endFrame": 2043,
+      "highlight": false
+    },
+    {
+      "text": "that machine",
+      "startFrame": 2043,
+      "endFrame": 2061,
+      "highlight": false
+    },
+    {
+      "text": "right now!",
+      "startFrame": 2061,
+      "endFrame": 2076,
+      "highlight": false
+    },
+    {
+      "text": "Cut the",
+      "startFrame": 2076,
+      "endFrame": 2087,
+      "highlight": false
+    },
+    {
+      "text": "diner power",
+      "startFrame": 2087,
+      "endFrame": 2104,
+      "highlight": false
+    },
+    {
+      "text": "cables",
+      "startFrame": 2104,
+      "endFrame": 2114,
+      "highlight": false
+    },
+    {
+      "text": "immediately!",
+      "startFrame": 2114,
+      "endFrame": 2134,
+      "highlight": false
+    },
+    {
+      "text": "The power is",
+      "startFrame": 2139,
+      "endFrame": 2156,
+      "highlight": false
+    },
+    {
+      "text": "completely off,",
+      "startFrame": 2156,
+      "endFrame": 2181,
+      "highlight": false
+    },
+    {
+      "text": "but the jukebox",
+      "startFrame": 2181,
+      "endFrame": 2203,
+      "highlight": false
+    },
+    {
+      "text": "is glowing even",
+      "startFrame": 2203,
+      "endFrame": 2226,
+      "highlight": false
+    },
+    {
+      "text": "brighter!",
+      "startFrame": 2226,
+      "endFrame": 2242,
+      "highlight": false
+    },
+    {
+      "text": "Heavy brass",
+      "startFrame": 2247,
+      "endFrame": 2264,
+      "highlight": false
+    },
+    {
+      "text": "gears began",
+      "startFrame": 2264,
+      "endFrame": 2280,
+      "highlight": false
+    },
+    {
+      "text": "grinding as",
+      "startFrame": 2280,
+      "endFrame": 2297,
+      "highlight": false
+    },
+    {
+      "text": "the front chrome",
+      "startFrame": 2297,
+      "endFrame": 2321,
+      "highlight": false
+    },
+    {
+      "text": "arch unlocked.",
+      "startFrame": 2321,
+      "endFrame": 2343,
+      "highlight": false
+    },
+    {
+      "text": "No! What",
+      "startFrame": 2348,
+      "endFrame": 2359,
+      "highlight": false
+    },
+    {
+      "text": "is inside that",
+      "startFrame": 2359,
+      "endFrame": 2379,
+      "highlight": false
+    },
+    {
+      "text": "thing? That",
+      "startFrame": 2379,
+      "endFrame": 2395,
+      "highlight": false
+    },
+    {
+      "text": "was never on",
+      "startFrame": 2395,
+      "endFrame": 2412,
+      "highlight": false
+    },
+    {
+      "text": "the floor plan!",
+      "startFrame": 2412,
+      "endFrame": 2433,
+      "highlight": false
+    },
+    {
+      "text": "The entire",
+      "startFrame": 2438,
+      "endFrame": 2452,
+      "highlight": false
+    },
+    {
+      "text": "jukebox front",
+      "startFrame": 2452,
+      "endFrame": 2471,
+      "highlight": false
+    },
+    {
+      "text": "swung open",
+      "startFrame": 2471,
+      "endFrame": 2486,
+      "highlight": false
+    },
+    {
+      "text": "like a",
+      "startFrame": 2486,
+      "endFrame": 2494,
+      "highlight": false
+    },
+    {
+      "text": "heavy steel",
+      "startFrame": 2494,
+      "endFrame": 2510,
+      "highlight": false
+    },
+    {
+      "text": "bank vault!",
+      "startFrame": 2510,
+      "endFrame": 2526,
+      "highlight": false
+    },
+    {
+      "text": "Inside sat",
+      "startFrame": 2530,
+      "endFrame": 2547,
+      "highlight": false
+    },
+    {
+      "text": "the original",
+      "startFrame": 2547,
+      "endFrame": 2566,
+      "highlight": false
+    },
+    {
+      "text": "solid gold",
+      "startFrame": 2566,
+      "endFrame": 2583,
+      "highlight": false
+    },
+    {
+      "text": "deed, sealed",
+      "startFrame": 2583,
+      "endFrame": 2603,
+      "highlight": false
+    },
+    {
+      "text": "by the",
+      "startFrame": 2603,
+      "endFrame": 2612,
+      "highlight": false
+    },
+    {
+      "text": "state governor.",
+      "startFrame": 2612,
+      "endFrame": 2637,
+      "highlight": false
+    },
+    {
+      "text": "That deed",
+      "startFrame": 2642,
+      "endFrame": 2654,
+      "highlight": false
+    },
+    {
+      "text": "is ancient",
+      "startFrame": 2654,
+      "endFrame": 2669,
+      "highlight": false
+    },
+    {
+      "text": "history! My",
+      "startFrame": 2669,
+      "endFrame": 2684,
+      "highlight": false
+    },
+    {
+      "text": "digital lease",
+      "startFrame": 2684,
+      "endFrame": 2703,
+      "highlight": false
+    },
+    {
+      "text": "overrides any",
+      "startFrame": 2703,
+      "endFrame": 2722,
+      "highlight": false
+    },
+    {
+      "text": "piece of",
+      "startFrame": 2722,
+      "endFrame": 2733,
+      "highlight": false
+    },
+    {
+      "text": "paper!",
+      "startFrame": 2733,
+      "endFrame": 2743,
+      "highlight": false
+    },
+    {
+      "text": "Then let",
+      "startFrame": 2748,
+      "endFrame": 2758,
+      "highlight": false
+    },
+    {
+      "text": "us listen",
+      "startFrame": 2758,
+      "endFrame": 2770,
+      "highlight": false
+    },
+    {
+      "text": "to the audio",
+      "startFrame": 2770,
+      "endFrame": 2784,
+      "highlight": false
+    },
+    {
+      "text": "recording",
+      "startFrame": 2784,
       "endFrame": 2797,
       "highlight": false
     },
     {
-      "text": "zero proof",
+      "text": "spinning on",
       "startFrame": 2797,
-      "endFrame": 2810,
+      "endFrame": 2812,
       "highlight": false
     },
     {
-      "text": "I was",
-      "startFrame": 2810,
-      "endFrame": 2816,
+      "text": "the vintage",
+      "startFrame": 2812,
+      "endFrame": 2826,
       "highlight": false
     },
     {
-      "text": "here at",
-      "startFrame": 2816,
-      "endFrame": 2825,
+      "text": "turntable.",
+      "startFrame": 2826,
+      "endFrame": 2841,
       "highlight": false
     },
     {
-      "text": "midnight, Kael!",
-      "startFrame": 2825,
-      "endFrame": 2845,
+      "text": "Stop that",
+      "startFrame": 2845,
+      "endFrame": 2858,
       "highlight": false
     },
     {
-      "text": "Actually, the",
-      "startFrame": 2850,
-      "endFrame": 2870,
+      "text": "record! Do",
+      "startFrame": 2858,
+      "endFrame": 2871,
       "highlight": false
     },
     {
-      "text": "safe has",
-      "startFrame": 2870,
-      "endFrame": 2882,
+      "text": "not play that",
+      "startFrame": 2871,
+      "endFrame": 2888,
       "highlight": false
     },
     {
-      "text": "an internal",
-      "startFrame": 2882,
-      "endFrame": 2899,
+      "text": "speaker in",
+      "startFrame": 2888,
+      "endFrame": 2901,
       "highlight": false
     },
     {
-      "text": "four-K micro",
-      "startFrame": 2899,
-      "endFrame": 2918,
+      "text": "front of",
+      "startFrame": 2901,
+      "endFrame": 2912,
       "highlight": false
     },
     {
-      "text": "lens right",
-      "startFrame": 2918,
-      "endFrame": 2933,
+      "text": "everyone!",
+      "startFrame": 2912,
+      "endFrame": 2926,
       "highlight": false
     },
     {
-      "text": "above the",
-      "startFrame": 2933,
+      "text": "Julian's own",
+      "startFrame": 2930,
       "endFrame": 2947,
       "highlight": false
     },
     {
-      "text": "dial.",
+      "text": "voice echoed",
       "startFrame": 2947,
-      "endFrame": 2955,
+      "endFrame": 2964,
       "highlight": false
     },
     {
-      "text": "I hit",
-      "startFrame": 2960,
-      "endFrame": 2966,
+      "text": "through the",
+      "startFrame": 2964,
+      "endFrame": 2980,
       "highlight": false
     },
     {
-      "text": "one button,",
-      "startFrame": 2966,
-      "endFrame": 2982,
+      "text": "diner speakers,",
+      "startFrame": 2980,
+      "endFrame": 3001,
       "highlight": false
     },
     {
-      "text": "and the",
-      "startFrame": 2982,
-      "endFrame": 2992,
+      "text": "bragging about",
+      "startFrame": 3001,
+      "endFrame": 3021,
       "highlight": false
     },
     {
-      "text": "smartboard",
-      "startFrame": 2992,
-      "endFrame": 3008,
+      "text": "forging the",
+      "startFrame": 3021,
+      "endFrame": 3037,
       "highlight": false
     },
     {
-      "text": "projected the",
-      "startFrame": 3008,
-      "endFrame": 3027,
+      "text": "deed!",
+      "startFrame": 3037,
+      "endFrame": 3045,
       "highlight": false
     },
     {
-      "text": "full midnight",
-      "startFrame": 3027,
-      "endFrame": 3046,
+      "text": "Julian, you",
+      "startFrame": 3049,
+      "endFrame": 3066,
       "highlight": false
     },
     {
-      "text": "recording.",
-      "startFrame": 3046,
-      "endFrame": 3061,
-      "highlight": false
-    },
-    {
-      "text": "Rex! The",
+      "text": "lied to",
       "startFrame": 3066,
-      "endFrame": 3077,
+      "endFrame": 3076,
       "highlight": false
     },
     {
-      "text": "video shows",
-      "startFrame": 3077,
-      "endFrame": 3092,
+      "text": "me! You",
+      "startFrame": 3076,
+      "endFrame": 3086,
       "highlight": false
     },
     {
-      "text": "you stuffing",
-      "startFrame": 3092,
-      "endFrame": 3108,
+      "text": "forged the",
+      "startFrame": 3086,
+      "endFrame": 3101,
       "highlight": false
     },
     {
-      "text": "the cash into",
-      "startFrame": 3108,
-      "endFrame": 3125,
+      "text": "mayor's",
+      "startFrame": 3101,
+      "endFrame": 3112,
       "highlight": false
     },
     {
-      "text": "your designer",
-      "startFrame": 3125,
-      "endFrame": 3143,
+      "text": "signature on",
+      "startFrame": 3112,
+      "endFrame": 3130,
       "highlight": false
     },
     {
-      "text": "backpack!",
-      "startFrame": 3143,
-      "endFrame": 3156,
+      "text": "the sale!",
+      "startFrame": 3130,
+      "endFrame": 3144,
       "highlight": false
     },
     {
-      "text": "No! Vance,",
-      "startFrame": 3161,
-      "endFrame": 3175,
+      "text": "That tape",
+      "startFrame": 3148,
+      "endFrame": 3160,
       "highlight": false
     },
     {
-      "text": "my father will",
-      "startFrame": 3175,
-      "endFrame": 3194,
+      "text": "is edited! Turn",
+      "startFrame": 3160,
+      "endFrame": 3179,
       "highlight": false
     },
     {
-      "text": "pull all",
-      "startFrame": 3194,
-      "endFrame": 3205,
+      "text": "off the",
+      "startFrame": 3179,
+      "endFrame": 3188,
       "highlight": false
     },
     {
-      "text": "funding if",
-      "startFrame": 3205,
-      "endFrame": 3219,
+      "text": "sound before",
+      "startFrame": 3188,
+      "endFrame": 3204,
       "highlight": false
     },
     {
-      "text": "you report",
-      "startFrame": 3219,
+      "text": "the whole street",
+      "startFrame": 3204,
+      "endFrame": 3224,
+      "highlight": false
+    },
+    {
+      "text": "hears!",
+      "startFrame": 3224,
       "endFrame": 3233,
       "highlight": false
     },
     {
-      "text": "this!",
-      "startFrame": 3233,
-      "endFrame": 3241,
+      "text": "Too late,",
+      "startFrame": 3238,
+      "endFrame": 3252,
       "highlight": false
     },
     {
-      "text": "Hand over",
-      "startFrame": 3246,
-      "endFrame": 3259,
+      "text": "Julian. The",
+      "startFrame": 3252,
+      "endFrame": 3270,
       "highlight": false
     },
     {
-      "text": "your student",
-      "startFrame": 3259,
-      "endFrame": 3278,
+      "text": "audio just",
+      "startFrame": 3270,
+      "endFrame": 3286,
       "highlight": false
     },
     {
-      "text": "badge, Rex!",
-      "startFrame": 3278,
-      "endFrame": 3295,
+      "text": "broadcasted",
+      "startFrame": 3286,
+      "endFrame": 3306,
+      "highlight": false
+    },
+    {
+      "text": "over the",
+      "startFrame": 3306,
+      "endFrame": 3319,
+      "highlight": false
+    },
+    {
+      "text": "diner roof",
+      "startFrame": 3319,
+      "endFrame": 3335,
+      "highlight": false
+    },
+    {
+      "text": "radio antenna.",
+      "startFrame": 3335,
+      "endFrame": 3358,
+      "highlight": false
+    },
+    {
+      "text": "Look outside",
+      "startFrame": 3363,
+      "endFrame": 3379,
+      "highlight": false
+    },
+    {
+      "text": "the window! The",
+      "startFrame": 3379,
+      "endFrame": 3397,
+      "highlight": false
+    },
+    {
+      "text": "city police",
+      "startFrame": 3397,
+      "endFrame": 3412,
+      "highlight": false
+    },
+    {
+      "text": "cruisers are",
+      "startFrame": 3412,
+      "endFrame": 3427,
+      "highlight": false
+    },
+    {
+      "text": "already pulling",
+      "startFrame": 3427,
+      "endFrame": 3447,
+      "highlight": false
+    },
+    {
+      "text": "up!",
+      "startFrame": 3447,
+      "endFrame": 3452,
+      "highlight": false
+    },
+    {
+      "text": "Ren, please!",
+      "startFrame": 3456,
+      "endFrame": 3474,
+      "highlight": false
+    },
+    {
+      "text": "I will",
+      "startFrame": 3474,
+      "endFrame": 3482,
+      "highlight": false
+    },
+    {
+      "text": "wire you",
+      "startFrame": 3482,
+      "endFrame": 3493,
+      "highlight": false
+    },
+    {
+      "text": "two million",
+      "startFrame": 3493,
+      "endFrame": 3509,
+      "highlight": false
+    },
+    {
+      "text": "dollars to",
+      "startFrame": 3509,
+      "endFrame": 3523,
+      "highlight": false
+    },
+    {
+      "text": "delete that",
+      "startFrame": 3523,
+      "endFrame": 3539,
+      "highlight": false
+    },
+    {
+      "text": "tape!",
+      "startFrame": 3539,
+      "endFrame": 3547,
+      "highlight": false
+    },
+    {
+      "text": "Keep your",
+      "startFrame": 3552,
+      "endFrame": 3565,
+      "highlight": false
+    },
+    {
+      "text": "money, Julian.",
+      "startFrame": 3565,
+      "endFrame": 3586,
       "highlight": false
     },
     {
       "text": "You are",
-      "startFrame": 3295,
-      "endFrame": 3305,
+      "startFrame": 3586,
+      "endFrame": 3596,
       "highlight": false
     },
     {
-      "text": "suspended for",
-      "startFrame": 3305,
-      "endFrame": 3325,
+      "text": "banned from",
+      "startFrame": 3596,
+      "endFrame": 3612,
       "highlight": false
     },
     {
-      "text": "life!",
-      "startFrame": 3325,
-      "endFrame": 3333,
+      "text": "my diner for",
+      "startFrame": 3612,
+      "endFrame": 3628,
       "highlight": false
     },
     {
-      "text": "Next time",
-      "startFrame": 3338,
-      "endFrame": 3351,
-      "highlight": false
-    },
-    {
-      "text": "you try",
-      "startFrame": 3351,
-      "endFrame": 3361,
-      "highlight": false
-    },
-    {
-      "text": "to frame me,",
-      "startFrame": 3361,
-      "endFrame": 3377,
-      "highlight": false
-    },
-    {
-      "text": "Rex, make",
-      "startFrame": 3377,
-      "endFrame": 3390,
-      "highlight": false
-    },
-    {
-      "text": "sure I",
-      "startFrame": 3390,
-      "endFrame": 3398,
-      "highlight": false
-    },
-    {
-      "text": "did not",
-      "startFrame": 3398,
-      "endFrame": 3408,
-      "highlight": false
-    },
-    {
-      "text": "build the",
-      "startFrame": 3408,
-      "endFrame": 3421,
-      "highlight": false
-    },
-    {
-      "text": "lock.",
-      "startFrame": 3421,
-      "endFrame": 3429,
+      "text": "life.",
+      "startFrame": 3628,
+      "endFrame": 3636,
       "highlight": false
     }
   ]
