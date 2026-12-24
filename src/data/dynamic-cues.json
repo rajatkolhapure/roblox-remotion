@@ -1,8 +1,8 @@
 {
   "fps": 30,
   "sampleRate": 24000,
-  "durationInSeconds": 130.467,
-  "durationInFrames": 3915,
+  "durationInSeconds": 115.307,
+  "durationInFrames": 3460,
   "voiceStyle": "am_adam_helium",
   "voice": "am_adam",
   "baseSpeed": 0.94,
@@ -11,1707 +11,1677 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "kael",
-      "text": "Judge Sterling slammed his gavel and demanded my immediate expulsion.",
+      "speaker": "rex",
+      "text": "Billionaire Rex kicked my locker open, waving fifty grand in stolen cash.",
       "startFrame": 6,
-      "endFrame": 106,
+      "endFrame": 113,
       "startSec": 0.2,
-      "endSec": 3.534
+      "endSec": 3.778
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "sterling",
-      "text": "Student Kael, you are caught red-handed stealing the sacred Chrono Verdict Core!",
-      "startFrame": 111,
+      "speaker": "rex",
+      "text": "Principal Vance, look at this! Kael cracked the school titan vault last night!",
+      "startFrame": 118,
       "endFrame": 217,
-      "startSec": 3.695,
-      "endSec": 7.249
+      "startSec": 3.938,
+      "endSec": 7.229
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "kael",
-      "text": "I stood in the center of the grand municipal courtroom, completely unbothered.",
+      "speaker": "vance",
+      "text": "Kael! That safe held the entire senior scholarship fund! You are expelled!",
       "startFrame": 222,
-      "endFrame": 329,
-      "startSec": 7.409,
-      "endSec": 10.955
+      "endFrame": 327,
+      "startSec": 7.389,
+      "endSec": 10.903
     },
     {
       "id": "beat_4",
       "scene": "hook",
-      "speaker": "lyra",
-      "text": "Kael, look at the judicial bench! Sterling forged sixty counts of contraband!",
-      "startFrame": 333,
-      "endFrame": 440,
-      "startSec": 11.115,
-      "endSec": 14.664
+      "speaker": "kael",
+      "text": "I stood by my locker with my arms crossed, completely unbothered.",
+      "startFrame": 332,
+      "endFrame": 425,
+      "startSec": 11.063,
+      "endSec": 14.155
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "sterling",
-      "text": "Surrender your academy insignia, or my armored bailiffs will lock you in chains!",
-      "startFrame": 445,
-      "endFrame": 564,
-      "startSec": 14.824,
-      "endSec": 18.803
+      "speaker": "lyra",
+      "text": "Wait! Kael was in the computer lab helping me finish our engineering project!",
+      "startFrame": 429,
+      "endFrame": 527,
+      "startSec": 14.315,
+      "endSec": 17.568
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "kael",
-      "text": "Chains? You should have read subsection four of the Imperial Charter, Judge.",
-      "startFrame": 569,
-      "endFrame": 662,
-      "startSec": 18.963,
-      "endSec": 22.076
+      "speaker": "rex",
+      "text": "Quiet, Lyra! Only a master locksmith could spin that heavy titanium dial!",
+      "startFrame": 532,
+      "endFrame": 640,
+      "startSec": 17.728,
+      "endSec": 21.348
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "speaker": "sterling",
-      "text": "Silence! No academy student outranks the High Magistrate of the Central Tribunal!",
-      "startFrame": 667,
-      "endFrame": 788,
-      "startSec": 22.236,
-      "endSec": 26.283
+      "speaker": "vance",
+      "text": "March into my office right now, Kael, before I call the sheriff!",
+      "startFrame": 645,
+      "endFrame": 738,
+      "startSec": 21.508,
+      "endSec": 24.605
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "lyra",
-      "text": "His armored bailiffs are sealing the heavy brass exit doors right now!",
-      "startFrame": 793,
-      "endFrame": 884,
-      "startSec": 26.443,
-      "endSec": 29.479
+      "speaker": "kael",
+      "text": "Lead the way, Principal. Let us see who really cracked the safe.",
+      "startFrame": 743,
+      "endFrame": 822,
+      "startSec": 24.765,
+      "endSec": 27.409
     },
     {
       "id": "beat_9",
-      "scene": "escalation",
-      "speaker": "sterling",
-      "text": "Hand over the contraband! A common prodigy has no right to celestial relics!",
-      "startFrame": 889,
-      "endFrame": 1010,
-      "startSec": 29.639,
-      "endSec": 33.659
+      "scene": "interrogation",
+      "speaker": "vance",
+      "text": "Sit down, Kael. Rex's father donated that titanium safe to protect this school.",
+      "startFrame": 827,
+      "endFrame": 957,
+      "startSec": 27.569,
+      "endSec": 31.901
     },
     {
       "id": "beat_10",
-      "scene": "escalation",
-      "speaker": "kael",
-      "text": "I unlatched my reinforced silver briefcase directly in the center aisle.",
-      "startFrame": 1015,
-      "endFrame": 1113,
-      "startSec": 33.819,
-      "endSec": 37.097
+      "scene": "interrogation",
+      "speaker": "rex",
+      "text": "Admit it, Kael. You picked the lock and stuffed the envelopes in your bag.",
+      "startFrame": 962,
+      "endFrame": 1048,
+      "startSec": 32.061,
+      "endSec": 34.95
     },
     {
       "id": "beat_11",
-      "scene": "escalation",
-      "speaker": "sterling",
-      "text": "What is that glowing apparatus? That toy cannot override my municipal seal!",
-      "startFrame": 1118,
-      "endFrame": 1231,
-      "startSec": 37.257,
-      "endSec": 41.045
+      "scene": "interrogation",
+      "speaker": "kael",
+      "text": "That safe has eight motorized deadbolts and a digital keypad, Rex.",
+      "startFrame": 1053,
+      "endFrame": 1149,
+      "startSec": 35.11,
+      "endSec": 38.302
     },
     {
       "id": "beat_12",
-      "scene": "escalation",
+      "scene": "interrogation",
       "speaker": "kael",
-      "text": "This is not an override, Sterling. This is the authentic Chrono Verdict Core.",
-      "startFrame": 1236,
-      "endFrame": 1345,
-      "startSec": 41.205,
-      "endSec": 44.821
+      "text": "You cannot pick that with a paperclip. It requires a personal six-digit pin.",
+      "startFrame": 1154,
+      "endFrame": 1265,
+      "startSec": 38.462,
+      "endSec": 42.156
     },
     {
       "id": "beat_13",
-      "scene": "escalation",
-      "speaker": "lyra",
-      "text": "Woah! Look at the counter-rotating celestial gimbal rings locking into place!",
-      "startFrame": 1349,
-      "endFrame": 1445,
-      "startSec": 44.981,
-      "endSec": 48.177
+      "scene": "interrogation",
+      "speaker": "vance",
+      "text": "Stop stalling, boy! Hand over the master key code right now!",
+      "startFrame": 1269,
+      "endFrame": 1363,
+      "startSec": 42.316,
+      "endSec": 45.443
     },
     {
       "id": "beat_14",
-      "scene": "escalation",
-      "speaker": "sterling",
-      "text": "Guards, seize that unauthorized contraption before it synchronizes!",
-      "startFrame": 1450,
-      "endFrame": 1547,
-      "startSec": 48.337,
-      "endSec": 51.577
+      "scene": "interrogation",
+      "speaker": "lyra",
+      "text": "Principal Vance, look at the security camera logs from midnight.",
+      "startFrame": 1368,
+      "endFrame": 1449,
+      "startSec": 45.603,
+      "endSec": 48.303
     },
     {
       "id": "beat_15",
-      "scene": "escalation",
-      "speaker": "kael",
-      "text": "The core pulsed with blinding gold energy, throwing the bailiffs backward.",
-      "startFrame": 1552,
-      "endFrame": 1650,
-      "startSec": 51.737,
-      "endSec": 55.01
+      "scene": "interrogation",
+      "speaker": "rex",
+      "text": "The hallway camera was cut at eleven! There are no logs, loser!",
+      "startFrame": 1454,
+      "endFrame": 1540,
+      "startSec": 48.463,
+      "endSec": 51.323
     },
     {
       "id": "beat_16",
-      "scene": "escalation",
-      "speaker": "lyra",
-      "text": "The entire courtroom floor is lighting up with celestial judgment runes!",
-      "startFrame": 1655,
-      "endFrame": 1749,
-      "startSec": 55.17,
-      "endSec": 58.306
+      "scene": "turning_point",
+      "speaker": "kael",
+      "text": "The hallway camera was cut, Rex. But who built the titan vault?",
+      "startFrame": 1544,
+      "endFrame": 1629,
+      "startSec": 51.483,
+      "endSec": 54.309
     },
     {
       "id": "beat_17",
-      "scene": "confrontation",
-      "speaker": "sterling",
-      "text": "This is illegal interference! I am the supreme law of this academy district!",
-      "startFrame": 1754,
-      "endFrame": 1867,
-      "startSec": 58.466,
-      "endSec": 62.223
+      "scene": "turning_point",
+      "speaker": "vance",
+      "text": "What does that have to do with fifty thousand stolen dollars?!",
+      "startFrame": 1634,
+      "endFrame": 1711,
+      "startSec": 54.469,
+      "endSec": 57.046
     },
     {
       "id": "beat_18",
-      "scene": "confrontation",
+      "scene": "turning_point",
       "speaker": "kael",
-      "text": "Then explain why the core is projecting your secret encrypted ledger, Sterling.",
-      "startFrame": 1871,
-      "endFrame": 1977,
-      "startSec": 62.383,
-      "endSec": 65.9
+      "text": "I built the safe software for my senior design thesis, Principal.",
+      "startFrame": 1716,
+      "endFrame": 1805,
+      "startSec": 57.206,
+      "endSec": 60.173
     },
     {
       "id": "beat_19",
-      "scene": "confrontation",
-      "speaker": "lyra",
-      "text": "Look at the holographic projection beaming above the magistrate's dais!",
-      "startFrame": 1982,
-      "endFrame": 2071,
-      "startSec": 66.06,
-      "endSec": 69.036
+      "scene": "vault_reveal",
+      "speaker": "rex",
+      "text": "You are bluffing! My dad bought that vault from a private firm!",
+      "startFrame": 1810,
+      "endFrame": 1886,
+      "startSec": 60.333,
+      "endSec": 62.861
     },
     {
       "id": "beat_20",
-      "scene": "confrontation",
-      "speaker": "lyra",
-      "text": "Sterling took fifty million credits from the shadow syndicate to frame Kael!",
-      "startFrame": 2076,
-      "endFrame": 2172,
-      "startSec": 69.196,
-      "endSec": 72.406
+      "scene": "vault_reveal",
+      "speaker": "kael",
+      "text": "Check the serial badge on the vault door. It has my logo on it.",
+      "startFrame": 1891,
+      "endFrame": 1981,
+      "startSec": 63.021,
+      "endSec": 66.029
     },
     {
       "id": "beat_21",
-      "scene": "confrontation",
-      "speaker": "sterling",
-      "text": "Those records are forged lies! Shut that accursed relic down immediately!",
-      "startFrame": 2177,
-      "endFrame": 2289,
-      "startSec": 72.566,
-      "endSec": 76.293
+      "scene": "vault_reveal",
+      "speaker": "vance",
+      "text": "Enough talk! We are opening the vault right now to verify the contents!",
+      "startFrame": 1986,
+      "endFrame": 2082,
+      "startSec": 66.189,
+      "endSec": 69.387
     },
     {
       "id": "beat_22",
-      "scene": "confrontation",
+      "scene": "vault_reveal",
       "speaker": "kael",
-      "text": "The Chrono Core cannot lie. It records every frequency spoken in this hall.",
-      "startFrame": 2294,
-      "endFrame": 2406,
-      "startSec": 76.453,
-      "endSec": 80.196
+      "text": "I tapped three keys on my phone, and the titanium wheel spun open.",
+      "startFrame": 2086,
+      "endFrame": 2181,
+      "startSec": 69.547,
+      "endSec": 72.71
     },
     {
       "id": "beat_23",
-      "scene": "confrontation",
-      "speaker": "sterling",
-      "text": "I will smash that glowing machine into scrap metal with my own hands!",
-      "startFrame": 2411,
-      "endFrame": 2509,
-      "startSec": 80.356,
-      "endSec": 83.621
+      "scene": "vault_reveal",
+      "speaker": "rex",
+      "text": "Wait, no! Do not open that door! The alarm might go off!",
+      "startFrame": 2186,
+      "endFrame": 2265,
+      "startSec": 72.87,
+      "endSec": 75.502
     },
     {
       "id": "beat_24",
-      "scene": "confrontation",
-      "speaker": "kael",
-      "text": "Sterling lunged across his mahogany bench in complete, unhinged panic.",
-      "startFrame": 2513,
-      "endFrame": 2622,
-      "startSec": 83.781,
-      "endSec": 87.388
+      "scene": "vault_reveal",
+      "speaker": "vance",
+      "text": "Good grief! The cash shelves are completely empty!",
+      "startFrame": 2270,
+      "endFrame": 2339,
+      "startSec": 75.662,
+      "endSec": 77.971
     },
     {
       "id": "beat_25",
-      "scene": "climax",
+      "scene": "evidence_climax",
       "speaker": "kael",
-      "text": "I snapped my fingers and triggered the relic's maximum verdict resonance.",
-      "startFrame": 2626,
-      "endFrame": 2726,
-      "startSec": 87.548,
-      "endSec": 90.858
+      "text": "Not completely empty, Principal. Look at the top metal shelf.",
+      "startFrame": 2344,
+      "endFrame": 2427,
+      "startSec": 78.131,
+      "endSec": 80.893
     },
     {
       "id": "beat_26",
-      "scene": "climax",
+      "scene": "evidence_climax",
       "speaker": "lyra",
-      "text": "The golden balance scales are swinging into absolute, divine equilibrium!",
-      "startFrame": 2731,
-      "endFrame": 2831,
-      "startSec": 91.018,
-      "endSec": 94.357
+      "text": "There is a solid gold watch sitting on the velvet tray!",
+      "startFrame": 2432,
+      "endFrame": 2498,
+      "startSec": 81.053,
+      "endSec": 83.251
     },
     {
       "id": "beat_27",
-      "scene": "climax",
-      "speaker": "sterling",
-      "text": "No! My judicial badge is disintegrating into worthless ash!",
-      "startFrame": 2836,
-      "endFrame": 2924,
-      "startSec": 94.517,
-      "endSec": 97.475
+      "scene": "evidence_climax",
+      "speaker": "vance",
+      "text": "That is a custom diamond watch with the initials R. R. engraved on it!",
+      "startFrame": 2502,
+      "endFrame": 2622,
+      "startSec": 83.411,
+      "endSec": 87.41
     },
     {
       "id": "beat_28",
-      "scene": "climax",
-      "speaker": "kael",
-      "text": "The central spire unleashed a soaring beam of celestial justice straight through the roof.",
-      "startFrame": 2929,
-      "endFrame": 3038,
-      "startSec": 97.635,
-      "endSec": 101.265
+      "scene": "evidence_climax",
+      "speaker": "rex",
+      "text": "That is mine! I dropped it when I was... inspecting the hinges!",
+      "startFrame": 2627,
+      "endFrame": 2712,
+      "startSec": 87.57,
+      "endSec": 90.406
     },
     {
       "id": "beat_29",
-      "scene": "climax",
-      "speaker": "lyra",
-      "text": "The High Grand Inquisitor's emblem is manifesting above the tribunal!",
-      "startFrame": 3043,
-      "endFrame": 3138,
-      "startSec": 101.425,
-      "endSec": 104.609
+      "scene": "twist_receipt",
+      "speaker": "kael",
+      "text": "At midnight? While wearing a black ski mask, Rex?",
+      "startFrame": 2717,
+      "endFrame": 2782,
+      "startSec": 90.566,
+      "endSec": 92.736
     },
     {
       "id": "beat_30",
-      "scene": "climax",
-      "speaker": "kael",
-      "text": "The Grand Inquisitor's imperial decree echoed across every speaker in the city.",
-      "startFrame": 3143,
-      "endFrame": 3257,
-      "startSec": 104.769,
-      "endSec": 108.557
+      "scene": "twist_receipt",
+      "speaker": "rex",
+      "text": "You have zero proof I was here at midnight, Kael!",
+      "startFrame": 2787,
+      "endFrame": 2845,
+      "startSec": 92.896,
+      "endSec": 94.843
     },
     {
       "id": "beat_31",
-      "scene": "finale",
-      "speaker": "sterling",
-      "text": "Inquisitor, wait! This student hacked my terminal! Grant me asylum!",
-      "startFrame": 3262,
-      "endFrame": 3355,
-      "startSec": 108.717,
-      "endSec": 111.833
+      "scene": "twist_receipt",
+      "speaker": "lyra",
+      "text": "Actually, the safe has an internal four-K micro lens right above the dial.",
+      "startFrame": 2850,
+      "endFrame": 2955,
+      "startSec": 95.003,
+      "endSec": 98.509
     },
     {
       "id": "beat_32",
-      "scene": "finale",
-      "speaker": "lyra",
-      "text": "Your full confession was broadcast to sixty million citizens across the capital!",
-      "startFrame": 3360,
-      "endFrame": 3462,
-      "startSec": 111.993,
-      "endSec": 115.408
+      "scene": "twist_receipt",
+      "speaker": "kael",
+      "text": "I hit one button, and the smartboard projected the full midnight recording.",
+      "startFrame": 2960,
+      "endFrame": 3061,
+      "startSec": 98.669,
+      "endSec": 102.049
     },
     {
       "id": "beat_33",
       "scene": "finale",
-      "speaker": "sterling",
-      "text": "My prestige, my fortune, my entire empire is completely destroyed!",
-      "startFrame": 3467,
-      "endFrame": 3580,
-      "startSec": 115.568,
-      "endSec": 119.317
+      "speaker": "vance",
+      "text": "Rex! The video shows you stuffing the cash into your designer backpack!",
+      "startFrame": 3066,
+      "endFrame": 3156,
+      "startSec": 102.209,
+      "endSec": 105.212
     },
     {
       "id": "beat_34",
       "scene": "finale",
-      "speaker": "kael",
-      "text": "The Chief Bailiff stepped forward and locked heavy tungsten cuffs on Sterling's wrists.",
-      "startFrame": 3584,
-      "endFrame": 3693,
-      "startSec": 119.477,
-      "endSec": 123.113
+      "speaker": "rex",
+      "text": "No! Vance, my father will pull all funding if you report this!",
+      "startFrame": 3161,
+      "endFrame": 3241,
+      "startSec": 105.372,
+      "endSec": 108.04
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "lyra",
-      "text": "Student Kael, you just dismantled the most corrupt tribunal in academy history.",
-      "startFrame": 3698,
-      "endFrame": 3799,
-      "startSec": 123.273,
-      "endSec": 126.623
+      "speaker": "vance",
+      "text": "Hand over your student badge, Rex! You are suspended for life!",
+      "startFrame": 3246,
+      "endFrame": 3333,
+      "startSec": 108.2,
+      "endSec": 111.099
     },
     {
       "id": "beat_36",
       "scene": "finale",
       "speaker": "kael",
-      "text": "Case dismissed, Sterling. Don't forget to pay your court fees.",
-      "startFrame": 3803,
-      "endFrame": 3884,
-      "startSec": 126.783,
-      "endSec": 129.457
+      "text": "Next time you try to frame me, Rex, make sure I did not build the lock.",
+      "startFrame": 3338,
+      "endFrame": 3429,
+      "startSec": 111.259,
+      "endSec": 114.297
     }
   ],
   "captions": [
     {
-      "text": "Judge Sterling",
+      "text": "Billionaire Rex",
       "startFrame": 6,
-      "endFrame": 28,
+      "endFrame": 30,
       "highlight": false
     },
     {
-      "text": "slammed his",
-      "startFrame": 28,
+      "text": "kicked my",
+      "startFrame": 30,
       "endFrame": 44,
       "highlight": false
     },
     {
-      "text": "gavel and",
+      "text": "locker open,",
       "startFrame": 44,
-      "endFrame": 58,
+      "endFrame": 63,
       "highlight": false
     },
     {
-      "text": "demanded my",
-      "startFrame": 58,
-      "endFrame": 74,
+      "text": "waving fifty",
+      "startFrame": 63,
+      "endFrame": 82,
       "highlight": false
     },
     {
-      "text": "immediate",
-      "startFrame": 74,
-      "endFrame": 89,
+      "text": "grand in",
+      "startFrame": 82,
+      "endFrame": 94,
       "highlight": false
     },
     {
-      "text": "expulsion.",
-      "startFrame": 89,
-      "endFrame": 106,
+      "text": "stolen cash.",
+      "startFrame": 94,
+      "endFrame": 113,
       "highlight": false
     },
     {
-      "text": "Student Kael,",
-      "startFrame": 111,
-      "endFrame": 129,
+      "text": "Principal",
+      "startFrame": 118,
+      "endFrame": 132,
       "highlight": false
     },
     {
-      "text": "you are",
-      "startFrame": 129,
-      "endFrame": 139,
+      "text": "Vance, look",
+      "startFrame": 132,
+      "endFrame": 147,
       "highlight": false
     },
     {
-      "text": "caught",
-      "startFrame": 139,
-      "endFrame": 148,
-      "highlight": false
-    },
-    {
-      "text": "red-handed",
-      "startFrame": 148,
+      "text": "at this! Kael",
+      "startFrame": 147,
       "endFrame": 163,
       "highlight": false
     },
     {
-      "text": "stealing the",
+      "text": "cracked the",
       "startFrame": 163,
-      "endFrame": 180,
+      "endFrame": 178,
       "highlight": false
     },
     {
-      "text": "sacred Chrono",
-      "startFrame": 180,
-      "endFrame": 199,
+      "text": "school titan",
+      "startFrame": 178,
+      "endFrame": 194,
       "highlight": false
     },
     {
-      "text": "Verdict Core!",
-      "startFrame": 199,
+      "text": "vault last",
+      "startFrame": 194,
+      "endFrame": 208,
+      "highlight": false
+    },
+    {
+      "text": "night!",
+      "startFrame": 208,
       "endFrame": 217,
       "highlight": false
     },
     {
-      "text": "I stood",
+      "text": "Kael! That",
       "startFrame": 222,
-      "endFrame": 232,
+      "endFrame": 237,
       "highlight": false
     },
     {
-      "text": "in the center",
-      "startFrame": 232,
-      "endFrame": 249,
+      "text": "safe held",
+      "startFrame": 237,
+      "endFrame": 250,
       "highlight": false
     },
     {
-      "text": "of the grand",
-      "startFrame": 249,
-      "endFrame": 265,
+      "text": "the entire senior",
+      "startFrame": 250,
+      "endFrame": 275,
       "highlight": false
     },
     {
-      "text": "municipal",
-      "startFrame": 265,
-      "endFrame": 279,
+      "text": "scholarship",
+      "startFrame": 275,
+      "endFrame": 294,
       "highlight": false
     },
     {
-      "text": "courtroom,",
-      "startFrame": 279,
-      "endFrame": 295,
+      "text": "fund! You",
+      "startFrame": 294,
+      "endFrame": 307,
+      "highlight": false
+    },
+    {
+      "text": "are expelled!",
+      "startFrame": 307,
+      "endFrame": 327,
+      "highlight": false
+    },
+    {
+      "text": "I stood",
+      "startFrame": 332,
+      "endFrame": 342,
+      "highlight": false
+    },
+    {
+      "text": "by my",
+      "startFrame": 342,
+      "endFrame": 349,
+      "highlight": false
+    },
+    {
+      "text": "locker with",
+      "startFrame": 349,
+      "endFrame": 366,
+      "highlight": false
+    },
+    {
+      "text": "my arms crossed,",
+      "startFrame": 366,
+      "endFrame": 389,
       "highlight": false
     },
     {
       "text": "completely",
-      "startFrame": 295,
-      "endFrame": 311,
+      "startFrame": 389,
+      "endFrame": 406,
       "highlight": false
     },
     {
       "text": "unbothered.",
-      "startFrame": 311,
-      "endFrame": 329,
+      "startFrame": 406,
+      "endFrame": 425,
       "highlight": false
     },
     {
-      "text": "Kael, look",
-      "startFrame": 333,
-      "endFrame": 348,
+      "text": "Wait! Kael",
+      "startFrame": 429,
+      "endFrame": 443,
       "highlight": false
     },
     {
-      "text": "at the judicial",
-      "startFrame": 348,
-      "endFrame": 369,
+      "text": "was in the",
+      "startFrame": 443,
+      "endFrame": 455,
       "highlight": false
     },
     {
-      "text": "bench! Sterling",
-      "startFrame": 369,
-      "endFrame": 392,
+      "text": "computer lab",
+      "startFrame": 455,
+      "endFrame": 471,
       "highlight": false
     },
     {
-      "text": "forged sixty",
-      "startFrame": 392,
-      "endFrame": 409,
+      "text": "helping me",
+      "startFrame": 471,
+      "endFrame": 485,
       "highlight": false
     },
     {
-      "text": "counts of",
-      "startFrame": 409,
-      "endFrame": 422,
-      "highlight": false
-    },
-    {
-      "text": "contraband!",
-      "startFrame": 422,
-      "endFrame": 440,
-      "highlight": false
-    },
-    {
-      "text": "Surrender your",
-      "startFrame": 445,
-      "endFrame": 468,
-      "highlight": false
-    },
-    {
-      "text": "academy",
-      "startFrame": 468,
-      "endFrame": 480,
-      "highlight": false
-    },
-    {
-      "text": "insignia, or",
-      "startFrame": 480,
+      "text": "finish our",
+      "startFrame": 485,
       "endFrame": 499,
       "highlight": false
     },
     {
-      "text": "my armored",
+      "text": "engineering",
       "startFrame": 499,
       "endFrame": 515,
       "highlight": false
     },
     {
-      "text": "bailiffs will",
+      "text": "project!",
       "startFrame": 515,
-      "endFrame": 536,
+      "endFrame": 527,
       "highlight": false
     },
     {
-      "text": "lock you",
-      "startFrame": 536,
-      "endFrame": 548,
+      "text": "Quiet, Lyra!",
+      "startFrame": 532,
+      "endFrame": 551,
       "highlight": false
     },
     {
-      "text": "in chains!",
-      "startFrame": 548,
-      "endFrame": 564,
+      "text": "Only a",
+      "startFrame": 551,
+      "endFrame": 560,
       "highlight": false
     },
     {
-      "text": "Chains? You",
-      "startFrame": 569,
-      "endFrame": 583,
+      "text": "master",
+      "startFrame": 560,
+      "endFrame": 570,
       "highlight": false
     },
     {
-      "text": "should have",
-      "startFrame": 583,
-      "endFrame": 598,
+      "text": "locksmith could",
+      "startFrame": 570,
+      "endFrame": 595,
       "highlight": false
     },
     {
-      "text": "read subsection",
-      "startFrame": 598,
-      "endFrame": 618,
+      "text": "spin that",
+      "startFrame": 595,
+      "endFrame": 609,
       "highlight": false
     },
     {
-      "text": "four of",
-      "startFrame": 618,
-      "endFrame": 626,
+      "text": "heavy titanium",
+      "startFrame": 609,
+      "endFrame": 632,
       "highlight": false
     },
     {
-      "text": "the Imperial",
-      "startFrame": 626,
-      "endFrame": 642,
+      "text": "dial!",
+      "startFrame": 632,
+      "endFrame": 640,
       "highlight": false
     },
     {
-      "text": "Charter, Judge.",
-      "startFrame": 642,
-      "endFrame": 662,
+      "text": "March into",
+      "startFrame": 645,
+      "endFrame": 661,
       "highlight": false
     },
     {
-      "text": "Silence! No",
-      "startFrame": 667,
+      "text": "my office right",
+      "startFrame": 661,
       "endFrame": 684,
       "highlight": false
     },
     {
-      "text": "academy student",
+      "text": "now, Kael,",
       "startFrame": 684,
-      "endFrame": 709,
+      "endFrame": 700,
       "highlight": false
     },
     {
-      "text": "outranks the",
-      "startFrame": 709,
-      "endFrame": 728,
+      "text": "before I",
+      "startFrame": 700,
+      "endFrame": 712,
       "highlight": false
     },
     {
-      "text": "High Magistrate",
-      "startFrame": 728,
-      "endFrame": 752,
+      "text": "call the",
+      "startFrame": 712,
+      "endFrame": 724,
       "highlight": false
     },
     {
-      "text": "of the Central",
-      "startFrame": 752,
-      "endFrame": 773,
+      "text": "sheriff!",
+      "startFrame": 724,
+      "endFrame": 738,
       "highlight": false
     },
     {
-      "text": "Tribunal!",
-      "startFrame": 773,
-      "endFrame": 788,
+      "text": "Lead the",
+      "startFrame": 743,
+      "endFrame": 753,
       "highlight": false
     },
     {
-      "text": "His armored",
-      "startFrame": 793,
-      "endFrame": 809,
+      "text": "way, Principal.",
+      "startFrame": 753,
+      "endFrame": 774,
       "highlight": false
     },
     {
-      "text": "bailiffs are",
-      "startFrame": 809,
-      "endFrame": 826,
+      "text": "Let us",
+      "startFrame": 774,
+      "endFrame": 782,
       "highlight": false
     },
     {
-      "text": "sealing the",
-      "startFrame": 826,
-      "endFrame": 841,
+      "text": "see who",
+      "startFrame": 782,
+      "endFrame": 791,
       "highlight": false
     },
     {
-      "text": "heavy brass",
-      "startFrame": 841,
-      "endFrame": 857,
+      "text": "really cracked",
+      "startFrame": 791,
+      "endFrame": 810,
       "highlight": false
     },
     {
-      "text": "exit doors",
-      "startFrame": 857,
-      "endFrame": 870,
+      "text": "the safe.",
+      "startFrame": 810,
+      "endFrame": 822,
       "highlight": false
     },
     {
-      "text": "right now!",
-      "startFrame": 870,
-      "endFrame": 884,
+      "text": "Sit down,",
+      "startFrame": 827,
+      "endFrame": 843,
       "highlight": false
     },
     {
-      "text": "Hand over",
-      "startFrame": 889,
-      "endFrame": 904,
+      "text": "Kael. Rex's",
+      "startFrame": 843,
+      "endFrame": 862,
       "highlight": false
     },
     {
-      "text": "the contraband! A",
-      "startFrame": 904,
-      "endFrame": 933,
+      "text": "father donated",
+      "startFrame": 862,
+      "endFrame": 887,
       "highlight": false
     },
     {
-      "text": "common prodigy",
-      "startFrame": 933,
+      "text": "that titanium",
+      "startFrame": 887,
+      "endFrame": 910,
+      "highlight": false
+    },
+    {
+      "text": "safe to",
+      "startFrame": 910,
+      "endFrame": 922,
+      "highlight": false
+    },
+    {
+      "text": "protect this",
+      "startFrame": 922,
+      "endFrame": 943,
+      "highlight": false
+    },
+    {
+      "text": "school.",
+      "startFrame": 943,
       "endFrame": 957,
       "highlight": false
     },
     {
-      "text": "has no",
-      "startFrame": 957,
-      "endFrame": 966,
+      "text": "Admit it,",
+      "startFrame": 962,
+      "endFrame": 973,
       "highlight": false
     },
     {
-      "text": "right to",
-      "startFrame": 966,
-      "endFrame": 980,
+      "text": "Kael. You",
+      "startFrame": 973,
+      "endFrame": 985,
       "highlight": false
     },
     {
-      "text": "celestial",
-      "startFrame": 980,
+      "text": "picked the",
+      "startFrame": 985,
       "endFrame": 997,
       "highlight": false
     },
     {
-      "text": "relics!",
+      "text": "lock and",
       "startFrame": 997,
-      "endFrame": 1010,
+      "endFrame": 1007,
       "highlight": false
     },
     {
-      "text": "I unlatched",
-      "startFrame": 1015,
-      "endFrame": 1030,
+      "text": "stuffed the",
+      "startFrame": 1007,
+      "endFrame": 1022,
       "highlight": false
     },
     {
-      "text": "my reinforced",
-      "startFrame": 1030,
-      "endFrame": 1049,
+      "text": "envelopes in",
+      "startFrame": 1022,
+      "endFrame": 1037,
       "highlight": false
     },
     {
-      "text": "silver",
-      "startFrame": 1049,
-      "endFrame": 1059,
+      "text": "your bag.",
+      "startFrame": 1037,
+      "endFrame": 1048,
       "highlight": false
     },
     {
-      "text": "briefcase",
-      "startFrame": 1059,
-      "endFrame": 1073,
+      "text": "That safe",
+      "startFrame": 1053,
+      "endFrame": 1067,
       "highlight": false
     },
     {
-      "text": "directly in",
-      "startFrame": 1073,
-      "endFrame": 1089,
+      "text": "has eight",
+      "startFrame": 1067,
+      "endFrame": 1081,
       "highlight": false
     },
     {
-      "text": "the center aisle.",
-      "startFrame": 1089,
-      "endFrame": 1113,
+      "text": "motorized",
+      "startFrame": 1081,
+      "endFrame": 1096,
       "highlight": false
     },
     {
-      "text": "What is",
-      "startFrame": 1118,
-      "endFrame": 1128,
+      "text": "deadbolts and",
+      "startFrame": 1096,
+      "endFrame": 1117,
       "highlight": false
     },
     {
-      "text": "that glowing",
-      "startFrame": 1128,
-      "endFrame": 1148,
+      "text": "a digital keypad,",
+      "startFrame": 1117,
+      "endFrame": 1142,
       "highlight": false
     },
     {
-      "text": "apparatus? That",
-      "startFrame": 1148,
-      "endFrame": 1173,
+      "text": "Rex.",
+      "startFrame": 1142,
+      "endFrame": 1149,
       "highlight": false
     },
     {
-      "text": "toy cannot",
-      "startFrame": 1173,
-      "endFrame": 1189,
+      "text": "You cannot",
+      "startFrame": 1154,
+      "endFrame": 1169,
       "highlight": false
     },
     {
-      "text": "override my",
-      "startFrame": 1189,
-      "endFrame": 1206,
+      "text": "pick that",
+      "startFrame": 1169,
+      "endFrame": 1183,
       "highlight": false
     },
     {
-      "text": "municipal seal!",
-      "startFrame": 1206,
-      "endFrame": 1231,
+      "text": "with a",
+      "startFrame": 1183,
+      "endFrame": 1192,
       "highlight": false
     },
     {
-      "text": "This is",
-      "startFrame": 1236,
-      "endFrame": 1246,
+      "text": "paperclip. It",
+      "startFrame": 1192,
+      "endFrame": 1213,
       "highlight": false
     },
     {
-      "text": "not an override,",
-      "startFrame": 1246,
-      "endFrame": 1270,
+      "text": "requires a",
+      "startFrame": 1213,
+      "endFrame": 1228,
       "highlight": false
     },
     {
-      "text": "Sterling. This",
-      "startFrame": 1270,
-      "endFrame": 1291,
+      "text": "personal",
+      "startFrame": 1228,
+      "endFrame": 1242,
       "highlight": false
     },
     {
-      "text": "is the authentic",
-      "startFrame": 1291,
-      "endFrame": 1315,
+      "text": "six-digit pin.",
+      "startFrame": 1242,
+      "endFrame": 1265,
       "highlight": false
     },
     {
-      "text": "Chrono Verdict",
-      "startFrame": 1315,
-      "endFrame": 1336,
+      "text": "Stop stalling,",
+      "startFrame": 1269,
+      "endFrame": 1294,
       "highlight": false
     },
     {
-      "text": "Core.",
-      "startFrame": 1336,
-      "endFrame": 1345,
+      "text": "boy! Hand",
+      "startFrame": 1294,
+      "endFrame": 1309,
       "highlight": false
     },
     {
-      "text": "Woah! Look",
-      "startFrame": 1349,
-      "endFrame": 1362,
+      "text": "over the",
+      "startFrame": 1309,
+      "endFrame": 1322,
       "highlight": false
     },
     {
-      "text": "at the",
-      "startFrame": 1362,
-      "endFrame": 1369,
+      "text": "master key",
+      "startFrame": 1322,
+      "endFrame": 1339,
       "highlight": false
     },
     {
-      "text": "counter-rotating",
-      "startFrame": 1369,
-      "endFrame": 1392,
+      "text": "code right",
+      "startFrame": 1339,
+      "endFrame": 1356,
       "highlight": false
     },
     {
-      "text": "celestial",
-      "startFrame": 1392,
-      "endFrame": 1405,
+      "text": "now!",
+      "startFrame": 1356,
+      "endFrame": 1363,
       "highlight": false
     },
     {
-      "text": "gimbal rings",
-      "startFrame": 1405,
-      "endFrame": 1421,
+      "text": "Principal",
+      "startFrame": 1368,
+      "endFrame": 1381,
       "highlight": false
     },
     {
-      "text": "locking into",
-      "startFrame": 1421,
-      "endFrame": 1437,
+      "text": "Vance, look",
+      "startFrame": 1381,
+      "endFrame": 1396,
       "highlight": false
     },
     {
-      "text": "place!",
-      "startFrame": 1437,
-      "endFrame": 1445,
+      "text": "at the security",
+      "startFrame": 1396,
+      "endFrame": 1415,
       "highlight": false
     },
     {
-      "text": "Guards, seize",
-      "startFrame": 1450,
+      "text": "camera logs",
+      "startFrame": 1415,
+      "endFrame": 1430,
+      "highlight": false
+    },
+    {
+      "text": "from midnight.",
+      "startFrame": 1430,
+      "endFrame": 1449,
+      "highlight": false
+    },
+    {
+      "text": "The hallway",
+      "startFrame": 1454,
       "endFrame": 1470,
       "highlight": false
     },
     {
-      "text": "that",
+      "text": "camera was",
       "startFrame": 1470,
-      "endFrame": 1476,
+      "endFrame": 1485,
       "highlight": false
     },
     {
-      "text": "unauthorized",
-      "startFrame": 1476,
-      "endFrame": 1495,
+      "text": "cut at",
+      "startFrame": 1485,
+      "endFrame": 1493,
       "highlight": false
     },
     {
-      "text": "contraption",
-      "startFrame": 1495,
+      "text": "eleven! There",
+      "startFrame": 1493,
       "endFrame": 1513,
       "highlight": false
     },
     {
-      "text": "before it",
+      "text": "are no logs,",
       "startFrame": 1513,
-      "endFrame": 1526,
+      "endFrame": 1530,
       "highlight": false
     },
     {
-      "text": "synchronizes!",
-      "startFrame": 1526,
-      "endFrame": 1547,
+      "text": "loser!",
+      "startFrame": 1530,
+      "endFrame": 1540,
       "highlight": false
     },
     {
-      "text": "The core pulsed",
-      "startFrame": 1552,
-      "endFrame": 1572,
+      "text": "The hallway",
+      "startFrame": 1544,
+      "endFrame": 1561,
       "highlight": false
     },
     {
-      "text": "with blinding",
-      "startFrame": 1572,
-      "endFrame": 1590,
+      "text": "camera was",
+      "startFrame": 1561,
+      "endFrame": 1575,
       "highlight": false
     },
     {
-      "text": "gold energy,",
-      "startFrame": 1590,
-      "endFrame": 1607,
+      "text": "cut, Rex.",
+      "startFrame": 1575,
+      "endFrame": 1589,
       "highlight": false
     },
     {
-      "text": "throwing the",
-      "startFrame": 1607,
-      "endFrame": 1624,
+      "text": "But who built",
+      "startFrame": 1589,
+      "endFrame": 1606,
       "highlight": false
     },
     {
-      "text": "bailiffs",
-      "startFrame": 1624,
-      "endFrame": 1636,
+      "text": "the titan vault?",
+      "startFrame": 1606,
+      "endFrame": 1629,
       "highlight": false
     },
     {
-      "text": "backward.",
-      "startFrame": 1636,
-      "endFrame": 1650,
+      "text": "What does",
+      "startFrame": 1634,
+      "endFrame": 1646,
       "highlight": false
     },
     {
-      "text": "The entire",
-      "startFrame": 1655,
-      "endFrame": 1669,
+      "text": "that have",
+      "startFrame": 1646,
+      "endFrame": 1658,
       "highlight": false
     },
     {
-      "text": "courtroom floor",
-      "startFrame": 1669,
-      "endFrame": 1690,
+      "text": "to do with",
+      "startFrame": 1658,
+      "endFrame": 1670,
       "highlight": false
     },
     {
-      "text": "is lighting up",
-      "startFrame": 1690,
-      "endFrame": 1708,
+      "text": "fifty thousand",
+      "startFrame": 1670,
+      "endFrame": 1689,
       "highlight": false
     },
     {
-      "text": "with celestial",
-      "startFrame": 1708,
-      "endFrame": 1728,
+      "text": "stolen",
+      "startFrame": 1689,
+      "endFrame": 1698,
       "highlight": false
     },
     {
-      "text": "judgment runes!",
-      "startFrame": 1728,
-      "endFrame": 1749,
+      "text": "dollars?!",
+      "startFrame": 1698,
+      "endFrame": 1711,
       "highlight": false
     },
     {
-      "text": "This is",
-      "startFrame": 1754,
-      "endFrame": 1765,
+      "text": "I built",
+      "startFrame": 1716,
+      "endFrame": 1726,
       "highlight": false
     },
     {
-      "text": "illegal",
-      "startFrame": 1765,
-      "endFrame": 1777,
+      "text": "the safe software",
+      "startFrame": 1726,
+      "endFrame": 1750,
       "highlight": false
     },
     {
-      "text": "interference! I",
-      "startFrame": 1777,
-      "endFrame": 1802,
+      "text": "for my senior",
+      "startFrame": 1750,
+      "endFrame": 1768,
       "highlight": false
     },
     {
-      "text": "am the",
-      "startFrame": 1802,
-      "endFrame": 1810,
+      "text": "design thesis,",
+      "startFrame": 1768,
+      "endFrame": 1789,
       "highlight": false
     },
     {
-      "text": "supreme law",
+      "text": "Principal.",
+      "startFrame": 1789,
+      "endFrame": 1805,
+      "highlight": false
+    },
+    {
+      "text": "You are",
       "startFrame": 1810,
-      "endFrame": 1828,
+      "endFrame": 1819,
       "highlight": false
     },
     {
-      "text": "of this academy",
-      "startFrame": 1828,
-      "endFrame": 1851,
+      "text": "bluffing! My",
+      "startFrame": 1819,
+      "endFrame": 1835,
       "highlight": false
     },
     {
-      "text": "district!",
-      "startFrame": 1851,
-      "endFrame": 1867,
+      "text": "dad bought",
+      "startFrame": 1835,
+      "endFrame": 1848,
       "highlight": false
     },
     {
-      "text": "Then explain",
-      "startFrame": 1871,
-      "endFrame": 1889,
+      "text": "that vault",
+      "startFrame": 1848,
+      "endFrame": 1861,
       "highlight": false
     },
     {
-      "text": "why the",
-      "startFrame": 1889,
-      "endFrame": 1898,
+      "text": "from a",
+      "startFrame": 1861,
+      "endFrame": 1868,
       "highlight": false
     },
     {
-      "text": "core is",
-      "startFrame": 1898,
-      "endFrame": 1907,
+      "text": "private firm!",
+      "startFrame": 1868,
+      "endFrame": 1886,
       "highlight": false
     },
     {
-      "text": "projecting your",
-      "startFrame": 1907,
-      "endFrame": 1929,
+      "text": "Check the",
+      "startFrame": 1891,
+      "endFrame": 1905,
       "highlight": false
     },
     {
-      "text": "secret",
-      "startFrame": 1929,
-      "endFrame": 1938,
+      "text": "serial badge",
+      "startFrame": 1905,
+      "endFrame": 1925,
       "highlight": false
     },
     {
-      "text": "encrypted",
-      "startFrame": 1938,
-      "endFrame": 1952,
+      "text": "on the vault",
+      "startFrame": 1925,
+      "endFrame": 1943,
       "highlight": false
     },
     {
-      "text": "ledger,",
-      "startFrame": 1952,
-      "endFrame": 1963,
+      "text": "door. It",
+      "startFrame": 1943,
+      "endFrame": 1956,
       "highlight": false
     },
     {
-      "text": "Sterling.",
-      "startFrame": 1963,
-      "endFrame": 1977,
+      "text": "has my",
+      "startFrame": 1956,
+      "endFrame": 1965,
       "highlight": false
     },
     {
-      "text": "Look at",
-      "startFrame": 1982,
-      "endFrame": 1990,
+      "text": "logo on",
+      "startFrame": 1965,
+      "endFrame": 1975,
       "highlight": false
     },
     {
-      "text": "the holographic",
-      "startFrame": 1990,
-      "endFrame": 2011,
+      "text": "it.",
+      "startFrame": 1975,
+      "endFrame": 1981,
       "highlight": false
     },
     {
-      "text": "projection",
-      "startFrame": 2011,
-      "endFrame": 2025,
+      "text": "Enough talk!",
+      "startFrame": 1986,
+      "endFrame": 2004,
       "highlight": false
     },
     {
-      "text": "beaming above",
-      "startFrame": 2025,
-      "endFrame": 2042,
+      "text": "We are",
+      "startFrame": 2004,
+      "endFrame": 2012,
       "highlight": false
     },
     {
-      "text": "the",
-      "startFrame": 2042,
-      "endFrame": 2047,
+      "text": "opening the",
+      "startFrame": 2012,
+      "endFrame": 2028,
       "highlight": false
     },
     {
-      "text": "magistrate's",
-      "startFrame": 2047,
-      "endFrame": 2064,
+      "text": "vault right",
+      "startFrame": 2028,
+      "endFrame": 2044,
       "highlight": false
     },
     {
-      "text": "dais!",
-      "startFrame": 2064,
-      "endFrame": 2071,
+      "text": "now to",
+      "startFrame": 2044,
+      "endFrame": 2052,
       "highlight": false
     },
     {
-      "text": "Sterling took",
-      "startFrame": 2076,
-      "endFrame": 2094,
+      "text": "verify the",
+      "startFrame": 2052,
+      "endFrame": 2067,
       "highlight": false
     },
     {
-      "text": "fifty million",
-      "startFrame": 2094,
-      "endFrame": 2111,
+      "text": "contents!",
+      "startFrame": 2067,
+      "endFrame": 2082,
       "highlight": false
     },
     {
-      "text": "credits from",
-      "startFrame": 2111,
-      "endFrame": 2128,
+      "text": "I tapped",
+      "startFrame": 2086,
+      "endFrame": 2099,
       "highlight": false
     },
     {
-      "text": "the shadow",
-      "startFrame": 2128,
-      "endFrame": 2141,
+      "text": "three keys",
+      "startFrame": 2099,
+      "endFrame": 2115,
       "highlight": false
     },
     {
-      "text": "syndicate to",
-      "startFrame": 2141,
+      "text": "on my phone,",
+      "startFrame": 2115,
+      "endFrame": 2132,
+      "highlight": false
+    },
+    {
+      "text": "and the titanium",
+      "startFrame": 2132,
       "endFrame": 2157,
       "highlight": false
     },
     {
-      "text": "frame Kael!",
+      "text": "wheel spun",
       "startFrame": 2157,
-      "endFrame": 2172,
+      "endFrame": 2173,
       "highlight": false
     },
     {
-      "text": "Those records",
-      "startFrame": 2177,
-      "endFrame": 2198,
+      "text": "open.",
+      "startFrame": 2173,
+      "endFrame": 2181,
       "highlight": false
     },
     {
-      "text": "are forged lies!",
-      "startFrame": 2198,
+      "text": "Wait, no!",
+      "startFrame": 2186,
+      "endFrame": 2200,
+      "highlight": false
+    },
+    {
+      "text": "Do not",
+      "startFrame": 2200,
+      "endFrame": 2209,
+      "highlight": false
+    },
+    {
+      "text": "open that",
+      "startFrame": 2209,
       "endFrame": 2223,
       "highlight": false
     },
     {
-      "text": "Shut that",
+      "text": "door! The",
       "startFrame": 2223,
       "endFrame": 2237,
       "highlight": false
     },
     {
-      "text": "accursed relic",
+      "text": "alarm might",
       "startFrame": 2237,
-      "endFrame": 2260,
+      "endFrame": 2255,
       "highlight": false
     },
     {
-      "text": "down",
-      "startFrame": 2260,
-      "endFrame": 2267,
+      "text": "go off!",
+      "startFrame": 2255,
+      "endFrame": 2265,
       "highlight": false
     },
     {
-      "text": "immediately!",
-      "startFrame": 2267,
-      "endFrame": 2289,
+      "text": "Good grief!",
+      "startFrame": 2270,
+      "endFrame": 2286,
       "highlight": false
     },
     {
-      "text": "The Chrono Core",
-      "startFrame": 2294,
-      "endFrame": 2317,
+      "text": "The cash shelves",
+      "startFrame": 2286,
+      "endFrame": 2309,
       "highlight": false
     },
     {
-      "text": "cannot lie.",
-      "startFrame": 2317,
-      "endFrame": 2335,
+      "text": "are completely",
+      "startFrame": 2309,
+      "endFrame": 2329,
       "highlight": false
     },
     {
-      "text": "It records",
-      "startFrame": 2335,
-      "endFrame": 2351,
+      "text": "empty!",
+      "startFrame": 2329,
+      "endFrame": 2339,
       "highlight": false
     },
     {
-      "text": "every frequency",
-      "startFrame": 2351,
-      "endFrame": 2376,
+      "text": "Not completely",
+      "startFrame": 2344,
+      "endFrame": 2365,
       "highlight": false
     },
     {
-      "text": "spoken in",
-      "startFrame": 2376,
-      "endFrame": 2390,
+      "text": "empty,",
+      "startFrame": 2365,
+      "endFrame": 2374,
       "highlight": false
     },
     {
-      "text": "this hall.",
-      "startFrame": 2390,
-      "endFrame": 2406,
+      "text": "Principal. Look",
+      "startFrame": 2374,
+      "endFrame": 2397,
       "highlight": false
     },
     {
-      "text": "I will",
-      "startFrame": 2411,
-      "endFrame": 2419,
+      "text": "at the top",
+      "startFrame": 2397,
+      "endFrame": 2409,
       "highlight": false
     },
     {
-      "text": "smash that",
-      "startFrame": 2419,
-      "endFrame": 2435,
+      "text": "metal shelf.",
+      "startFrame": 2409,
+      "endFrame": 2427,
       "highlight": false
     },
     {
-      "text": "glowing machine",
-      "startFrame": 2435,
-      "endFrame": 2459,
+      "text": "There is",
+      "startFrame": 2432,
+      "endFrame": 2442,
       "highlight": false
     },
     {
-      "text": "into scrap",
-      "startFrame": 2459,
+      "text": "a solid gold",
+      "startFrame": 2442,
+      "endFrame": 2457,
+      "highlight": false
+    },
+    {
+      "text": "watch sitting",
+      "startFrame": 2457,
       "endFrame": 2474,
       "highlight": false
     },
     {
-      "text": "metal with",
+      "text": "on the velvet",
       "startFrame": 2474,
       "endFrame": 2490,
       "highlight": false
     },
     {
-      "text": "my own hands!",
+      "text": "tray!",
       "startFrame": 2490,
-      "endFrame": 2509,
+      "endFrame": 2498,
       "highlight": false
     },
     {
-      "text": "Sterling lunged",
-      "startFrame": 2513,
-      "endFrame": 2538,
+      "text": "That is",
+      "startFrame": 2502,
+      "endFrame": 2515,
       "highlight": false
     },
     {
-      "text": "across his",
-      "startFrame": 2538,
-      "endFrame": 2554,
+      "text": "a custom diamond",
+      "startFrame": 2515,
+      "endFrame": 2544,
       "highlight": false
     },
     {
-      "text": "mahogany bench",
-      "startFrame": 2554,
-      "endFrame": 2577,
+      "text": "watch with",
+      "startFrame": 2544,
+      "endFrame": 2563,
       "highlight": false
     },
     {
-      "text": "in complete,",
-      "startFrame": 2577,
-      "endFrame": 2597,
+      "text": "the initials R.",
+      "startFrame": 2563,
+      "endFrame": 2591,
       "highlight": false
     },
     {
-      "text": "unhinged panic.",
-      "startFrame": 2597,
+      "text": "R. engraved",
+      "startFrame": 2591,
+      "endFrame": 2612,
+      "highlight": false
+    },
+    {
+      "text": "on it!",
+      "startFrame": 2612,
       "endFrame": 2622,
       "highlight": false
     },
     {
-      "text": "I snapped",
-      "startFrame": 2626,
-      "endFrame": 2639,
+      "text": "That is",
+      "startFrame": 2627,
+      "endFrame": 2637,
       "highlight": false
     },
     {
-      "text": "my fingers and",
-      "startFrame": 2639,
-      "endFrame": 2658,
+      "text": "mine! I",
+      "startFrame": 2637,
+      "endFrame": 2647,
       "highlight": false
     },
     {
-      "text": "triggered the",
-      "startFrame": 2658,
-      "endFrame": 2677,
+      "text": "dropped it",
+      "startFrame": 2647,
+      "endFrame": 2661,
       "highlight": false
     },
     {
-      "text": "relic's maximum",
-      "startFrame": 2677,
-      "endFrame": 2699,
+      "text": "when I",
+      "startFrame": 2661,
+      "endFrame": 2670,
       "highlight": false
     },
     {
-      "text": "verdict",
-      "startFrame": 2699,
-      "endFrame": 2710,
+      "text": "was...",
+      "startFrame": 2670,
+      "endFrame": 2679,
       "highlight": false
     },
     {
-      "text": "resonance.",
-      "startFrame": 2710,
-      "endFrame": 2726,
+      "text": "inspecting the",
+      "startFrame": 2679,
+      "endFrame": 2701,
       "highlight": false
     },
     {
-      "text": "The golden",
-      "startFrame": 2731,
-      "endFrame": 2745,
+      "text": "hinges!",
+      "startFrame": 2701,
+      "endFrame": 2712,
       "highlight": false
     },
     {
-      "text": "balance scales",
-      "startFrame": 2745,
-      "endFrame": 2765,
+      "text": "At midnight?",
+      "startFrame": 2717,
+      "endFrame": 2734,
       "highlight": false
     },
     {
-      "text": "are swinging into",
-      "startFrame": 2765,
-      "endFrame": 2788,
+      "text": "While wearing",
+      "startFrame": 2734,
+      "endFrame": 2754,
       "highlight": false
     },
     {
-      "text": "absolute,",
-      "startFrame": 2788,
-      "endFrame": 2803,
+      "text": "a black ski",
+      "startFrame": 2754,
+      "endFrame": 2768,
       "highlight": false
     },
     {
-      "text": "divine",
-      "startFrame": 2803,
-      "endFrame": 2812,
+      "text": "mask, Rex?",
+      "startFrame": 2768,
+      "endFrame": 2782,
       "highlight": false
     },
     {
-      "text": "equilibrium!",
-      "startFrame": 2812,
-      "endFrame": 2831,
+      "text": "You have",
+      "startFrame": 2787,
+      "endFrame": 2797,
       "highlight": false
     },
     {
-      "text": "No! My",
-      "startFrame": 2836,
-      "endFrame": 2844,
+      "text": "zero proof",
+      "startFrame": 2797,
+      "endFrame": 2810,
       "highlight": false
     },
     {
-      "text": "judicial badge",
-      "startFrame": 2844,
-      "endFrame": 2867,
+      "text": "I was",
+      "startFrame": 2810,
+      "endFrame": 2816,
       "highlight": false
     },
     {
-      "text": "is",
-      "startFrame": 2867,
+      "text": "here at",
+      "startFrame": 2816,
+      "endFrame": 2825,
+      "highlight": false
+    },
+    {
+      "text": "midnight, Kael!",
+      "startFrame": 2825,
+      "endFrame": 2845,
+      "highlight": false
+    },
+    {
+      "text": "Actually, the",
+      "startFrame": 2850,
       "endFrame": 2870,
       "highlight": false
     },
     {
-      "text": "disintegrating",
+      "text": "safe has",
       "startFrame": 2870,
-      "endFrame": 2895,
+      "endFrame": 2882,
       "highlight": false
     },
     {
-      "text": "into worthless",
-      "startFrame": 2895,
-      "endFrame": 2917,
+      "text": "an internal",
+      "startFrame": 2882,
+      "endFrame": 2899,
       "highlight": false
     },
     {
-      "text": "ash!",
-      "startFrame": 2917,
-      "endFrame": 2924,
+      "text": "four-K micro",
+      "startFrame": 2899,
+      "endFrame": 2918,
       "highlight": false
     },
     {
-      "text": "The central spire",
-      "startFrame": 2929,
-      "endFrame": 2950,
-      "highlight": false
-    },
-    {
-      "text": "unleashed a",
-      "startFrame": 2950,
-      "endFrame": 2964,
-      "highlight": false
-    },
-    {
-      "text": "soaring beam",
-      "startFrame": 2964,
-      "endFrame": 2980,
-      "highlight": false
-    },
-    {
-      "text": "of celestial",
-      "startFrame": 2980,
-      "endFrame": 2996,
-      "highlight": false
-    },
-    {
-      "text": "justice",
-      "startFrame": 2996,
-      "endFrame": 3005,
-      "highlight": false
-    },
-    {
-      "text": "straight",
-      "startFrame": 3005,
-      "endFrame": 3017,
-      "highlight": false
-    },
-    {
-      "text": "through the",
-      "startFrame": 3017,
-      "endFrame": 3031,
-      "highlight": false
-    },
-    {
-      "text": "roof.",
-      "startFrame": 3031,
-      "endFrame": 3038,
-      "highlight": false
-    },
-    {
-      "text": "The High Grand",
-      "startFrame": 3043,
-      "endFrame": 3062,
-      "highlight": false
-    },
-    {
-      "text": "Inquisitor's",
-      "startFrame": 3062,
-      "endFrame": 3081,
-      "highlight": false
-    },
-    {
-      "text": "emblem is",
-      "startFrame": 3081,
-      "endFrame": 3094,
-      "highlight": false
-    },
-    {
-      "text": "manifesting",
-      "startFrame": 3094,
-      "endFrame": 3111,
+      "text": "lens right",
+      "startFrame": 2918,
+      "endFrame": 2933,
       "highlight": false
     },
     {
       "text": "above the",
-      "startFrame": 3111,
-      "endFrame": 3124,
+      "startFrame": 2933,
+      "endFrame": 2947,
       "highlight": false
     },
     {
-      "text": "tribunal!",
-      "startFrame": 3124,
-      "endFrame": 3138,
+      "text": "dial.",
+      "startFrame": 2947,
+      "endFrame": 2955,
       "highlight": false
     },
     {
-      "text": "The Grand",
+      "text": "I hit",
+      "startFrame": 2960,
+      "endFrame": 2966,
+      "highlight": false
+    },
+    {
+      "text": "one button,",
+      "startFrame": 2966,
+      "endFrame": 2982,
+      "highlight": false
+    },
+    {
+      "text": "and the",
+      "startFrame": 2982,
+      "endFrame": 2992,
+      "highlight": false
+    },
+    {
+      "text": "smartboard",
+      "startFrame": 2992,
+      "endFrame": 3008,
+      "highlight": false
+    },
+    {
+      "text": "projected the",
+      "startFrame": 3008,
+      "endFrame": 3027,
+      "highlight": false
+    },
+    {
+      "text": "full midnight",
+      "startFrame": 3027,
+      "endFrame": 3046,
+      "highlight": false
+    },
+    {
+      "text": "recording.",
+      "startFrame": 3046,
+      "endFrame": 3061,
+      "highlight": false
+    },
+    {
+      "text": "Rex! The",
+      "startFrame": 3066,
+      "endFrame": 3077,
+      "highlight": false
+    },
+    {
+      "text": "video shows",
+      "startFrame": 3077,
+      "endFrame": 3092,
+      "highlight": false
+    },
+    {
+      "text": "you stuffing",
+      "startFrame": 3092,
+      "endFrame": 3108,
+      "highlight": false
+    },
+    {
+      "text": "the cash into",
+      "startFrame": 3108,
+      "endFrame": 3125,
+      "highlight": false
+    },
+    {
+      "text": "your designer",
+      "startFrame": 3125,
+      "endFrame": 3143,
+      "highlight": false
+    },
+    {
+      "text": "backpack!",
       "startFrame": 3143,
       "endFrame": 3156,
       "highlight": false
     },
     {
-      "text": "Inquisitor's",
-      "startFrame": 3156,
-      "endFrame": 3176,
+      "text": "No! Vance,",
+      "startFrame": 3161,
+      "endFrame": 3175,
       "highlight": false
     },
     {
-      "text": "imperial decree",
-      "startFrame": 3176,
-      "endFrame": 3200,
+      "text": "my father will",
+      "startFrame": 3175,
+      "endFrame": 3194,
       "highlight": false
     },
     {
-      "text": "echoed across",
-      "startFrame": 3200,
-      "endFrame": 3220,
+      "text": "pull all",
+      "startFrame": 3194,
+      "endFrame": 3205,
       "highlight": false
     },
     {
-      "text": "every speaker",
-      "startFrame": 3220,
-      "endFrame": 3240,
+      "text": "funding if",
+      "startFrame": 3205,
+      "endFrame": 3219,
       "highlight": false
     },
     {
-      "text": "in the city.",
-      "startFrame": 3240,
-      "endFrame": 3257,
+      "text": "you report",
+      "startFrame": 3219,
+      "endFrame": 3233,
       "highlight": false
     },
     {
-      "text": "Inquisitor,",
-      "startFrame": 3262,
-      "endFrame": 3279,
+      "text": "this!",
+      "startFrame": 3233,
+      "endFrame": 3241,
       "highlight": false
     },
     {
-      "text": "wait! This",
-      "startFrame": 3279,
-      "endFrame": 3294,
+      "text": "Hand over",
+      "startFrame": 3246,
+      "endFrame": 3259,
       "highlight": false
     },
     {
-      "text": "student hacked",
-      "startFrame": 3294,
-      "endFrame": 3315,
+      "text": "your student",
+      "startFrame": 3259,
+      "endFrame": 3278,
       "highlight": false
     },
     {
-      "text": "my terminal!",
-      "startFrame": 3315,
-      "endFrame": 3332,
+      "text": "badge, Rex!",
+      "startFrame": 3278,
+      "endFrame": 3295,
       "highlight": false
     },
     {
-      "text": "Grant me",
-      "startFrame": 3332,
-      "endFrame": 3344,
+      "text": "You are",
+      "startFrame": 3295,
+      "endFrame": 3305,
       "highlight": false
     },
     {
-      "text": "asylum!",
-      "startFrame": 3344,
-      "endFrame": 3355,
+      "text": "suspended for",
+      "startFrame": 3305,
+      "endFrame": 3325,
       "highlight": false
     },
     {
-      "text": "Your full",
-      "startFrame": 3360,
-      "endFrame": 3372,
+      "text": "life!",
+      "startFrame": 3325,
+      "endFrame": 3333,
       "highlight": false
     },
     {
-      "text": "confession was",
-      "startFrame": 3372,
-      "endFrame": 3391,
+      "text": "Next time",
+      "startFrame": 3338,
+      "endFrame": 3351,
       "highlight": false
     },
     {
-      "text": "broadcast to",
-      "startFrame": 3391,
-      "endFrame": 3407,
+      "text": "you try",
+      "startFrame": 3351,
+      "endFrame": 3361,
       "highlight": false
     },
     {
-      "text": "sixty million",
-      "startFrame": 3407,
-      "endFrame": 3425,
+      "text": "to frame me,",
+      "startFrame": 3361,
+      "endFrame": 3377,
       "highlight": false
     },
     {
-      "text": "citizens across",
-      "startFrame": 3425,
-      "endFrame": 3446,
+      "text": "Rex, make",
+      "startFrame": 3377,
+      "endFrame": 3390,
       "highlight": false
     },
     {
-      "text": "the capital!",
-      "startFrame": 3446,
-      "endFrame": 3462,
+      "text": "sure I",
+      "startFrame": 3390,
+      "endFrame": 3398,
       "highlight": false
     },
     {
-      "text": "My prestige, my",
-      "startFrame": 3467,
-      "endFrame": 3493,
+      "text": "did not",
+      "startFrame": 3398,
+      "endFrame": 3408,
       "highlight": false
     },
     {
-      "text": "fortune, my",
-      "startFrame": 3493,
-      "endFrame": 3512,
+      "text": "build the",
+      "startFrame": 3408,
+      "endFrame": 3421,
       "highlight": false
     },
     {
-      "text": "entire empire",
-      "startFrame": 3512,
-      "endFrame": 3536,
-      "highlight": false
-    },
-    {
-      "text": "is completely",
-      "startFrame": 3536,
-      "endFrame": 3560,
-      "highlight": false
-    },
-    {
-      "text": "destroyed!",
-      "startFrame": 3560,
-      "endFrame": 3580,
-      "highlight": false
-    },
-    {
-      "text": "The Chief Bailiff",
-      "startFrame": 3584,
-      "endFrame": 3606,
-      "highlight": false
-    },
-    {
-      "text": "stepped forward",
-      "startFrame": 3606,
-      "endFrame": 3626,
-      "highlight": false
-    },
-    {
-      "text": "and locked heavy",
-      "startFrame": 3626,
-      "endFrame": 3647,
-      "highlight": false
-    },
-    {
-      "text": "tungsten cuffs",
-      "startFrame": 3647,
-      "endFrame": 3666,
-      "highlight": false
-    },
-    {
-      "text": "on Sterling's",
-      "startFrame": 3666,
-      "endFrame": 3683,
-      "highlight": false
-    },
-    {
-      "text": "wrists.",
-      "startFrame": 3683,
-      "endFrame": 3693,
-      "highlight": false
-    },
-    {
-      "text": "Student Kael,",
-      "startFrame": 3698,
-      "endFrame": 3716,
-      "highlight": false
-    },
-    {
-      "text": "you just",
-      "startFrame": 3716,
-      "endFrame": 3726,
-      "highlight": false
-    },
-    {
-      "text": "dismantled the",
-      "startFrame": 3726,
-      "endFrame": 3745,
-      "highlight": false
-    },
-    {
-      "text": "most corrupt",
-      "startFrame": 3745,
-      "endFrame": 3762,
-      "highlight": false
-    },
-    {
-      "text": "tribunal in",
-      "startFrame": 3762,
-      "endFrame": 3777,
-      "highlight": false
-    },
-    {
-      "text": "academy",
-      "startFrame": 3777,
-      "endFrame": 3787,
-      "highlight": false
-    },
-    {
-      "text": "history.",
-      "startFrame": 3787,
-      "endFrame": 3799,
-      "highlight": false
-    },
-    {
-      "text": "Case dismissed,",
-      "startFrame": 3803,
-      "endFrame": 3825,
-      "highlight": false
-    },
-    {
-      "text": "Sterling. Don't",
-      "startFrame": 3825,
-      "endFrame": 3846,
-      "highlight": false
-    },
-    {
-      "text": "forget to",
-      "startFrame": 3846,
-      "endFrame": 3858,
-      "highlight": false
-    },
-    {
-      "text": "pay your",
-      "startFrame": 3858,
-      "endFrame": 3869,
-      "highlight": false
-    },
-    {
-      "text": "court fees.",
-      "startFrame": 3869,
-      "endFrame": 3884,
+      "text": "lock.",
+      "startFrame": 3421,
+      "endFrame": 3429,
       "highlight": false
     }
   ]
