@@ -312,29 +312,33 @@ def generate_vault_storyboard():
                 l_face = "woah" if beat_num == 26 else "bigSmile"
 
             actors = {
-                "kael": {"pos": [0.8, 0.02, 0.0], "rotY": 1.1, "pose": k_pose, "face": k_face},
+                "kael": {"pos": [1.0, 0.02, -0.2], "rotY": 0.1 if beat_num == 36 else 0.9, "pose": k_pose, "face": k_face},
                 "rex": {"pos": [-1.8, 0.02, 0.8], "rotY": 0.65, "pose": r_pose, "face": r_face},
                 "vance": {"pos": [0.0, 0.02, -2.8], "rotY": 0.2, "pose": v_pose, "face": v_face},
                 "lyra": {"pos": [-3.8, 0.02, 2.6], "rotY": 0.5, "pose": l_pose, "face": l_face}
             }
 
-            # Camera for Vault Act (100% CLEAR OF CHAIRS & WALLS)
+            # Camera for Vault Act (100% CLEAR OF CHAIRS, WALLS, AND OPEN DOOR)
             if beat_num in [22, 24, 25]:
-                # Hero setpiece reveal: 3/4 medium-wide framing the Titan Vault Safe door opening and Kael
-                cam_start = {"pos": [0.2, 2.05, 3.2], "lookAt": [2.5, 1.75, 0.2], "fov": 46}
-                cam_end = {"pos": [0.3, 2.02, 2.8], "lookAt": [2.5, 1.75, 0.2], "fov": 45}
+                # Hero setpiece reveal: 3/4 medium-wide framing the open Titan Vault Safe and Kael
+                cam_start = {"pos": [0.6, 2.1, 3.0], "lookAt": [3.2, 1.8, -0.6], "fov": 45}
+                cam_end = {"pos": [0.8, 2.05, 2.6], "lookAt": [3.2, 1.8, -0.6], "fov": 44}
             elif beat_num in [26, 27]:
                 # Close evidence reveal on the velvet tray / watch inside open vault
-                cam_start = {"pos": [1.6, 2.35, 1.6], "lookAt": [2.4, 2.45, 0.2], "fov": 40}
-                cam_end = {"pos": [1.7, 2.32, 1.3], "lookAt": [2.4, 2.45, 0.2], "fov": 39}
+                cam_start = {"pos": [2.2, 2.35, 1.4], "lookAt": [3.1, 2.45, -0.6], "fov": 38}
+                cam_end = {"pos": [2.3, 2.32, 1.1], "lookAt": [3.1, 2.45, -0.6], "fov": 37}
             elif beat_num in [32, 33]:
                 # Smartboard projection reveal (looking across office)
                 cam_start = {"pos": [-0.4, 2.1, 2.8], "lookAt": [0.0, 2.4, -4.3], "fov": 48}
                 cam_end = {"pos": [-0.2, 2.05, 2.4], "lookAt": [0.0, 2.4, -4.3], "fov": 47}
+            elif beat_num == 36:
+                # Finale mic drop: Kael in hero stance with floating triumph embers
+                cam_start = {"pos": [1.0, 1.85, 2.6], "lookAt": [1.0, 1.65, -0.2], "fov": 42}
+                cam_end = {"pos": [1.0, 1.82, 2.2], "lookAt": [1.0, 1.65, -0.2], "fov": 41}
             elif spk == "kael":
                 # Active speaker cut: Kael in command beside safe
-                cam_start = {"pos": [0.6, 1.85, 2.6], "lookAt": [0.8, 1.65, 0.0], "fov": 43}
-                cam_end = {"pos": [0.7, 1.82, 2.2], "lookAt": [0.8, 1.65, 0.0], "fov": 42}
+                cam_start = {"pos": [0.8, 1.85, 2.6], "lookAt": [1.0, 1.65, -0.2], "fov": 42}
+                cam_end = {"pos": [0.9, 1.82, 2.2], "lookAt": [1.0, 1.65, -0.2], "fov": 41}
             elif spk == "rex":
                 # Active speaker cut: Terrified Rex caught red-handed
                 cam_start = {"pos": [-1.6, 1.85, 3.6], "lookAt": [-1.8, 1.65, 0.8], "fov": 43}
@@ -363,8 +367,8 @@ def generate_vault_storyboard():
             # Unlocked from Beat 22 onwards
             beat_props.append({
                 "type": "titan_vault_safe",
-                "position": [2.5, 0.02, 0.2],
-                "rotation": [0, -0.5, 0],
+                "position": [3.2, 0.02, -0.6],
+                "rotation": [0, -0.4, 0],
                 "scale": 1.05,
                 "label": "open" if beat_num >= 22 else "#38bdf8"
             })

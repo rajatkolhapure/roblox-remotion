@@ -202,8 +202,8 @@ export const TitanVaultSafe: React.FC<TitanVaultSafeProps> = ({
         )}
       </group>
 
-      {/* Dual Left Hinges (Anchored to casing at x = -1.04) */}
-      <group position={[-1.04, 0, 0.91]}>
+      {/* Dual Right Hinges (Anchored to casing at x = +1.04) */}
+      <group position={[1.04, 0, 0.91]}>
         <mesh geometry={hingeGeom} position={[0, 2.65, 0]} castShadow>
           <meshStandardMaterial color="#1e293b" roughness={0.25} metalness={0.9} />
         </mesh>
@@ -212,11 +212,11 @@ export const TitanVaultSafe: React.FC<TitanVaultSafeProps> = ({
         </mesh>
       </group>
 
-      {/* Heavy Left-Hinged Vault Door */}
-      {/* Pivot point at x = -1.04, z = 0.91 */}
-      <group position={[-1.04, 0, 0.91]} rotation={[0, doorAngle, 0]}>
-        {/* Door body center is offset to x = +1.04 from pivot */}
-        <group position={[1.04, 1.76, 0]}>
+      {/* Heavy Right-Hinged Vault Door */}
+      {/* Pivot point at x = +1.04, z = 0.91, opens flush towards the right (+X) */}
+      <group position={[1.04, 0, 0.91]} rotation={[0, unlocked ? 1.55 : 0, 0]}>
+        {/* Door body center is offset to x = -1.04 from pivot */}
+        <group position={[-1.04, 1.76, 0]}>
           <mesh geometry={doorGeom} castShadow receiveShadow>
             <NoiseMaterial kind="metal" color="#1e293b" roughness={0.28} metalness={0.86} bumpScale={0.07} />
           </mesh>
@@ -235,13 +235,13 @@ export const TitanVaultSafe: React.FC<TitanVaultSafeProps> = ({
             </React.Fragment>
           ))}
 
-          {/* Right Locking Pins (extended from door right edge when closed/unlocked) */}
+          {/* Left Locking Pins (extended from door left edge when closed/unlocked) */}
           {[-0.8, -0.2, 0.4, 0.9].map((by, bi) => (
             <mesh
               key={bi}
               geometry={boltGeom}
-              position={[1.06, by, 0]}
-              rotation={[0, 0, Math.PI / 2]}
+              position={[-1.06, by, 0]}
+              rotation={[0, 0, -Math.PI / 2]}
               castShadow
             >
               <meshStandardMaterial color="#cbd5e1" metalness={0.98} roughness={0.15} />
