@@ -395,10 +395,10 @@ const BG_SLOTS_BY_LOCATION: Record<
     {pos: [3.8, 0.08, -8.8], rotY: -0.25, pose: 'wave', face: 'closedSmile'},
   ],
   CafeteriaInterior: [
-    {pos: [-4.2, 0.0, -6.8], rotY: 0.45, pose: 'talk', face: 'happy'},
-    {pos: [4.2, 0.0, -6.8], rotY: -0.45, pose: 'crossedArms', face: 'neutral'},
-    {pos: [-7.6, 0.0, -6.8], rotY: 0.3, pose: 'idle', face: 'ohMy'},
-    {pos: [7.6, 0.0, -6.8], rotY: -0.3, pose: 'wave', face: 'closedSmile'},
+    {pos: [-5.8, 0.0, -1.6], rotY: 0.35, pose: 'talk', face: 'happy'},
+    {pos: [5.8, 0.0, -1.6], rotY: -0.35, pose: 'crossedArms', face: 'neutral'},
+    {pos: [-5.8, 0.0, 4.4], rotY: 0.55, pose: 'idle', face: 'ohMy'},
+    {pos: [5.8, 0.0, 4.4], rotY: -0.55, pose: 'wave', face: 'closedSmile'},
   ],
   SinTowerStreet: [
     {pos: [-6.4, 0.02, -2.0], rotY: 0.5, pose: 'crossedArms', face: 'neutral'},
