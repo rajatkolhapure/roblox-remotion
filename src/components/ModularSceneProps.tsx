@@ -25,6 +25,8 @@ import {ChronoVerdictRelic} from './ChronoVerdictRelic';
 import {TitanVaultSafe} from './TitanVaultSafe';
 import {GrandJukeboxVault} from './GrandJukeboxVault';
 import {TitanPantryVault} from './TitanPantryVault';
+import {TitaniumLaserCage} from './TitaniumLaserCage';
+import {SkylineBeaconTower} from './SkylineBeaconTower';
 
 export type HeroModularPropType =
   | 'haystack_mountain'
@@ -41,7 +43,9 @@ export type HeroModularPropType =
   | 'chrono_verdict_core'
   | 'titan_vault_safe'
   | 'grand_jukebox_vault'
-  | 'titan_pantry_vault';
+  | 'titan_pantry_vault'
+  | 'titanium_laser_cage'
+  | 'skyline_beacon_tower';
 
 export type ModularPropType =
   | StoryPropType
@@ -97,6 +101,8 @@ export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
   'titan_vault_safe',
   'grand_jukebox_vault',
   'titan_pantry_vault',
+  'titanium_laser_cage',
+  'skyline_beacon_tower',
 ];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
@@ -767,6 +773,30 @@ const renderHeroModularProp = (
           coreColor={spec.color || '#334155'}
           glowColor={spec.label || '#facc15'}
           unlocked={spec.label === 'unlocked' || spec.label === 'open' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 19)}
+        />
+      );
+    case 'titanium_laser_cage':
+      return (
+        <TitaniumLaserCage
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          cageColor={spec.color || '#1e293b'}
+          laserColor={spec.label || '#ef4444'}
+          unlocked={spec.label === 'unlocked' || spec.label === 'open' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 31)}
+        />
+      );
+    case 'skyline_beacon_tower':
+      return (
+        <SkylineBeaconTower
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          coreColor={spec.color || '#0f172a'}
+          glowColor={spec.label || '#38bdf8'}
+          active={spec.label === 'active' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 22)}
         />
       );
     default:

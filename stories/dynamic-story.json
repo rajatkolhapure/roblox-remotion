@@ -1,7 +1,7 @@
 {
-  "title": "Billionaire Damon Bought The Cafeteria But Forgot The Founder Vault",
+  "title": "Bully Jax Stole My Golden Drone Until The Rooftop Beacon Fired",
   "captionStyle": "classic_pop",
-  "timeOfDay": "day",
+  "timeOfDay": "sunset",
   "voiceStyle": "am_adam_helium",
   "storyTone": "dramatic_twist",
   "cameraStyle": "dynamic",
@@ -9,288 +9,288 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "damon",
-      "text": "Rich kid Damon bought every cafeteria table to kick us out.",
+      "speaker": "leo",
+      "text": "Bully Jax snatched my golden drone and slammed the laser cage.",
       "sfx": "boom",
-      "pitchBoost": 1.05
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "damon",
-      "text": "He slammed a diamond card on table one and grinned.",
+      "speaker": "jax",
+      "text": "Nobody beats me in the city rooftop championship, loser!",
       "sfx": "thud",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "damon",
-      "text": "Pack your lunchbox, Cole! Seating is fifty dollars a seat today!",
+      "speaker": "jax",
+      "text": "Your shiny gold drone is locked behind ten thousand volts!",
       "sfx": "warn_beep",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_4",
       "scene": "hook",
-      "speaker": "cole",
-      "text": "I pulled out a cold soda and smiled without moving an inch.",
+      "speaker": "leo",
+      "text": "I folded my arms and chuckled at his heavy steel padlock.",
       "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "maya",
-      "text": "Damon, you cannot charge students fifty dollars just to sit down!",
+      "speaker": "rhea",
+      "text": "Jax, you cannot just lock Leo's drone before the final race!",
       "sfx": "pop",
       "pitchBoost": 1.07
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "damon",
-      "text": "Watch me, Maya! I signed a private dining lease with the school board!",
+      "speaker": "jax",
+      "text": "Watch me, Rhea! The tournament rulebook says whoever holds the cage wins!",
       "sfx": "warn_beep",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "speaker": "marco",
-      "text": "Damon, my kitchen serves every kid! You cannot block the line!",
-      "sfx": "thud",
-      "pitchBoost": 0.96
-    },
-    {
-      "id": "beat_8",
-      "scene": "escalation",
-      "speaker": "damon",
-      "text": "Keep talking, Marco, and I will buy your kitchen and fire you too!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_9",
-      "scene": "escalation",
-      "speaker": "cole",
-      "text": "I took a slow sip and pointed at the wall behind the counter.",
-      "sfx": "scan",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_10",
-      "scene": "escalation",
-      "speaker": "cole",
-      "text": "You bought forty plastic chairs, Damon. But you never checked the wall.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_11",
-      "scene": "escalation",
-      "speaker": "damon",
-      "text": "What wall? It is just an old rusty metal plate from fifty years ago!",
-      "sfx": "pop",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_12",
-      "scene": "escalation",
-      "speaker": "maya",
-      "text": "Wait, Cole, is that what your grandfather left in your locker?",
-      "sfx": "chime",
-      "pitchBoost": 1.07
-    },
-    {
-      "id": "beat_13",
-      "scene": "vault_confrontation",
-      "speaker": "cole",
-      "text": "I walked past Damon's velvet rope and reached into my pocket.",
+      "speaker": "leo",
+      "text": "You forgot to read paragraph three of that exact rulebook, Jax.",
       "sfx": "tick",
       "pitchBoost": 1.02
     },
     {
+      "id": "beat_8",
+      "scene": "escalation",
+      "speaker": "jax",
+      "text": "Stop bluffing! Hand over your controller or leave my rooftop right now!",
+      "sfx": "thud",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "beat_9",
+      "scene": "confrontation",
+      "speaker": "officer",
+      "text": "What is all this shouting by the skyline terrace edge?",
+      "sfx": "gavel",
+      "pitchBoost": 0.95
+    },
+    {
+      "id": "beat_10",
+      "scene": "confrontation",
+      "speaker": "jax",
+      "text": "Officer, Leo brought an illegal drone to steal my championship trophy!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "beat_11",
+      "scene": "confrontation",
+      "speaker": "rhea",
+      "text": "That is a total lie! Jax grabbed Leo's drone straight off the launch pad!",
+      "sfx": "pop",
+      "pitchBoost": 1.07
+    },
+    {
+      "id": "beat_12",
+      "scene": "confrontation",
+      "speaker": "leo",
+      "text": "Look closely at the drone inside that steel cage, Officer.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "beat_13",
+      "scene": "investigation",
+      "speaker": "officer",
+      "text": "Wait a second. Why is the gold paint peeling off the wings?",
+      "sfx": "scan",
+      "pitchBoost": 0.95
+    },
+    {
       "id": "beat_14",
-      "scene": "vault_confrontation",
-      "speaker": "damon",
-      "text": "Security! Grab him! He is trespassing in my private VIP zone!",
-      "sfx": "alarm",
+      "scene": "investigation",
+      "speaker": "jax",
+      "text": "It is just scratched from flying fast! It is real gold, I swear!",
+      "sfx": "warn_beep",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_15",
-      "scene": "vault_confrontation",
-      "speaker": "cole",
-      "text": "I pulled out an antique brass key stamped with the Oakwood seal.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_16",
-      "scene": "vault_confrontation",
-      "speaker": "marco",
-      "text": "No way! That is the master key to the nineteen seventy-four vault!",
-      "sfx": "boom",
-      "pitchBoost": 0.96
-    },
-    {
-      "id": "beat_17",
-      "scene": "vault_confrontation",
-      "speaker": "damon",
-      "text": "That key is a toy! You cannot open school property without a permit!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_18",
-      "scene": "vault_confrontation",
-      "speaker": "cole",
-      "text": "I slid the heavy key into the lock and turned it twice to the right.",
+      "scene": "investigation",
+      "speaker": "leo",
+      "text": "That is a fifty dollar plastic toy from the dollar store downstairs.",
       "sfx": "thud",
       "pitchBoost": 1.02
     },
     {
-      "id": "beat_19",
-      "scene": "vault_confrontation",
-      "speaker": "cole",
-      "text": "The steel wall groaned as eight heavy locking bolts snapped back.",
-      "sfx": "boom",
+      "id": "beat_16",
+      "scene": "midpoint_twist",
+      "speaker": "jax",
+      "text": "You are lying! I took this directly out of your gear backpack!",
+      "sfx": "thud",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "beat_17",
+      "scene": "midpoint_twist",
+      "speaker": "leo",
+      "text": "I left that cheap decoy on top of my bag because I knew you would steal it.",
+      "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
-      "id": "beat_20",
-      "scene": "vault_unveiling",
-      "speaker": "maya",
-      "text": "Look at that! The entire back wall is sliding open into a hidden room!",
-      "sfx": "chime",
+      "id": "beat_18",
+      "scene": "midpoint_twist",
+      "speaker": "rhea",
+      "text": "Jax fell for the bait live in front of thirty thousand stream viewers!",
+      "sfx": "pop",
       "pitchBoost": 1.07
     },
     {
-      "id": "beat_21",
-      "scene": "vault_unveiling",
-      "speaker": "damon",
-      "text": "Stop! Close that door! Whatever is inside belongs to my family lease!",
+      "id": "beat_19",
+      "scene": "midpoint_twist",
+      "speaker": "jax",
+      "text": "Shut that camera off right now, Rhea! Turn it off!",
       "sfx": "warn_beep",
       "pitchBoost": 1.05
     },
     {
-      "id": "beat_22",
-      "scene": "vault_unveiling",
-      "speaker": "cole",
-      "text": "Golden lights flickered on, revealing fresh gourmet food and hot pizza.",
+      "id": "beat_20",
+      "scene": "reveal_setup",
+      "speaker": "officer",
+      "text": "If that toy is a decoy, Leo, where is your actual championship drone?",
+      "sfx": "scan",
+      "pitchBoost": 0.95
+    },
+    {
+      "id": "beat_21",
+      "scene": "reveal_setup",
+      "speaker": "leo",
+      "text": "I pressed the green button on my pocket key fob and pointed up.",
       "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
+      "id": "beat_22",
+      "scene": "tower_reveal",
+      "speaker": "jax",
+      "text": "Why is the broadcast tower on top of the terrace starting to glow?",
+      "sfx": "alarm",
+      "pitchBoost": 1.05
+    },
+    {
       "id": "beat_23",
-      "scene": "vault_unveiling",
-      "speaker": "marco",
-      "text": "The founder pantry! It has the original wood-fired ovens and fresh supplies!",
-      "sfx": "boom",
-      "pitchBoost": 0.96
+      "scene": "tower_reveal",
+      "speaker": "rhea",
+      "text": "Look at the beacon platform! The giant tower doors are sliding open!",
+      "sfx": "pop",
+      "pitchBoost": 1.07
     },
     {
       "id": "beat_24",
-      "scene": "vault_unveiling",
-      "speaker": "cole",
-      "text": "And right in the center sat a solid brass pedestal with a framed deed.",
+      "scene": "tower_reveal",
+      "speaker": "leo",
+      "text": "My real twin-prop gold champion drone was docked in the rooftop charger all along.",
       "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_25",
-      "scene": "vault_unveiling",
-      "speaker": "maya",
-      "text": "Cole, read the signature! What does the original charter say?",
-      "sfx": "pop",
-      "pitchBoost": 1.07
+      "scene": "tower_reveal",
+      "speaker": "officer",
+      "text": "Look at those golden wings! It is registered directly with the city flight board!",
+      "sfx": "gavel",
+      "pitchBoost": 0.95
     },
     {
       "id": "beat_26",
-      "scene": "vault_unveiling",
-      "speaker": "cole",
-      "text": "Oakwood Cafeteria is public property forever. Private sales are strictly illegal.",
-      "sfx": "scan",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_27",
-      "scene": "broadcast_reversal",
-      "speaker": "damon",
-      "text": "That paper is fifty years old! My lawyer drafted a brand new contract!",
-      "sfx": "warn_beep",
+      "scene": "climax_threat",
+      "speaker": "jax",
+      "text": "I will smash that tower into pieces with my metal bat!",
+      "sfx": "thud",
       "pitchBoost": 1.05
     },
     {
-      "id": "beat_28",
-      "scene": "broadcast_reversal",
-      "speaker": "cole",
-      "text": "I pressed the red broadcast button on the vault intercom panel.",
+      "id": "beat_27",
+      "scene": "climax_threat",
+      "speaker": "leo",
+      "text": "Go ahead and touch the metal frame, Jax. See what happens.",
       "sfx": "tick",
       "pitchBoost": 1.02
     },
     {
-      "id": "beat_29",
-      "scene": "broadcast_reversal",
-      "speaker": "damon",
-      "text": "Wait! Do not touch that microphone! Turn that speaker off right now!",
+      "id": "beat_28",
+      "scene": "alarm_trigger",
+      "speaker": "rhea",
+      "text": "The rooftop siren just tripped and the security floodlights kicked in!",
       "sfx": "siren_short",
+      "pitchBoost": 1.07
+    },
+    {
+      "id": "beat_29",
+      "scene": "alarm_trigger",
+      "speaker": "jax",
+      "text": "No! Turn off the stadium speakers! Everyone on the street can hear this!",
+      "sfx": "warn_beep",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_30",
       "scene": "broadcast_reversal",
-      "speaker": "cole",
-      "text": "Damon's leaked phone call started blasting through every cafeteria speaker.",
+      "speaker": "leo",
+      "text": "Every single rooftop speaker is broadcasting your confession right now.",
       "sfx": "scan",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_31",
       "scene": "broadcast_reversal",
-      "speaker": "marco",
-      "text": "He admitted to forging the principal's signature on the fake lease!",
-      "sfx": "thud",
-      "pitchBoost": 0.96
+      "speaker": "officer",
+      "text": "Jax, you are disqualified from the tournament for theft and tampering!",
+      "sfx": "gavel",
+      "pitchBoost": 0.95
     },
     {
       "id": "beat_32",
       "scene": "broadcast_reversal",
-      "speaker": "damon",
-      "text": "That audio is fake! Someone generated that with an app!",
-      "sfx": "warn_beep",
+      "speaker": "jax",
+      "text": "Leo, please! Tell the officer it was just a harmless prank!",
+      "sfx": "cuffs",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_33",
       "scene": "finale",
-      "speaker": "maya",
-      "text": "The school resource officer just walked through the front double doors!",
-      "sfx": "siren_full",
-      "pitchBoost": 1.07
-    },
-    {
-      "id": "beat_34",
-      "scene": "finale",
-      "speaker": "damon",
-      "text": "Cole, please! I will wire you ten thousand dollars to delete that file!",
-      "sfx": "cuffs",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_35",
-      "scene": "finale",
-      "speaker": "cole",
-      "text": "Keep your dirty money, Damon. Pack your diamond card and get out.",
+      "speaker": "leo",
+      "text": "Stealing my championship gear is not a prank, Jax. It is a crime.",
       "sfx": "thud",
       "pitchBoost": 1.02
     },
     {
+      "id": "beat_34",
+      "scene": "finale",
+      "speaker": "officer",
+      "text": "Hand over your tournament badge, Jax. You are coming with me to the station.",
+      "sfx": "siren_full",
+      "pitchBoost": 0.95
+    },
+    {
+      "id": "beat_35",
+      "scene": "finale",
+      "speaker": "rhea",
+      "text": "Leo takes the city rooftop crown with a brand new record time!",
+      "sfx": "pop",
+      "pitchBoost": 1.07
+    },
+    {
       "id": "beat_36",
       "scene": "finale",
-      "speaker": "cole",
-      "text": "Free pizza and milkshakes for every single student for the rest of the year!",
+      "speaker": "leo",
+      "text": "Free pizza and rooftop soda for the whole crowd! Let us fly!",
       "sfx": "finale_swell",
       "pitchBoost": 1.02
     }

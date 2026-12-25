@@ -253,5 +253,23 @@
       "human"
     ],
     "title": "Billionaire Damon Bought The Cafeteria But Forgot The Founder Vault"
+  },
+  {
+    "timestamp": "2026-12-25T20:40:00.000Z",
+    "genre": "teen_outsmart",
+    "startLocation": "RooftopSunset_Sunset",
+    "locationsUsed": [
+      "RooftopSunset_Sunset"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "Billionaire_Kid_Rex",
+      "Hero_GreenEye_Ally",
+      "Police_Chief_Stone"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Bully Jax Stole My Golden Drone Until The Rooftop Beacon Fired"
   }
 ]
