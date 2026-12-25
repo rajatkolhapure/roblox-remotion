@@ -170,7 +170,7 @@ def generate_rooftop_storyboard():
     ]
 
     # Map each beat to:
-    # (cam_name, leo_pose, leo_face, jax_pose, jax_face, rhea_pose, rhea_face, officer_pose, officer_face)
+    # (cam_key, leo_pose, leo_face, jax_pose, jax_face, rhea_pose, rhea_face, officer_pose, officer_face)
     beat_configs = [
         # 1: leo speaks hook (wide establishing showing laser cage and characters)
         ("wideEstablishing", "crossedArms", "smug", "point", "smug", "idle", "woah", "idle", "neutral"),
@@ -246,7 +246,7 @@ def generate_rooftop_storyboard():
         ("wideEstablishing", "wave", "bigSmile", "idle", "neutral", "cheer", "bigSmile", "nod", "happy"),
     ]
 
-    shots = []
+    storyboard_beats = []
     for i, t in enumerate(timings):
         cam_key, lp, lf, jp, jf, rp, rf, op, of = beat_configs[i]
         cam = cam_presets[cam_key]
@@ -264,11 +264,13 @@ def generate_rooftop_storyboard():
                 if p["type"] == "titanium_laser_cage":
                     p["label"] = "unlocked"
 
-        shot = {
-            "beatId": t["id"],
-            "sceneId": "RooftopSunset_Sunset",
-            "startFrame": t["startFrame"],
-            "endFrame": t["endFrame"],
+        beat_data = {
+            "id": t["id"],
+            "scene": t.get("scene", "story"),
+            "location": "RooftopSunset_Sunset",
+            "mood": "sunset",
+            "speaker": t["speaker"],
+            "text": t["text"],
             "camera": cam,
             "actors": {
                 "leo": {
@@ -299,19 +301,32 @@ def generate_rooftop_storyboard():
             "backgroundCharacters": background_characters,
             "sceneProps": props
         }
-        shots.append(shot)
+
+        # Add floating embers in finale
+        if i >= 34:
+            beat_data["vfx"] = [
+                {
+                    "type": "floating_embers",
+                    "position": [0, 3.0, -4.5],
+                    "spread": [12, 6, 12],
+                    "count": 60,
+                    "color": "#facc15"
+                }
+            ]
+
+        storyboard_beats.append(beat_data)
 
     storyboard = {
         "version": "1.0",
         "title": "Bully Jax Stole My Golden Drone Until The Rooftop Beacon Fired",
         "captionStyle": "classic_pop",
         "characters": characters,
-        "shots": shots
+        "beats": storyboard_beats
     }
 
     with open('src/data/dynamic-storyboard.json', 'w') as f:
         json.dump(storyboard, f, indent=2)
-    print(f"Generated storyboard with {len(shots)} shots.")
+    print(f"Generated storyboard with {len(storyboard_beats)} beats.")
 
 if __name__ == '__main__':
     generate_rooftop_storyboard()
