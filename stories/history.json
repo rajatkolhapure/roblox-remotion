@@ -235,5 +235,23 @@
       "human"
     ],
     "title": "Billionaire Julian Bought My Diner But Forgot The Jukebox Safe"
+  },
+  {
+    "timestamp": "2026-12-25T03:38:00.000Z",
+    "genre": "school_outsmart",
+    "startLocation": "CafeteriaInterior_Day",
+    "locationsUsed": [
+      "CafeteriaInterior_Day"
+    ],
+    "presetsUsed": [
+      "Hero_GoldEye_Prodigy",
+      "VIP_Heir_Julian",
+      "Hero_GreenEye_Ally",
+      "Head_Chef_Marco"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Billionaire Damon Bought The Cafeteria But Forgot The Founder Vault"
   }
 ]

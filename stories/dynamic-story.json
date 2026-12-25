@@ -1,5 +1,5 @@
 {
-  "title": "Billionaire Julian Bought My Diner But Forgot The Jukebox Safe",
+  "title": "Billionaire Damon Bought The Cafeteria But Forgot The Founder Vault",
   "captionStyle": "classic_pop",
   "timeOfDay": "day",
   "voiceStyle": "am_adam_helium",
@@ -9,288 +9,288 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "julian",
-      "text": "Billionaire Julian bought my family diner just to kick me out.",
+      "speaker": "damon",
+      "text": "Rich kid Damon bought every cafeteria table to kick us out.",
       "sfx": "boom",
-      "pitchBoost": 1.04
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "julian",
-      "text": "He slammed fifty stacks of cash onto the counter and smirked.",
+      "speaker": "damon",
+      "text": "He slammed a diamond card on table one and grinned.",
       "sfx": "thud",
-      "pitchBoost": 1.04
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "julian",
-      "text": "Pack your apron, Ren! This whole block is getting bulldozed tomorrow!",
+      "speaker": "damon",
+      "text": "Pack your lunchbox, Cole! Seating is fifty dollars a seat today!",
       "sfx": "warn_beep",
-      "pitchBoost": 1.04
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_4",
       "scene": "hook",
-      "speaker": "ren",
-      "text": "I leaned against the red booth and calmly finished my strawberry milkshake.",
+      "speaker": "cole",
+      "text": "I pulled out a cold soda and smiled without moving an inch.",
       "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "ruby",
-      "text": "Julian, you cannot do that! Ren's grandfather founded this diner fifty years ago!",
+      "speaker": "maya",
+      "text": "Damon, you cannot charge students fifty dollars just to sit down!",
       "sfx": "pop",
-      "pitchBoost": 1.06
+      "pitchBoost": 1.07
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "julian",
-      "text": "Fifty years ago does not matter when I hold the signed city lease!",
+      "speaker": "damon",
+      "text": "Watch me, Maya! I signed a private dining lease with the school board!",
       "sfx": "warn_beep",
-      "pitchBoost": 1.04
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_7",
       "scene": "escalation",
       "speaker": "marco",
-      "text": "Julian paid me three times my salary to take over the kitchen!",
+      "text": "Damon, my kitchen serves every kid! You cannot block the line!",
       "sfx": "thud",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "ren",
-      "text": "I adjusted my silver blindfold, smiling as Julian waved his fake paper.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
+      "speaker": "damon",
+      "text": "Keep talking, Marco, and I will buy your kitchen and fire you too!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_9",
       "scene": "escalation",
-      "speaker": "julian",
-      "text": "Why are you smiling? You have ten seconds before security drags you out!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.04
+      "speaker": "cole",
+      "text": "I took a slow sip and pointed at the wall behind the counter.",
+      "sfx": "scan",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_10",
       "scene": "escalation",
-      "speaker": "ren",
-      "text": "Because your flashy contract is missing the only signature that actually counts.",
-      "sfx": "scan",
+      "speaker": "cole",
+      "text": "You bought forty plastic chairs, Damon. But you never checked the wall.",
+      "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_11",
       "scene": "escalation",
-      "speaker": "julian",
-      "text": "What signature? My lawyers filed the paperwork with the city hall this morning!",
-      "sfx": "thud",
-      "pitchBoost": 1.04
+      "speaker": "damon",
+      "text": "What wall? It is just an old rusty metal plate from fifty years ago!",
+      "sfx": "pop",
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_12",
       "scene": "escalation",
-      "speaker": "ruby",
-      "text": "Wait, Ren, what are you talking about? His paperwork looks completely real!",
-      "sfx": "pop",
-      "pitchBoost": 1.06
+      "speaker": "maya",
+      "text": "Wait, Cole, is that what your grandfather left in your locker?",
+      "sfx": "chime",
+      "pitchBoost": 1.07
     },
     {
       "id": "beat_13",
-      "scene": "escalation",
-      "speaker": "ren",
-      "text": "Look at the back corner, Julian. That four-meter antique jukebox isn't just for music.",
-      "sfx": "chime",
+      "scene": "vault_confrontation",
+      "speaker": "cole",
+      "text": "I walked past Damon's velvet rope and reached into my pocket.",
+      "sfx": "tick",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_14",
-      "scene": "escalation",
-      "speaker": "julian",
-      "text": "That dusty chrome junk? My demolition crew is crushing it into scrap metal!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.04
+      "scene": "vault_confrontation",
+      "speaker": "damon",
+      "text": "Security! Grab him! He is trespassing in my private VIP zone!",
+      "sfx": "alarm",
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_15",
-      "scene": "escalation",
-      "speaker": "marco",
-      "text": "Wait, Julian, do not touch that machine! The old owner warned me about it!",
-      "sfx": "thud",
-      "pitchBoost": 0.96
-    },
-    {
-      "id": "beat_16",
-      "scene": "escalation",
-      "speaker": "julian",
-      "text": "Move aside, Marco! Nobody tells me what I can smash on my property!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.04
-    },
-    {
-      "id": "beat_17",
-      "scene": "confrontation",
-      "speaker": "ren",
-      "text": "I stood up from my stool, holding a single polished silver coin.",
+      "scene": "vault_confrontation",
+      "speaker": "cole",
+      "text": "I pulled out an antique brass key stamped with the Oakwood seal.",
       "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
+      "id": "beat_16",
+      "scene": "vault_confrontation",
+      "speaker": "marco",
+      "text": "No way! That is the master key to the nineteen seventy-four vault!",
+      "sfx": "boom",
+      "pitchBoost": 0.96
+    },
+    {
+      "id": "beat_17",
+      "scene": "vault_confrontation",
+      "speaker": "damon",
+      "text": "That key is a toy! You cannot open school property without a permit!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.05
+    },
+    {
       "id": "beat_18",
-      "scene": "confrontation",
-      "speaker": "julian",
-      "text": "What is that coin going to do, buy you one last sad song?",
-      "sfx": "pop",
-      "pitchBoost": 1.04
+      "scene": "vault_confrontation",
+      "speaker": "cole",
+      "text": "I slid the heavy key into the lock and turned it twice to the right.",
+      "sfx": "thud",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_19",
-      "scene": "confrontation",
-      "speaker": "ren",
-      "text": "I flipped the coin across the diner counter, straight into the jukebox slot.",
-      "sfx": "soft_drop",
+      "scene": "vault_confrontation",
+      "speaker": "cole",
+      "text": "The steel wall groaned as eight heavy locking bolts snapped back.",
+      "sfx": "boom",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_20",
-      "scene": "confrontation",
-      "speaker": "ruby",
-      "text": "The silver coin clicked, and the rainbow neon tubes began to hum!",
-      "sfx": "scan",
-      "pitchBoost": 1.06
+      "scene": "vault_unveiling",
+      "speaker": "maya",
+      "text": "Look at that! The entire back wall is sliding open into a hidden room!",
+      "sfx": "chime",
+      "pitchBoost": 1.07
     },
     {
       "id": "beat_21",
-      "scene": "climax",
-      "speaker": "julian",
-      "text": "Security, smash that machine right now! Cut the diner power cables immediately!",
-      "sfx": "siren_short",
-      "pitchBoost": 1.04
+      "scene": "vault_unveiling",
+      "speaker": "damon",
+      "text": "Stop! Close that door! Whatever is inside belongs to my family lease!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_22",
-      "scene": "climax",
-      "speaker": "marco",
-      "text": "The power is completely off, but the jukebox is glowing even brighter!",
-      "sfx": "warn_beep",
-      "pitchBoost": 0.96
-    },
-    {
-      "id": "beat_23",
-      "scene": "climax",
-      "speaker": "ren",
-      "text": "Heavy brass gears began grinding as the front chrome arch unlocked.",
-      "sfx": "thud",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_24",
-      "scene": "climax",
-      "speaker": "julian",
-      "text": "No! What is inside that thing? That was never on the floor plan!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.04
-    },
-    {
-      "id": "beat_25",
-      "scene": "reveal",
-      "speaker": "ruby",
-      "text": "The entire jukebox front swung open like a heavy steel bank vault!",
-      "sfx": "boom",
-      "pitchBoost": 1.06
-    },
-    {
-      "id": "beat_26",
-      "scene": "reveal",
-      "speaker": "ren",
-      "text": "Inside sat the original solid gold deed, sealed by the state governor.",
+      "scene": "vault_unveiling",
+      "speaker": "cole",
+      "text": "Golden lights flickered on, revealing fresh gourmet food and hot pizza.",
       "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
-      "id": "beat_27",
-      "scene": "reveal",
-      "speaker": "julian",
-      "text": "That deed is ancient history! My digital lease overrides any piece of paper!",
-      "sfx": "thud",
-      "pitchBoost": 1.04
+      "id": "beat_23",
+      "scene": "vault_unveiling",
+      "speaker": "marco",
+      "text": "The founder pantry! It has the original wood-fired ovens and fresh supplies!",
+      "sfx": "boom",
+      "pitchBoost": 0.96
     },
     {
-      "id": "beat_28",
-      "scene": "reveal",
-      "speaker": "ren",
-      "text": "Then let us listen to the audio recording spinning on the vintage turntable.",
+      "id": "beat_24",
+      "scene": "vault_unveiling",
+      "speaker": "cole",
+      "text": "And right in the center sat a solid brass pedestal with a framed deed.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "beat_25",
+      "scene": "vault_unveiling",
+      "speaker": "maya",
+      "text": "Cole, read the signature! What does the original charter say?",
+      "sfx": "pop",
+      "pitchBoost": 1.07
+    },
+    {
+      "id": "beat_26",
+      "scene": "vault_unveiling",
+      "speaker": "cole",
+      "text": "Oakwood Cafeteria is public property forever. Private sales are strictly illegal.",
       "sfx": "scan",
       "pitchBoost": 1.02
     },
     {
-      "id": "beat_29",
-      "scene": "twist_receipt",
-      "speaker": "julian",
-      "text": "Stop that record! Do not play that speaker in front of everyone!",
+      "id": "beat_27",
+      "scene": "broadcast_reversal",
+      "speaker": "damon",
+      "text": "That paper is fifty years old! My lawyer drafted a brand new contract!",
       "sfx": "warn_beep",
-      "pitchBoost": 1.04
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "beat_28",
+      "scene": "broadcast_reversal",
+      "speaker": "cole",
+      "text": "I pressed the red broadcast button on the vault intercom panel.",
+      "sfx": "tick",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "beat_29",
+      "scene": "broadcast_reversal",
+      "speaker": "damon",
+      "text": "Wait! Do not touch that microphone! Turn that speaker off right now!",
+      "sfx": "siren_short",
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_30",
-      "scene": "twist_receipt",
-      "speaker": "ruby",
-      "text": "Julian's own voice echoed through the diner speakers, bragging about forging the deed!",
-      "sfx": "boom",
-      "pitchBoost": 1.06
+      "scene": "broadcast_reversal",
+      "speaker": "cole",
+      "text": "Damon's leaked phone call started blasting through every cafeteria speaker.",
+      "sfx": "scan",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_31",
-      "scene": "twist_receipt",
+      "scene": "broadcast_reversal",
       "speaker": "marco",
-      "text": "Julian, you lied to me! You forged the mayor's signature on the sale!",
+      "text": "He admitted to forging the principal's signature on the fake lease!",
       "sfx": "thud",
       "pitchBoost": 0.96
     },
     {
       "id": "beat_32",
-      "scene": "twist_receipt",
-      "speaker": "julian",
-      "text": "That tape is edited! Turn off the sound before the whole street hears!",
-      "sfx": "siren_short",
-      "pitchBoost": 1.04
+      "scene": "broadcast_reversal",
+      "speaker": "damon",
+      "text": "That audio is fake! Someone generated that with an app!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_33",
       "scene": "finale",
-      "speaker": "ren",
-      "text": "Too late, Julian. The audio just broadcasted over the diner roof radio antenna.",
-      "sfx": "scan",
-      "pitchBoost": 1.02
+      "speaker": "maya",
+      "text": "The school resource officer just walked through the front double doors!",
+      "sfx": "siren_full",
+      "pitchBoost": 1.07
     },
     {
       "id": "beat_34",
       "scene": "finale",
-      "speaker": "ruby",
-      "text": "Look outside the window! The city police cruisers are already pulling up!",
-      "sfx": "siren_full",
-      "pitchBoost": 1.06
+      "speaker": "damon",
+      "text": "Cole, please! I will wire you ten thousand dollars to delete that file!",
+      "sfx": "cuffs",
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "julian",
-      "text": "Ren, please! I will wire you two million dollars to delete that tape!",
-      "sfx": "cuffs",
-      "pitchBoost": 1.04
+      "speaker": "cole",
+      "text": "Keep your dirty money, Damon. Pack your diamond card and get out.",
+      "sfx": "thud",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_36",
       "scene": "finale",
-      "speaker": "ren",
-      "text": "Keep your money, Julian. You are banned from my diner for life.",
+      "speaker": "cole",
+      "text": "Free pizza and milkshakes for every single student for the rest of the year!",
       "sfx": "finale_swell",
       "pitchBoost": 1.02
     }
