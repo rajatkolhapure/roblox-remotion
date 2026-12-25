@@ -71,6 +71,7 @@ def generate_cafeteria_storyboard():
             "presetId": "Head_Chef_Marco",
             "outfit": "Chef_Checkered",
             "hair": "Brown_Floof",
+            "hatPath": None,
             "skinColor": "#E6B891",
             "archetype": "human",
             "heightScale": 1.02,
@@ -106,9 +107,9 @@ def generate_cafeteria_storyboard():
         # Poses & Faces logic
         if beat_num <= 12:
             # === ACT 1: DAYTIME LUNCHTIME CONFRONTATION ===
-            # Cole at walkway: [-1.8, 0, -3.2], rotY: 0.35 (distance to Damon = 3.6)
-            # Damon at table one: [1.8, 0, -3.2], rotY: -2.85
-            # Maya at side: [-4.6, 0, -4.2], rotY: 0.5 (distance to Cole = 3.0)
+            # Cole at walkway: [-1.8, 0, -3.2], rotY: 0.35 (facing camera & Damon)
+            # Damon at table one: [1.8, 0, -3.2], rotY: -0.4 (facing camera & Cole! NEVER facing backwards)
+            # Maya at side: [-4.4, 0, -4.2], rotY: 0.5 (distance to Cole = 2.8)
             # Marco at kitchen counter: [3.8, 0, -6.8], rotY: -0.6
             
             if spk == "damon":
@@ -153,38 +154,39 @@ def generate_cafeteria_storyboard():
 
             actors = {
                 "cole": {"pos": [-1.8, 0, -3.2], "rotY": 0.35, "pose": c_pose, "face": c_face},
-                "damon": {"pos": [1.8, 0, -3.2], "rotY": -2.85, "pose": d_pose, "face": d_face},
-                "maya": {"pos": [-4.6, 0, -4.2], "rotY": 0.5, "pose": my_pose, "face": my_face},
+                "damon": {"pos": [1.8, 0, -3.2], "rotY": -0.4, "pose": d_pose, "face": d_face},
+                "maya": {"pos": [-4.4, 0, -4.2], "rotY": 0.5, "pose": my_pose, "face": my_face},
                 "marco": {"pos": [3.8, 0, -6.8], "rotY": -0.6, "pose": m_pose, "face": m_face}
             }
 
-            # Camera Framing (Strict Active-Speaker & Clamped Bounds)
-            if beat_num == 1: # Wide establishing shot of the cafeteria confrontation
-                cam_start = {"pos": [0, 2.8, 3.2], "lookAt": [0, 1.6, -3.6], "fov": 48}
-                cam_end = {"pos": [0, 2.7, 2.6], "lookAt": [0, 1.6, -3.6], "fov": 47}
+            # Camera Framing (Environment-First Medium / FullBody)
+            if beat_num == 1:
+                # Wide medium hook framing Damon at table one with Cole and cafeteria context
+                cam_start = {"pos": [1.2, 2.2, 1.8], "lookAt": [1.8, 1.5, -3.2], "fov": 44}
+                cam_end = {"pos": [1.15, 2.18, 1.4], "lookAt": [1.8, 1.5, -3.2], "fov": 43}
             elif spk == "damon":
-                cam_start = {"pos": [0.8, 2.3, 0.6], "lookAt": [1.8, 1.6, -3.2], "fov": 44}
-                cam_end = {"pos": [0.75, 2.25, 0.2], "lookAt": [1.8, 1.6, -3.2], "fov": 43}
+                cam_start = {"pos": [1.2, 2.2, 1.8], "lookAt": [1.8, 1.5, -3.2], "fov": 43}
+                cam_end = {"pos": [1.15, 2.18, 1.4], "lookAt": [1.8, 1.5, -3.2], "fov": 42}
             elif spk == "cole":
                 if beat_num in [9, 10]: # Cole points back to the vault wall
-                    cam_start = {"pos": [-1.0, 2.4, 0.2], "lookAt": [-0.8, 1.8, -5.5], "fov": 46}
-                    cam_end = {"pos": [-1.0, 2.35, -0.2], "lookAt": [-0.8, 1.8, -5.5], "fov": 45}
+                    cam_start = {"pos": [-1.4, 2.4, 1.2], "lookAt": [-0.6, 1.8, -5.5], "fov": 46}
+                    cam_end = {"pos": [-1.4, 2.38, 0.8], "lookAt": [-0.6, 1.8, -5.5], "fov": 45}
                 else:
-                    cam_start = {"pos": [-0.8, 2.3, 0.6], "lookAt": [-1.8, 1.6, -3.2], "fov": 44}
-                    cam_end = {"pos": [-0.75, 2.25, 0.2], "lookAt": [-1.8, 1.6, -3.2], "fov": 43}
+                    cam_start = {"pos": [-1.2, 2.2, 1.8], "lookAt": [-1.8, 1.5, -3.2], "fov": 43}
+                    cam_end = {"pos": [-1.15, 2.18, 1.4], "lookAt": [-1.8, 1.5, -3.2], "fov": 42}
             elif spk == "maya":
-                cam_start = {"pos": [-2.6, 2.2, -0.6], "lookAt": [-4.6, 1.6, -4.2], "fov": 44}
-                cam_end = {"pos": [-2.6, 2.18, -1.0], "lookAt": [-4.6, 1.6, -4.2], "fov": 43}
+                cam_start = {"pos": [-3.4, 2.2, 0.4], "lookAt": [-4.4, 1.5, -4.2], "fov": 43}
+                cam_end = {"pos": [-3.4, 2.18, 0.0], "lookAt": [-4.4, 1.5, -4.2], "fov": 42}
             else: # marco
-                cam_start = {"pos": [2.2, 2.4, -2.6], "lookAt": [3.8, 1.8, -6.8], "fov": 44}
-                cam_end = {"pos": [2.2, 2.38, -3.0], "lookAt": [3.8, 1.8, -6.8], "fov": 43}
+                cam_start = {"pos": [2.6, 2.2, -2.6], "lookAt": [3.8, 1.6, -6.8], "fov": 43}
+                cam_end = {"pos": [2.6, 2.18, -3.0], "lookAt": [3.8, 1.6, -6.8], "fov": 42}
 
         elif beat_num <= 19:
             # === ACT 2: COLE STEPS TO THE VAULT WALL & INSERTS KEY ===
-            # Cole at vault door: [0, 0, -6.2], rotY: 0 (dist to vault = 2.0)
-            # Damon watching in shock: [1.6, 0, -3.6], rotY: 0.35
+            # Cole at vault door: [-0.8, 0, -6.0], rotY: 0.15 (offset from center so vault face is clear!)
+            # Damon watching: [2.2, 0, -3.6], rotY: -0.45
             # Maya watching: [-3.8, 0, -4.5], rotY: 0.4
-            # Marco watching: [3.4, 0, -6.0], rotY: -0.7
+            # Marco watching: [3.6, 0, -6.0], rotY: -0.7
             
             if spk == "cole":
                 c_pose = "point" if beat_num in [13, 15] else "crossedArms" if beat_num == 18 else "yeah"
@@ -217,31 +219,31 @@ def generate_cafeteria_storyboard():
                 m_face = "woah"
 
             actors = {
-                "cole": {"pos": [0, 0, -6.2], "rotY": 0.05, "pose": c_pose, "face": c_face},
-                "damon": {"pos": [1.6, 0, -3.6], "rotY": 0.35, "pose": d_pose, "face": d_face},
+                "cole": {"pos": [-0.8, 0, -6.0], "rotY": 0.15, "pose": c_pose, "face": c_face},
+                "damon": {"pos": [2.2, 0, -3.6], "rotY": -0.45, "pose": d_pose, "face": d_face},
                 "maya": {"pos": [-3.8, 0, -4.5], "rotY": 0.4, "pose": my_pose, "face": my_face},
-                "marco": {"pos": [3.4, 0, -6.0], "rotY": -0.7, "pose": m_pose, "face": m_face}
+                "marco": {"pos": [3.6, 0, -6.0], "rotY": -0.7, "pose": m_pose, "face": m_face}
             }
 
-            if beat_num == 19: # Vault bolts unlocking reveal
-                cam_start = {"pos": [0, 2.5, -2.4], "lookAt": [0, 1.8, -8.0], "fov": 46}
-                cam_end = {"pos": [0, 2.45, -2.9], "lookAt": [0, 1.8, -8.0], "fov": 45}
+            if beat_num == 19: # Vault bolts unlocking reveal - medium wide
+                cam_start = {"pos": [0, 2.5, -1.5], "lookAt": [0, 1.8, -8.0], "fov": 46}
+                cam_end = {"pos": [0, 2.45, -2.0], "lookAt": [0, 1.8, -8.0], "fov": 45}
             elif spk == "cole":
-                cam_start = {"pos": [-0.6, 2.2, -3.2], "lookAt": [0, 1.6, -6.2], "fov": 44}
-                cam_end = {"pos": [-0.6, 2.18, -3.6], "lookAt": [0, 1.6, -6.2], "fov": 43}
+                cam_start = {"pos": [-0.2, 2.3, -1.6], "lookAt": [-0.8, 1.6, -6.0], "fov": 44}
+                cam_end = {"pos": [-0.2, 2.25, -2.0], "lookAt": [-0.8, 1.6, -6.0], "fov": 43}
             elif spk == "damon":
-                cam_start = {"pos": [0.6, 2.2, -0.4], "lookAt": [1.6, 1.6, -3.6], "fov": 44}
-                cam_end = {"pos": [0.6, 2.18, -0.8], "lookAt": [1.6, 1.6, -3.6], "fov": 43}
+                cam_start = {"pos": [1.4, 2.2, 1.2], "lookAt": [2.2, 1.5, -3.6], "fov": 43}
+                cam_end = {"pos": [1.4, 2.18, 0.8], "lookAt": [2.2, 1.5, -3.6], "fov": 42}
             else: # marco
-                cam_start = {"pos": [2.0, 2.2, -2.6], "lookAt": [3.4, 1.8, -6.0], "fov": 44}
-                cam_end = {"pos": [2.0, 2.18, -3.0], "lookAt": [3.4, 1.8, -6.0], "fov": 43}
+                cam_start = {"pos": [2.4, 2.2, -1.8], "lookAt": [3.6, 1.7, -6.0], "fov": 43}
+                cam_end = {"pos": [2.4, 2.18, -2.2], "lookAt": [3.6, 1.7, -6.0], "fov": 42}
 
         else:
             # === ACT 3 & 4: VAULT UNVEILED, BROADCAST & FINALE ===
-            # Cole at open vault entrance: [-1.2, 0, -6.4], rotY: 0.25 (dist to Damon = 3.52)
-            # Damon reeling in defeat: [1.4, 0, -4.0], rotY: -2.9
-            # Maya cheering at walkway: [-3.6, 0, -4.5], rotY: 0.45
-            # Marco proudly standing: [3.2, 0, -5.2], rotY: -0.7
+            # Cole proudly to left of vault opening: [-1.8, 0, -6.0], rotY: 0.35
+            # Damon reeling in defeat to right: [2.8, 0, -3.6], rotY: -0.45 (facing Cole & camera!)
+            # Maya cheering at walkway: [-3.8, 0, -4.2], rotY: 0.45
+            # Marco proudly standing: [3.6, 0, -5.8], rotY: -0.65
             
             if spk == "cole":
                 c_pose = "point" if beat_num in [28, 35] else "crossedArms" if beat_num in [24, 26, 30] else "yeah"
@@ -283,31 +285,42 @@ def generate_cafeteria_storyboard():
                 m_pose = "point" if beat_num == 31 else "talk"
                 m_face = "angry" if beat_num == 31 else "bigSmile"
 
+            # When Cole presses broadcast switch on beat 28, step closer to right console
+            c_pos = [0.2, 0, -6.8] if beat_num == 28 else [-1.8, 0, -6.0]
+            c_rot = 0.1 if beat_num == 28 else 0.35
+
             actors = {
-                "cole": {"pos": [-1.2, 0, -6.4], "rotY": 0.25, "pose": c_pose, "face": c_face},
-                "damon": {"pos": [1.4, 0, -4.0], "rotY": -2.9, "pose": d_pose, "face": d_face},
-                "maya": {"pos": [-3.6, 0, -4.5], "rotY": 0.45, "pose": my_pose, "face": my_face},
-                "marco": {"pos": [3.2, 0, -5.2], "rotY": -0.7, "pose": m_pose, "face": m_face}
+                "cole": {"pos": c_pos, "rotY": c_rot, "pose": c_pose, "face": c_face},
+                "damon": {"pos": [2.8, 0, -3.6], "rotY": -0.45, "pose": d_pose, "face": d_face},
+                "maya": {"pos": [-3.8, 0, -4.2], "rotY": 0.45, "pose": my_pose, "face": my_face},
+                "marco": {"pos": [3.6, 0, -5.8], "rotY": -0.65, "pose": m_pose, "face": m_face}
             }
 
-            if beat_num in [20, 22]: # Full interior vault reveal
-                cam_start = {"pos": [0, 2.6, -1.8], "lookAt": [0, 1.8, -8.2], "fov": 48}
-                cam_end = {"pos": [0, 2.55, -2.4], "lookAt": [0, 1.8, -8.2], "fov": 47}
-            elif beat_num == 36: # Finale grand celebration shot
-                cam_start = {"pos": [0, 3.2, 3.2], "lookAt": [0, 1.8, -6.0], "fov": 50}
-                cam_end = {"pos": [0, 3.1, 2.4], "lookAt": [0, 1.8, -6.0], "fov": 48}
+            if beat_num in [20, 22, 24, 26]:
+                # Grand vault interior unveiling: wide clear sightline directly to deed & food shelves
+                cam_start = {"pos": [0, 2.7, 1.2], "lookAt": [0, 1.7, -7.8], "fov": 48}
+                cam_end = {"pos": [0, 2.65, 0.8], "lookAt": [0, 1.7, -7.8], "fov": 47}
+            elif beat_num == 28:
+                # Cole pressing broadcast switch on console
+                cam_start = {"pos": [-0.4, 2.3, -3.6], "lookAt": [0.6, 1.8, -7.8], "fov": 44}
+                cam_end = {"pos": [-0.4, 2.25, -4.0], "lookAt": [0.6, 1.8, -7.8], "fov": 43}
+            elif beat_num == 36:
+                # Finale grand celebration shot
+                cam_start = {"pos": [0, 2.8, 1.6], "lookAt": [0, 1.8, -6.5], "fov": 49}
+                cam_end = {"pos": [0, 2.75, 1.2], "lookAt": [0, 1.8, -6.5], "fov": 48}
             elif spk == "cole":
-                cam_start = {"pos": [-0.4, 2.3, -2.8], "lookAt": [-1.2, 1.6, -6.4], "fov": 44}
-                cam_end = {"pos": [-0.4, 2.25, -3.2], "lookAt": [-1.2, 1.6, -6.4], "fov": 43}
+                cam_start = {"pos": [-1.0, 2.3, -1.8], "lookAt": [-1.8, 1.6, -6.0], "fov": 43}
+                cam_end = {"pos": [-1.0, 2.25, -2.2], "lookAt": [-1.8, 1.6, -6.0], "fov": 42}
             elif spk == "damon":
-                cam_start = {"pos": [0.4, 2.2, -0.6], "lookAt": [1.4, 1.6, -4.0], "fov": 44}
-                cam_end = {"pos": [0.4, 2.18, -1.0], "lookAt": [1.4, 1.6, -4.0], "fov": 43}
+                # Damon panicking - medium shot from front, suit, tie, face fully visible!
+                cam_start = {"pos": [2.0, 2.2, 1.0], "lookAt": [2.8, 1.5, -3.6], "fov": 43}
+                cam_end = {"pos": [2.0, 2.18, 0.6], "lookAt": [2.8, 1.5, -3.6], "fov": 42}
             elif spk == "maya":
-                cam_start = {"pos": [-2.2, 2.2, -1.2], "lookAt": [-3.6, 1.6, -4.5], "fov": 44}
-                cam_end = {"pos": [-2.2, 2.18, -1.6], "lookAt": [-3.6, 1.6, -4.5], "fov": 43}
+                cam_start = {"pos": [-2.8, 2.2, 0.6], "lookAt": [-3.8, 1.5, -4.2], "fov": 43}
+                cam_end = {"pos": [-2.8, 2.18, 0.2], "lookAt": [-3.8, 1.5, -4.2], "fov": 42}
             else: # marco
-                cam_start = {"pos": [1.8, 2.2, -2.0], "lookAt": [3.2, 1.8, -5.2], "fov": 44}
-                cam_end = {"pos": [1.8, 2.18, -2.4], "lookAt": [3.2, 1.8, -5.2], "fov": 43}
+                cam_start = {"pos": [2.4, 2.2, -1.6], "lookAt": [3.6, 1.7, -5.8], "fov": 43}
+                cam_end = {"pos": [2.4, 2.18, -2.0], "lookAt": [3.6, 1.7, -5.8], "fov": 42}
 
         # 5 Seeded Background Students in Every Beat
         bg_characters = [
@@ -382,7 +395,7 @@ def generate_cafeteria_storyboard():
             "sceneProps": scene_props
         }
 
-        # Subtle celebratory floating embers in the finale (beats 35 & 36)
+        # Celebratory floating embers in the finale (beats 35 & 36)
         if beat_num >= 35:
             beat_data["vfx"] = [
                 {
