@@ -33,6 +33,7 @@ def generate_rooftop_storyboard():
             "presetId": "Billionaire_Kid_Rex",
             "outfit": "Casual_Bacon_Jacket",
             "hair": "Blonde",
+            "hatPath": None,
             "skinColor": "#F2CCA8",
             "archetype": "human",
             "heightScale": 1.04,
@@ -53,6 +54,7 @@ def generate_rooftop_storyboard():
             "presetId": "Hero_GreenEye_Ally",
             "outfit": "School_Cardigan",
             "hair": "Cute_Girl",
+            "hatPath": None,
             "skinColor": "#F2CCA8",
             "archetype": "human",
             "heightScale": 0.98,
@@ -68,9 +70,10 @@ def generate_rooftop_storyboard():
         {
             "id": "officer",
             "name": "Officer Vance",
-            "presetId": "Police_Chief_Stone",
-            "outfit": "Security_Guard",
+            "presetId": "Officer_Miller",
+            "outfit": "Police_Blue",
             "hair": "Business_Comb",
+            "hatPath": "assets/accessories/hats/Police_Hat_14.glb",
             "skinColor": "#D9A173",
             "archetype": "human",
             "heightScale": 1.06,
@@ -85,44 +88,44 @@ def generate_rooftop_storyboard():
     ]
 
     # Camera presets for Rooftop terrace
-    # Leo at [-2.2, 0, -3.2]
-    # Jax at [2.2, 0, -3.2]
-    # Rhea at [-5.0, 0, -4.5]
-    # Officer Vance at [4.8, 0, -5.0]
+    # Leo at [-2.4, 0, -3.2]
+    # Jax at [2.4, 0, -3.2]
+    # Rhea at [-5.2, 0, -4.5]
+    # Officer Vance at [5.0, 0, -5.0]
     # SkylineBeaconTower at [0, 0, -9.5]
     # TitaniumLaserCage at [0, 0, -4.2]
     cam_presets = {
         "wideEstablishing": {
-            "start": {"pos": [0.0, 3.2, 4.5], "lookAt": [0.0, 2.2, -4.5], "fov": 46},
-            "end": {"pos": [0.0, 3.1, 4.0], "lookAt": [0.0, 2.2, -4.5], "fov": 45}
+            "start": {"pos": [0.0, 3.8, 8.5], "lookAt": [0.0, 1.8, -3.5], "fov": 48},
+            "end": {"pos": [0.0, 3.6, 7.8], "lookAt": [0.0, 1.8, -3.5], "fov": 47}
         },
         "towerReveal": {
-            "start": {"pos": [0.0, 2.4, 2.5], "lookAt": [0.0, 4.5, -9.5], "fov": 50},
-            "end": {"pos": [0.0, 2.8, 1.8], "lookAt": [0.0, 5.2, -9.5], "fov": 48}
+            "start": {"pos": [0.0, 3.2, 7.2], "lookAt": [0.0, 4.8, -9.5], "fov": 52},
+            "end": {"pos": [0.0, 3.4, 6.5], "lookAt": [0.0, 5.2, -9.5], "fov": 50}
         },
         "leoMedium": {
-            "start": {"pos": [-1.4, 1.9, 1.4], "lookAt": [-2.2, 1.45, -3.2], "fov": 42},
-            "end": {"pos": [-1.5, 1.88, 1.0], "lookAt": [-2.2, 1.45, -3.2], "fov": 41}
+            "start": {"pos": [-1.6, 1.9, 1.4], "lookAt": [-2.4, 1.45, -3.2], "fov": 42},
+            "end": {"pos": [-1.7, 1.88, 1.0], "lookAt": [-2.4, 1.45, -3.2], "fov": 41}
         },
         "jaxMedium": {
-            "start": {"pos": [1.4, 1.9, 1.4], "lookAt": [2.2, 1.45, -3.2], "fov": 42},
-            "end": {"pos": [1.35, 1.88, 1.0], "lookAt": [2.2, 1.45, -3.2], "fov": 41}
+            "start": {"pos": [1.6, 1.9, 1.4], "lookAt": [2.4, 1.45, -3.2], "fov": 42},
+            "end": {"pos": [1.55, 1.88, 1.0], "lookAt": [2.4, 1.45, -3.2], "fov": 41}
         },
         "rheaMedium": {
-            "start": {"pos": [-3.8, 1.85, -0.6], "lookAt": [-5.0, 1.4, -4.5], "fov": 42},
-            "end": {"pos": [-3.9, 1.83, -0.9], "lookAt": [-5.0, 1.4, -4.5], "fov": 41}
+            "start": {"pos": [-4.0, 1.85, -0.6], "lookAt": [-5.2, 1.4, -4.5], "fov": 42},
+            "end": {"pos": [-4.1, 1.83, -0.9], "lookAt": [-5.2, 1.4, -4.5], "fov": 41}
         },
         "officerMedium": {
-            "start": {"pos": [3.6, 1.85, -1.0], "lookAt": [4.8, 1.45, -5.0], "fov": 42},
-            "end": {"pos": [3.5, 1.83, -1.3], "lookAt": [4.8, 1.45, -5.0], "fov": 41}
+            "start": {"pos": [3.8, 1.85, -1.0], "lookAt": [5.0, 1.45, -5.0], "fov": 42},
+            "end": {"pos": [3.7, 1.83, -1.3], "lookAt": [5.0, 1.45, -5.0], "fov": 41}
         },
         "cageClose": {
-            "start": {"pos": [0.0, 1.6, -1.2], "lookAt": [0.0, 1.2, -4.2], "fov": 43},
-            "end": {"pos": [0.0, 1.55, -1.5], "lookAt": [0.0, 1.2, -4.2], "fov": 42}
+            "start": {"pos": [0.0, 1.8, 0.2], "lookAt": [0.0, 1.2, -4.2], "fov": 44},
+            "end": {"pos": [0.0, 1.75, -0.2], "lookAt": [0.0, 1.2, -4.2], "fov": 43}
         },
         "groupShot": {
-            "start": {"pos": [0.0, 2.6, 3.2], "lookAt": [0.0, 1.5, -3.8], "fov": 45},
-            "end": {"pos": [0.0, 2.5, 2.8], "lookAt": [0.0, 1.5, -3.8], "fov": 44}
+            "start": {"pos": [0.0, 2.8, 4.5], "lookAt": [0.0, 1.6, -3.8], "fov": 46},
+            "end": {"pos": [0.0, 2.7, 4.0], "lookAt": [0.0, 1.6, -3.8], "fov": 45}
         }
     }
 
@@ -274,25 +277,25 @@ def generate_rooftop_storyboard():
             "camera": cam,
             "actors": {
                 "leo": {
-                    "pos": [-2.2, 0.0, -3.2],
+                    "pos": [-2.4, 0.0, -3.2],
                     "rotY": 0.35,
                     "pose": lp,
                     "face": lf
                 },
                 "jax": {
-                    "pos": [2.2, 0.0, -3.2],
+                    "pos": [2.4, 0.0, -3.2],
                     "rotY": -0.45,
                     "pose": jp,
                     "face": jf
                 },
                 "rhea": {
-                    "pos": [-5.0, 0.0, -4.5],
+                    "pos": [-5.2, 0.0, -4.5],
                     "rotY": 0.55,
                     "pose": rp,
                     "face": rf
                 },
                 "officer": {
-                    "pos": [4.8, 0.0, -5.0],
+                    "pos": [5.0, 0.0, -5.0],
                     "rotY": -0.6,
                     "pose": op,
                     "face": of
