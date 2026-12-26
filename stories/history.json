@@ -271,5 +271,24 @@
       "human"
     ],
     "title": "Bully Jax Stole My Golden Drone Until The Rooftop Beacon Fired"
+  },
+  {
+    "timestamp": "2026-12-26T03:38:00.000Z",
+    "genre": "teen_outsmart",
+    "startLocation": "BakeryInterior_Morning",
+    "locationsUsed": [
+      "BakeryInterior_Morning",
+      "BakeryInterior_Day"
+    ],
+    "presetsUsed": [
+      "Hero_GoldEye_Prodigy",
+      "VIP_Heir_Julian",
+      "Diner_Server_Ruby",
+      "Police_Chief_Stone"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Carter Bought My Family Bakery Just To Fire Me On Camera"
   }
 ]

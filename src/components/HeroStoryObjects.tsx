@@ -1311,3 +1311,391 @@ export const ShopStall: React.FC<ShopStallProps> = ({
     </group>
   );
 };
+
+// ───────────────────────────── 9. GRAND VAULT OVEN ─────────────────────────────
+
+function createVaultGaugeTexture(label: string, maxVal: string): THREE.CanvasTexture {
+  const size = 256;
+  const canvas = document.createElement('canvas');
+  canvas.width = size;
+  canvas.height = size;
+  const ctx = canvas.getContext('2d')!;
+
+  ctx.fillStyle = '#f8fafc';
+  ctx.beginPath();
+  ctx.arc(size / 2, size / 2, size / 2 - 14, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.strokeStyle = '#b45309';
+  ctx.lineWidth = 10;
+  ctx.stroke();
+
+  ctx.strokeStyle = '#1e293b';
+  ctx.lineWidth = 4;
+  for (let i = 0; i <= 8; i++) {
+    const angle = Math.PI * 0.75 + (i / 8) * Math.PI * 1.5;
+    const r1 = size / 2 - 24;
+    const r2 = size / 2 - (i % 2 === 0 ? 44 : 34);
+    ctx.beginPath();
+    ctx.moveTo(size / 2 + Math.cos(angle) * r1, size / 2 + Math.sin(angle) * r1);
+    ctx.lineTo(size / 2 + Math.cos(angle) * r2, size / 2 + Math.sin(angle) * r2);
+    ctx.stroke();
+  }
+
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.font = 'bold 22px Arial, sans-serif';
+  ctx.fillStyle = '#1e293b';
+  ctx.fillText(label, size / 2, size / 2 + 36);
+
+  ctx.font = '16px Arial, sans-serif';
+  ctx.fillStyle = '#64748b';
+  ctx.fillText(maxVal, size / 2, size / 2 + 60);
+
+  const needleAngle = Math.PI * 0.75 + 0.72 * Math.PI * 1.5;
+  ctx.strokeStyle = '#dc2626';
+  ctx.lineWidth = 5;
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.moveTo(size / 2, size / 2);
+  ctx.lineTo(size / 2 + Math.cos(needleAngle) * (size / 2 - 32), size / 2 + Math.sin(needleAngle) * (size / 2 - 32));
+  ctx.stroke();
+
+  ctx.fillStyle = '#1e293b';
+  ctx.beginPath();
+  ctx.arc(size / 2, size / 2, 10, 0, Math.PI * 2);
+  ctx.fill();
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  return tex;
+}
+
+function createHistoricDeedTexture(): THREE.CanvasTexture {
+  const w = 512;
+  const h = 340;
+  const canvas = document.createElement('canvas');
+  canvas.width = w;
+  canvas.height = h;
+  const ctx = canvas.getContext('2d')!;
+
+  ctx.fillStyle = '#fef3c7';
+  ctx.fillRect(0, 0, w, h);
+
+  ctx.strokeStyle = '#b45309';
+  ctx.lineWidth = 12;
+  ctx.strokeRect(10, 10, w - 20, h - 20);
+
+  ctx.strokeStyle = '#d97706';
+  ctx.lineWidth = 3;
+  ctx.strokeRect(20, 20, w - 40, h - 40);
+
+  ctx.textAlign = 'center';
+  ctx.fillStyle = '#78350f';
+  ctx.font = 'bold 26px "Georgia", serif';
+  ctx.fillText('CITY HISTORICAL LANDMARK', w / 2, 55);
+
+  ctx.font = 'bold 36px "Georgia", serif';
+  ctx.fillStyle = '#451a03';
+  ctx.fillText('LEO FAMILY BAKERY #104', w / 2, 105);
+
+  ctx.font = '18px Arial, sans-serif';
+  ctx.fillStyle = '#92400e';
+  ctx.fillText('PERPETUAL PUBLIC HERITAGE TRUST', w / 2, 150);
+  ctx.fillText('PRIVATE SALE OR DEMOLITION PROHIBITED', w / 2, 180);
+  ctx.fillText('REGISTERED DEED PROTECTED BY LAW', w / 2, 210);
+
+  ctx.beginPath();
+  ctx.arc(w / 2, 265, 34, 0, Math.PI * 2);
+  ctx.fillStyle = '#f59e0b';
+  ctx.fill();
+  ctx.strokeStyle = '#b45309';
+  ctx.lineWidth = 4;
+  ctx.stroke();
+
+  ctx.fillStyle = '#78350f';
+  ctx.font = 'bold 15px Arial, sans-serif';
+  ctx.fillText('OFFICIAL', w / 2, 260);
+  ctx.fillText('SEAL', w / 2, 276);
+
+  const tex = new THREE.CanvasTexture(canvas);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.needsUpdate = true;
+  return tex;
+}
+
+export interface GrandVaultOvenProps {
+  position?: [number, number, number];
+  rotation?: [number, number, number];
+  scale?: number;
+  accentColor?: string;
+  glowColor?: string;
+  unlocked?: boolean;
+}
+
+/**
+ * GrandVaultOven - Massive industrial walk-in vault oven.
+ * Features heavy brick foundation, gold/brass riveted vault doors,
+ * rotating combination wheel, dual pressure gauges, glowing fire portholes,
+ * and an illuminated interior chamber holding the protected city deed and digital registry.
+ */
+export const GrandVaultOven: React.FC<GrandVaultOvenProps> = ({
+  position = [0, 0, 0],
+  rotation = [0, 0, 0],
+  scale = 1,
+  accentColor = '#d97706',
+  glowColor = '#f59e0b',
+  unlocked = false,
+}) => {
+  const frame = useCurrentFrame();
+
+  const tempGaugeTex = useMemo(() => createVaultGaugeTexture('TEMP °F', '800 MAX'), []);
+  const pressGaugeTex = useMemo(() => createVaultGaugeTexture('PRESSURE', '120 PSI'), []);
+  const deedTex = useMemo(() => createHistoricDeedTexture(), []);
+
+  const plinthGeo = useMemo(() => new RoundedBoxGeometry(4.6, 0.45, 3.4, FAST_PROP_SEGMENTS, 0.08), []);
+  const ovenHousingGeo = useMemo(() => new RoundedBoxGeometry(4.2, 4.4, 3.0, FAST_PROP_SEGMENTS, 0.12), []);
+  const frameArchGeo = useMemo(() => new RoundedBoxGeometry(3.9, 3.8, 0.35, FAST_PROP_SEGMENTS, 0.08), []);
+  const doorGeo = useMemo(() => new RoundedBoxGeometry(1.68, 3.45, 0.24, FAST_PROP_SEGMENTS, 0.06), []);
+  const pedestalGeo = useMemo(() => new RoundedBoxGeometry(1.2, 1.4, 1.2, FAST_PROP_SEGMENTS, 0.06), []);
+  const deedPlaqueGeo = useMemo(() => new RoundedBoxGeometry(1.6, 1.1, 0.12, FAST_PROP_SEGMENTS, 0.04), []);
+
+  const wheelSpin = unlocked ? Math.PI * 4 : Math.sin(frame * 0.06) * 0.15;
+  const leftDoorRotY = unlocked ? -1.35 : 0;
+  const rightDoorRotY = unlocked ? 1.35 : 0;
+
+  return (
+    <group position={position} rotation={rotation} scale={scale}>
+      {/* Heavy stone/iron plinth base */}
+      <mesh geometry={plinthGeo} position={[0, 0.225, 0]} castShadow receiveShadow>
+        <NoiseMaterial kind="concrete" color="#1e293b" roughness={0.88} metalness={0.2} />
+      </mesh>
+
+      {/* Main brick & iron oven body */}
+      <mesh geometry={ovenHousingGeo} position={[0, 2.65, 0]} castShadow receiveShadow>
+        <NoiseMaterial kind="brick" color="#7c2d12" repeat={[3, 2]} bumpScale={0.12} roughness={0.85} />
+      </mesh>
+
+      {/* Gold & burnished bronze arch front frame */}
+      <mesh geometry={frameArchGeo} position={[0, 2.65, 1.4]} castShadow>
+        <NoiseMaterial kind="metal" color={accentColor} roughness={0.4} metalness={0.82} />
+      </mesh>
+
+      {/* Hex bolts along arch frame */}
+      {[-1.8, 1.8].map((fx) =>
+        [1.2, 2.2, 3.2, 4.2].map((fy) => (
+          <mesh key={`${fx}-${fy}`} position={[fx, fy, 1.6]}>
+            <cylinderGeometry args={[0.07, 0.07, 0.09, 6]} />
+            <meshStandardMaterial color="#fef08a" metalness={0.9} roughness={0.2} />
+          </mesh>
+        )),
+      )}
+
+      {/* Interior Vault Chamber */}
+      <group position={[0, 2.4, 0.2]}>
+        {/* Glowing firebrick back wall */}
+        <mesh position={[0, 0, -1.2]}>
+          <planeGeometry args={[3.4, 3.2]} />
+          <meshStandardMaterial
+            color="#ca8a04"
+            emissive={glowColor}
+            emissiveIntensity={unlocked ? 1.8 : 0.8}
+            roughness={0.5}
+          />
+        </mesh>
+
+        {/* Central pedestal for deed & registry */}
+        <mesh geometry={pedestalGeo} position={[0, -0.6, -0.3]} castShadow>
+          <NoiseMaterial kind="metal" color="#334155" roughness={0.45} metalness={0.7} />
+        </mesh>
+
+        {/* Framed Historic Deed */}
+        <group position={[0, 0.65, -0.3]} rotation={[-0.18, 0, 0]}>
+          <mesh geometry={deedPlaqueGeo} castShadow>
+            <meshStandardMaterial color="#b45309" metalness={0.85} roughness={0.3} />
+          </mesh>
+          <mesh position={[0, 0, 0.07]}>
+            <planeGeometry args={[1.5, 1.0]} />
+            <meshStandardMaterial
+              map={deedTex}
+              emissive="#fef08a"
+              emissiveIntensity={0.25}
+              roughness={0.6}
+            />
+          </mesh>
+        </group>
+
+        {/* Digital Landmark Registry Tablet with glowing blue display */}
+        <group position={[0.95, 0.5, -0.2]} rotation={[-0.2, -0.3, 0]}>
+          <mesh castShadow>
+            <boxGeometry args={[0.7, 0.5, 0.06]} />
+            <meshStandardMaterial color="#0f172a" metalness={0.8} roughness={0.2} />
+          </mesh>
+          <mesh position={[0, 0, 0.035]}>
+            <planeGeometry args={[0.62, 0.42]} />
+            <meshStandardMaterial
+              color="#0284c7"
+              emissive="#38bdf8"
+              emissiveIntensity={unlocked ? 2.6 : 1.2}
+              roughness={0.2}
+            />
+          </mesh>
+          {/* Live camera indicator lens */}
+          <mesh position={[0.22, 0.16, 0.04]}>
+            <sphereGeometry args={[0.03, 8, 8]} />
+            <meshStandardMaterial color="#ef4444" emissive="#ef4444" emissiveIntensity={3.0} />
+          </mesh>
+        </group>
+
+        {/* Golden Recipe Book on side bracket */}
+        <group position={[-1.1, 0.45, -0.2]} rotation={[0, 0.35, 0.1]}>
+          <mesh castShadow>
+            <boxGeometry args={[0.65, 0.18, 0.5]} />
+            <meshStandardMaterial color="#facc15" metalness={0.85} roughness={0.3} />
+          </mesh>
+        </group>
+
+        {/* Warm chamber interior spotlight */}
+        <pointLight
+          position={[0, 1.0, 0]}
+          color="#ff922b"
+          intensity={unlocked ? 24 : 10}
+          distance={6.5}
+        />
+      </group>
+
+      {/* Left Vault Door (hinged at x = -1.75) */}
+      <group position={[-1.75, 2.65, 1.48]} rotation={[0, leftDoorRotY, 0]}>
+        <mesh geometry={doorGeo} position={[0.84, 0, 0]} castShadow>
+          <NoiseMaterial kind="metal" color="#1e293b" roughness={0.5} metalness={0.7} />
+        </mesh>
+        {/* Gold border strip */}
+        <mesh position={[0.84, 0, 0.13]}>
+          <boxGeometry args={[1.5, 3.25, 0.02]} />
+          <NoiseMaterial kind="metal" color={accentColor} roughness={0.35} metalness={0.85} />
+        </mesh>
+        {/* Fire porthole window */}
+        <group position={[0.84, 0.45, 0.15]}>
+          <mesh rotation={[Math.PI / 2, 0, 0]}>
+            <torusGeometry args={[0.32, 0.06, 8, 20]} />
+            <NoiseMaterial kind="metal" color="#b45309" roughness={0.3} metalness={0.9} />
+          </mesh>
+          <mesh>
+            <cylinderGeometry args={[0.28, 0.28, 0.04, 16]} />
+            <meshStandardMaterial
+              color="#ff922b"
+              emissive="#ff6b00"
+              emissiveIntensity={unlocked ? 2.5 : 1.8}
+              roughness={0.15}
+            />
+          </mesh>
+        </group>
+        {/* Heavy door hinges */}
+        {[-1.2, 1.2].map((hy) => (
+          <mesh key={hy} position={[0, hy, 0]}>
+            <cylinderGeometry args={[0.1, 0.1, 0.38, 12]} />
+            <NoiseMaterial kind="metal" color="#b45309" roughness={0.35} metalness={0.85} />
+          </mesh>
+        ))}
+      </group>
+
+      {/* Right Vault Door (hinged at x = 1.75) */}
+      <group position={[1.75, 2.65, 1.48]} rotation={[0, rightDoorRotY, 0]}>
+        <mesh geometry={doorGeo} position={[-0.84, 0, 0]} castShadow>
+          <NoiseMaterial kind="metal" color="#1e293b" roughness={0.5} metalness={0.7} />
+        </mesh>
+        {/* Gold border strip */}
+        <mesh position={[-0.84, 0, 0.13]}>
+          <boxGeometry args={[1.5, 3.25, 0.02]} />
+          <NoiseMaterial kind="metal" color={accentColor} roughness={0.35} metalness={0.85} />
+        </mesh>
+
+        {/* Large combination vault hand-wheel */}
+        <group position={[-0.84, -0.15, 0.22]} rotation={[0, 0, wheelSpin]}>
+          <mesh>
+            <torusGeometry args={[0.55, 0.06, 10, 24]} />
+            <NoiseMaterial kind="metal" color="#facc15" roughness={0.3} metalness={0.9} />
+          </mesh>
+          {/* 6 wheel spokes */}
+          {[0, 1, 2].map((s) => (
+            <mesh key={s} rotation={[0, 0, (s * Math.PI) / 3]}>
+              <cylinderGeometry args={[0.038, 0.038, 1.1, 8]} />
+              <NoiseMaterial kind="metal" color="#b45309" roughness={0.35} metalness={0.85} />
+            </mesh>
+          ))}
+          {/* Central gold hub nut */}
+          <mesh position={[0, 0, 0.08]}>
+            <cylinderGeometry args={[0.16, 0.18, 0.18, 12]} />
+            <meshStandardMaterial color="#fef08a" metalness={0.92} roughness={0.2} />
+          </mesh>
+        </group>
+
+        {/* Dual analog dial gauges (Temperature & Pressure) */}
+        <group position={[-1.15, 0.95, 0.16]}>
+          <mesh rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[0.26, 0.28, 0.06, 16]} />
+            <meshStandardMaterial map={tempGaugeTex} roughness={0.4} />
+          </mesh>
+        </group>
+        <group position={[-0.52, 0.95, 0.16]}>
+          <mesh rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[0.26, 0.28, 0.06, 16]} />
+            <meshStandardMaterial map={pressGaugeTex} roughness={0.4} />
+          </mesh>
+        </group>
+
+        {/* Heavy door hinges */}
+        {[-1.2, 1.2].map((hy) => (
+          <mesh key={hy} position={[0, hy, 0]}>
+            <cylinderGeometry args={[0.1, 0.1, 0.38, 12]} />
+            <NoiseMaterial kind="metal" color="#b45309" roughness={0.35} metalness={0.85} />
+          </mesh>
+        ))}
+      </group>
+
+      {/* Overhead industrial copper exhaust hood & relief valves */}
+      <group position={[0, 4.85, 0]}>
+        <mesh position={[0, 0.45, 0]} castShadow>
+          <cylinderGeometry args={[0.42, 0.65, 0.9, 14]} />
+          <NoiseMaterial kind="metal" color="#b45309" roughness={0.4} metalness={0.8} />
+        </mesh>
+        <mesh position={[0, 1.4, 0]} castShadow>
+          <cylinderGeometry args={[0.38, 0.38, 1.1, 14]} />
+          <NoiseMaterial kind="metal" color="#d97706" roughness={0.38} metalness={0.82} />
+        </mesh>
+
+        {/* Twin horizontal steam relief pipes */}
+        {[-0.95, 0.95].map((px) => (
+          <group key={px} position={[px, 0.3, 0.4]}>
+            <mesh rotation={[0, 0, Math.PI / 2]}>
+              <cylinderGeometry args={[0.1, 0.1, 0.8, 10]} />
+              <NoiseMaterial kind="metal" color="#b45309" roughness={0.35} metalness={0.85} />
+            </mesh>
+            <mesh position={[px > 0 ? 0.38 : -0.38, 0.2, 0]}>
+              <cylinderGeometry args={[0.08, 0.14, 0.35, 10]} />
+              <NoiseMaterial kind="metal" color="#facc15" roughness={0.3} metalness={0.9} />
+            </mesh>
+
+            {/* Steam puffs when unlocked */}
+            {unlocked &&
+              [0, 1, 2].map((s) => {
+                const cycle = ((frame * 0.05 + s * 0.33) % 1);
+                const sy = 0.35 + cycle * 1.1;
+                const sx = (px > 0 ? 0.38 : -0.38) + Math.sin(frame * 0.12 + s) * 0.08;
+                const sc = 0.12 + cycle * 0.22;
+                const op = (1 - cycle) * 0.45;
+                return (
+                  <mesh key={s} position={[sx, sy, 0]}>
+                    <sphereGeometry args={[sc, 8, 8]} />
+                    <meshStandardMaterial color="#ffffff" transparent opacity={op} roughness={1} />
+                  </mesh>
+                );
+              })}
+          </group>
+        ))}
+      </group>
+    </group>
+  );
+};
+

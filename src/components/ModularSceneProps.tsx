@@ -17,6 +17,7 @@ import {
   PitchforkProp,
   SimplePiano,
   ShopStall,
+  GrandVaultOven,
 } from './HeroStoryObjects';
 import {MoltenAnvilCore} from './MoltenAnvilCore';
 import {PrismaticSingularityCore} from './PrismaticSingularityCore';
@@ -45,7 +46,8 @@ export type HeroModularPropType =
   | 'grand_jukebox_vault'
   | 'titan_pantry_vault'
   | 'titanium_laser_cage'
-  | 'skyline_beacon_tower';
+  | 'skyline_beacon_tower'
+  | 'grand_vault_oven';
 
 export type ModularPropType =
   | StoryPropType
@@ -103,6 +105,7 @@ export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
   'titan_pantry_vault',
   'titanium_laser_cage',
   'skyline_beacon_tower',
+  'grand_vault_oven',
 ];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
@@ -797,6 +800,18 @@ const renderHeroModularProp = (
           coreColor={spec.color || '#0f172a'}
           glowColor={spec.label || '#38bdf8'}
           active={spec.label === 'active' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 22)}
+        />
+      );
+    case 'grand_vault_oven':
+      return (
+        <GrandVaultOven
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          accentColor={spec.color || '#d97706'}
+          glowColor={spec.label || '#f59e0b'}
+          unlocked={spec.label === 'unlocked' || spec.label === 'open' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 16)}
         />
       );
     default:

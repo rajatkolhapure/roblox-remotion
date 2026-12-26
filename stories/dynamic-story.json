@@ -1,7 +1,7 @@
 {
-  "title": "Bully Jax Stole My Golden Drone Until The Rooftop Beacon Fired",
+  "title": "Carter Bought My Family Bakery Just To Fire Me On Camera",
   "captionStyle": "classic_pop",
-  "timeOfDay": "sunset",
+  "timeOfDay": "morning",
   "voiceStyle": "am_adam_helium",
   "storyTone": "dramatic_twist",
   "cameraStyle": "dynamic",
@@ -10,23 +10,23 @@
       "id": "beat_1",
       "scene": "hook",
       "speaker": "leo",
-      "text": "Bully Jax snatched my golden drone and slammed the laser cage.",
+      "text": "Carter bought my family bakery just to fire me on camera.",
       "sfx": "boom",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "jax",
-      "text": "Nobody beats me in the city rooftop championship, loser!",
+      "speaker": "carter",
+      "text": "Pack your apron, Leo! My five million followers are watching your downfall!",
       "sfx": "thud",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "jax",
-      "text": "Your shiny gold drone is locked behind ten thousand volts!",
+      "speaker": "carter",
+      "text": "Sign the lease surrender right now, or my crew tears this shop down!",
       "sfx": "warn_beep",
       "pitchBoost": 1.05
     },
@@ -34,23 +34,23 @@
       "id": "beat_4",
       "scene": "hook",
       "speaker": "leo",
-      "text": "I folded my arms and chuckled at his heavy steel padlock.",
+      "text": "I crossed my arms and smiled at Carter's shiny gold live-stream phone.",
       "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "rhea",
-      "text": "Jax, you cannot just lock Leo's drone before the final race!",
+      "speaker": "ruby",
+      "text": "Leo, he really bought the deed! His bulldozers are parked outside!",
       "sfx": "pop",
-      "pitchBoost": 1.07
+      "pitchBoost": 1.08
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "jax",
-      "text": "Watch me, Rhea! The tournament rulebook says whoever holds the cage wins!",
+      "speaker": "carter",
+      "text": "Listen to your assistant, Leo! I own the ovens, the dough, and the recipes!",
       "sfx": "warn_beep",
       "pitchBoost": 1.05
     },
@@ -58,239 +58,239 @@
       "id": "beat_7",
       "scene": "escalation",
       "speaker": "leo",
-      "text": "You forgot to read paragraph three of that exact rulebook, Jax.",
-      "sfx": "tick",
+      "text": "You bought the building lease, Carter. You never checked the town charter.",
+      "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "jax",
-      "text": "Stop bluffing! Hand over your controller or leave my rooftop right now!",
+      "speaker": "carter",
+      "text": "I do not care about some dusty charter! Hand over the secret recipe safe!",
       "sfx": "thud",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_9",
       "scene": "confrontation",
-      "speaker": "officer",
-      "text": "What is all this shouting by the skyline terrace edge?",
-      "sfx": "gavel",
-      "pitchBoost": 0.95
+      "speaker": "carter",
+      "text": "My family bakery empire is going to sell your buns across the globe!",
+      "sfx": "scan",
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_10",
       "scene": "confrontation",
-      "speaker": "jax",
-      "text": "Officer, Leo brought an illegal drone to steal my championship trophy!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.05
+      "speaker": "leo",
+      "text": "The recipe is locked inside my grandfather's giant vault oven right behind you.",
+      "sfx": "pop",
+      "pitchBoost": 1.02
     },
     {
       "id": "beat_11",
       "scene": "confrontation",
-      "speaker": "rhea",
-      "text": "That is a total lie! Jax grabbed Leo's drone straight off the launch pad!",
-      "sfx": "pop",
-      "pitchBoost": 1.07
+      "speaker": "carter",
+      "text": "Finally! A secret iron vault hidden inside an old brick oven!",
+      "sfx": "chime",
+      "pitchBoost": 1.05
     },
     {
       "id": "beat_12",
       "scene": "confrontation",
+      "speaker": "ruby",
+      "text": "Leo, no! If Carter opens that titanium wheel, the secret is gone forever!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "beat_13",
+      "scene": "vault_standoff",
       "speaker": "leo",
-      "text": "Look closely at the drone inside that steel cage, Officer.",
+      "text": "Go ahead, Carter. Spin the brass vault wheel and claim your prize.",
       "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
-      "id": "beat_13",
-      "scene": "investigation",
-      "speaker": "officer",
-      "text": "Wait a second. Why is the gold paint peeling off the wings?",
-      "sfx": "scan",
-      "pitchBoost": 0.95
-    },
-    {
       "id": "beat_14",
-      "scene": "investigation",
-      "speaker": "jax",
-      "text": "It is just scratched from flying fast! It is real gold, I swear!",
-      "sfx": "warn_beep",
+      "scene": "vault_standoff",
+      "speaker": "carter",
+      "text": "Watch closely, stream chat! The legendary billion-dollar pastry secret is mine!",
+      "sfx": "thud",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_15",
-      "scene": "investigation",
+      "scene": "vault_standoff",
       "speaker": "leo",
-      "text": "That is a fifty dollar plastic toy from the dollar store downstairs.",
-      "sfx": "thud",
+      "text": "Carter grabbed the heavy wheel and cranked the gears with all his strength.",
+      "sfx": "scan",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_16",
-      "scene": "midpoint_twist",
-      "speaker": "jax",
-      "text": "You are lying! I took this directly out of your gear backpack!",
-      "sfx": "thud",
+      "scene": "vault_reveal",
+      "speaker": "carter",
+      "text": "The locking pins snapped open with a deep mechanical echo through the bakery.",
+      "sfx": "boom",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_17",
-      "scene": "midpoint_twist",
+      "scene": "vault_reveal",
       "speaker": "leo",
-      "text": "I left that cheap decoy on top of my bag because I knew you would steal it.",
-      "sfx": "chime",
+      "text": "Twin steam valves hissed white clouds as the heavy vault doors swung wide.",
+      "sfx": "warn_beep",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_18",
-      "scene": "midpoint_twist",
-      "speaker": "rhea",
-      "text": "Jax fell for the bait live in front of thirty thousand stream viewers!",
-      "sfx": "pop",
-      "pitchBoost": 1.07
-    },
-    {
-      "id": "beat_19",
-      "scene": "midpoint_twist",
-      "speaker": "jax",
-      "text": "Shut that camera off right now, Rhea! Turn it off!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_20",
-      "scene": "reveal_setup",
-      "speaker": "officer",
-      "text": "If that toy is a decoy, Leo, where is your actual championship drone?",
-      "sfx": "scan",
-      "pitchBoost": 0.95
-    },
-    {
-      "id": "beat_21",
-      "scene": "reveal_setup",
-      "speaker": "leo",
-      "text": "I pressed the green button on my pocket key fob and pointed up.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_22",
-      "scene": "tower_reveal",
-      "speaker": "jax",
-      "text": "Why is the broadcast tower on top of the terrace starting to glow?",
-      "sfx": "alarm",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_23",
-      "scene": "tower_reveal",
-      "speaker": "rhea",
-      "text": "Look at the beacon platform! The giant tower doors are sliding open!",
-      "sfx": "pop",
-      "pitchBoost": 1.07
-    },
-    {
-      "id": "beat_24",
-      "scene": "tower_reveal",
-      "speaker": "leo",
-      "text": "My real twin-prop gold champion drone was docked in the rooftop charger all along.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_25",
-      "scene": "tower_reveal",
-      "speaker": "officer",
-      "text": "Look at those golden wings! It is registered directly with the city flight board!",
-      "sfx": "gavel",
-      "pitchBoost": 0.95
-    },
-    {
-      "id": "beat_26",
-      "scene": "climax_threat",
-      "speaker": "jax",
-      "text": "I will smash that tower into pieces with my metal bat!",
+      "scene": "vault_reveal",
+      "speaker": "carter",
+      "text": "What is this?! Where is the gold recipe book?! There is only a metal box!",
       "sfx": "thud",
       "pitchBoost": 1.05
     },
     {
-      "id": "beat_27",
-      "scene": "climax_threat",
+      "id": "beat_19",
+      "scene": "deed_reversal",
+      "speaker": "ruby",
+      "text": "Wait! Look at the giant electronic display lighting up inside the vault!",
+      "sfx": "chime",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "beat_20",
+      "scene": "deed_reversal",
       "speaker": "leo",
-      "text": "Go ahead and touch the metal frame, Jax. See what happens.",
-      "sfx": "tick",
+      "text": "That is not a recipe box, Carter. That is an automated city deed registry.",
+      "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
-      "id": "beat_28",
-      "scene": "alarm_trigger",
-      "speaker": "rhea",
-      "text": "The rooftop siren just tripped and the security floodlights kicked in!",
-      "sfx": "siren_short",
-      "pitchBoost": 1.07
-    },
-    {
-      "id": "beat_29",
-      "scene": "alarm_trigger",
-      "speaker": "jax",
-      "text": "No! Turn off the stadium speakers! Everyone on the street can hear this!",
+      "id": "beat_21",
+      "scene": "deed_reversal",
+      "speaker": "carter",
+      "text": "You are lying! I paid two million dollars for the full property rights!",
       "sfx": "warn_beep",
       "pitchBoost": 1.05
     },
     {
-      "id": "beat_30",
-      "scene": "broadcast_reversal",
+      "id": "beat_22",
+      "scene": "deed_reversal",
       "speaker": "leo",
-      "text": "Every single rooftop speaker is broadcasting your confession right now.",
+      "text": "Grandfather donated this bakery building to the city historical trust forty years ago.",
+      "sfx": "pop",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "beat_23",
+      "scene": "landmark_trap",
+      "speaker": "leo",
+      "text": "Your private landlord had no legal right to sell a public protected landmark.",
+      "sfx": "chime",
+      "pitchBoost": 1.02
+    },
+    {
+      "id": "beat_24",
+      "scene": "landmark_trap",
+      "speaker": "carter",
+      "text": "No! No way! The contract I signed on camera was completely valid!",
+      "sfx": "thud",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "beat_25",
+      "scene": "landmark_trap",
+      "speaker": "leo",
+      "text": "When you forced open the vault, you triggered the landmark emergency legal broadcast.",
       "sfx": "scan",
       "pitchBoost": 1.02
     },
     {
+      "id": "beat_26",
+      "scene": "fine_penalty",
+      "speaker": "carter",
+      "text": "Wait, why is my phone buzzing with ten thousand angry bank notifications?!",
+      "sfx": "alarm",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "beat_27",
+      "scene": "fine_penalty",
+      "speaker": "ruby",
+      "text": "Carter, your live-stream card just got charged for historic landmark break-in!",
+      "sfx": "pop",
+      "pitchBoost": 1.08
+    },
+    {
+      "id": "beat_28",
+      "scene": "fine_penalty",
+      "speaker": "carter",
+      "text": "Fifty thousand dollar penalty?! Dad is going to cancel my trust fund!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.05
+    },
+    {
+      "id": "beat_29",
+      "scene": "police_arrival",
+      "speaker": "stone",
+      "text": "Step away from that vault door, Carter! Police Chief Stone is on scene!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.95
+    },
+    {
+      "id": "beat_30",
+      "scene": "police_arrival",
+      "speaker": "carter",
+      "text": "Officer, you have it wrong! I am the landlord! Leo is trespassing!",
+      "sfx": "cuffs",
+      "pitchBoost": 1.05
+    },
+    {
       "id": "beat_31",
-      "scene": "broadcast_reversal",
-      "speaker": "officer",
-      "text": "Jax, you are disqualified from the tournament for theft and tampering!",
+      "scene": "police_arrival",
+      "speaker": "stone",
+      "text": "The city registry already confirmed it. You attempted to destroy a historic monument.",
       "sfx": "gavel",
       "pitchBoost": 0.95
     },
     {
       "id": "beat_32",
-      "scene": "broadcast_reversal",
-      "speaker": "jax",
-      "text": "Leo, please! Tell the officer it was just a harmless prank!",
-      "sfx": "cuffs",
+      "scene": "justice_twist",
+      "speaker": "carter",
+      "text": "Please, Leo! Tell the Chief we were just filming a hype video!",
+      "sfx": "thud",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_33",
-      "scene": "finale",
+      "scene": "justice_twist",
       "speaker": "leo",
-      "text": "Stealing my championship gear is not a prank, Jax. It is a crime.",
-      "sfx": "thud",
+      "text": "You tried to steal a family legacy on camera, Carter. Now face the consequences.",
+      "sfx": "chime",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_34",
-      "scene": "finale",
-      "speaker": "officer",
-      "text": "Hand over your tournament badge, Jax. You are coming with me to the station.",
+      "scene": "justice_twist",
+      "speaker": "stone",
+      "text": "You are under arrest for commercial fraud and landmark vandalism, kid. Let us go.",
       "sfx": "siren_full",
       "pitchBoost": 0.95
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "rhea",
-      "text": "Leo takes the city rooftop crown with a brand new record time!",
+      "speaker": "ruby",
+      "text": "The whole chat is donating to restore the bakery! We hit number one trending!",
       "sfx": "pop",
-      "pitchBoost": 1.07
+      "pitchBoost": 1.08
     },
     {
       "id": "beat_36",
       "scene": "finale",
       "speaker": "leo",
-      "text": "Free pizza and rooftop soda for the whole crowd! Let us fly!",
+      "text": "Warm cinnamon buns for everyone on the street! The bakery is staying open forever!",
       "sfx": "finale_swell",
       "pitchBoost": 1.02
     }
