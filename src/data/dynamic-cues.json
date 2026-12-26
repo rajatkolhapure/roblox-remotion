@@ -1,8 +1,8 @@
 {
   "fps": 30,
   "sampleRate": 24000,
-  "durationInSeconds": 112.134,
-  "durationInFrames": 3365,
+  "durationInSeconds": 125.972,
+  "durationInFrames": 3780,
   "voiceStyle": "am_adam_helium",
   "voice": "am_adam",
   "baseSpeed": 0.94,
@@ -12,1610 +12,1754 @@
       "id": "beat_1",
       "scene": "hook",
       "speaker": "leo",
-      "text": "Bully Jax snatched my golden drone and slammed the laser cage.",
+      "text": "Carter bought my family bakery just to fire me on camera.",
       "startFrame": 6,
-      "endFrame": 96,
+      "endFrame": 89,
       "startSec": 0.2,
-      "endSec": 3.194
+      "endSec": 2.977
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "jax",
-      "text": "Nobody beats me in the city rooftop championship, loser!",
-      "startFrame": 101,
-      "endFrame": 176,
-      "startSec": 3.354,
-      "endSec": 5.863
+      "speaker": "carter",
+      "text": "Pack your apron, Leo! My five million followers are watching your downfall!",
+      "startFrame": 94,
+      "endFrame": 193,
+      "startSec": 3.137,
+      "endSec": 6.42
     },
     {
       "id": "beat_3",
       "scene": "hook",
-      "speaker": "jax",
-      "text": "Your shiny gold drone is locked behind ten thousand volts!",
-      "startFrame": 181,
-      "endFrame": 259,
-      "startSec": 6.023,
-      "endSec": 8.633
+      "speaker": "carter",
+      "text": "Sign the lease surrender right now, or my crew tears this shop down!",
+      "startFrame": 197,
+      "endFrame": 288,
+      "startSec": 6.58,
+      "endSec": 9.59
     },
     {
       "id": "beat_4",
       "scene": "hook",
       "speaker": "leo",
-      "text": "I folded my arms and chuckled at his heavy steel padlock.",
-      "startFrame": 264,
-      "endFrame": 348,
-      "startSec": 8.793,
-      "endSec": 11.587
+      "text": "I crossed my arms and smiled at Carter's shiny gold live-stream phone.",
+      "startFrame": 293,
+      "endFrame": 390,
+      "startSec": 9.75,
+      "endSec": 13.014
     },
     {
       "id": "beat_5",
       "scene": "escalation",
-      "speaker": "rhea",
-      "text": "Jax, you cannot just lock Leo's drone before the final race!",
-      "startFrame": 352,
-      "endFrame": 434,
-      "startSec": 11.747,
-      "endSec": 14.475
+      "speaker": "ruby",
+      "text": "Leo, he really bought the deed! His bulldozers are parked outside!",
+      "startFrame": 395,
+      "endFrame": 483,
+      "startSec": 13.175,
+      "endSec": 16.111
     },
     {
       "id": "beat_6",
       "scene": "escalation",
-      "speaker": "jax",
-      "text": "Watch me, Rhea! The tournament rulebook says whoever holds the cage wins!",
-      "startFrame": 439,
-      "endFrame": 534,
-      "startSec": 14.635,
-      "endSec": 17.799
+      "speaker": "carter",
+      "text": "Listen to your assistant, Leo! I own the ovens, the dough, and the recipes!",
+      "startFrame": 488,
+      "endFrame": 590,
+      "startSec": 16.271,
+      "endSec": 19.66
     },
     {
       "id": "beat_7",
       "scene": "escalation",
       "speaker": "leo",
-      "text": "You forgot to read paragraph three of that exact rulebook, Jax.",
-      "startFrame": 539,
-      "endFrame": 623,
-      "startSec": 17.959,
-      "endSec": 20.762
+      "text": "You bought the building lease, Carter. You never checked the town charter.",
+      "startFrame": 595,
+      "endFrame": 677,
+      "startSec": 19.82,
+      "endSec": 22.561
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "jax",
-      "text": "Stop bluffing! Hand over your controller or leave my rooftop right now!",
-      "startFrame": 628,
-      "endFrame": 720,
-      "startSec": 20.922,
-      "endSec": 23.999
+      "speaker": "carter",
+      "text": "I do not care about some dusty charter! Hand over the secret recipe safe!",
+      "startFrame": 682,
+      "endFrame": 783,
+      "startSec": 22.721,
+      "endSec": 26.091
     },
     {
       "id": "beat_9",
       "scene": "confrontation",
-      "speaker": "officer",
-      "text": "What is all this shouting by the skyline terrace edge?",
-      "startFrame": 725,
-      "endFrame": 791,
-      "startSec": 24.159,
-      "endSec": 26.379
+      "speaker": "carter",
+      "text": "My family bakery empire is going to sell your buns across the globe!",
+      "startFrame": 788,
+      "endFrame": 880,
+      "startSec": 26.251,
+      "endSec": 29.336
     },
     {
       "id": "beat_10",
       "scene": "confrontation",
-      "speaker": "jax",
-      "text": "Officer, Leo brought an illegal drone to steal my championship trophy!",
-      "startFrame": 796,
-      "endFrame": 890,
-      "startSec": 26.539,
-      "endSec": 29.68
+      "speaker": "leo",
+      "text": "The recipe is locked inside my grandfather's giant vault oven right behind you.",
+      "startFrame": 885,
+      "endFrame": 995,
+      "startSec": 29.496,
+      "endSec": 33.183
     },
     {
       "id": "beat_11",
       "scene": "confrontation",
-      "speaker": "rhea",
-      "text": "That is a total lie! Jax grabbed Leo's drone straight off the launch pad!",
-      "startFrame": 895,
-      "endFrame": 993,
-      "startSec": 29.84,
-      "endSec": 33.106
+      "speaker": "carter",
+      "text": "Finally! A secret iron vault hidden inside an old brick oven!",
+      "startFrame": 1000,
+      "endFrame": 1084,
+      "startSec": 33.343,
+      "endSec": 36.122
     },
     {
       "id": "beat_12",
       "scene": "confrontation",
-      "speaker": "leo",
-      "text": "Look closely at the drone inside that steel cage, Officer.",
-      "startFrame": 998,
-      "endFrame": 1073,
-      "startSec": 33.266,
-      "endSec": 35.766
+      "speaker": "ruby",
+      "text": "Leo, no! If Carter opens that titanium wheel, the secret is gone forever!",
+      "startFrame": 1088,
+      "endFrame": 1195,
+      "startSec": 36.282,
+      "endSec": 39.831
     },
     {
       "id": "beat_13",
-      "scene": "investigation",
-      "speaker": "officer",
-      "text": "Wait a second. Why is the gold paint peeling off the wings?",
-      "startFrame": 1078,
-      "endFrame": 1165,
-      "startSec": 35.926,
-      "endSec": 38.838
+      "scene": "vault_standoff",
+      "speaker": "leo",
+      "text": "Go ahead, Carter. Spin the brass vault wheel and claim your prize.",
+      "startFrame": 1200,
+      "endFrame": 1290,
+      "startSec": 39.991,
+      "endSec": 42.983
     },
     {
       "id": "beat_14",
-      "scene": "investigation",
-      "speaker": "jax",
-      "text": "It is just scratched from flying fast! It is real gold, I swear!",
-      "startFrame": 1170,
-      "endFrame": 1262,
-      "startSec": 38.998,
-      "endSec": 42.069
+      "scene": "vault_standoff",
+      "speaker": "carter",
+      "text": "Watch closely, stream chat! The legendary billion-dollar pastry secret is mine!",
+      "startFrame": 1294,
+      "endFrame": 1407,
+      "startSec": 43.143,
+      "endSec": 46.901
     },
     {
       "id": "beat_15",
-      "scene": "investigation",
+      "scene": "vault_standoff",
       "speaker": "leo",
-      "text": "That is a fifty dollar plastic toy from the dollar store downstairs.",
-      "startFrame": 1267,
-      "endFrame": 1355,
-      "startSec": 42.229,
-      "endSec": 45.18
+      "text": "Carter grabbed the heavy wheel and cranked the gears with all his strength.",
+      "startFrame": 1412,
+      "endFrame": 1496,
+      "startSec": 47.061,
+      "endSec": 49.855
     },
     {
       "id": "beat_16",
-      "scene": "midpoint_twist",
-      "speaker": "jax",
-      "text": "You are lying! I took this directly out of your gear backpack!",
-      "startFrame": 1360,
-      "endFrame": 1434,
-      "startSec": 45.34,
-      "endSec": 47.798
+      "scene": "vault_reveal",
+      "speaker": "carter",
+      "text": "The locking pins snapped open with a deep mechanical echo through the bakery.",
+      "startFrame": 1500,
+      "endFrame": 1602,
+      "startSec": 50.015,
+      "endSec": 53.391
     },
     {
       "id": "beat_17",
-      "scene": "midpoint_twist",
+      "scene": "vault_reveal",
       "speaker": "leo",
-      "text": "I left that cheap decoy on top of my bag because I knew you would steal it.",
-      "startFrame": 1439,
-      "endFrame": 1533,
-      "startSec": 47.958,
-      "endSec": 51.111
+      "text": "Twin steam valves hissed white clouds as the heavy vault doors swung wide.",
+      "startFrame": 1607,
+      "endFrame": 1710,
+      "startSec": 53.551,
+      "endSec": 56.995
     },
     {
       "id": "beat_18",
-      "scene": "midpoint_twist",
-      "speaker": "rhea",
-      "text": "Jax fell for the bait live in front of thirty thousand stream viewers!",
-      "startFrame": 1538,
-      "endFrame": 1617,
-      "startSec": 51.271,
-      "endSec": 53.885
+      "scene": "vault_reveal",
+      "speaker": "carter",
+      "text": "What is this?! Where is the gold recipe book?! There is only a metal box!",
+      "startFrame": 1715,
+      "endFrame": 1811,
+      "startSec": 57.155,
+      "endSec": 60.353
     },
     {
       "id": "beat_19",
-      "scene": "midpoint_twist",
-      "speaker": "jax",
-      "text": "Shut that camera off right now, Rhea! Turn it off!",
-      "startFrame": 1621,
-      "endFrame": 1683,
-      "startSec": 54.045,
-      "endSec": 56.101
+      "scene": "deed_reversal",
+      "speaker": "ruby",
+      "text": "Wait! Look at the giant electronic display lighting up inside the vault!",
+      "startFrame": 1815,
+      "endFrame": 1901,
+      "startSec": 60.513,
+      "endSec": 63.355
     },
     {
       "id": "beat_20",
-      "scene": "reveal_setup",
-      "speaker": "officer",
-      "text": "If that toy is a decoy, Leo, where is your actual championship drone?",
-      "startFrame": 1688,
-      "endFrame": 1796,
-      "startSec": 56.261,
-      "endSec": 59.879
+      "scene": "deed_reversal",
+      "speaker": "leo",
+      "text": "That is not a recipe box, Carter. That is an automated city deed registry.",
+      "startFrame": 1905,
+      "endFrame": 2015,
+      "startSec": 63.515,
+      "endSec": 67.16
     },
     {
       "id": "beat_21",
-      "scene": "reveal_setup",
-      "speaker": "leo",
-      "text": "I pressed the green button on my pocket key fob and pointed up.",
-      "startFrame": 1801,
-      "endFrame": 1883,
-      "startSec": 60.039,
-      "endSec": 62.76
+      "scene": "deed_reversal",
+      "speaker": "carter",
+      "text": "You are lying! I paid two million dollars for the full property rights!",
+      "startFrame": 2020,
+      "endFrame": 2107,
+      "startSec": 67.32,
+      "endSec": 70.243
     },
     {
       "id": "beat_22",
-      "scene": "tower_reveal",
-      "speaker": "jax",
-      "text": "Why is the broadcast tower on top of the terrace starting to glow?",
-      "startFrame": 1888,
-      "endFrame": 1966,
-      "startSec": 62.92,
-      "endSec": 65.521
+      "scene": "deed_reversal",
+      "speaker": "leo",
+      "text": "Grandfather donated this bakery building to the city historical trust forty years ago.",
+      "startFrame": 2112,
+      "endFrame": 2237,
+      "startSec": 70.403,
+      "endSec": 74.58
     },
     {
       "id": "beat_23",
-      "scene": "tower_reveal",
-      "speaker": "rhea",
-      "text": "Look at the beacon platform! The giant tower doors are sliding open!",
-      "startFrame": 1970,
-      "endFrame": 2060,
-      "startSec": 65.681,
-      "endSec": 68.663
+      "scene": "landmark_trap",
+      "speaker": "leo",
+      "text": "Your private landlord had no legal right to sell a public protected landmark.",
+      "startFrame": 2242,
+      "endFrame": 2348,
+      "startSec": 74.74,
+      "endSec": 78.263
     },
     {
       "id": "beat_24",
-      "scene": "tower_reveal",
-      "speaker": "leo",
-      "text": "My real twin-prop gold champion drone was docked in the rooftop charger all along.",
-      "startFrame": 2065,
-      "endFrame": 2184,
-      "startSec": 68.823,
-      "endSec": 72.809
+      "scene": "landmark_trap",
+      "speaker": "carter",
+      "text": "No! No way! The contract I signed on camera was completely valid!",
+      "startFrame": 2353,
+      "endFrame": 2446,
+      "startSec": 78.423,
+      "endSec": 81.518
     },
     {
       "id": "beat_25",
-      "scene": "tower_reveal",
-      "speaker": "officer",
-      "text": "Look at those golden wings! It is registered directly with the city flight board!",
-      "startFrame": 2189,
-      "endFrame": 2307,
-      "startSec": 72.969,
-      "endSec": 76.91
+      "scene": "landmark_trap",
+      "speaker": "leo",
+      "text": "When you forced open the vault, you triggered the landmark emergency legal broadcast.",
+      "startFrame": 2450,
+      "endFrame": 2561,
+      "startSec": 81.678,
+      "endSec": 85.38
     },
     {
       "id": "beat_26",
-      "scene": "climax_threat",
-      "speaker": "jax",
-      "text": "I will smash that tower into pieces with my metal bat!",
-      "startFrame": 2312,
-      "endFrame": 2381,
-      "startSec": 77.07,
-      "endSec": 79.379
+      "scene": "fine_penalty",
+      "speaker": "carter",
+      "text": "Wait, why is my phone buzzing with ten thousand angry bank notifications?!",
+      "startFrame": 2566,
+      "endFrame": 2662,
+      "startSec": 85.54,
+      "endSec": 88.743
     },
     {
       "id": "beat_27",
-      "scene": "climax_threat",
-      "speaker": "leo",
-      "text": "Go ahead and touch the metal frame, Jax. See what happens.",
-      "startFrame": 2386,
-      "endFrame": 2464,
-      "startSec": 79.539,
-      "endSec": 82.124
+      "scene": "fine_penalty",
+      "speaker": "ruby",
+      "text": "Carter, your live-stream card just got charged for historic landmark break-in!",
+      "startFrame": 2667,
+      "endFrame": 2767,
+      "startSec": 88.903,
+      "endSec": 92.231
     },
     {
       "id": "beat_28",
-      "scene": "alarm_trigger",
-      "speaker": "rhea",
-      "text": "The rooftop siren just tripped and the security floodlights kicked in!",
-      "startFrame": 2469,
-      "endFrame": 2556,
-      "startSec": 82.284,
-      "endSec": 85.206
+      "scene": "fine_penalty",
+      "speaker": "carter",
+      "text": "Fifty thousand dollar penalty?! Dad is going to cancel my trust fund!",
+      "startFrame": 2772,
+      "endFrame": 2863,
+      "startSec": 92.391,
+      "endSec": 95.448
     },
     {
       "id": "beat_29",
-      "scene": "alarm_trigger",
-      "speaker": "jax",
-      "text": "No! Turn off the stadium speakers! Everyone on the street can hear this!",
-      "startFrame": 2561,
-      "endFrame": 2653,
-      "startSec": 85.366,
-      "endSec": 88.435
+      "scene": "police_arrival",
+      "speaker": "stone",
+      "text": "Step away from that vault door, Carter! Police Chief Stone is on scene!",
+      "startFrame": 2868,
+      "endFrame": 2969,
+      "startSec": 95.608,
+      "endSec": 98.965
     },
     {
       "id": "beat_30",
-      "scene": "broadcast_reversal",
-      "speaker": "leo",
-      "text": "Every single rooftop speaker is broadcasting your confession right now.",
-      "startFrame": 2658,
-      "endFrame": 2757,
-      "startSec": 88.595,
-      "endSec": 91.9
+      "scene": "police_arrival",
+      "speaker": "carter",
+      "text": "Officer, you have it wrong! I am the landlord! Leo is trespassing!",
+      "startFrame": 2974,
+      "endFrame": 3059,
+      "startSec": 99.125,
+      "endSec": 101.966
     },
     {
       "id": "beat_31",
-      "scene": "broadcast_reversal",
-      "speaker": "officer",
-      "text": "Jax, you are disqualified from the tournament for theft and tampering!",
-      "startFrame": 2762,
-      "endFrame": 2857,
-      "startSec": 92.06,
-      "endSec": 95.24
+      "scene": "police_arrival",
+      "speaker": "stone",
+      "text": "The city registry already confirmed it. You attempted to destroy a historic monument.",
+      "startFrame": 3064,
+      "endFrame": 3192,
+      "startSec": 102.126,
+      "endSec": 106.404
     },
     {
       "id": "beat_32",
-      "scene": "broadcast_reversal",
-      "speaker": "jax",
-      "text": "Leo, please! Tell the officer it was just a harmless prank!",
-      "startFrame": 2862,
-      "endFrame": 2942,
-      "startSec": 95.4,
-      "endSec": 98.056
+      "scene": "justice_twist",
+      "speaker": "carter",
+      "text": "Please, Leo! Tell the Chief we were just filming a hype video!",
+      "startFrame": 3197,
+      "endFrame": 3274,
+      "startSec": 106.564,
+      "endSec": 109.148
     },
     {
       "id": "beat_33",
-      "scene": "finale",
+      "scene": "justice_twist",
       "speaker": "leo",
-      "text": "Stealing my championship gear is not a prank, Jax. It is a crime.",
-      "startFrame": 2946,
-      "endFrame": 3045,
-      "startSec": 98.216,
-      "endSec": 101.506
+      "text": "You tried to steal a family legacy on camera, Carter. Now face the consequences.",
+      "startFrame": 3279,
+      "endFrame": 3394,
+      "startSec": 109.308,
+      "endSec": 113.127
     },
     {
       "id": "beat_34",
-      "scene": "finale",
-      "speaker": "officer",
-      "text": "Hand over your tournament badge, Jax. You are coming with me to the station.",
-      "startFrame": 3050,
-      "endFrame": 3154,
-      "startSec": 101.666,
-      "endSec": 105.119
+      "scene": "justice_twist",
+      "speaker": "stone",
+      "text": "You are under arrest for commercial fraud and landmark vandalism, kid. Let us go.",
+      "startFrame": 3399,
+      "endFrame": 3526,
+      "startSec": 113.287,
+      "endSec": 117.517
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "rhea",
-      "text": "Leo takes the city rooftop crown with a brand new record time!",
-      "startFrame": 3158,
-      "endFrame": 3238,
-      "startSec": 105.279,
-      "endSec": 107.947
+      "speaker": "ruby",
+      "text": "The whole chat is donating to restore the bakery! We hit number one trending!",
+      "startFrame": 3530,
+      "endFrame": 3632,
+      "startSec": 117.677,
+      "endSec": 121.057
     },
     {
       "id": "beat_36",
       "scene": "finale",
       "speaker": "leo",
-      "text": "Free pizza and rooftop soda for the whole crowd! Let us fly!",
-      "startFrame": 3243,
-      "endFrame": 3334,
-      "startSec": 108.107,
-      "endSec": 111.124
+      "text": "Warm cinnamon buns for everyone on the street! The bakery is staying open forever!",
+      "startFrame": 3637,
+      "endFrame": 3749,
+      "startSec": 121.217,
+      "endSec": 124.962
     }
   ],
   "captions": [
     {
-      "text": "Bully Jax",
+      "text": "Carter bought",
       "startFrame": 6,
-      "endFrame": 20,
+      "endFrame": 27,
       "highlight": false
     },
     {
-      "text": "snatched my",
-      "startFrame": 20,
-      "endFrame": 37,
+      "text": "my family bakery",
+      "startFrame": 27,
+      "endFrame": 52,
       "highlight": false
     },
     {
-      "text": "golden drone",
-      "startFrame": 37,
-      "endFrame": 56,
+      "text": "just to",
+      "startFrame": 52,
+      "endFrame": 63,
       "highlight": false
     },
     {
-      "text": "and slammed the",
-      "startFrame": 56,
-      "endFrame": 79,
+      "text": "fire me",
+      "startFrame": 63,
+      "endFrame": 73,
       "highlight": false
     },
     {
-      "text": "laser cage.",
-      "startFrame": 79,
-      "endFrame": 96,
+      "text": "on camera.",
+      "startFrame": 73,
+      "endFrame": 89,
       "highlight": false
     },
     {
-      "text": "Nobody beats",
-      "startFrame": 101,
-      "endFrame": 118,
+      "text": "Pack your",
+      "startFrame": 94,
+      "endFrame": 106,
       "highlight": false
     },
     {
-      "text": "me in",
-      "startFrame": 118,
-      "endFrame": 124,
+      "text": "apron, Leo!",
+      "startFrame": 106,
+      "endFrame": 122,
       "highlight": false
     },
     {
-      "text": "the city rooftop",
-      "startFrame": 124,
-      "endFrame": 146,
+      "text": "My five million",
+      "startFrame": 122,
+      "endFrame": 142,
       "highlight": false
     },
     {
-      "text": "championship,",
-      "startFrame": 146,
-      "endFrame": 166,
+      "text": "followers are",
+      "startFrame": 142,
+      "endFrame": 160,
       "highlight": false
     },
     {
-      "text": "loser!",
-      "startFrame": 166,
-      "endFrame": 176,
+      "text": "watching your",
+      "startFrame": 160,
+      "endFrame": 179,
       "highlight": false
     },
     {
-      "text": "Your shiny",
-      "startFrame": 181,
-      "endFrame": 195,
+      "text": "downfall!",
+      "startFrame": 179,
+      "endFrame": 193,
       "highlight": false
     },
     {
-      "text": "gold drone",
-      "startFrame": 195,
+      "text": "Sign the",
+      "startFrame": 197,
       "endFrame": 209,
       "highlight": false
     },
     {
-      "text": "is locked behind",
+      "text": "lease surrender",
       "startFrame": 209,
-      "endFrame": 232,
-      "highlight": false
-    },
-    {
-      "text": "ten thousand",
-      "startFrame": 232,
-      "endFrame": 249,
-      "highlight": false
-    },
-    {
-      "text": "volts!",
-      "startFrame": 249,
-      "endFrame": 259,
-      "highlight": false
-    },
-    {
-      "text": "I folded",
-      "startFrame": 264,
-      "endFrame": 276,
-      "highlight": false
-    },
-    {
-      "text": "my arms and",
-      "startFrame": 276,
-      "endFrame": 292,
-      "highlight": false
-    },
-    {
-      "text": "chuckled at",
-      "startFrame": 292,
-      "endFrame": 310,
-      "highlight": false
-    },
-    {
-      "text": "his heavy steel",
-      "startFrame": 310,
-      "endFrame": 333,
-      "highlight": false
-    },
-    {
-      "text": "padlock.",
-      "startFrame": 333,
-      "endFrame": 348,
-      "highlight": false
-    },
-    {
-      "text": "Jax, you",
-      "startFrame": 352,
-      "endFrame": 364,
-      "highlight": false
-    },
-    {
-      "text": "cannot just",
-      "startFrame": 364,
-      "endFrame": 380,
-      "highlight": false
-    },
-    {
-      "text": "lock Leo's",
-      "startFrame": 380,
-      "endFrame": 395,
-      "highlight": false
-    },
-    {
-      "text": "drone before",
-      "startFrame": 395,
-      "endFrame": 413,
-      "highlight": false
-    },
-    {
-      "text": "the final race!",
-      "startFrame": 413,
-      "endFrame": 434,
-      "highlight": false
-    },
-    {
-      "text": "Watch me,",
-      "startFrame": 439,
-      "endFrame": 451,
-      "highlight": false
-    },
-    {
-      "text": "Rhea! The",
-      "startFrame": 451,
-      "endFrame": 464,
-      "highlight": false
-    },
-    {
-      "text": "tournament",
-      "startFrame": 464,
-      "endFrame": 479,
-      "highlight": false
-    },
-    {
-      "text": "rulebook says",
-      "startFrame": 479,
-      "endFrame": 497,
-      "highlight": false
-    },
-    {
-      "text": "whoever holds",
-      "startFrame": 497,
-      "endFrame": 516,
-      "highlight": false
-    },
-    {
-      "text": "the cage wins!",
-      "startFrame": 516,
-      "endFrame": 534,
-      "highlight": false
-    },
-    {
-      "text": "You forgot",
-      "startFrame": 539,
-      "endFrame": 553,
-      "highlight": false
-    },
-    {
-      "text": "to read paragraph",
-      "startFrame": 553,
-      "endFrame": 577,
-      "highlight": false
-    },
-    {
-      "text": "three of",
-      "startFrame": 577,
-      "endFrame": 588,
-      "highlight": false
-    },
-    {
-      "text": "that exact",
-      "startFrame": 588,
-      "endFrame": 602,
-      "highlight": false
-    },
-    {
-      "text": "rulebook, Jax.",
-      "startFrame": 602,
-      "endFrame": 623,
-      "highlight": false
-    },
-    {
-      "text": "Stop bluffing!",
-      "startFrame": 628,
-      "endFrame": 648,
-      "highlight": false
-    },
-    {
-      "text": "Hand over",
-      "startFrame": 648,
-      "endFrame": 660,
-      "highlight": false
-    },
-    {
-      "text": "your controller",
-      "startFrame": 660,
-      "endFrame": 681,
-      "highlight": false
-    },
-    {
-      "text": "or leave my",
-      "startFrame": 681,
-      "endFrame": 695,
-      "highlight": false
-    },
-    {
-      "text": "rooftop right",
-      "startFrame": 695,
-      "endFrame": 714,
-      "highlight": false
-    },
-    {
-      "text": "now!",
-      "startFrame": 714,
-      "endFrame": 720,
-      "highlight": false
-    },
-    {
-      "text": "What is",
-      "startFrame": 725,
-      "endFrame": 734,
-      "highlight": false
-    },
-    {
-      "text": "all this",
-      "startFrame": 734,
-      "endFrame": 744,
-      "highlight": false
-    },
-    {
-      "text": "shouting by",
-      "startFrame": 744,
-      "endFrame": 759,
-      "highlight": false
-    },
-    {
-      "text": "the skyline",
-      "startFrame": 759,
-      "endFrame": 774,
-      "highlight": false
-    },
-    {
-      "text": "terrace edge?",
-      "startFrame": 774,
-      "endFrame": 791,
-      "highlight": false
-    },
-    {
-      "text": "Officer, Leo",
-      "startFrame": 796,
-      "endFrame": 813,
-      "highlight": false
-    },
-    {
-      "text": "brought an",
-      "startFrame": 813,
-      "endFrame": 828,
-      "highlight": false
-    },
-    {
-      "text": "illegal drone",
-      "startFrame": 828,
-      "endFrame": 846,
-      "highlight": false
-    },
-    {
-      "text": "to steal my",
-      "startFrame": 846,
-      "endFrame": 861,
-      "highlight": false
-    },
-    {
-      "text": "championship",
-      "startFrame": 861,
-      "endFrame": 879,
-      "highlight": false
-    },
-    {
-      "text": "trophy!",
-      "startFrame": 879,
-      "endFrame": 890,
-      "highlight": false
-    },
-    {
-      "text": "That is",
-      "startFrame": 895,
-      "endFrame": 905,
-      "highlight": false
-    },
-    {
-      "text": "a total lie!",
-      "startFrame": 905,
-      "endFrame": 921,
-      "highlight": false
-    },
-    {
-      "text": "Jax grabbed",
-      "startFrame": 921,
-      "endFrame": 938,
-      "highlight": false
-    },
-    {
-      "text": "Leo's drone",
-      "startFrame": 938,
-      "endFrame": 954,
-      "highlight": false
-    },
-    {
-      "text": "straight off",
-      "startFrame": 954,
-      "endFrame": 972,
-      "highlight": false
-    },
-    {
-      "text": "the launch pad!",
-      "startFrame": 972,
-      "endFrame": 993,
-      "highlight": false
-    },
-    {
-      "text": "Look closely",
-      "startFrame": 998,
-      "endFrame": 1015,
-      "highlight": false
-    },
-    {
-      "text": "at the drone",
-      "startFrame": 1015,
-      "endFrame": 1030,
-      "highlight": false
-    },
-    {
-      "text": "inside that",
-      "startFrame": 1030,
-      "endFrame": 1045,
-      "highlight": false
-    },
-    {
-      "text": "steel cage,",
-      "startFrame": 1045,
-      "endFrame": 1061,
-      "highlight": false
-    },
-    {
-      "text": "Officer.",
-      "startFrame": 1061,
-      "endFrame": 1073,
-      "highlight": false
-    },
-    {
-      "text": "Wait a",
-      "startFrame": 1078,
-      "endFrame": 1087,
-      "highlight": false
-    },
-    {
-      "text": "second. Why",
-      "startFrame": 1087,
-      "endFrame": 1105,
-      "highlight": false
-    },
-    {
-      "text": "is the gold",
-      "startFrame": 1105,
-      "endFrame": 1121,
-      "highlight": false
-    },
-    {
-      "text": "paint peeling",
-      "startFrame": 1121,
-      "endFrame": 1143,
-      "highlight": false
-    },
-    {
-      "text": "off the",
-      "startFrame": 1143,
-      "endFrame": 1154,
-      "highlight": false
-    },
-    {
-      "text": "wings?",
-      "startFrame": 1154,
-      "endFrame": 1165,
-      "highlight": false
-    },
-    {
-      "text": "It is",
-      "startFrame": 1170,
-      "endFrame": 1177,
-      "highlight": false
-    },
-    {
-      "text": "just scratched",
-      "startFrame": 1177,
-      "endFrame": 1200,
-      "highlight": false
-    },
-    {
-      "text": "from flying",
-      "startFrame": 1200,
-      "endFrame": 1218,
-      "highlight": false
-    },
-    {
-      "text": "fast! It",
-      "startFrame": 1218,
-      "endFrame": 1230,
-      "highlight": false
-    },
-    {
-      "text": "is real gold,",
-      "startFrame": 1230,
-      "endFrame": 1250,
-      "highlight": false
-    },
-    {
-      "text": "I swear!",
-      "startFrame": 1250,
-      "endFrame": 1262,
-      "highlight": false
-    },
-    {
-      "text": "That is",
-      "startFrame": 1267,
-      "endFrame": 1276,
-      "highlight": false
-    },
-    {
-      "text": "a fifty dollar",
-      "startFrame": 1276,
-      "endFrame": 1295,
-      "highlight": false
-    },
-    {
-      "text": "plastic toy",
-      "startFrame": 1295,
-      "endFrame": 1310,
-      "highlight": false
-    },
-    {
-      "text": "from the",
-      "startFrame": 1310,
-      "endFrame": 1321,
-      "highlight": false
-    },
-    {
-      "text": "dollar store",
-      "startFrame": 1321,
-      "endFrame": 1338,
-      "highlight": false
-    },
-    {
-      "text": "downstairs.",
-      "startFrame": 1338,
-      "endFrame": 1355,
-      "highlight": false
-    },
-    {
-      "text": "You are",
-      "startFrame": 1360,
-      "endFrame": 1369,
-      "highlight": false
-    },
-    {
-      "text": "lying! I",
-      "startFrame": 1369,
-      "endFrame": 1379,
-      "highlight": false
-    },
-    {
-      "text": "took this",
-      "startFrame": 1379,
-      "endFrame": 1391,
-      "highlight": false
-    },
-    {
-      "text": "directly out",
-      "startFrame": 1391,
-      "endFrame": 1406,
-      "highlight": false
-    },
-    {
-      "text": "of your gear",
-      "startFrame": 1406,
-      "endFrame": 1421,
-      "highlight": false
-    },
-    {
-      "text": "backpack!",
-      "startFrame": 1421,
-      "endFrame": 1434,
-      "highlight": false
-    },
-    {
-      "text": "I left",
-      "startFrame": 1439,
-      "endFrame": 1447,
-      "highlight": false
-    },
-    {
-      "text": "that cheap",
-      "startFrame": 1447,
-      "endFrame": 1461,
-      "highlight": false
-    },
-    {
-      "text": "decoy on",
-      "startFrame": 1461,
-      "endFrame": 1472,
-      "highlight": false
-    },
-    {
-      "text": "top of",
-      "startFrame": 1472,
-      "endFrame": 1480,
-      "highlight": false
-    },
-    {
-      "text": "my bag because",
-      "startFrame": 1480,
-      "endFrame": 1500,
-      "highlight": false
-    },
-    {
-      "text": "I knew",
-      "startFrame": 1500,
-      "endFrame": 1508,
-      "highlight": false
-    },
-    {
-      "text": "you would",
-      "startFrame": 1508,
-      "endFrame": 1520,
-      "highlight": false
-    },
-    {
-      "text": "steal it.",
-      "startFrame": 1520,
-      "endFrame": 1533,
-      "highlight": false
-    },
-    {
-      "text": "Jax fell",
-      "startFrame": 1538,
-      "endFrame": 1548,
-      "highlight": false
-    },
-    {
-      "text": "for the bait",
-      "startFrame": 1548,
-      "endFrame": 1561,
-      "highlight": false
-    },
-    {
-      "text": "live in",
-      "startFrame": 1561,
-      "endFrame": 1569,
-      "highlight": false
-    },
-    {
-      "text": "front of",
-      "startFrame": 1569,
-      "endFrame": 1579,
-      "highlight": false
-    },
-    {
-      "text": "thirty thousand",
-      "startFrame": 1579,
-      "endFrame": 1598,
-      "highlight": false
-    },
-    {
-      "text": "stream viewers!",
-      "startFrame": 1598,
-      "endFrame": 1617,
-      "highlight": false
-    },
-    {
-      "text": "Shut that",
-      "startFrame": 1621,
-      "endFrame": 1633,
-      "highlight": false
-    },
-    {
-      "text": "camera off",
-      "startFrame": 1633,
-      "endFrame": 1647,
+      "endFrame": 231,
       "highlight": false
     },
     {
       "text": "right now,",
-      "startFrame": 1647,
+      "startFrame": 231,
+      "endFrame": 246,
+      "highlight": false
+    },
+    {
+      "text": "or my crew",
+      "startFrame": 246,
+      "endFrame": 259,
+      "highlight": false
+    },
+    {
+      "text": "tears this",
+      "startFrame": 259,
+      "endFrame": 273,
+      "highlight": false
+    },
+    {
+      "text": "shop down!",
+      "startFrame": 273,
+      "endFrame": 288,
+      "highlight": false
+    },
+    {
+      "text": "I crossed",
+      "startFrame": 293,
+      "endFrame": 306,
+      "highlight": false
+    },
+    {
+      "text": "my arms and",
+      "startFrame": 306,
+      "endFrame": 321,
+      "highlight": false
+    },
+    {
+      "text": "smiled at",
+      "startFrame": 321,
+      "endFrame": 334,
+      "highlight": false
+    },
+    {
+      "text": "Carter's shiny",
+      "startFrame": 334,
+      "endFrame": 356,
+      "highlight": false
+    },
+    {
+      "text": "gold",
+      "startFrame": 356,
+      "endFrame": 362,
+      "highlight": false
+    },
+    {
+      "text": "live-stream",
+      "startFrame": 362,
+      "endFrame": 380,
+      "highlight": false
+    },
+    {
+      "text": "phone.",
+      "startFrame": 380,
+      "endFrame": 390,
+      "highlight": false
+    },
+    {
+      "text": "Leo, he",
+      "startFrame": 395,
+      "endFrame": 405,
+      "highlight": false
+    },
+    {
+      "text": "really bought",
+      "startFrame": 405,
+      "endFrame": 424,
+      "highlight": false
+    },
+    {
+      "text": "the deed! His",
+      "startFrame": 424,
+      "endFrame": 441,
+      "highlight": false
+    },
+    {
+      "text": "bulldozers are",
+      "startFrame": 441,
+      "endFrame": 461,
+      "highlight": false
+    },
+    {
+      "text": "parked outside!",
+      "startFrame": 461,
+      "endFrame": 483,
+      "highlight": false
+    },
+    {
+      "text": "Listen to",
+      "startFrame": 488,
+      "endFrame": 501,
+      "highlight": false
+    },
+    {
+      "text": "your assistant,",
+      "startFrame": 501,
+      "endFrame": 524,
+      "highlight": false
+    },
+    {
+      "text": "Leo! I",
+      "startFrame": 524,
+      "endFrame": 532,
+      "highlight": false
+    },
+    {
+      "text": "own the",
+      "startFrame": 532,
+      "endFrame": 542,
+      "highlight": false
+    },
+    {
+      "text": "ovens, the",
+      "startFrame": 542,
+      "endFrame": 557,
+      "highlight": false
+    },
+    {
+      "text": "dough, and",
+      "startFrame": 557,
+      "endFrame": 572,
+      "highlight": false
+    },
+    {
+      "text": "the recipes!",
+      "startFrame": 572,
+      "endFrame": 590,
+      "highlight": false
+    },
+    {
+      "text": "You bought",
+      "startFrame": 595,
+      "endFrame": 606,
+      "highlight": false
+    },
+    {
+      "text": "the building",
+      "startFrame": 606,
+      "endFrame": 621,
+      "highlight": false
+    },
+    {
+      "text": "lease, Carter.",
+      "startFrame": 621,
+      "endFrame": 638,
+      "highlight": false
+    },
+    {
+      "text": "You never",
+      "startFrame": 638,
+      "endFrame": 648,
+      "highlight": false
+    },
+    {
+      "text": "checked the",
+      "startFrame": 648,
+      "endFrame": 661,
+      "highlight": false
+    },
+    {
+      "text": "town charter.",
+      "startFrame": 661,
+      "endFrame": 677,
+      "highlight": false
+    },
+    {
+      "text": "I do",
+      "startFrame": 682,
+      "endFrame": 687,
+      "highlight": false
+    },
+    {
+      "text": "not care about",
+      "startFrame": 687,
+      "endFrame": 707,
+      "highlight": false
+    },
+    {
+      "text": "some dusty",
+      "startFrame": 707,
+      "endFrame": 722,
+      "highlight": false
+    },
+    {
+      "text": "charter! Hand",
+      "startFrame": 722,
+      "endFrame": 742,
+      "highlight": false
+    },
+    {
+      "text": "over the",
+      "startFrame": 742,
+      "endFrame": 754,
+      "highlight": false
+    },
+    {
+      "text": "secret recipe",
+      "startFrame": 754,
+      "endFrame": 774,
+      "highlight": false
+    },
+    {
+      "text": "safe!",
+      "startFrame": 774,
+      "endFrame": 783,
+      "highlight": false
+    },
+    {
+      "text": "My family bakery",
+      "startFrame": 788,
+      "endFrame": 811,
+      "highlight": false
+    },
+    {
+      "text": "empire is",
+      "startFrame": 811,
+      "endFrame": 824,
+      "highlight": false
+    },
+    {
+      "text": "going to",
+      "startFrame": 824,
+      "endFrame": 835,
+      "highlight": false
+    },
+    {
+      "text": "sell your",
+      "startFrame": 835,
+      "endFrame": 849,
+      "highlight": false
+    },
+    {
+      "text": "buns across",
+      "startFrame": 849,
+      "endFrame": 865,
+      "highlight": false
+    },
+    {
+      "text": "the globe!",
+      "startFrame": 865,
+      "endFrame": 880,
+      "highlight": false
+    },
+    {
+      "text": "The recipe is",
+      "startFrame": 885,
+      "endFrame": 903,
+      "highlight": false
+    },
+    {
+      "text": "locked inside",
+      "startFrame": 903,
+      "endFrame": 923,
+      "highlight": false
+    },
+    {
+      "text": "my",
+      "startFrame": 923,
+      "endFrame": 926,
+      "highlight": false
+    },
+    {
+      "text": "grandfather's",
+      "startFrame": 926,
+      "endFrame": 948,
+      "highlight": false
+    },
+    {
+      "text": "giant vault",
+      "startFrame": 948,
+      "endFrame": 964,
+      "highlight": false
+    },
+    {
+      "text": "oven right",
+      "startFrame": 964,
+      "endFrame": 979,
+      "highlight": false
+    },
+    {
+      "text": "behind you.",
+      "startFrame": 979,
+      "endFrame": 995,
+      "highlight": false
+    },
+    {
+      "text": "Finally! A",
+      "startFrame": 1000,
+      "endFrame": 1015,
+      "highlight": false
+    },
+    {
+      "text": "secret iron",
+      "startFrame": 1015,
+      "endFrame": 1031,
+      "highlight": false
+    },
+    {
+      "text": "vault hidden",
+      "startFrame": 1031,
+      "endFrame": 1049,
+      "highlight": false
+    },
+    {
+      "text": "inside an",
+      "startFrame": 1049,
+      "endFrame": 1062,
+      "highlight": false
+    },
+    {
+      "text": "old brick",
+      "startFrame": 1062,
+      "endFrame": 1076,
+      "highlight": false
+    },
+    {
+      "text": "oven!",
+      "startFrame": 1076,
+      "endFrame": 1084,
+      "highlight": false
+    },
+    {
+      "text": "Leo, no!",
+      "startFrame": 1088,
+      "endFrame": 1101,
+      "highlight": false
+    },
+    {
+      "text": "If Carter",
+      "startFrame": 1101,
+      "endFrame": 1115,
+      "highlight": false
+    },
+    {
+      "text": "opens that",
+      "startFrame": 1115,
+      "endFrame": 1130,
+      "highlight": false
+    },
+    {
+      "text": "titanium wheel,",
+      "startFrame": 1130,
+      "endFrame": 1155,
+      "highlight": false
+    },
+    {
+      "text": "the secret is",
+      "startFrame": 1155,
+      "endFrame": 1174,
+      "highlight": false
+    },
+    {
+      "text": "gone forever!",
+      "startFrame": 1174,
+      "endFrame": 1195,
+      "highlight": false
+    },
+    {
+      "text": "Go ahead,",
+      "startFrame": 1200,
+      "endFrame": 1213,
+      "highlight": false
+    },
+    {
+      "text": "Carter. Spin",
+      "startFrame": 1213,
+      "endFrame": 1231,
+      "highlight": false
+    },
+    {
+      "text": "the brass vault",
+      "startFrame": 1231,
+      "endFrame": 1252,
+      "highlight": false
+    },
+    {
+      "text": "wheel and",
+      "startFrame": 1252,
+      "endFrame": 1265,
+      "highlight": false
+    },
+    {
+      "text": "claim your",
+      "startFrame": 1265,
+      "endFrame": 1280,
+      "highlight": false
+    },
+    {
+      "text": "prize.",
+      "startFrame": 1280,
+      "endFrame": 1290,
+      "highlight": false
+    },
+    {
+      "text": "Watch closely,",
+      "startFrame": 1294,
+      "endFrame": 1316,
+      "highlight": false
+    },
+    {
+      "text": "stream chat!",
+      "startFrame": 1316,
+      "endFrame": 1334,
+      "highlight": false
+    },
+    {
+      "text": "The legendary",
+      "startFrame": 1334,
+      "endFrame": 1353,
+      "highlight": false
+    },
+    {
+      "text": "billion-dollar",
+      "startFrame": 1353,
+      "endFrame": 1376,
+      "highlight": false
+    },
+    {
+      "text": "pastry secret",
+      "startFrame": 1376,
+      "endFrame": 1396,
+      "highlight": false
+    },
+    {
+      "text": "is mine!",
+      "startFrame": 1396,
+      "endFrame": 1407,
+      "highlight": false
+    },
+    {
+      "text": "Carter grabbed",
+      "startFrame": 1412,
+      "endFrame": 1429,
+      "highlight": false
+    },
+    {
+      "text": "the heavy wheel",
+      "startFrame": 1429,
+      "endFrame": 1446,
+      "highlight": false
+    },
+    {
+      "text": "and cranked the",
+      "startFrame": 1446,
+      "endFrame": 1464,
+      "highlight": false
+    },
+    {
+      "text": "gears with",
+      "startFrame": 1464,
+      "endFrame": 1476,
+      "highlight": false
+    },
+    {
+      "text": "all his",
+      "startFrame": 1476,
+      "endFrame": 1484,
+      "highlight": false
+    },
+    {
+      "text": "strength.",
+      "startFrame": 1484,
+      "endFrame": 1496,
+      "highlight": false
+    },
+    {
+      "text": "The locking pins",
+      "startFrame": 1500,
+      "endFrame": 1522,
+      "highlight": false
+    },
+    {
+      "text": "snapped open",
+      "startFrame": 1522,
+      "endFrame": 1539,
+      "highlight": false
+    },
+    {
+      "text": "with a",
+      "startFrame": 1539,
+      "endFrame": 1547,
+      "highlight": false
+    },
+    {
+      "text": "deep mechanical",
+      "startFrame": 1547,
+      "endFrame": 1569,
+      "highlight": false
+    },
+    {
+      "text": "echo through",
+      "startFrame": 1569,
+      "endFrame": 1586,
+      "highlight": false
+    },
+    {
+      "text": "the bakery.",
+      "startFrame": 1586,
+      "endFrame": 1602,
+      "highlight": false
+    },
+    {
+      "text": "Twin steam",
+      "startFrame": 1607,
+      "endFrame": 1622,
+      "highlight": false
+    },
+    {
+      "text": "valves hissed",
+      "startFrame": 1622,
+      "endFrame": 1642,
+      "highlight": false
+    },
+    {
+      "text": "white clouds",
+      "startFrame": 1642,
       "endFrame": 1660,
       "highlight": false
     },
     {
-      "text": "Rhea! Turn",
+      "text": "as the",
       "startFrame": 1660,
-      "endFrame": 1674,
+      "endFrame": 1668,
       "highlight": false
     },
     {
-      "text": "it off!",
-      "startFrame": 1674,
-      "endFrame": 1683,
+      "text": "heavy vault",
+      "startFrame": 1668,
+      "endFrame": 1685,
       "highlight": false
     },
     {
-      "text": "If that",
-      "startFrame": 1688,
-      "endFrame": 1699,
+      "text": "doors swung",
+      "startFrame": 1685,
+      "endFrame": 1702,
       "highlight": false
     },
     {
-      "text": "toy is",
-      "startFrame": 1699,
-      "endFrame": 1709,
+      "text": "wide.",
+      "startFrame": 1702,
+      "endFrame": 1710,
       "highlight": false
     },
     {
-      "text": "a decoy, Leo,",
-      "startFrame": 1709,
-      "endFrame": 1730,
+      "text": "What is",
+      "startFrame": 1715,
+      "endFrame": 1724,
       "highlight": false
     },
     {
-      "text": "where is",
-      "startFrame": 1730,
-      "endFrame": 1743,
+      "text": "this?! Where",
+      "startFrame": 1724,
+      "endFrame": 1742,
       "highlight": false
     },
     {
-      "text": "your actual",
-      "startFrame": 1743,
-      "endFrame": 1762,
+      "text": "is the gold",
+      "startFrame": 1742,
+      "endFrame": 1757,
       "highlight": false
     },
     {
-      "text": "championship",
-      "startFrame": 1762,
-      "endFrame": 1785,
+      "text": "recipe book?!",
+      "startFrame": 1757,
+      "endFrame": 1776,
       "highlight": false
     },
     {
-      "text": "drone?",
-      "startFrame": 1785,
+      "text": "There is",
+      "startFrame": 1776,
+      "endFrame": 1788,
+      "highlight": false
+    },
+    {
+      "text": "only a",
+      "startFrame": 1788,
       "endFrame": 1796,
       "highlight": false
     },
     {
-      "text": "I pressed",
-      "startFrame": 1801,
-      "endFrame": 1814,
+      "text": "metal box!",
+      "startFrame": 1796,
+      "endFrame": 1811,
       "highlight": false
     },
     {
-      "text": "the green button",
-      "startFrame": 1814,
-      "endFrame": 1836,
+      "text": "Wait! Look",
+      "startFrame": 1815,
+      "endFrame": 1828,
       "highlight": false
     },
     {
-      "text": "on my pocket",
-      "startFrame": 1836,
-      "endFrame": 1852,
+      "text": "at the giant",
+      "startFrame": 1828,
+      "endFrame": 1842,
       "highlight": false
     },
     {
-      "text": "key fob",
-      "startFrame": 1852,
-      "endFrame": 1862,
+      "text": "electronic",
+      "startFrame": 1842,
+      "endFrame": 1856,
       "highlight": false
     },
     {
-      "text": "and pointed up.",
-      "startFrame": 1862,
-      "endFrame": 1883,
+      "text": "display",
+      "startFrame": 1856,
+      "endFrame": 1866,
       "highlight": false
     },
     {
-      "text": "Why is",
-      "startFrame": 1888,
-      "endFrame": 1895,
+      "text": "lighting up",
+      "startFrame": 1866,
+      "endFrame": 1880,
       "highlight": false
     },
     {
-      "text": "the broadcast",
-      "startFrame": 1895,
-      "endFrame": 1912,
+      "text": "inside the",
+      "startFrame": 1880,
+      "endFrame": 1892,
       "highlight": false
     },
     {
-      "text": "tower on",
-      "startFrame": 1912,
-      "endFrame": 1922,
+      "text": "vault!",
+      "startFrame": 1892,
+      "endFrame": 1901,
       "highlight": false
     },
     {
-      "text": "top of",
-      "startFrame": 1922,
-      "endFrame": 1930,
+      "text": "That is",
+      "startFrame": 1905,
+      "endFrame": 1916,
       "highlight": false
     },
     {
-      "text": "the terrace",
-      "startFrame": 1930,
-      "endFrame": 1944,
+      "text": "not a recipe",
+      "startFrame": 1916,
+      "endFrame": 1934,
       "highlight": false
     },
     {
-      "text": "starting to",
-      "startFrame": 1944,
-      "endFrame": 1958,
+      "text": "box, Carter.",
+      "startFrame": 1934,
+      "endFrame": 1954,
       "highlight": false
     },
     {
-      "text": "glow?",
-      "startFrame": 1958,
-      "endFrame": 1966,
+      "text": "That is",
+      "startFrame": 1954,
+      "endFrame": 1965,
       "highlight": false
     },
     {
-      "text": "Look at",
-      "startFrame": 1970,
-      "endFrame": 1980,
+      "text": "an automated city",
+      "startFrame": 1965,
+      "endFrame": 1992,
       "highlight": false
     },
     {
-      "text": "the beacon",
-      "startFrame": 1980,
-      "endFrame": 1994,
-      "highlight": false
-    },
-    {
-      "text": "platform! The",
-      "startFrame": 1994,
-      "endFrame": 2013,
-      "highlight": false
-    },
-    {
-      "text": "giant tower",
-      "startFrame": 2013,
-      "endFrame": 2028,
-      "highlight": false
-    },
-    {
-      "text": "doors are",
-      "startFrame": 2028,
-      "endFrame": 2041,
-      "highlight": false
-    },
-    {
-      "text": "sliding open!",
-      "startFrame": 2041,
-      "endFrame": 2060,
-      "highlight": false
-    },
-    {
-      "text": "My real twin-prop",
-      "startFrame": 2065,
-      "endFrame": 2091,
-      "highlight": false
-    },
-    {
-      "text": "gold champion",
-      "startFrame": 2091,
-      "endFrame": 2111,
-      "highlight": false
-    },
-    {
-      "text": "drone was",
-      "startFrame": 2111,
-      "endFrame": 2125,
-      "highlight": false
-    },
-    {
-      "text": "docked in",
-      "startFrame": 2125,
-      "endFrame": 2139,
-      "highlight": false
-    },
-    {
-      "text": "the rooftop",
-      "startFrame": 2139,
-      "endFrame": 2157,
-      "highlight": false
-    },
-    {
-      "text": "charger all",
-      "startFrame": 2157,
-      "endFrame": 2174,
-      "highlight": false
-    },
-    {
-      "text": "along.",
-      "startFrame": 2174,
-      "endFrame": 2184,
-      "highlight": false
-    },
-    {
-      "text": "Look at",
-      "startFrame": 2189,
-      "endFrame": 2199,
-      "highlight": false
-    },
-    {
-      "text": "those golden",
-      "startFrame": 2199,
-      "endFrame": 2219,
-      "highlight": false
-    },
-    {
-      "text": "wings! It",
-      "startFrame": 2219,
-      "endFrame": 2233,
-      "highlight": false
-    },
-    {
-      "text": "is registered",
-      "startFrame": 2233,
-      "endFrame": 2253,
-      "highlight": false
-    },
-    {
-      "text": "directly with",
-      "startFrame": 2253,
-      "endFrame": 2274,
-      "highlight": false
-    },
-    {
-      "text": "the city flight",
-      "startFrame": 2274,
-      "endFrame": 2297,
-      "highlight": false
-    },
-    {
-      "text": "board!",
-      "startFrame": 2297,
-      "endFrame": 2307,
-      "highlight": false
-    },
-    {
-      "text": "I will",
-      "startFrame": 2312,
-      "endFrame": 2320,
-      "highlight": false
-    },
-    {
-      "text": "smash that",
-      "startFrame": 2320,
-      "endFrame": 2334,
-      "highlight": false
-    },
-    {
-      "text": "tower into",
-      "startFrame": 2334,
-      "endFrame": 2348,
-      "highlight": false
-    },
-    {
-      "text": "pieces with",
-      "startFrame": 2348,
-      "endFrame": 2364,
-      "highlight": false
-    },
-    {
-      "text": "my metal bat!",
-      "startFrame": 2364,
-      "endFrame": 2381,
-      "highlight": false
-    },
-    {
-      "text": "Go ahead",
-      "startFrame": 2386,
-      "endFrame": 2397,
-      "highlight": false
-    },
-    {
-      "text": "and touch the",
-      "startFrame": 2397,
-      "endFrame": 2415,
-      "highlight": false
-    },
-    {
-      "text": "metal frame,",
-      "startFrame": 2415,
-      "endFrame": 2433,
-      "highlight": false
-    },
-    {
-      "text": "Jax. See",
-      "startFrame": 2433,
-      "endFrame": 2444,
-      "highlight": false
-    },
-    {
-      "text": "what happens.",
-      "startFrame": 2444,
-      "endFrame": 2464,
-      "highlight": false
-    },
-    {
-      "text": "The rooftop siren",
-      "startFrame": 2469,
-      "endFrame": 2490,
-      "highlight": false
-    },
-    {
-      "text": "just tripped",
-      "startFrame": 2490,
-      "endFrame": 2507,
-      "highlight": false
-    },
-    {
-      "text": "and the security",
-      "startFrame": 2507,
-      "endFrame": 2527,
-      "highlight": false
-    },
-    {
-      "text": "floodlights",
-      "startFrame": 2527,
-      "endFrame": 2543,
-      "highlight": false
-    },
-    {
-      "text": "kicked in!",
-      "startFrame": 2543,
-      "endFrame": 2556,
-      "highlight": false
-    },
-    {
-      "text": "No! Turn",
-      "startFrame": 2561,
-      "endFrame": 2572,
-      "highlight": false
-    },
-    {
-      "text": "off the",
-      "startFrame": 2572,
-      "endFrame": 2581,
-      "highlight": false
-    },
-    {
-      "text": "stadium",
-      "startFrame": 2581,
-      "endFrame": 2592,
-      "highlight": false
-    },
-    {
-      "text": "speakers!",
-      "startFrame": 2592,
-      "endFrame": 2605,
-      "highlight": false
-    },
-    {
-      "text": "Everyone on",
-      "startFrame": 2605,
-      "endFrame": 2621,
-      "highlight": false
-    },
-    {
-      "text": "the street can",
-      "startFrame": 2621,
-      "endFrame": 2639,
-      "highlight": false
-    },
-    {
-      "text": "hear this!",
-      "startFrame": 2639,
-      "endFrame": 2653,
-      "highlight": false
-    },
-    {
-      "text": "Every single",
-      "startFrame": 2658,
-      "endFrame": 2675,
-      "highlight": false
-    },
-    {
-      "text": "rooftop speaker",
-      "startFrame": 2675,
-      "endFrame": 2698,
-      "highlight": false
-    },
-    {
-      "text": "is broadcasting",
-      "startFrame": 2698,
-      "endFrame": 2720,
-      "highlight": false
-    },
-    {
-      "text": "your confession",
-      "startFrame": 2720,
-      "endFrame": 2743,
-      "highlight": false
-    },
-    {
-      "text": "right now.",
-      "startFrame": 2743,
-      "endFrame": 2757,
-      "highlight": false
-    },
-    {
-      "text": "Jax, you",
-      "startFrame": 2762,
-      "endFrame": 2773,
-      "highlight": false
-    },
-    {
-      "text": "are",
-      "startFrame": 2773,
-      "endFrame": 2778,
-      "highlight": false
-    },
-    {
-      "text": "disqualified",
-      "startFrame": 2778,
-      "endFrame": 2797,
-      "highlight": false
-    },
-    {
-      "text": "from the",
-      "startFrame": 2797,
-      "endFrame": 2808,
-      "highlight": false
-    },
-    {
-      "text": "tournament for",
-      "startFrame": 2808,
-      "endFrame": 2829,
-      "highlight": false
-    },
-    {
-      "text": "theft and",
-      "startFrame": 2829,
-      "endFrame": 2841,
-      "highlight": false
-    },
-    {
-      "text": "tampering!",
-      "startFrame": 2841,
-      "endFrame": 2857,
-      "highlight": false
-    },
-    {
-      "text": "Leo, please!",
-      "startFrame": 2862,
-      "endFrame": 2880,
-      "highlight": false
-    },
-    {
-      "text": "Tell the",
-      "startFrame": 2880,
-      "endFrame": 2891,
-      "highlight": false
-    },
-    {
-      "text": "officer it",
-      "startFrame": 2891,
-      "endFrame": 2906,
-      "highlight": false
-    },
-    {
-      "text": "was just a",
-      "startFrame": 2906,
-      "endFrame": 2919,
-      "highlight": false
-    },
-    {
-      "text": "harmless prank!",
-      "startFrame": 2919,
-      "endFrame": 2942,
-      "highlight": false
-    },
-    {
-      "text": "Stealing my",
-      "startFrame": 2946,
-      "endFrame": 2965,
-      "highlight": false
-    },
-    {
-      "text": "championship",
-      "startFrame": 2965,
-      "endFrame": 2987,
-      "highlight": false
-    },
-    {
-      "text": "gear is",
-      "startFrame": 2987,
-      "endFrame": 2999,
-      "highlight": false
-    },
-    {
-      "text": "not a prank,",
-      "startFrame": 2999,
-      "endFrame": 3017,
-      "highlight": false
-    },
-    {
-      "text": "Jax. It",
-      "startFrame": 3017,
-      "endFrame": 3028,
-      "highlight": false
-    },
-    {
-      "text": "is a crime.",
-      "startFrame": 3028,
-      "endFrame": 3045,
-      "highlight": false
-    },
-    {
-      "text": "Hand over",
-      "startFrame": 3050,
-      "endFrame": 3063,
-      "highlight": false
-    },
-    {
-      "text": "your tournament",
-      "startFrame": 3063,
-      "endFrame": 3086,
-      "highlight": false
-    },
-    {
-      "text": "badge, Jax.",
-      "startFrame": 3086,
-      "endFrame": 3103,
+      "text": "deed registry.",
+      "startFrame": 1992,
+      "endFrame": 2015,
       "highlight": false
     },
     {
       "text": "You are",
-      "startFrame": 3103,
-      "endFrame": 3112,
+      "startFrame": 2020,
+      "endFrame": 2029,
       "highlight": false
     },
     {
-      "text": "coming with",
-      "startFrame": 3112,
-      "endFrame": 3129,
+      "text": "lying! I",
+      "startFrame": 2029,
+      "endFrame": 2039,
       "highlight": false
     },
     {
-      "text": "me to",
-      "startFrame": 3129,
-      "endFrame": 3135,
+      "text": "paid two",
+      "startFrame": 2039,
+      "endFrame": 2049,
       "highlight": false
     },
     {
-      "text": "the station.",
-      "startFrame": 3135,
-      "endFrame": 3154,
+      "text": "million dollars",
+      "startFrame": 2049,
+      "endFrame": 2070,
       "highlight": false
     },
     {
-      "text": "Leo takes",
-      "startFrame": 3158,
-      "endFrame": 3171,
+      "text": "for the full",
+      "startFrame": 2070,
+      "endFrame": 2085,
       "highlight": false
     },
     {
-      "text": "the city rooftop",
-      "startFrame": 3171,
-      "endFrame": 3193,
+      "text": "property",
+      "startFrame": 2085,
+      "endFrame": 2097,
       "highlight": false
     },
     {
-      "text": "crown with",
-      "startFrame": 3193,
-      "endFrame": 3207,
+      "text": "rights!",
+      "startFrame": 2097,
+      "endFrame": 2107,
       "highlight": false
     },
     {
-      "text": "a brand new",
-      "startFrame": 3207,
-      "endFrame": 3221,
+      "text": "Grandfather",
+      "startFrame": 2112,
+      "endFrame": 2131,
       "highlight": false
     },
     {
-      "text": "record time!",
-      "startFrame": 3221,
-      "endFrame": 3238,
+      "text": "donated this",
+      "startFrame": 2131,
+      "endFrame": 2149,
       "highlight": false
     },
     {
-      "text": "Free pizza",
-      "startFrame": 3243,
-      "endFrame": 3260,
+      "text": "bakery building",
+      "startFrame": 2149,
+      "endFrame": 2173,
       "highlight": false
     },
     {
-      "text": "and rooftop soda",
-      "startFrame": 3260,
-      "endFrame": 3286,
+      "text": "to the city",
+      "startFrame": 2173,
+      "endFrame": 2188,
       "highlight": false
     },
     {
-      "text": "for the whole",
-      "startFrame": 3286,
-      "endFrame": 3306,
+      "text": "historical",
+      "startFrame": 2188,
+      "endFrame": 2205,
       "highlight": false
     },
     {
-      "text": "crowd! Let",
-      "startFrame": 3306,
-      "endFrame": 3323,
+      "text": "trust forty",
+      "startFrame": 2205,
+      "endFrame": 2222,
       "highlight": false
     },
     {
-      "text": "us fly!",
-      "startFrame": 3323,
-      "endFrame": 3334,
+      "text": "years ago.",
+      "startFrame": 2222,
+      "endFrame": 2237,
+      "highlight": false
+    },
+    {
+      "text": "Your private",
+      "startFrame": 2242,
+      "endFrame": 2260,
+      "highlight": false
+    },
+    {
+      "text": "landlord had",
+      "startFrame": 2260,
+      "endFrame": 2278,
+      "highlight": false
+    },
+    {
+      "text": "no legal",
+      "startFrame": 2278,
+      "endFrame": 2289,
+      "highlight": false
+    },
+    {
+      "text": "right to",
+      "startFrame": 2289,
+      "endFrame": 2301,
+      "highlight": false
+    },
+    {
+      "text": "sell a",
+      "startFrame": 2301,
+      "endFrame": 2309,
+      "highlight": false
+    },
+    {
+      "text": "public",
+      "startFrame": 2309,
+      "endFrame": 2319,
+      "highlight": false
+    },
+    {
+      "text": "protected",
+      "startFrame": 2319,
+      "endFrame": 2333,
+      "highlight": false
+    },
+    {
+      "text": "landmark.",
+      "startFrame": 2333,
+      "endFrame": 2348,
+      "highlight": false
+    },
+    {
+      "text": "No! No",
+      "startFrame": 2353,
+      "endFrame": 2361,
+      "highlight": false
+    },
+    {
+      "text": "way! The",
+      "startFrame": 2361,
+      "endFrame": 2373,
+      "highlight": false
+    },
+    {
+      "text": "contract I",
+      "startFrame": 2373,
+      "endFrame": 2389,
+      "highlight": false
+    },
+    {
+      "text": "signed on",
+      "startFrame": 2389,
+      "endFrame": 2403,
+      "highlight": false
+    },
+    {
+      "text": "camera was",
+      "startFrame": 2403,
+      "endFrame": 2418,
+      "highlight": false
+    },
+    {
+      "text": "completely",
+      "startFrame": 2418,
+      "endFrame": 2435,
+      "highlight": false
+    },
+    {
+      "text": "valid!",
+      "startFrame": 2435,
+      "endFrame": 2446,
+      "highlight": false
+    },
+    {
+      "text": "When you",
+      "startFrame": 2450,
+      "endFrame": 2461,
+      "highlight": false
+    },
+    {
+      "text": "forced open",
+      "startFrame": 2461,
+      "endFrame": 2476,
+      "highlight": false
+    },
+    {
+      "text": "the vault, you",
+      "startFrame": 2476,
+      "endFrame": 2494,
+      "highlight": false
+    },
+    {
+      "text": "triggered the",
+      "startFrame": 2494,
+      "endFrame": 2513,
+      "highlight": false
+    },
+    {
+      "text": "landmark",
+      "startFrame": 2513,
+      "endFrame": 2525,
+      "highlight": false
+    },
+    {
+      "text": "emergency legal",
+      "startFrame": 2525,
+      "endFrame": 2546,
+      "highlight": false
+    },
+    {
+      "text": "broadcast.",
+      "startFrame": 2546,
+      "endFrame": 2561,
+      "highlight": false
+    },
+    {
+      "text": "Wait, why",
+      "startFrame": 2566,
+      "endFrame": 2578,
+      "highlight": false
+    },
+    {
+      "text": "is my phone",
+      "startFrame": 2578,
+      "endFrame": 2592,
+      "highlight": false
+    },
+    {
+      "text": "buzzing with",
+      "startFrame": 2592,
+      "endFrame": 2609,
+      "highlight": false
+    },
+    {
+      "text": "ten thousand",
+      "startFrame": 2609,
+      "endFrame": 2626,
+      "highlight": false
+    },
+    {
+      "text": "angry bank",
+      "startFrame": 2626,
+      "endFrame": 2639,
+      "highlight": false
+    },
+    {
+      "text": "notifications?!",
+      "startFrame": 2639,
+      "endFrame": 2662,
+      "highlight": false
+    },
+    {
+      "text": "Carter, your",
+      "startFrame": 2667,
+      "endFrame": 2683,
+      "highlight": false
+    },
+    {
+      "text": "live-stream",
+      "startFrame": 2683,
+      "endFrame": 2699,
+      "highlight": false
+    },
+    {
+      "text": "card just",
+      "startFrame": 2699,
+      "endFrame": 2711,
+      "highlight": false
+    },
+    {
+      "text": "got charged",
+      "startFrame": 2711,
+      "endFrame": 2726,
+      "highlight": false
+    },
+    {
+      "text": "for historic",
+      "startFrame": 2726,
+      "endFrame": 2742,
+      "highlight": false
+    },
+    {
+      "text": "landmark",
+      "startFrame": 2742,
+      "endFrame": 2754,
+      "highlight": false
+    },
+    {
+      "text": "break-in!",
+      "startFrame": 2754,
+      "endFrame": 2767,
+      "highlight": false
+    },
+    {
+      "text": "Fifty thousand",
+      "startFrame": 2772,
+      "endFrame": 2792,
+      "highlight": false
+    },
+    {
+      "text": "dollar",
+      "startFrame": 2792,
+      "endFrame": 2802,
+      "highlight": false
+    },
+    {
+      "text": "penalty?! Dad",
+      "startFrame": 2802,
+      "endFrame": 2821,
+      "highlight": false
+    },
+    {
+      "text": "is going to",
+      "startFrame": 2821,
+      "endFrame": 2835,
+      "highlight": false
+    },
+    {
+      "text": "cancel my",
+      "startFrame": 2835,
+      "endFrame": 2848,
+      "highlight": false
+    },
+    {
+      "text": "trust fund!",
+      "startFrame": 2848,
+      "endFrame": 2863,
+      "highlight": false
+    },
+    {
+      "text": "Step away",
+      "startFrame": 2868,
+      "endFrame": 2882,
+      "highlight": false
+    },
+    {
+      "text": "from that",
+      "startFrame": 2882,
+      "endFrame": 2896,
+      "highlight": false
+    },
+    {
+      "text": "vault door,",
+      "startFrame": 2896,
+      "endFrame": 2913,
+      "highlight": false
+    },
+    {
+      "text": "Carter! Police",
+      "startFrame": 2913,
+      "endFrame": 2935,
+      "highlight": false
+    },
+    {
+      "text": "Chief Stone",
+      "startFrame": 2935,
+      "endFrame": 2952,
+      "highlight": false
+    },
+    {
+      "text": "is on scene!",
+      "startFrame": 2952,
+      "endFrame": 2969,
+      "highlight": false
+    },
+    {
+      "text": "Officer, you",
+      "startFrame": 2974,
+      "endFrame": 2991,
+      "highlight": false
+    },
+    {
+      "text": "have it",
+      "startFrame": 2991,
+      "endFrame": 3000,
+      "highlight": false
+    },
+    {
+      "text": "wrong! I",
+      "startFrame": 3000,
+      "endFrame": 3011,
+      "highlight": false
+    },
+    {
+      "text": "am the",
+      "startFrame": 3011,
+      "endFrame": 3019,
+      "highlight": false
+    },
+    {
+      "text": "landlord! Leo",
+      "startFrame": 3019,
+      "endFrame": 3037,
+      "highlight": false
+    },
+    {
+      "text": "is trespassing!",
+      "startFrame": 3037,
+      "endFrame": 3059,
+      "highlight": false
+    },
+    {
+      "text": "The city registry",
+      "startFrame": 3064,
+      "endFrame": 3090,
+      "highlight": false
+    },
+    {
+      "text": "already",
+      "startFrame": 3090,
+      "endFrame": 3102,
+      "highlight": false
+    },
+    {
+      "text": "confirmed it.",
+      "startFrame": 3102,
+      "endFrame": 3124,
+      "highlight": false
+    },
+    {
+      "text": "You attempted",
+      "startFrame": 3124,
+      "endFrame": 3145,
+      "highlight": false
+    },
+    {
+      "text": "to destroy a",
+      "startFrame": 3145,
+      "endFrame": 3162,
+      "highlight": false
+    },
+    {
+      "text": "historic",
+      "startFrame": 3162,
+      "endFrame": 3176,
+      "highlight": false
+    },
+    {
+      "text": "monument.",
+      "startFrame": 3176,
+      "endFrame": 3192,
+      "highlight": false
+    },
+    {
+      "text": "Please, Leo!",
+      "startFrame": 3197,
+      "endFrame": 3214,
+      "highlight": false
+    },
+    {
+      "text": "Tell the",
+      "startFrame": 3214,
+      "endFrame": 3224,
+      "highlight": false
+    },
+    {
+      "text": "Chief we",
+      "startFrame": 3224,
+      "endFrame": 3235,
+      "highlight": false
+    },
+    {
+      "text": "were just filming",
+      "startFrame": 3235,
+      "endFrame": 3258,
+      "highlight": false
+    },
+    {
+      "text": "a hype video!",
+      "startFrame": 3258,
+      "endFrame": 3274,
+      "highlight": false
+    },
+    {
+      "text": "You tried",
+      "startFrame": 3279,
+      "endFrame": 3293,
+      "highlight": false
+    },
+    {
+      "text": "to steal a",
+      "startFrame": 3293,
+      "endFrame": 3307,
+      "highlight": false
+    },
+    {
+      "text": "family legacy",
+      "startFrame": 3307,
+      "endFrame": 3327,
+      "highlight": false
+    },
+    {
+      "text": "on camera,",
+      "startFrame": 3327,
+      "endFrame": 3343,
+      "highlight": false
+    },
+    {
+      "text": "Carter. Now",
+      "startFrame": 3343,
+      "endFrame": 3360,
+      "highlight": false
+    },
+    {
+      "text": "face the",
+      "startFrame": 3360,
+      "endFrame": 3372,
+      "highlight": false
+    },
+    {
+      "text": "consequences.",
+      "startFrame": 3372,
+      "endFrame": 3394,
+      "highlight": false
+    },
+    {
+      "text": "You are",
+      "startFrame": 3399,
+      "endFrame": 3410,
+      "highlight": false
+    },
+    {
+      "text": "under arrest",
+      "startFrame": 3410,
+      "endFrame": 3430,
+      "highlight": false
+    },
+    {
+      "text": "for commercial",
+      "startFrame": 3430,
+      "endFrame": 3455,
+      "highlight": false
+    },
+    {
+      "text": "fraud and",
+      "startFrame": 3455,
+      "endFrame": 3470,
+      "highlight": false
+    },
+    {
+      "text": "landmark",
+      "startFrame": 3470,
+      "endFrame": 3484,
+      "highlight": false
+    },
+    {
+      "text": "vandalism, kid.",
+      "startFrame": 3484,
+      "endFrame": 3511,
+      "highlight": false
+    },
+    {
+      "text": "Let us",
+      "startFrame": 3511,
+      "endFrame": 3520,
+      "highlight": false
+    },
+    {
+      "text": "go.",
+      "startFrame": 3520,
+      "endFrame": 3526,
+      "highlight": false
+    },
+    {
+      "text": "The whole chat",
+      "startFrame": 3530,
+      "endFrame": 3549,
+      "highlight": false
+    },
+    {
+      "text": "is donating to",
+      "startFrame": 3549,
+      "endFrame": 3568,
+      "highlight": false
+    },
+    {
+      "text": "restore the",
+      "startFrame": 3568,
+      "endFrame": 3584,
+      "highlight": false
+    },
+    {
+      "text": "bakery! We",
+      "startFrame": 3584,
+      "endFrame": 3598,
+      "highlight": false
+    },
+    {
+      "text": "hit number",
+      "startFrame": 3598,
+      "endFrame": 3613,
+      "highlight": false
+    },
+    {
+      "text": "one trending!",
+      "startFrame": 3613,
+      "endFrame": 3632,
+      "highlight": false
+    },
+    {
+      "text": "Warm cinnamon",
+      "startFrame": 3637,
+      "endFrame": 3656,
+      "highlight": false
+    },
+    {
+      "text": "buns for",
+      "startFrame": 3656,
+      "endFrame": 3667,
+      "highlight": false
+    },
+    {
+      "text": "everyone on",
+      "startFrame": 3667,
+      "endFrame": 3684,
+      "highlight": false
+    },
+    {
+      "text": "the street! The",
+      "startFrame": 3684,
+      "endFrame": 3705,
+      "highlight": false
+    },
+    {
+      "text": "bakery is",
+      "startFrame": 3705,
+      "endFrame": 3718,
+      "highlight": false
+    },
+    {
+      "text": "staying open",
+      "startFrame": 3718,
+      "endFrame": 3736,
+      "highlight": false
+    },
+    {
+      "text": "forever!",
+      "startFrame": 3736,
+      "endFrame": 3749,
       "highlight": false
     }
   ]
