@@ -66,6 +66,7 @@
       "presetId": "Police_Chief_Stone",
       "outfit": "Business_Navy_Suit",
       "hair": "Brown_Short",
+      "hatPath": "assets/accessories/hats/Police_Hat_14.glb",
       "skinColor": "#E0BB95",
       "archetype": "human",
       "heightScale": 1.08,
@@ -78,13 +79,14 @@
     }
   ],
   "bgSeedBase": 8100,
-  "defaultScene": "BakeryInterior_Morning",
-  "shots": [
+  "beats": [
     {
-      "beatId": "beat_1",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 6,
-      "endFrame": 89,
+      "id": "beat_1",
+      "scene": "hook",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "leo",
+      "text": "Carter bought my family bakery just to fire me on camera.",
       "camera": {
         "start": {
           "pos": [
@@ -155,53 +157,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -261,10 +217,12 @@
       ]
     },
     {
-      "beatId": "beat_2",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 94,
-      "endFrame": 193,
+      "id": "beat_2",
+      "scene": "hook",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "carter",
+      "text": "Pack your apron, Leo! My five million followers are watching your downfall!",
       "camera": {
         "start": {
           "pos": [
@@ -335,53 +293,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -441,10 +353,12 @@
       ]
     },
     {
-      "beatId": "beat_3",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 197,
-      "endFrame": 288,
+      "id": "beat_3",
+      "scene": "hook",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "carter",
+      "text": "Sign the lease surrender right now, or my crew tears this shop down!",
       "camera": {
         "start": {
           "pos": [
@@ -515,53 +429,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -621,10 +489,12 @@
       ]
     },
     {
-      "beatId": "beat_4",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 293,
-      "endFrame": 390,
+      "id": "beat_4",
+      "scene": "hook",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "leo",
+      "text": "I crossed my arms and smiled at Carter's shiny gold live-stream phone.",
       "camera": {
         "start": {
           "pos": [
@@ -695,53 +565,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -801,10 +625,12 @@
       ]
     },
     {
-      "beatId": "beat_5",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 395,
-      "endFrame": 483,
+      "id": "beat_5",
+      "scene": "escalation",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "ruby",
+      "text": "Leo, he really bought the deed! His bulldozers are parked outside!",
       "camera": {
         "start": {
           "pos": [
@@ -875,53 +701,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -981,10 +761,12 @@
       ]
     },
     {
-      "beatId": "beat_6",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 488,
-      "endFrame": 590,
+      "id": "beat_6",
+      "scene": "escalation",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "carter",
+      "text": "Listen to your assistant, Leo! I own the ovens, the dough, and the recipes!",
       "camera": {
         "start": {
           "pos": [
@@ -1055,53 +837,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -1161,10 +897,12 @@
       ]
     },
     {
-      "beatId": "beat_7",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 595,
-      "endFrame": 677,
+      "id": "beat_7",
+      "scene": "escalation",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "leo",
+      "text": "You bought the building lease, Carter. You never checked the town charter.",
       "camera": {
         "start": {
           "pos": [
@@ -1235,53 +973,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -1341,10 +1033,12 @@
       ]
     },
     {
-      "beatId": "beat_8",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 682,
-      "endFrame": 783,
+      "id": "beat_8",
+      "scene": "escalation",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "carter",
+      "text": "I do not care about some dusty charter! Hand over the secret recipe safe!",
       "camera": {
         "start": {
           "pos": [
@@ -1415,53 +1109,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -1521,10 +1169,12 @@
       ]
     },
     {
-      "beatId": "beat_9",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 788,
-      "endFrame": 880,
+      "id": "beat_9",
+      "scene": "confrontation",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "carter",
+      "text": "My family bakery empire is going to sell your buns across the globe!",
       "camera": {
         "start": {
           "pos": [
@@ -1595,53 +1245,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -1701,10 +1305,12 @@
       ]
     },
     {
-      "beatId": "beat_10",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 885,
-      "endFrame": 995,
+      "id": "beat_10",
+      "scene": "confrontation",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "leo",
+      "text": "The recipe is locked inside my grandfather's giant vault oven right behind you.",
       "camera": {
         "start": {
           "pos": [
@@ -1775,53 +1381,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -1881,10 +1441,12 @@
       ]
     },
     {
-      "beatId": "beat_11",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 1000,
-      "endFrame": 1084,
+      "id": "beat_11",
+      "scene": "confrontation",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "carter",
+      "text": "Finally! A secret iron vault hidden inside an old brick oven!",
       "camera": {
         "start": {
           "pos": [
@@ -1955,53 +1517,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -2061,10 +1577,12 @@
       ]
     },
     {
-      "beatId": "beat_12",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 1088,
-      "endFrame": 1195,
+      "id": "beat_12",
+      "scene": "confrontation",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "ruby",
+      "text": "Leo, no! If Carter opens that titanium wheel, the secret is gone forever!",
       "camera": {
         "start": {
           "pos": [
@@ -2135,53 +1653,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -2241,10 +1713,12 @@
       ]
     },
     {
-      "beatId": "beat_13",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 1200,
-      "endFrame": 1290,
+      "id": "beat_13",
+      "scene": "vault_standoff",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "leo",
+      "text": "Go ahead, Carter. Spin the brass vault wheel and claim your prize.",
       "camera": {
         "start": {
           "pos": [
@@ -2315,53 +1789,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -2421,10 +1849,12 @@
       ]
     },
     {
-      "beatId": "beat_14",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 1294,
-      "endFrame": 1407,
+      "id": "beat_14",
+      "scene": "vault_standoff",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "carter",
+      "text": "Watch closely, stream chat! The legendary billion-dollar pastry secret is mine!",
       "camera": {
         "start": {
           "pos": [
@@ -2495,53 +1925,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -2601,10 +1985,12 @@
       ]
     },
     {
-      "beatId": "beat_15",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 1412,
-      "endFrame": 1496,
+      "id": "beat_15",
+      "scene": "vault_standoff",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "leo",
+      "text": "Carter grabbed the heavy wheel and cranked the gears with all his strength.",
       "camera": {
         "start": {
           "pos": [
@@ -2675,53 +2061,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -2799,10 +2139,12 @@
       ]
     },
     {
-      "beatId": "beat_16",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 1500,
-      "endFrame": 1602,
+      "id": "beat_16",
+      "scene": "vault_reveal",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "carter",
+      "text": "The locking pins snapped open with a deep mechanical echo through the bakery.",
       "camera": {
         "start": {
           "pos": [
@@ -2873,53 +2215,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -2997,10 +2293,12 @@
       ]
     },
     {
-      "beatId": "beat_17",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 1607,
-      "endFrame": 1710,
+      "id": "beat_17",
+      "scene": "vault_reveal",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "leo",
+      "text": "Twin steam valves hissed white clouds as the heavy vault doors swung wide.",
       "camera": {
         "start": {
           "pos": [
@@ -3071,53 +2369,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -3195,10 +2447,12 @@
       ]
     },
     {
-      "beatId": "beat_18",
-      "scene": "BakeryInterior_Morning",
-      "startFrame": 1715,
-      "endFrame": 1811,
+      "id": "beat_18",
+      "scene": "vault_reveal",
+      "location": "BakeryInterior_Morning",
+      "mood": "morning",
+      "speaker": "carter",
+      "text": "What is this?! Where is the gold recipe book?! There is only a metal box!",
       "camera": {
         "start": {
           "pos": [
@@ -3269,53 +2523,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -3393,10 +2601,12 @@
       ]
     },
     {
-      "beatId": "beat_19",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 1815,
-      "endFrame": 1901,
+      "id": "beat_19",
+      "scene": "deed_reversal",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "ruby",
+      "text": "Wait! Look at the giant electronic display lighting up inside the vault!",
       "camera": {
         "start": {
           "pos": [
@@ -3467,53 +2677,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -3573,10 +2737,12 @@
       ]
     },
     {
-      "beatId": "beat_20",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 1905,
-      "endFrame": 2015,
+      "id": "beat_20",
+      "scene": "deed_reversal",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "leo",
+      "text": "That is not a recipe box, Carter. That is an automated city deed registry.",
       "camera": {
         "start": {
           "pos": [
@@ -3647,53 +2813,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -3753,10 +2873,12 @@
       ]
     },
     {
-      "beatId": "beat_21",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 2020,
-      "endFrame": 2107,
+      "id": "beat_21",
+      "scene": "deed_reversal",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "carter",
+      "text": "You are lying! I paid two million dollars for the full property rights!",
       "camera": {
         "start": {
           "pos": [
@@ -3827,53 +2949,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -3933,10 +3009,12 @@
       ]
     },
     {
-      "beatId": "beat_22",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 2112,
-      "endFrame": 2237,
+      "id": "beat_22",
+      "scene": "deed_reversal",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "leo",
+      "text": "Grandfather donated this bakery building to the city historical trust forty years ago.",
       "camera": {
         "start": {
           "pos": [
@@ -4007,53 +3085,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -4113,10 +3145,12 @@
       ]
     },
     {
-      "beatId": "beat_23",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 2242,
-      "endFrame": 2348,
+      "id": "beat_23",
+      "scene": "landmark_trap",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "leo",
+      "text": "Your private landlord had no legal right to sell a public protected landmark.",
       "camera": {
         "start": {
           "pos": [
@@ -4187,53 +3221,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -4293,10 +3281,12 @@
       ]
     },
     {
-      "beatId": "beat_24",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 2353,
-      "endFrame": 2446,
+      "id": "beat_24",
+      "scene": "landmark_trap",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "carter",
+      "text": "No! No way! The contract I signed on camera was completely valid!",
       "camera": {
         "start": {
           "pos": [
@@ -4367,53 +3357,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -4473,10 +3417,12 @@
       ]
     },
     {
-      "beatId": "beat_25",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 2450,
-      "endFrame": 2561,
+      "id": "beat_25",
+      "scene": "landmark_trap",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "leo",
+      "text": "When you forced open the vault, you triggered the landmark emergency legal broadcast.",
       "camera": {
         "start": {
           "pos": [
@@ -4547,53 +3493,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -4653,10 +3553,12 @@
       ]
     },
     {
-      "beatId": "beat_26",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 2566,
-      "endFrame": 2662,
+      "id": "beat_26",
+      "scene": "fine_penalty",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "carter",
+      "text": "Wait, why is my phone buzzing with ten thousand angry bank notifications?!",
       "camera": {
         "start": {
           "pos": [
@@ -4727,53 +3629,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -4833,10 +3689,12 @@
       ]
     },
     {
-      "beatId": "beat_27",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 2667,
-      "endFrame": 2767,
+      "id": "beat_27",
+      "scene": "fine_penalty",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "ruby",
+      "text": "Carter, your live-stream card just got charged for historic landmark break-in!",
       "camera": {
         "start": {
           "pos": [
@@ -4907,53 +3765,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -5013,10 +3825,12 @@
       ]
     },
     {
-      "beatId": "beat_28",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 2772,
-      "endFrame": 2863,
+      "id": "beat_28",
+      "scene": "fine_penalty",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "carter",
+      "text": "Fifty thousand dollar penalty?! Dad is going to cancel my trust fund!",
       "camera": {
         "start": {
           "pos": [
@@ -5087,53 +3901,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -5193,10 +3961,12 @@
       ]
     },
     {
-      "beatId": "beat_29",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 2868,
-      "endFrame": 2969,
+      "id": "beat_29",
+      "scene": "police_arrival",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "stone",
+      "text": "Step away from that vault door, Carter! Police Chief Stone is on scene!",
       "camera": {
         "start": {
           "pos": [
@@ -5267,53 +4037,7 @@
           "face": "angry"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -5373,10 +4097,12 @@
       ]
     },
     {
-      "beatId": "beat_30",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 2974,
-      "endFrame": 3059,
+      "id": "beat_30",
+      "scene": "police_arrival",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "carter",
+      "text": "Officer, you have it wrong! I am the landlord! Leo is trespassing!",
       "camera": {
         "start": {
           "pos": [
@@ -5447,53 +4173,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -5553,10 +4233,12 @@
       ]
     },
     {
-      "beatId": "beat_31",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 3064,
-      "endFrame": 3192,
+      "id": "beat_31",
+      "scene": "police_arrival",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "stone",
+      "text": "The city registry already confirmed it. You attempted to destroy a historic monument.",
       "camera": {
         "start": {
           "pos": [
@@ -5627,53 +4309,7 @@
           "face": "angry"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -5733,10 +4369,12 @@
       ]
     },
     {
-      "beatId": "beat_32",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 3197,
-      "endFrame": 3274,
+      "id": "beat_32",
+      "scene": "justice_twist",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "carter",
+      "text": "Please, Leo! Tell the Chief we were just filming a hype video!",
       "camera": {
         "start": {
           "pos": [
@@ -5807,53 +4445,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -5913,10 +4505,12 @@
       ]
     },
     {
-      "beatId": "beat_33",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 3279,
-      "endFrame": 3394,
+      "id": "beat_33",
+      "scene": "justice_twist",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "leo",
+      "text": "You tried to steal a family legacy on camera, Carter. Now face the consequences.",
       "camera": {
         "start": {
           "pos": [
@@ -5987,53 +4581,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -6093,10 +4641,12 @@
       ]
     },
     {
-      "beatId": "beat_34",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 3399,
-      "endFrame": 3526,
+      "id": "beat_34",
+      "scene": "justice_twist",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "stone",
+      "text": "You are under arrest for commercial fraud and landmark vandalism, kid. Let us go.",
       "camera": {
         "start": {
           "pos": [
@@ -6167,53 +4717,7 @@
           "face": "angry"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -6273,10 +4777,12 @@
       ]
     },
     {
-      "beatId": "beat_35",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 3530,
-      "endFrame": 3632,
+      "id": "beat_35",
+      "scene": "finale",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "ruby",
+      "text": "The whole chat is donating to restore the bakery! We hit number one trending!",
       "camera": {
         "start": {
           "pos": [
@@ -6347,53 +4853,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
@@ -6453,10 +4913,12 @@
       ]
     },
     {
-      "beatId": "beat_36",
-      "scene": "BakeryInterior_Day",
-      "startFrame": 3637,
-      "endFrame": 3749,
+      "id": "beat_36",
+      "scene": "finale",
+      "location": "BakeryInterior_Day",
+      "mood": "day",
+      "speaker": "leo",
+      "text": "Warm cinnamon buns for everyone on the street! The bakery is staying open forever!",
       "camera": {
         "start": {
           "pos": [
@@ -6527,53 +4989,7 @@
           "face": "neutral"
         }
       },
-      "backgroundCharacters": [
-        {
-          "seed": 8101,
-          "pos": [
-            -5.4,
-            0.0,
-            3.8
-          ],
-          "rotY": 0.7,
-          "pose": "talk",
-          "face": "woah"
-        },
-        {
-          "seed": 8202,
-          "pos": [
-            -4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": 0.3,
-          "pose": "idle",
-          "face": "happy"
-        },
-        {
-          "seed": 8303,
-          "pos": [
-            5.2,
-            0.0,
-            3.8
-          ],
-          "rotY": -0.7,
-          "pose": "point",
-          "face": "shocked"
-        },
-        {
-          "seed": 8404,
-          "pos": [
-            4.6,
-            0.0,
-            5.0
-          ],
-          "rotY": -0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        }
-      ],
-      "sceneProps": [
+      "props": [
         {
           "type": "grand_vault_oven",
           "position": [
