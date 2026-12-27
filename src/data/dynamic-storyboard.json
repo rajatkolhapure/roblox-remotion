@@ -28,7 +28,7 @@
     {
       "id": "chloe",
       "name": "Chloe",
-      "presetId": "Hero_Crimson_Rival",
+      "presetId": "Cafeteria_Kid_Gus",
       "outfit": "School_Blazer_Girl",
       "hair": "Cute_Girl",
       "hatPath": null,
@@ -101,29 +101,29 @@
       "camera": {
         "start": {
           "pos": [
-            0.4,
-            3.8,
-            25.8
+            0.0,
+            4.2,
+            32.0
           ],
           "lookAt": [
             0.0,
             1.8,
-            13.8
+            14.8
           ],
-          "fov": 48
+          "fov": 54
         },
         "end": {
           "pos": [
-            -0.6,
-            3.3,
-            23.4
+            -0.4,
+            3.8,
+            29.8
           ],
           "lookAt": [
-            -0.2,
+            0.0,
             1.75,
-            14.2
+            14.8
           ],
-          "fov": 46
+          "fov": 52
         }
       },
       "actors": {
@@ -555,29 +555,29 @@
       "camera": {
         "start": {
           "pos": [
-            -3.6,
-            4.2,
-            26.2
+            -3.0,
+            4.5,
+            31.0
           ],
           "lookAt": [
             0.0,
             2.0,
-            12.2
+            13.0
           ],
-          "fov": 49
+          "fov": 54
         },
         "end": {
           "pos": [
-            -2.2,
-            3.8,
-            24.4
+            -1.8,
+            4.0,
+            28.8
           ],
           "lookAt": [
             0.2,
             1.9,
-            12.4
+            13.2
           ],
-          "fov": 47
+          "fov": 52
         }
       },
       "actors": {
@@ -1917,29 +1917,29 @@
       "camera": {
         "start": {
           "pos": [
+            2.8,
             2.2,
-            2.1,
-            21.8
+            23.0
           ],
           "lookAt": [
-            0.6,
-            1.0,
+            0.9,
+            0.95,
             15.6
           ],
-          "fov": 43
+          "fov": 46
         },
         "end": {
           "pos": [
-            1.4,
-            1.9,
-            20.6
+            2.1,
+            2.0,
+            21.8
           ],
           "lookAt": [
-            0.8,
+            1.0,
             0.9,
             15.8
           ],
-          "fov": 41
+          "fov": 44
         }
       },
       "actors": {
@@ -2598,26 +2598,26 @@
       "camera": {
         "start": {
           "pos": [
-            3.8,
-            2.6,
-            18.8
+            7.1,
+            2.5,
+            16.0
           ],
           "lookAt": [
-            5.5,
-            1.6,
+            5.9,
+            1.1,
             11.4
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            4.3,
-            2.3,
-            17.6
+            6.7,
+            2.2,
+            15.2
           ],
           "lookAt": [
-            5.5,
-            1.5,
+            5.9,
+            1.05,
             11.4
           ],
           "fov": 42
@@ -5549,29 +5549,29 @@
       "camera": {
         "start": {
           "pos": [
-            -2.4000000000000004,
-            2.9,
-            22.8
+            -4.2,
+            3.1,
+            25.8
           ],
           "lookAt": [
-            -3.6,
-            2.2,
-            13.0
+            -4.0,
+            2.4,
+            12.6
           ],
-          "fov": 47
+          "fov": 50
         },
         "end": {
           "pos": [
-            -3.2,
-            2.7,
-            21.0
+            -3.8,
+            2.9,
+            24.0
           ],
           "lookAt": [
-            -3.9,
-            2.3,
-            12.6
+            -4.1,
+            2.4,
+            12.4
           ],
-          "fov": 45
+          "fov": 48
         }
       },
       "actors": {
@@ -5776,29 +5776,29 @@
       "camera": {
         "start": {
           "pos": [
-            -2.4000000000000004,
-            2.9,
-            22.8
+            -4.2,
+            3.1,
+            25.8
           ],
           "lookAt": [
-            -3.6,
-            2.2,
-            13.0
+            -4.0,
+            2.4,
+            12.6
           ],
-          "fov": 47
+          "fov": 50
         },
         "end": {
           "pos": [
-            -3.2,
-            2.7,
-            21.0
+            -3.8,
+            2.9,
+            24.0
           ],
           "lookAt": [
-            -3.9,
-            2.3,
-            12.6
+            -4.1,
+            2.4,
+            12.4
           ],
-          "fov": 45
+          "fov": 48
         }
       },
       "actors": {
@@ -6230,29 +6230,29 @@
       "camera": {
         "start": {
           "pos": [
-            -2.4000000000000004,
-            2.9,
-            22.8
+            -4.2,
+            3.1,
+            25.8
           ],
           "lookAt": [
-            -3.6,
-            2.2,
-            13.0
+            -4.0,
+            2.4,
+            12.6
           ],
-          "fov": 47
+          "fov": 50
         },
         "end": {
           "pos": [
-            -3.2,
-            2.7,
-            21.0
+            -3.8,
+            2.9,
+            24.0
           ],
           "lookAt": [
-            -3.9,
-            2.3,
-            12.6
+            -4.1,
+            2.4,
+            12.4
           ],
-          "fov": 45
+          "fov": 48
         }
       },
       "actors": {
@@ -6448,7 +6448,7 @@
     {
       "id": "beat_29",
       "scene": "reveal",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "chloe",
       "text": "Okay, pause it! Turn that stupid screen off right this second!",
@@ -6675,7 +6675,7 @@
     {
       "id": "beat_30",
       "scene": "reveal",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "leo",
       "text": "Then boom. The gold bumper smacked right into that yellow post.",
@@ -6684,29 +6684,29 @@
       "camera": {
         "start": {
           "pos": [
-            -2.4000000000000004,
-            2.9,
-            22.8
+            -4.2,
+            3.1,
+            25.8
           ],
           "lookAt": [
-            -3.6,
-            2.2,
-            13.0
+            -4.0,
+            2.4,
+            12.6
           ],
-          "fov": 47
+          "fov": 50
         },
         "end": {
           "pos": [
-            -3.2,
-            2.7,
-            21.0
+            -3.8,
+            2.9,
+            24.0
           ],
           "lookAt": [
-            -3.9,
-            2.3,
-            12.6
+            -4.1,
+            2.4,
+            12.4
           ],
-          "fov": 45
+          "fov": 48
         }
       },
       "actors": {
@@ -6902,7 +6902,7 @@
     {
       "id": "beat_31",
       "scene": "reveal",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "leo",
       "text": "Look at the front wheels. Turned straight into the yellow post.",
@@ -6911,29 +6911,29 @@
       "camera": {
         "start": {
           "pos": [
-            -2.4000000000000004,
-            2.9,
-            22.8
+            -4.2,
+            3.1,
+            25.8
           ],
           "lookAt": [
-            -3.6,
-            2.2,
-            13.0
+            -4.0,
+            2.4,
+            12.6
           ],
-          "fov": 47
+          "fov": 50
         },
         "end": {
           "pos": [
-            -3.2,
-            2.7,
-            21.0
+            -3.8,
+            2.9,
+            24.0
           ],
           "lookAt": [
-            -3.9,
-            2.3,
-            12.6
+            -4.1,
+            2.4,
+            12.4
           ],
-          "fov": 45
+          "fov": 48
         }
       },
       "actors": {
@@ -7129,7 +7129,7 @@
     {
       "id": "beat_32",
       "scene": "twist",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "harper",
       "text": "Chloe, you backed into the pole and blamed an innocent kid?",
@@ -7356,7 +7356,7 @@
     {
       "id": "beat_33",
       "scene": "twist",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "leo",
       "text": "Even better, sir. Check the timestamp after she got out.",
@@ -7583,7 +7583,7 @@
     {
       "id": "beat_34",
       "scene": "twist",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "nina",
       "text": "She shoved a spare red bike helmet under the wheel on purpose!",
@@ -7592,29 +7592,29 @@
       "camera": {
         "start": {
           "pos": [
-            -2.4000000000000004,
-            2.9,
-            22.8
+            -4.2,
+            3.1,
+            25.8
           ],
           "lookAt": [
-            -3.6,
-            2.2,
-            13.0
+            -4.0,
+            2.4,
+            12.6
           ],
-          "fov": 47
+          "fov": 50
         },
         "end": {
           "pos": [
-            -3.2,
-            2.7,
-            21.0
+            -3.8,
+            2.9,
+            24.0
           ],
           "lookAt": [
-            -3.9,
-            2.3,
-            12.6
+            -4.1,
+            2.4,
+            12.4
           ],
-          "fov": 45
+          "fov": 48
         }
       },
       "actors": {
@@ -7810,7 +7810,7 @@
     {
       "id": "beat_35",
       "scene": "twist",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "chloe",
       "text": "Dad, I only did it because I knew you would take my keys!",
@@ -8037,7 +8037,7 @@
     {
       "id": "beat_36",
       "scene": "finale",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "harper",
       "text": "Hand me the keys, Chloe. You are riding the bus all semester.",
@@ -8264,7 +8264,7 @@
     {
       "id": "beat_37",
       "scene": "finale",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "harper",
       "text": "And Leo, thanks for fixing my daughter's bad story so fast.",
@@ -8491,7 +8491,7 @@
     {
       "id": "beat_38",
       "scene": "finale",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "harper",
       "text": "I am buying your whole bike club brand new tools this Friday.",
@@ -8718,7 +8718,7 @@
     {
       "id": "beat_39",
       "scene": "finale",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "leo",
       "text": "Next time, Chloe, try parking far away from the blinking camera.",
@@ -8945,7 +8945,7 @@
     {
       "id": "beat_40",
       "scene": "finale",
-      "location": "SchoolExterior_Sunset",
+      "location": "SchoolExterior_GoldenHour",
       "mood": "sunset",
       "speaker": "nina",
       "text": "The whole parking lot cheered as Chloe stomped straight to the bus.",
@@ -8954,29 +8954,29 @@
       "camera": {
         "start": {
           "pos": [
-            -1.2,
-            3.5,
-            25.0
+            -0.8,
+            4.5,
+            31.8
           ],
           "lookAt": [
             -0.4,
-            1.9,
+            2.0,
             14.2
           ],
-          "fov": 48
+          "fov": 54
         },
         "end": {
           "pos": [
-            0.8,
-            4.2,
-            27.6
+            0.4,
+            4.8,
+            33.4
           ],
           "lookAt": [
             0.0,
             2.2,
-            13.4
+            13.8
           ],
-          "fov": 50
+          "fov": 55
         }
       },
       "actors": {
