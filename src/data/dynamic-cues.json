@@ -1,8 +1,8 @@
 {
   "fps": 30,
   "sampleRate": 24000,
-  "durationInSeconds": 114.536,
-  "durationInFrames": 3437,
+  "durationInSeconds": 101.862,
+  "durationInFrames": 3056,
   "voiceStyle": "am_adam_helium",
   "voice": "am_adam",
   "baseSpeed": 0.94,
@@ -11,1753 +11,1581 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "kai",
-      "text": "Derek locked me in the woods with a fake ghost.",
+      "speaker": "leo",
+      "text": "Chloe blamed me for smashing her dad's gold sports car.",
       "startFrame": 6,
-      "endFrame": 63,
+      "endFrame": 84,
       "startSec": 0.2,
-      "endSec": 2.11
+      "endSec": 2.793
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "derek",
-      "text": "Stay until sunrise, Kai. Or beg on my live video!",
-      "startFrame": 68,
-      "endFrame": 147,
-      "startSec": 2.27,
-      "endSec": 4.914
+      "speaker": "chloe",
+      "text": "Everyone look! Leo slammed my front bumper right by the gate!",
+      "startFrame": 89,
+      "endFrame": 166,
+      "startSec": 2.953,
+      "endSec": 5.524
     },
     {
       "id": "beat_3",
       "scene": "setup",
-      "speaker": "kai",
-      "text": "Three hundred kids from school were watching his phone stream.",
-      "startFrame": 152,
-      "endFrame": 228,
-      "startSec": 5.074,
-      "endSec": 7.585
+      "speaker": "leo",
+      "text": "A whole crowd of students pulled out their phones and stared.",
+      "startFrame": 171,
+      "endFrame": 241,
+      "startSec": 5.684,
+      "endSec": 8.019
     },
     {
       "id": "beat_4",
       "scene": "setup",
-      "speaker": "derek",
-      "text": "Wait till the campfire dies. That shadow wakes up hungry.",
-      "startFrame": 232,
+      "speaker": "chloe",
+      "text": "Pay for the paint job right now, or you are off the team!",
+      "startFrame": 245,
       "endFrame": 312,
-      "startSec": 7.745,
-      "endSec": 10.401
+      "startSec": 8.179,
+      "endSec": 10.393
     },
     {
       "id": "beat_5",
       "scene": "setup",
-      "speaker": "maya",
-      "text": "Derek stole your trail key and hid it somewhere close.",
+      "speaker": "nina",
+      "text": "Hold on, Chloe. Leo's backpack was locked inside since seven.",
       "startFrame": 317,
-      "endFrame": 380,
-      "startSec": 10.561,
-      "endSec": 12.678
+      "endFrame": 405,
+      "startSec": 10.553,
+      "endSec": 13.513
     },
     {
       "id": "beat_6",
       "scene": "setup",
-      "speaker": "kai",
-      "text": "I smiled and checked the bright orange cord in the grass.",
-      "startFrame": 385,
-      "endFrame": 457,
-      "startSec": 12.838,
-      "endSec": 15.222
+      "speaker": "leo",
+      "text": "I stayed calm and walked slowly around the shiny gold hood.",
+      "startFrame": 410,
+      "endFrame": 487,
+      "startSec": 13.673,
+      "endSec": 16.225
     },
     {
       "id": "beat_7",
-      "scene": "escalation",
-      "speaker": "kai",
-      "text": "Real ghosts do not plug into a wall socket, Derek.",
-      "startFrame": 461,
-      "endFrame": 532,
-      "startSec": 15.382,
-      "endSec": 17.748
+      "scene": "setup",
+      "speaker": "leo",
+      "text": "Funny thing, Chloe. This scratch does not point toward my bike.",
+      "startFrame": 492,
+      "endFrame": 578,
+      "startSec": 16.385,
+      "endSec": 19.279
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "derek",
-      "text": "Stop talking smart and look at the trees behind you!",
-      "startFrame": 537,
-      "endFrame": 605,
-      "startSec": 17.908,
-      "endSec": 20.165
+      "speaker": "chloe",
+      "text": "Stop making stuff up! My dad will be here in two minutes!",
+      "startFrame": 583,
+      "endFrame": 654,
+      "startSec": 19.439,
+      "endSec": 21.807
     },
     {
       "id": "beat_9",
       "scene": "escalation",
-      "speaker": "kai",
-      "text": "A loud speaker box started blasting creepy screaming noises.",
-      "startFrame": 610,
-      "endFrame": 695,
-      "startSec": 20.325,
-      "endSec": 23.171
+      "speaker": "leo",
+      "text": "A deep black dent ran right down the passenger side bumper.",
+      "startFrame": 659,
+      "endFrame": 742,
+      "startSec": 21.967,
+      "endSec": 24.736
     },
     {
       "id": "beat_10",
       "scene": "escalation",
-      "speaker": "maya",
-      "text": "A red flashing light blinked right above the tripod speaker.",
-      "startFrame": 700,
-      "endFrame": 777,
-      "startSec": 23.331,
-      "endSec": 25.894
+      "speaker": "nina",
+      "text": "Wait a second. Is that bright yellow paint on the cracked fender?",
+      "startFrame": 747,
+      "endFrame": 826,
+      "startSec": 24.896,
+      "endSec": 27.536
     },
     {
       "id": "beat_11",
       "scene": "escalation",
-      "speaker": "derek",
-      "text": "Five hundred viewers! Say goodbye to your cool reputation, Kai!",
-      "startFrame": 782,
-      "endFrame": 873,
-      "startSec": 26.054,
-      "endSec": 29.108
+      "speaker": "leo",
+      "text": "I pointed straight at the tall striped parking gate pole.",
+      "startFrame": 831,
+      "endFrame": 900,
+      "startSec": 27.696,
+      "endSec": 29.987
     },
     {
       "id": "beat_12",
       "scene": "escalation",
-      "speaker": "maya",
-      "text": "Funny, Derek. Your hands are shaking harder than the camera.",
-      "startFrame": 878,
-      "endFrame": 946,
-      "startSec": 29.267,
-      "endSec": 31.531
+      "speaker": "leo",
+      "text": "The yellow cement post at the bottom had fresh gold paint.",
+      "startFrame": 904,
+      "endFrame": 982,
+      "startSec": 30.147,
+      "endSec": 32.747
     },
     {
       "id": "beat_13",
       "scene": "escalation",
-      "speaker": "kai",
-      "text": "Everyone in the chat thought I would sprint straight home.",
-      "startFrame": 951,
-      "endFrame": 1013,
-      "startSec": 31.691,
-      "endSec": 33.764
+      "speaker": "chloe",
+      "text": "Someone else probably bumped that post last week! Prove it!",
+      "startFrame": 987,
+      "endFrame": 1060,
+      "startSec": 32.907,
+      "endSec": 35.32
     },
     {
       "id": "beat_14",
       "scene": "discovery",
-      "speaker": "kai",
-      "text": "Instead, I walked straight up to the heavy iron trail safe.",
-      "startFrame": 1018,
-      "endFrame": 1092,
-      "startSec": 33.924,
-      "endSec": 36.399
+      "speaker": "leo",
+      "text": "I smiled and tapped the red blinking camera on top of the gate.",
+      "startFrame": 1064,
+      "endFrame": 1147,
+      "startSec": 35.48,
+      "endSec": 38.227
     },
     {
       "id": "beat_15",
       "scene": "discovery",
-      "speaker": "derek",
-      "text": "Hey! Leave that ranger lockbox alone! You cannot open it!",
-      "startFrame": 1097,
-      "endFrame": 1181,
-      "startSec": 36.559,
-      "endSec": 39.357
+      "speaker": "nina",
+      "text": "That new lot camera records every car entering before first bell!",
+      "startFrame": 1152,
+      "endFrame": 1231,
+      "startSec": 38.387,
+      "endSec": 41.032
     },
     {
       "id": "beat_16",
       "scene": "discovery",
-      "speaker": "kai",
-      "text": "I spun the brass wheel using the date carved on Derek's lock.",
-      "startFrame": 1186,
-      "endFrame": 1268,
-      "startSec": 39.517,
-      "endSec": 42.278
+      "speaker": "chloe",
+      "text": "Wait, no! That little camera never even works in the morning!",
+      "startFrame": 1236,
+      "endFrame": 1304,
+      "startSec": 41.192,
+      "endSec": 43.463
     },
     {
       "id": "beat_17",
       "scene": "discovery",
-      "speaker": "maya",
-      "text": "The heavy iron door swung wide open with a glowing gold key!",
-      "startFrame": 1273,
-      "endFrame": 1350,
-      "startSec": 42.438,
-      "endSec": 45.004
+      "speaker": "leo",
+      "text": "The little red light has been blinking at us this whole time.",
+      "startFrame": 1309,
+      "endFrame": 1386,
+      "startSec": 43.623,
+      "endSec": 46.205
     },
     {
       "id": "beat_18",
-      "scene": "discovery",
-      "speaker": "kai",
-      "text": "That gold key opened the hidden hatch right under the roots.",
-      "startFrame": 1355,
-      "endFrame": 1428,
-      "startSec": 45.164,
-      "endSec": 47.594
+      "scene": "confrontation",
+      "speaker": "harper",
+      "text": "WHO SCRATCHED MY GOLD SPORTS CAR BEFORE SCHOOL EVEN STARTED?",
+      "startFrame": 1391,
+      "endFrame": 1480,
+      "startSec": 46.365,
+      "endSec": 49.333
     },
     {
       "id": "beat_19",
-      "scene": "discovery",
-      "speaker": "maya",
-      "text": "There is a whole secret camp bunker underneath this clearing!",
-      "startFrame": 1433,
-      "endFrame": 1502,
-      "startSec": 47.754,
-      "endSec": 50.069
+      "scene": "confrontation",
+      "speaker": "chloe",
+      "text": "Dad, it was Leo! He rammed his red bike straight into the hood!",
+      "startFrame": 1485,
+      "endFrame": 1560,
+      "startSec": 49.493,
+      "endSec": 51.995
     },
     {
       "id": "beat_20",
-      "scene": "twist",
-      "speaker": "kai",
-      "text": "We slipped inside before Derek even zoomed in with his camera.",
-      "startFrame": 1507,
-      "endFrame": 1584,
-      "startSec": 50.229,
-      "endSec": 52.812
+      "scene": "confrontation",
+      "speaker": "harper",
+      "text": "You better have a good excuse, kid. This bumper costs a fortune.",
+      "startFrame": 1565,
+      "endFrame": 1659,
+      "startSec": 52.155,
+      "endSec": 55.29
     },
     {
       "id": "beat_21",
-      "scene": "twist",
-      "speaker": "maya",
-      "text": "Whoa, there is a giant bed, warm lamps, and free snacks!",
-      "startFrame": 1589,
-      "endFrame": 1661,
-      "startSec": 52.972,
-      "endSec": 55.352
+      "scene": "confrontation",
+      "speaker": "leo",
+      "text": "No excuses needed, Mr. Harper. Just two minutes of video.",
+      "startFrame": 1664,
+      "endFrame": 1756,
+      "startSec": 55.45,
+      "endSec": 58.521
     },
     {
       "id": "beat_22",
-      "scene": "twist",
-      "speaker": "kai",
-      "text": "I grabbed a cold soda and pulled up the live monitor.",
-      "startFrame": 1665,
-      "endFrame": 1737,
-      "startSec": 55.512,
-      "endSec": 57.897
+      "scene": "confrontation",
+      "speaker": "leo",
+      "text": "Nina unlocked the gate box and plugged in the big replay screen.",
+      "startFrame": 1760,
+      "endFrame": 1845,
+      "startSec": 58.681,
+      "endSec": 61.503
     },
     {
       "id": "beat_23",
-      "scene": "twist",
-      "speaker": "maya",
-      "text": "Look! He is literally talking to an empty campfire right now!",
-      "startFrame": 1742,
-      "endFrame": 1814,
-      "startSec": 58.057,
-      "endSec": 60.455
+      "scene": "reveal",
+      "speaker": "nina",
+      "text": "Playing back seven forty-two this morning, right in front of you.",
+      "startFrame": 1850,
+      "endFrame": 1927,
+      "startSec": 61.663,
+      "endSec": 64.243
     },
     {
       "id": "beat_24",
-      "scene": "twist",
-      "speaker": "kai",
-      "text": "Even better, there is a camp power box on the desk.",
-      "startFrame": 1818,
-      "endFrame": 1888,
-      "startSec": 60.615,
-      "endSec": 62.94
+      "scene": "reveal",
+      "speaker": "leo",
+      "text": "Every kid leaned in close as the green screen lit up bright.",
+      "startFrame": 1932,
+      "endFrame": 2011,
+      "startSec": 64.403,
+      "endSec": 67.039
     },
     {
       "id": "beat_25",
-      "scene": "twist",
-      "speaker": "kai",
-      "text": "While Derek bragged outside, I pulled the big switch down.",
-      "startFrame": 1893,
-      "endFrame": 1970,
-      "startSec": 63.1,
-      "endSec": 65.676
+      "scene": "reveal",
+      "speaker": "harper",
+      "text": "Wait a minute. That is not a bike coming through the gate.",
+      "startFrame": 2016,
+      "endFrame": 2084,
+      "startSec": 67.199,
+      "endSec": 69.479
     },
     {
       "id": "beat_26",
-      "scene": "counter",
-      "speaker": "derek",
-      "text": "Wait a second. Why did my ghost speaker just die?",
-      "startFrame": 1975,
-      "endFrame": 2044,
-      "startSec": 65.836,
-      "endSec": 68.143
+      "scene": "reveal",
+      "speaker": "leo",
+      "text": "On screen, Chloe drove in way too fast while checking her mirror.",
+      "startFrame": 2089,
+      "endFrame": 2172,
+      "startSec": 69.639,
+      "endSec": 72.397
     },
     {
       "id": "beat_27",
-      "scene": "counter",
-      "speaker": "kai",
-      "text": "Then I flipped on the loud park siren from down here.",
-      "startFrame": 2049,
-      "endFrame": 2116,
-      "startSec": 68.303,
-      "endSec": 70.542
+      "scene": "reveal",
+      "speaker": "chloe",
+      "text": "Okay, pause it! Turn that stupid screen off right this second!",
+      "startFrame": 2177,
+      "endFrame": 2250,
+      "startSec": 72.557,
+      "endSec": 75.005
     },
     {
       "id": "beat_28",
-      "scene": "counter",
-      "speaker": "maya",
-      "text": "Listen! That alarm reaches all the way to Ranger Cole's cabin.",
-      "startFrame": 2121,
-      "endFrame": 2202,
-      "startSec": 70.702,
-      "endSec": 73.405
+      "scene": "reveal",
+      "speaker": "leo",
+      "text": "Then boom. The gold bumper smacked right into that yellow post.",
+      "startFrame": 2255,
+      "endFrame": 2342,
+      "startSec": 75.165,
+      "endSec": 78.079
     },
     {
       "id": "beat_29",
-      "scene": "counter",
-      "speaker": "derek",
-      "text": "Hold on, who turned on all the flashing lights? I am leaving!",
-      "startFrame": 2207,
-      "endFrame": 2284,
-      "startSec": 73.565,
-      "endSec": 76.128
+      "scene": "twist",
+      "speaker": "harper",
+      "text": "Chloe, you backed into the pole and blamed an innocent kid?",
+      "startFrame": 2347,
+      "endFrame": 2426,
+      "startSec": 78.239,
+      "endSec": 80.874
     },
     {
       "id": "beat_30",
-      "scene": "climax",
-      "speaker": "cole",
-      "text": "Freeze right there, kid! Drop that orange cord and phone now!",
-      "startFrame": 2289,
-      "endFrame": 2377,
-      "startSec": 76.288,
-      "endSec": 79.217
+      "scene": "twist",
+      "speaker": "leo",
+      "text": "Even better, sir. Check the timestamp after she got out.",
+      "startFrame": 2431,
+      "endFrame": 2509,
+      "startSec": 81.034,
+      "endSec": 83.635
     },
     {
       "id": "beat_31",
-      "scene": "climax",
-      "speaker": "kai",
-      "text": "Hey Derek, your scary ghost forgot to pay the electric bill.",
-      "startFrame": 2381,
-      "endFrame": 2463,
-      "startSec": 79.377,
-      "endSec": 82.106
+      "scene": "twist",
+      "speaker": "nina",
+      "text": "She shoved a spare red bike helmet under the wheel on purpose!",
+      "startFrame": 2514,
+      "endFrame": 2585,
+      "startSec": 83.795,
+      "endSec": 86.167
     },
     {
       "id": "beat_32",
-      "scene": "climax",
-      "speaker": "maya",
-      "text": "His whole chat just went wild over that roast!",
-      "startFrame": 2468,
-      "endFrame": 2526,
-      "startSec": 82.266,
-      "endSec": 84.204
+      "scene": "twist",
+      "speaker": "chloe",
+      "text": "Dad, I only did it because I knew you would take my keys!",
+      "startFrame": 2590,
+      "endFrame": 2657,
+      "startSec": 86.327,
+      "endSec": 88.577
     },
     {
       "id": "beat_33",
-      "scene": "climax",
-      "speaker": "derek",
-      "text": "Ranger Cole, it was not me! A ghost scared us both!",
-      "startFrame": 2531,
-      "endFrame": 2601,
-      "startSec": 84.364,
-      "endSec": 86.691
+      "scene": "finale",
+      "speaker": "harper",
+      "text": "Hand me the keys, Chloe. You are riding the bus all semester.",
+      "startFrame": 2662,
+      "endFrame": 2756,
+      "startSec": 88.737,
+      "endSec": 91.874
     },
     {
       "id": "beat_34",
-      "scene": "climax",
-      "speaker": "cole",
-      "text": "Funny, because you are holding the remote to that stolen speaker.",
-      "startFrame": 2606,
-      "endFrame": 2688,
-      "startSec": 86.851,
-      "endSec": 89.61
+      "scene": "finale",
+      "speaker": "harper",
+      "text": "And Leo, thanks for fixing my daughter's bad story so fast.",
+      "startFrame": 2761,
+      "endFrame": 2851,
+      "startSec": 92.034,
+      "endSec": 95.034
     },
     {
       "id": "beat_35",
-      "scene": "climax",
-      "speaker": "kai",
-      "text": "I walked back out of the bunker with a calm smile.",
-      "startFrame": 2693,
-      "endFrame": 2752,
-      "startSec": 89.77,
-      "endSec": 91.737
+      "scene": "finale",
+      "speaker": "leo",
+      "text": "Next time, Chloe, try parking far away from the blinking camera.",
+      "startFrame": 2856,
+      "endFrame": 2947,
+      "startSec": 95.195,
+      "endSec": 98.245
     },
     {
       "id": "beat_36",
-      "scene": "climax",
-      "speaker": "kai",
-      "text": "Check the camp video screen, sir. It caught the whole prank.",
-      "startFrame": 2757,
-      "endFrame": 2832,
-      "startSec": 91.897,
-      "endSec": 94.398
-    },
-    {
-      "id": "beat_37",
-      "scene": "climax",
-      "speaker": "maya",
-      "text": "And three hundred kids just clipped Derek begging on his stream!",
-      "startFrame": 2837,
-      "endFrame": 2908,
-      "startSec": 94.558,
-      "endSec": 96.937
-    },
-    {
-      "id": "beat_38",
-      "scene": "climax",
-      "speaker": "derek",
-      "text": "Kai, please tell your viewers it was just a joke!",
-      "startFrame": 2913,
-      "endFrame": 2973,
-      "startSec": 97.097,
-      "endSec": 99.088
-    },
-    {
-      "id": "beat_39",
-      "scene": "climax",
-      "speaker": "cole",
-      "text": "You broke camp curfew and wired a loud horn to park power.",
-      "startFrame": 2977,
-      "endFrame": 3073,
-      "startSec": 99.248,
-      "endSec": 102.421
-    },
-    {
-      "id": "beat_40",
-      "scene": "climax",
-      "speaker": "cole",
-      "text": "Welcome to thirty days of picking up pine cones, young man.",
-      "startFrame": 3077,
-      "endFrame": 3164,
-      "startSec": 102.581,
-      "endSec": 105.472
-    },
-    {
-      "id": "beat_41",
       "scene": "finale",
-      "speaker": "maya",
-      "text": "Best sleepover ever, Kai. You literally slept in a hidden room.",
-      "startFrame": 3169,
-      "endFrame": 3248,
-      "startSec": 105.632,
-      "endSec": 108.278
-    },
-    {
-      "id": "beat_42",
-      "scene": "finale",
-      "speaker": "kai",
-      "text": "I tossed Derek a tiny flashlight as the sun came up.",
-      "startFrame": 3253,
-      "endFrame": 3328,
-      "startSec": 108.439,
-      "endSec": 110.924
-    },
-    {
-      "id": "beat_43",
-      "scene": "finale",
-      "speaker": "kai",
-      "text": "He wanted me scared. Now he sleeps with the lights on.",
-      "startFrame": 3333,
-      "endFrame": 3406,
-      "startSec": 111.084,
-      "endSec": 113.526
+      "speaker": "nina",
+      "text": "The whole parking lot cheered as Chloe stomped straight to the bus.",
+      "startFrame": 2952,
+      "endFrame": 3026,
+      "startSec": 98.405,
+      "endSec": 100.852
     }
   ],
   "captions": [
     {
-      "text": "Derek locked",
+      "text": "Chloe blamed",
       "startFrame": 6,
-      "endFrame": 23,
+      "endFrame": 25,
       "highlight": false
     },
     {
-      "text": "me in",
-      "startFrame": 23,
-      "endFrame": 29,
+      "text": "me for",
+      "startFrame": 25,
+      "endFrame": 33,
       "highlight": false
     },
     {
-      "text": "the woods with",
-      "startFrame": 29,
-      "endFrame": 47,
+      "text": "smashing her",
+      "startFrame": 33,
+      "endFrame": 52,
       "highlight": false
     },
     {
-      "text": "a fake ghost.",
-      "startFrame": 47,
-      "endFrame": 63,
+      "text": "dad's gold",
+      "startFrame": 52,
+      "endFrame": 67,
       "highlight": false
     },
     {
-      "text": "Stay until",
-      "startFrame": 68,
-      "endFrame": 86,
+      "text": "sports car.",
+      "startFrame": 67,
+      "endFrame": 84,
       "highlight": false
     },
     {
-      "text": "sunrise, Kai.",
-      "startFrame": 86,
-      "endFrame": 110,
+      "text": "Everyone look!",
+      "startFrame": 89,
+      "endFrame": 108,
       "highlight": false
     },
     {
-      "text": "Or beg on",
-      "startFrame": 110,
-      "endFrame": 124,
+      "text": "Leo slammed",
+      "startFrame": 108,
+      "endFrame": 123,
       "highlight": false
     },
     {
-      "text": "my live video!",
-      "startFrame": 124,
-      "endFrame": 147,
+      "text": "my front bumper",
+      "startFrame": 123,
+      "endFrame": 143,
       "highlight": false
     },
     {
-      "text": "Three hundred",
-      "startFrame": 152,
-      "endFrame": 169,
+      "text": "right by",
+      "startFrame": 143,
+      "endFrame": 154,
       "highlight": false
     },
     {
-      "text": "kids from",
-      "startFrame": 169,
-      "endFrame": 181,
+      "text": "the gate!",
+      "startFrame": 154,
+      "endFrame": 166,
       "highlight": false
     },
     {
-      "text": "school were",
-      "startFrame": 181,
-      "endFrame": 195,
+      "text": "A whole crowd",
+      "startFrame": 171,
+      "endFrame": 186,
       "highlight": false
     },
     {
-      "text": "watching his",
-      "startFrame": 195,
-      "endFrame": 211,
+      "text": "of students",
+      "startFrame": 186,
+      "endFrame": 199,
       "highlight": false
     },
     {
-      "text": "phone stream.",
-      "startFrame": 211,
-      "endFrame": 228,
+      "text": "pulled out",
+      "startFrame": 199,
+      "endFrame": 212,
       "highlight": false
     },
     {
-      "text": "Wait till",
-      "startFrame": 232,
-      "endFrame": 246,
+      "text": "their phones",
+      "startFrame": 212,
+      "endFrame": 227,
       "highlight": false
     },
     {
-      "text": "the campfire",
-      "startFrame": 246,
-      "endFrame": 264,
+      "text": "and stared.",
+      "startFrame": 227,
+      "endFrame": 241,
       "highlight": false
     },
     {
-      "text": "dies. That",
-      "startFrame": 264,
-      "endFrame": 279,
+      "text": "Pay for",
+      "startFrame": 245,
+      "endFrame": 254,
       "highlight": false
     },
     {
-      "text": "shadow wakes",
-      "startFrame": 279,
-      "endFrame": 297,
+      "text": "the paint job",
+      "startFrame": 254,
+      "endFrame": 270,
       "highlight": false
     },
     {
-      "text": "up hungry.",
-      "startFrame": 297,
+      "text": "right now,",
+      "startFrame": 270,
+      "endFrame": 284,
+      "highlight": false
+    },
+    {
+      "text": "or you are",
+      "startFrame": 284,
+      "endFrame": 296,
+      "highlight": false
+    },
+    {
+      "text": "off the",
+      "startFrame": 296,
+      "endFrame": 304,
+      "highlight": false
+    },
+    {
+      "text": "team!",
+      "startFrame": 304,
       "endFrame": 312,
       "highlight": false
     },
     {
-      "text": "Derek stole",
+      "text": "Hold on,",
       "startFrame": 317,
-      "endFrame": 331,
+      "endFrame": 329,
       "highlight": false
     },
     {
-      "text": "your trail",
-      "startFrame": 331,
-      "endFrame": 344,
+      "text": "Chloe. Leo's",
+      "startFrame": 329,
+      "endFrame": 347,
       "highlight": false
     },
     {
-      "text": "key and",
-      "startFrame": 344,
-      "endFrame": 352,
+      "text": "backpack was",
+      "startFrame": 347,
+      "endFrame": 366,
       "highlight": false
     },
     {
-      "text": "hid it",
-      "startFrame": 352,
-      "endFrame": 359,
+      "text": "locked inside",
+      "startFrame": 366,
+      "endFrame": 387,
       "highlight": false
     },
     {
-      "text": "somewhere",
-      "startFrame": 359,
-      "endFrame": 372,
+      "text": "since seven.",
+      "startFrame": 387,
+      "endFrame": 405,
       "highlight": false
     },
     {
-      "text": "close.",
-      "startFrame": 372,
-      "endFrame": 380,
+      "text": "I stayed",
+      "startFrame": 410,
+      "endFrame": 421,
       "highlight": false
     },
     {
-      "text": "I smiled",
-      "startFrame": 385,
-      "endFrame": 396,
+      "text": "calm and",
+      "startFrame": 421,
+      "endFrame": 432,
       "highlight": false
     },
     {
-      "text": "and checked the",
-      "startFrame": 396,
-      "endFrame": 416,
+      "text": "walked slowly",
+      "startFrame": 432,
+      "endFrame": 451,
       "highlight": false
     },
     {
-      "text": "bright orange",
-      "startFrame": 416,
-      "endFrame": 434,
+      "text": "around the",
+      "startFrame": 451,
+      "endFrame": 465,
       "highlight": false
     },
     {
-      "text": "cord in",
-      "startFrame": 434,
-      "endFrame": 443,
-      "highlight": false
-    },
-    {
-      "text": "the grass.",
-      "startFrame": 443,
-      "endFrame": 457,
-      "highlight": false
-    },
-    {
-      "text": "Real ghosts",
-      "startFrame": 461,
+      "text": "shiny gold",
+      "startFrame": 465,
       "endFrame": 479,
       "highlight": false
     },
     {
-      "text": "do not",
+      "text": "hood.",
       "startFrame": 479,
       "endFrame": 487,
       "highlight": false
     },
     {
-      "text": "plug into",
-      "startFrame": 487,
-      "endFrame": 501,
+      "text": "Funny thing,",
+      "startFrame": 492,
+      "endFrame": 510,
       "highlight": false
     },
     {
-      "text": "a wall socket,",
-      "startFrame": 501,
-      "endFrame": 522,
+      "text": "Chloe. This",
+      "startFrame": 510,
+      "endFrame": 526,
       "highlight": false
     },
     {
-      "text": "Derek.",
-      "startFrame": 522,
-      "endFrame": 532,
+      "text": "scratch does",
+      "startFrame": 526,
+      "endFrame": 544,
       "highlight": false
     },
     {
-      "text": "Stop talking",
-      "startFrame": 537,
-      "endFrame": 555,
-      "highlight": false
-    },
-    {
-      "text": "smart and",
-      "startFrame": 555,
+      "text": "not point toward",
+      "startFrame": 544,
       "endFrame": 567,
       "highlight": false
     },
     {
-      "text": "look at",
+      "text": "my bike.",
       "startFrame": 567,
-      "endFrame": 577,
+      "endFrame": 578,
       "highlight": false
     },
     {
-      "text": "the trees behind",
-      "startFrame": 577,
+      "text": "Stop making",
+      "startFrame": 583,
       "endFrame": 599,
       "highlight": false
     },
     {
-      "text": "you!",
+      "text": "stuff up!",
       "startFrame": 599,
-      "endFrame": 605,
+      "endFrame": 611,
       "highlight": false
     },
     {
-      "text": "A loud speaker",
-      "startFrame": 610,
-      "endFrame": 629,
+      "text": "My dad will",
+      "startFrame": 611,
+      "endFrame": 625,
       "highlight": false
     },
     {
-      "text": "box started",
-      "startFrame": 629,
-      "endFrame": 646,
+      "text": "be here",
+      "startFrame": 625,
+      "endFrame": 634,
       "highlight": false
     },
     {
-      "text": "blasting creepy",
-      "startFrame": 646,
-      "endFrame": 669,
+      "text": "in two minutes!",
+      "startFrame": 634,
+      "endFrame": 654,
       "highlight": false
     },
     {
-      "text": "screaming",
-      "startFrame": 669,
-      "endFrame": 684,
+      "text": "A deep black",
+      "startFrame": 659,
+      "endFrame": 676,
       "highlight": false
     },
     {
-      "text": "noises.",
-      "startFrame": 684,
-      "endFrame": 695,
+      "text": "dent ran",
+      "startFrame": 676,
+      "endFrame": 688,
       "highlight": false
     },
     {
-      "text": "A red flashing",
-      "startFrame": 700,
-      "endFrame": 718,
+      "text": "right down",
+      "startFrame": 688,
+      "endFrame": 703,
       "highlight": false
     },
     {
-      "text": "light blinked",
-      "startFrame": 718,
-      "endFrame": 736,
+      "text": "the passenger",
+      "startFrame": 703,
+      "endFrame": 723,
       "highlight": false
     },
     {
-      "text": "right above",
-      "startFrame": 736,
-      "endFrame": 751,
+      "text": "side bumper.",
+      "startFrame": 723,
+      "endFrame": 742,
       "highlight": false
     },
     {
-      "text": "the tripod",
-      "startFrame": 751,
-      "endFrame": 765,
+      "text": "Wait a",
+      "startFrame": 747,
+      "endFrame": 754,
       "highlight": false
     },
     {
-      "text": "speaker.",
-      "startFrame": 765,
-      "endFrame": 777,
+      "text": "second. Is",
+      "startFrame": 754,
+      "endFrame": 767,
       "highlight": false
     },
     {
-      "text": "Five hundred",
+      "text": "that bright",
+      "startFrame": 767,
+      "endFrame": 782,
+      "highlight": false
+    },
+    {
+      "text": "yellow paint",
       "startFrame": 782,
-      "endFrame": 800,
+      "endFrame": 798,
       "highlight": false
     },
     {
-      "text": "viewers! Say",
-      "startFrame": 800,
-      "endFrame": 819,
+      "text": "on the cracked",
+      "startFrame": 798,
+      "endFrame": 816,
       "highlight": false
     },
     {
-      "text": "goodbye to",
-      "startFrame": 819,
-      "endFrame": 834,
+      "text": "fender?",
+      "startFrame": 816,
+      "endFrame": 826,
       "highlight": false
     },
     {
-      "text": "your cool",
-      "startFrame": 834,
-      "endFrame": 848,
+      "text": "I pointed",
+      "startFrame": 831,
+      "endFrame": 842,
       "highlight": false
     },
     {
-      "text": "reputation,",
-      "startFrame": 848,
-      "endFrame": 866,
+      "text": "straight at",
+      "startFrame": 842,
+      "endFrame": 857,
       "highlight": false
     },
     {
-      "text": "Kai!",
-      "startFrame": 866,
-      "endFrame": 873,
+      "text": "the tall striped",
+      "startFrame": 857,
+      "endFrame": 877,
       "highlight": false
     },
     {
-      "text": "Funny, Derek.",
-      "startFrame": 878,
-      "endFrame": 894,
+      "text": "parking gate",
+      "startFrame": 877,
+      "endFrame": 892,
       "highlight": false
     },
     {
-      "text": "Your hands",
-      "startFrame": 894,
-      "endFrame": 906,
+      "text": "pole.",
+      "startFrame": 892,
+      "endFrame": 900,
       "highlight": false
     },
     {
-      "text": "are shaking",
-      "startFrame": 906,
-      "endFrame": 919,
+      "text": "The yellow cement",
+      "startFrame": 904,
+      "endFrame": 929,
       "highlight": false
     },
     {
-      "text": "harder than",
-      "startFrame": 919,
-      "endFrame": 933,
+      "text": "post at",
+      "startFrame": 929,
+      "endFrame": 939,
       "highlight": false
     },
     {
-      "text": "the camera.",
-      "startFrame": 933,
-      "endFrame": 946,
+      "text": "the bottom had",
+      "startFrame": 939,
+      "endFrame": 958,
       "highlight": false
     },
     {
-      "text": "Everyone in",
-      "startFrame": 951,
-      "endFrame": 963,
+      "text": "fresh gold",
+      "startFrame": 958,
+      "endFrame": 973,
       "highlight": false
     },
     {
-      "text": "the chat thought",
-      "startFrame": 963,
-      "endFrame": 981,
+      "text": "paint.",
+      "startFrame": 973,
+      "endFrame": 982,
       "highlight": false
     },
     {
-      "text": "I would",
-      "startFrame": 981,
-      "endFrame": 989,
+      "text": "Someone else",
+      "startFrame": 987,
+      "endFrame": 1003,
       "highlight": false
     },
     {
-      "text": "sprint straight",
-      "startFrame": 989,
-      "endFrame": 1007,
+      "text": "probably bumped",
+      "startFrame": 1003,
+      "endFrame": 1023,
       "highlight": false
     },
     {
-      "text": "home.",
-      "startFrame": 1007,
-      "endFrame": 1013,
+      "text": "that post",
+      "startFrame": 1023,
+      "endFrame": 1035,
       "highlight": false
     },
     {
-      "text": "Instead, I",
-      "startFrame": 1018,
-      "endFrame": 1031,
+      "text": "last week!",
+      "startFrame": 1035,
+      "endFrame": 1048,
       "highlight": false
     },
     {
-      "text": "walked straight",
-      "startFrame": 1031,
-      "endFrame": 1053,
+      "text": "Prove it!",
+      "startFrame": 1048,
+      "endFrame": 1060,
       "highlight": false
     },
     {
-      "text": "up to",
-      "startFrame": 1053,
-      "endFrame": 1059,
+      "text": "I smiled",
+      "startFrame": 1064,
+      "endFrame": 1076,
       "highlight": false
     },
     {
-      "text": "the heavy iron",
-      "startFrame": 1059,
-      "endFrame": 1077,
+      "text": "and tapped the",
+      "startFrame": 1076,
+      "endFrame": 1095,
       "highlight": false
     },
     {
-      "text": "trail safe.",
-      "startFrame": 1077,
-      "endFrame": 1092,
-      "highlight": false
-    },
-    {
-      "text": "Hey! Leave",
-      "startFrame": 1097,
+      "text": "red blinking",
+      "startFrame": 1095,
       "endFrame": 1113,
       "highlight": false
     },
     {
-      "text": "that ranger",
+      "text": "camera on",
       "startFrame": 1113,
-      "endFrame": 1130,
+      "endFrame": 1126,
       "highlight": false
     },
     {
-      "text": "lockbox alone!",
-      "startFrame": 1130,
-      "endFrame": 1153,
+      "text": "top of",
+      "startFrame": 1126,
+      "endFrame": 1134,
       "highlight": false
     },
     {
-      "text": "You cannot",
-      "startFrame": 1153,
-      "endFrame": 1168,
+      "text": "the gate.",
+      "startFrame": 1134,
+      "endFrame": 1147,
       "highlight": false
     },
     {
-      "text": "open it!",
-      "startFrame": 1168,
-      "endFrame": 1181,
+      "text": "That new",
+      "startFrame": 1152,
+      "endFrame": 1162,
       "highlight": false
     },
     {
-      "text": "I spun",
-      "startFrame": 1186,
-      "endFrame": 1194,
+      "text": "lot camera",
+      "startFrame": 1162,
+      "endFrame": 1175,
       "highlight": false
     },
     {
-      "text": "the brass wheel",
-      "startFrame": 1194,
-      "endFrame": 1215,
+      "text": "records every",
+      "startFrame": 1175,
+      "endFrame": 1192,
       "highlight": false
     },
     {
-      "text": "using the",
-      "startFrame": 1215,
-      "endFrame": 1229,
+      "text": "car entering",
+      "startFrame": 1192,
+      "endFrame": 1208,
       "highlight": false
     },
     {
-      "text": "date carved",
-      "startFrame": 1229,
-      "endFrame": 1245,
+      "text": "before first",
+      "startFrame": 1208,
+      "endFrame": 1224,
       "highlight": false
     },
     {
-      "text": "on Derek's lock.",
-      "startFrame": 1245,
-      "endFrame": 1268,
+      "text": "bell!",
+      "startFrame": 1224,
+      "endFrame": 1231,
       "highlight": false
     },
     {
-      "text": "The heavy iron",
-      "startFrame": 1273,
-      "endFrame": 1292,
+      "text": "Wait, no!",
+      "startFrame": 1236,
+      "endFrame": 1246,
       "highlight": false
     },
     {
-      "text": "door swung",
-      "startFrame": 1292,
-      "endFrame": 1306,
+      "text": "That little",
+      "startFrame": 1246,
+      "endFrame": 1260,
       "highlight": false
     },
     {
-      "text": "wide open",
-      "startFrame": 1306,
-      "endFrame": 1319,
+      "text": "camera never",
+      "startFrame": 1260,
+      "endFrame": 1274,
       "highlight": false
     },
     {
-      "text": "with a",
-      "startFrame": 1319,
+      "text": "even works",
+      "startFrame": 1274,
+      "endFrame": 1287,
+      "highlight": false
+    },
+    {
+      "text": "in the morning!",
+      "startFrame": 1287,
+      "endFrame": 1304,
+      "highlight": false
+    },
+    {
+      "text": "The little red",
+      "startFrame": 1309,
       "endFrame": 1327,
       "highlight": false
     },
     {
-      "text": "glowing gold",
+      "text": "light has",
       "startFrame": 1327,
-      "endFrame": 1344,
+      "endFrame": 1340,
       "highlight": false
     },
     {
-      "text": "key!",
-      "startFrame": 1344,
-      "endFrame": 1350,
+      "text": "been blinking",
+      "startFrame": 1340,
+      "endFrame": 1358,
       "highlight": false
     },
     {
-      "text": "That gold",
-      "startFrame": 1355,
-      "endFrame": 1367,
+      "text": "at us this",
+      "startFrame": 1358,
+      "endFrame": 1371,
       "highlight": false
     },
     {
-      "text": "key opened",
-      "startFrame": 1367,
-      "endFrame": 1380,
+      "text": "whole time.",
+      "startFrame": 1371,
+      "endFrame": 1386,
       "highlight": false
     },
     {
-      "text": "the hidden hatch",
-      "startFrame": 1380,
-      "endFrame": 1400,
-      "highlight": false
+      "text": "WHO",
+      "startFrame": 1391,
+      "endFrame": 1396,
+      "highlight": true
     },
     {
-      "text": "right under",
-      "startFrame": 1400,
+      "text": "SCRATCHED",
+      "startFrame": 1396,
+      "endFrame": 1412,
+      "highlight": true
+    },
+    {
+      "text": "MY",
+      "startFrame": 1412,
       "endFrame": 1415,
-      "highlight": false
+      "highlight": true
     },
     {
-      "text": "the roots.",
+      "text": "GOLD",
       "startFrame": 1415,
-      "endFrame": 1428,
-      "highlight": false
+      "endFrame": 1422,
+      "highlight": true
     },
     {
-      "text": "There is",
+      "text": "SPORTS",
+      "startFrame": 1422,
+      "endFrame": 1433,
+      "highlight": true
+    },
+    {
+      "text": "CAR",
       "startFrame": 1433,
-      "endFrame": 1442,
+      "endFrame": 1438,
+      "highlight": true
+    },
+    {
+      "text": "BEFORE",
+      "startFrame": 1438,
+      "endFrame": 1449,
+      "highlight": true
+    },
+    {
+      "text": "SCHOOL",
+      "startFrame": 1449,
+      "endFrame": 1459,
+      "highlight": true
+    },
+    {
+      "text": "EVEN",
+      "startFrame": 1459,
+      "endFrame": 1466,
+      "highlight": true
+    },
+    {
+      "text": "STARTED?",
+      "startFrame": 1466,
+      "endFrame": 1480,
+      "highlight": true
+    },
+    {
+      "text": "Dad, it",
+      "startFrame": 1485,
+      "endFrame": 1494,
       "highlight": false
     },
     {
-      "text": "a whole secret",
-      "startFrame": 1442,
-      "endFrame": 1458,
+      "text": "was Leo! He",
+      "startFrame": 1494,
+      "endFrame": 1507,
       "highlight": false
     },
     {
-      "text": "camp bunker",
-      "startFrame": 1458,
-      "endFrame": 1471,
-      "highlight": false
-    },
-    {
-      "text": "underneath this",
-      "startFrame": 1471,
-      "endFrame": 1490,
-      "highlight": false
-    },
-    {
-      "text": "clearing!",
-      "startFrame": 1490,
-      "endFrame": 1502,
-      "highlight": false
-    },
-    {
-      "text": "We slipped",
+      "text": "rammed his",
       "startFrame": 1507,
       "endFrame": 1520,
       "highlight": false
     },
     {
-      "text": "inside before",
+      "text": "red bike",
       "startFrame": 1520,
-      "endFrame": 1538,
+      "endFrame": 1530,
       "highlight": false
     },
     {
-      "text": "Derek even",
-      "startFrame": 1538,
-      "endFrame": 1552,
+      "text": "straight into",
+      "startFrame": 1530,
+      "endFrame": 1548,
       "highlight": false
     },
     {
-      "text": "zoomed in",
-      "startFrame": 1552,
-      "endFrame": 1563,
+      "text": "the hood!",
+      "startFrame": 1548,
+      "endFrame": 1560,
       "highlight": false
     },
     {
-      "text": "with his",
-      "startFrame": 1563,
-      "endFrame": 1574,
+      "text": "You better",
+      "startFrame": 1565,
+      "endFrame": 1581,
       "highlight": false
     },
     {
-      "text": "camera.",
-      "startFrame": 1574,
-      "endFrame": 1584,
+      "text": "have a",
+      "startFrame": 1581,
+      "endFrame": 1589,
       "highlight": false
     },
     {
-      "text": "Whoa, there",
+      "text": "good excuse,",
       "startFrame": 1589,
-      "endFrame": 1605,
+      "endFrame": 1609,
       "highlight": false
     },
     {
-      "text": "is a giant",
-      "startFrame": 1605,
-      "endFrame": 1617,
+      "text": "kid. This",
+      "startFrame": 1609,
+      "endFrame": 1623,
       "highlight": false
     },
     {
-      "text": "bed, warm",
-      "startFrame": 1617,
-      "endFrame": 1630,
-      "highlight": false
-    },
-    {
-      "text": "lamps, and",
-      "startFrame": 1630,
+      "text": "bumper costs",
+      "startFrame": 1623,
       "endFrame": 1643,
       "highlight": false
     },
     {
-      "text": "free snacks!",
+      "text": "a fortune.",
       "startFrame": 1643,
-      "endFrame": 1661,
+      "endFrame": 1659,
       "highlight": false
     },
     {
-      "text": "I grabbed",
-      "startFrame": 1665,
-      "endFrame": 1679,
+      "text": "No excuses",
+      "startFrame": 1664,
+      "endFrame": 1681,
       "highlight": false
     },
     {
-      "text": "a cold soda",
-      "startFrame": 1679,
-      "endFrame": 1694,
+      "text": "needed, Mr.",
+      "startFrame": 1681,
+      "endFrame": 1700,
       "highlight": false
     },
     {
-      "text": "and pulled up",
-      "startFrame": 1694,
-      "endFrame": 1712,
+      "text": "Harper. Just",
+      "startFrame": 1700,
+      "endFrame": 1721,
       "highlight": false
     },
     {
-      "text": "the live monitor.",
-      "startFrame": 1712,
-      "endFrame": 1737,
+      "text": "two minutes",
+      "startFrame": 1721,
+      "endFrame": 1740,
       "highlight": false
     },
     {
-      "text": "Look! He",
-      "startFrame": 1742,
-      "endFrame": 1752,
+      "text": "of video.",
+      "startFrame": 1740,
+      "endFrame": 1756,
       "highlight": false
     },
     {
-      "text": "is literally",
-      "startFrame": 1752,
-      "endFrame": 1767,
-      "highlight": false
-    },
-    {
-      "text": "talking to",
-      "startFrame": 1767,
+      "text": "Nina unlocked",
+      "startFrame": 1760,
       "endFrame": 1780,
       "highlight": false
     },
     {
-      "text": "an empty campfire",
+      "text": "the gate box",
       "startFrame": 1780,
-      "endFrame": 1801,
+      "endFrame": 1796,
       "highlight": false
     },
     {
-      "text": "right now!",
-      "startFrame": 1801,
-      "endFrame": 1814,
+      "text": "and plugged in",
+      "startFrame": 1796,
+      "endFrame": 1815,
       "highlight": false
     },
     {
-      "text": "Even better,",
-      "startFrame": 1818,
-      "endFrame": 1837,
+      "text": "the big replay",
+      "startFrame": 1815,
+      "endFrame": 1834,
       "highlight": false
     },
     {
-      "text": "there is",
-      "startFrame": 1837,
-      "endFrame": 1849,
+      "text": "screen.",
+      "startFrame": 1834,
+      "endFrame": 1845,
       "highlight": false
     },
     {
-      "text": "a camp power",
-      "startFrame": 1849,
-      "endFrame": 1866,
+      "text": "Playing back",
+      "startFrame": 1850,
+      "endFrame": 1865,
       "highlight": false
     },
     {
-      "text": "box on",
-      "startFrame": 1866,
-      "endFrame": 1875,
+      "text": "seven forty-two",
+      "startFrame": 1865,
+      "endFrame": 1885,
       "highlight": false
     },
     {
-      "text": "the desk.",
-      "startFrame": 1875,
-      "endFrame": 1888,
+      "text": "this morning,",
+      "startFrame": 1885,
+      "endFrame": 1902,
       "highlight": false
     },
     {
-      "text": "While Derek",
-      "startFrame": 1893,
-      "endFrame": 1909,
+      "text": "right in",
+      "startFrame": 1902,
+      "endFrame": 1912,
       "highlight": false
     },
     {
-      "text": "bragged",
-      "startFrame": 1909,
-      "endFrame": 1920,
+      "text": "front of",
+      "startFrame": 1912,
+      "endFrame": 1922,
       "highlight": false
     },
     {
-      "text": "outside, I",
-      "startFrame": 1920,
-      "endFrame": 1934,
+      "text": "you.",
+      "startFrame": 1922,
+      "endFrame": 1927,
       "highlight": false
     },
     {
-      "text": "pulled the",
-      "startFrame": 1934,
-      "endFrame": 1948,
+      "text": "Every kid",
+      "startFrame": 1932,
+      "endFrame": 1945,
       "highlight": false
     },
     {
-      "text": "big switch",
-      "startFrame": 1948,
-      "endFrame": 1962,
+      "text": "leaned in",
+      "startFrame": 1945,
+      "endFrame": 1958,
       "highlight": false
     },
     {
-      "text": "down.",
-      "startFrame": 1962,
-      "endFrame": 1970,
+      "text": "close as",
+      "startFrame": 1958,
+      "endFrame": 1969,
+      "highlight": false
+    },
+    {
+      "text": "the green screen",
+      "startFrame": 1969,
+      "endFrame": 1992,
+      "highlight": false
+    },
+    {
+      "text": "lit up",
+      "startFrame": 1992,
+      "endFrame": 2000,
+      "highlight": false
+    },
+    {
+      "text": "bright.",
+      "startFrame": 2000,
+      "endFrame": 2011,
       "highlight": false
     },
     {
       "text": "Wait a",
-      "startFrame": 1975,
-      "endFrame": 1984,
+      "startFrame": 2016,
+      "endFrame": 2023,
       "highlight": false
     },
     {
-      "text": "second. Why",
-      "startFrame": 1984,
-      "endFrame": 2001,
+      "text": "minute. That",
+      "startFrame": 2023,
+      "endFrame": 2039,
       "highlight": false
     },
     {
-      "text": "did my",
-      "startFrame": 2001,
-      "endFrame": 2010,
+      "text": "is not a",
+      "startFrame": 2039,
+      "endFrame": 2048,
       "highlight": false
     },
     {
-      "text": "ghost speaker",
-      "startFrame": 2010,
-      "endFrame": 2030,
+      "text": "bike coming",
+      "startFrame": 2048,
+      "endFrame": 2063,
       "highlight": false
     },
     {
-      "text": "just die?",
-      "startFrame": 2030,
-      "endFrame": 2044,
+      "text": "through the",
+      "startFrame": 2063,
+      "endFrame": 2077,
       "highlight": false
     },
     {
-      "text": "Then I",
-      "startFrame": 2049,
-      "endFrame": 2057,
+      "text": "gate.",
+      "startFrame": 2077,
+      "endFrame": 2084,
       "highlight": false
     },
     {
-      "text": "flipped on",
-      "startFrame": 2057,
-      "endFrame": 2071,
+      "text": "On screen, Chloe",
+      "startFrame": 2089,
+      "endFrame": 2111,
       "highlight": false
     },
     {
-      "text": "the loud park",
-      "startFrame": 2071,
-      "endFrame": 2088,
+      "text": "drove in",
+      "startFrame": 2111,
+      "endFrame": 2121,
       "highlight": false
     },
     {
-      "text": "siren from",
-      "startFrame": 2088,
-      "endFrame": 2102,
-      "highlight": false
-    },
-    {
-      "text": "down here.",
-      "startFrame": 2102,
-      "endFrame": 2116,
-      "highlight": false
-    },
-    {
-      "text": "Listen! That",
+      "text": "way too",
       "startFrame": 2121,
-      "endFrame": 2138,
+      "endFrame": 2131,
       "highlight": false
     },
     {
-      "text": "alarm reaches",
-      "startFrame": 2138,
-      "endFrame": 2157,
+      "text": "fast while",
+      "startFrame": 2131,
+      "endFrame": 2144,
       "highlight": false
     },
     {
-      "text": "all the",
-      "startFrame": 2157,
-      "endFrame": 2166,
+      "text": "checking her",
+      "startFrame": 2144,
+      "endFrame": 2161,
       "highlight": false
     },
     {
-      "text": "way to",
-      "startFrame": 2166,
-      "endFrame": 2174,
+      "text": "mirror.",
+      "startFrame": 2161,
+      "endFrame": 2172,
       "highlight": false
     },
     {
-      "text": "Ranger Cole's",
-      "startFrame": 2174,
-      "endFrame": 2193,
+      "text": "Okay, pause",
+      "startFrame": 2177,
+      "endFrame": 2191,
       "highlight": false
     },
     {
-      "text": "cabin.",
-      "startFrame": 2193,
-      "endFrame": 2202,
+      "text": "it! Turn",
+      "startFrame": 2191,
+      "endFrame": 2201,
       "highlight": false
     },
     {
-      "text": "Hold on,",
-      "startFrame": 2207,
-      "endFrame": 2218,
+      "text": "that stupid",
+      "startFrame": 2201,
+      "endFrame": 2215,
       "highlight": false
     },
     {
-      "text": "who turned",
-      "startFrame": 2218,
-      "endFrame": 2232,
+      "text": "screen off",
+      "startFrame": 2215,
+      "endFrame": 2228,
       "highlight": false
     },
     {
-      "text": "on all the",
-      "startFrame": 2232,
-      "endFrame": 2244,
+      "text": "right this",
+      "startFrame": 2228,
+      "endFrame": 2240,
       "highlight": false
     },
     {
-      "text": "flashing",
-      "startFrame": 2244,
-      "endFrame": 2256,
+      "text": "second!",
+      "startFrame": 2240,
+      "endFrame": 2250,
       "highlight": false
     },
     {
-      "text": "lights? I",
-      "startFrame": 2256,
-      "endFrame": 2268,
+      "text": "Then boom.",
+      "startFrame": 2255,
+      "endFrame": 2270,
       "highlight": false
     },
     {
-      "text": "am leaving!",
-      "startFrame": 2268,
-      "endFrame": 2284,
+      "text": "The gold bumper",
+      "startFrame": 2270,
+      "endFrame": 2291,
       "highlight": false
     },
     {
-      "text": "Freeze right",
-      "startFrame": 2289,
-      "endFrame": 2308,
+      "text": "smacked right",
+      "startFrame": 2291,
+      "endFrame": 2311,
       "highlight": false
     },
     {
-      "text": "there, kid!",
-      "startFrame": 2308,
-      "endFrame": 2325,
+      "text": "into that",
+      "startFrame": 2311,
+      "endFrame": 2324,
       "highlight": false
     },
     {
-      "text": "Drop that",
-      "startFrame": 2325,
-      "endFrame": 2339,
+      "text": "yellow post.",
+      "startFrame": 2324,
+      "endFrame": 2342,
       "highlight": false
     },
     {
-      "text": "orange cord",
-      "startFrame": 2339,
-      "endFrame": 2356,
+      "text": "Chloe, you",
+      "startFrame": 2347,
+      "endFrame": 2362,
       "highlight": false
     },
     {
-      "text": "and phone now!",
-      "startFrame": 2356,
-      "endFrame": 2377,
+      "text": "backed into",
+      "startFrame": 2362,
+      "endFrame": 2378,
       "highlight": false
     },
     {
-      "text": "Hey Derek,",
-      "startFrame": 2381,
-      "endFrame": 2396,
+      "text": "the pole and",
+      "startFrame": 2378,
+      "endFrame": 2394,
       "highlight": false
     },
     {
-      "text": "your scary",
-      "startFrame": 2396,
-      "endFrame": 2411,
+      "text": "blamed an",
+      "startFrame": 2394,
+      "endFrame": 2407,
       "highlight": false
     },
     {
-      "text": "ghost forgot",
-      "startFrame": 2411,
-      "endFrame": 2429,
+      "text": "innocent kid?",
+      "startFrame": 2407,
+      "endFrame": 2426,
       "highlight": false
     },
     {
-      "text": "to pay the",
-      "startFrame": 2429,
-      "endFrame": 2442,
+      "text": "Even better,",
+      "startFrame": 2431,
+      "endFrame": 2449,
       "highlight": false
     },
     {
-      "text": "electric bill.",
-      "startFrame": 2442,
-      "endFrame": 2463,
+      "text": "sir. Check",
+      "startFrame": 2449,
+      "endFrame": 2464,
       "highlight": false
     },
     {
-      "text": "His whole chat",
-      "startFrame": 2468,
-      "endFrame": 2486,
+      "text": "the timestamp",
+      "startFrame": 2464,
+      "endFrame": 2484,
       "highlight": false
     },
     {
-      "text": "just went",
-      "startFrame": 2486,
-      "endFrame": 2499,
+      "text": "after she",
+      "startFrame": 2484,
+      "endFrame": 2497,
       "highlight": false
     },
     {
-      "text": "wild over",
-      "startFrame": 2499,
-      "endFrame": 2511,
+      "text": "got out.",
+      "startFrame": 2497,
+      "endFrame": 2509,
       "highlight": false
     },
     {
-      "text": "that roast!",
-      "startFrame": 2511,
+      "text": "She shoved",
+      "startFrame": 2514,
       "endFrame": 2526,
       "highlight": false
     },
     {
-      "text": "Ranger Cole,",
-      "startFrame": 2531,
-      "endFrame": 2550,
+      "text": "a spare red",
+      "startFrame": 2526,
+      "endFrame": 2539,
       "highlight": false
     },
     {
-      "text": "it was",
-      "startFrame": 2550,
-      "endFrame": 2558,
+      "text": "bike helmet",
+      "startFrame": 2539,
+      "endFrame": 2553,
       "highlight": false
     },
     {
-      "text": "not me! A",
-      "startFrame": 2558,
-      "endFrame": 2570,
+      "text": "under the",
+      "startFrame": 2553,
+      "endFrame": 2564,
       "highlight": false
     },
     {
-      "text": "ghost scared",
-      "startFrame": 2570,
-      "endFrame": 2589,
+      "text": "wheel on",
+      "startFrame": 2564,
+      "endFrame": 2574,
       "highlight": false
     },
     {
-      "text": "us both!",
-      "startFrame": 2589,
-      "endFrame": 2601,
+      "text": "purpose!",
+      "startFrame": 2574,
+      "endFrame": 2585,
       "highlight": false
     },
     {
-      "text": "Funny, because",
-      "startFrame": 2606,
-      "endFrame": 2625,
+      "text": "Dad, I",
+      "startFrame": 2590,
+      "endFrame": 2597,
       "highlight": false
     },
     {
-      "text": "you are",
-      "startFrame": 2625,
-      "endFrame": 2634,
+      "text": "only did",
+      "startFrame": 2597,
+      "endFrame": 2608,
       "highlight": false
     },
     {
-      "text": "holding the",
-      "startFrame": 2634,
-      "endFrame": 2649,
+      "text": "it because",
+      "startFrame": 2608,
+      "endFrame": 2621,
       "highlight": false
     },
     {
-      "text": "remote to",
-      "startFrame": 2649,
-      "endFrame": 2661,
+      "text": "I knew",
+      "startFrame": 2621,
+      "endFrame": 2629,
       "highlight": false
     },
     {
-      "text": "that stolen",
-      "startFrame": 2661,
-      "endFrame": 2676,
+      "text": "you would",
+      "startFrame": 2629,
+      "endFrame": 2641,
       "highlight": false
     },
     {
-      "text": "speaker.",
-      "startFrame": 2676,
-      "endFrame": 2688,
+      "text": "take my",
+      "startFrame": 2641,
+      "endFrame": 2650,
       "highlight": false
     },
     {
-      "text": "I walked",
-      "startFrame": 2693,
-      "endFrame": 2703,
+      "text": "keys!",
+      "startFrame": 2650,
+      "endFrame": 2657,
       "highlight": false
     },
     {
-      "text": "back out",
-      "startFrame": 2703,
-      "endFrame": 2714,
+      "text": "Hand me",
+      "startFrame": 2662,
+      "endFrame": 2673,
       "highlight": false
     },
     {
-      "text": "of the bunker",
-      "startFrame": 2714,
-      "endFrame": 2730,
+      "text": "the keys, Chloe.",
+      "startFrame": 2673,
+      "endFrame": 2700,
       "highlight": false
     },
     {
-      "text": "with a",
-      "startFrame": 2730,
-      "endFrame": 2737,
+      "text": "You are",
+      "startFrame": 2700,
+      "endFrame": 2711,
       "highlight": false
     },
     {
-      "text": "calm smile.",
-      "startFrame": 2737,
-      "endFrame": 2752,
+      "text": "riding the",
+      "startFrame": 2711,
+      "endFrame": 2728,
       "highlight": false
     },
     {
-      "text": "Check the",
-      "startFrame": 2757,
-      "endFrame": 2769,
+      "text": "bus all",
+      "startFrame": 2728,
+      "endFrame": 2739,
       "highlight": false
     },
     {
-      "text": "camp video",
-      "startFrame": 2769,
-      "endFrame": 2782,
+      "text": "semester.",
+      "startFrame": 2739,
+      "endFrame": 2756,
       "highlight": false
     },
     {
-      "text": "screen, sir.",
-      "startFrame": 2782,
-      "endFrame": 2799,
+      "text": "And Leo, thanks",
+      "startFrame": 2761,
+      "endFrame": 2785,
       "highlight": false
     },
     {
-      "text": "It caught",
-      "startFrame": 2799,
-      "endFrame": 2811,
+      "text": "for fixing my",
+      "startFrame": 2785,
+      "endFrame": 2805,
       "highlight": false
     },
     {
-      "text": "the whole prank.",
-      "startFrame": 2811,
-      "endFrame": 2832,
+      "text": "daughter's bad",
+      "startFrame": 2805,
+      "endFrame": 2829,
       "highlight": false
     },
     {
-      "text": "And three hundred",
-      "startFrame": 2837,
-      "endFrame": 2857,
+      "text": "story so",
+      "startFrame": 2829,
+      "endFrame": 2842,
       "highlight": false
     },
     {
-      "text": "kids just",
-      "startFrame": 2857,
-      "endFrame": 2867,
+      "text": "fast.",
+      "startFrame": 2842,
+      "endFrame": 2851,
       "highlight": false
     },
     {
-      "text": "clipped Derek",
-      "startFrame": 2867,
-      "endFrame": 2883,
+      "text": "Next time,",
+      "startFrame": 2856,
+      "endFrame": 2871,
       "highlight": false
     },
     {
-      "text": "begging on",
-      "startFrame": 2883,
-      "endFrame": 2895,
+      "text": "Chloe, try",
+      "startFrame": 2871,
+      "endFrame": 2886,
       "highlight": false
     },
     {
-      "text": "his stream!",
-      "startFrame": 2895,
-      "endFrame": 2908,
+      "text": "parking far",
+      "startFrame": 2886,
+      "endFrame": 2903,
       "highlight": false
     },
     {
-      "text": "Kai, please",
-      "startFrame": 2913,
-      "endFrame": 2928,
+      "text": "away from",
+      "startFrame": 2903,
+      "endFrame": 2917,
       "highlight": false
     },
     {
-      "text": "tell your",
-      "startFrame": 2928,
-      "endFrame": 2940,
+      "text": "the blinking",
+      "startFrame": 2917,
+      "endFrame": 2935,
       "highlight": false
     },
     {
-      "text": "viewers it",
-      "startFrame": 2940,
-      "endFrame": 2953,
+      "text": "camera.",
+      "startFrame": 2935,
+      "endFrame": 2947,
       "highlight": false
     },
     {
-      "text": "was just a",
-      "startFrame": 2953,
-      "endFrame": 2965,
+      "text": "The whole parking",
+      "startFrame": 2952,
+      "endFrame": 2972,
       "highlight": false
     },
     {
-      "text": "joke!",
-      "startFrame": 2965,
-      "endFrame": 2973,
+      "text": "lot cheered",
+      "startFrame": 2972,
+      "endFrame": 2985,
       "highlight": false
     },
     {
-      "text": "You broke",
-      "startFrame": 2977,
+      "text": "as Chloe",
+      "startFrame": 2985,
       "endFrame": 2994,
       "highlight": false
     },
     {
-      "text": "camp curfew",
+      "text": "stomped",
       "startFrame": 2994,
-      "endFrame": 3014,
+      "endFrame": 3003,
       "highlight": false
     },
     {
-      "text": "and wired a",
-      "startFrame": 3014,
-      "endFrame": 3032,
+      "text": "straight to",
+      "startFrame": 3003,
+      "endFrame": 3016,
       "highlight": false
     },
     {
-      "text": "loud horn",
-      "startFrame": 3032,
-      "endFrame": 3048,
-      "highlight": false
-    },
-    {
-      "text": "to park power.",
-      "startFrame": 3048,
-      "endFrame": 3073,
-      "highlight": false
-    },
-    {
-      "text": "Welcome to",
-      "startFrame": 3077,
-      "endFrame": 3093,
-      "highlight": false
-    },
-    {
-      "text": "thirty days",
-      "startFrame": 3093,
-      "endFrame": 3111,
-      "highlight": false
-    },
-    {
-      "text": "of picking up",
-      "startFrame": 3111,
-      "endFrame": 3131,
-      "highlight": false
-    },
-    {
-      "text": "pine cones,",
-      "startFrame": 3131,
-      "endFrame": 3148,
-      "highlight": false
-    },
-    {
-      "text": "young man.",
-      "startFrame": 3148,
-      "endFrame": 3164,
-      "highlight": false
-    },
-    {
-      "text": "Best sleepover",
-      "startFrame": 3169,
-      "endFrame": 3188,
-      "highlight": false
-    },
-    {
-      "text": "ever, Kai.",
-      "startFrame": 3188,
-      "endFrame": 3202,
-      "highlight": false
-    },
-    {
-      "text": "You literally",
-      "startFrame": 3202,
-      "endFrame": 3220,
-      "highlight": false
-    },
-    {
-      "text": "slept in",
-      "startFrame": 3220,
-      "endFrame": 3230,
-      "highlight": false
-    },
-    {
-      "text": "a hidden room.",
-      "startFrame": 3230,
-      "endFrame": 3248,
-      "highlight": false
-    },
-    {
-      "text": "I tossed",
-      "startFrame": 3253,
-      "endFrame": 3266,
-      "highlight": false
-    },
-    {
-      "text": "Derek a",
-      "startFrame": 3266,
-      "endFrame": 3276,
-      "highlight": false
-    },
-    {
-      "text": "tiny flashlight",
-      "startFrame": 3276,
-      "endFrame": 3301,
-      "highlight": false
-    },
-    {
-      "text": "as the",
-      "startFrame": 3301,
-      "endFrame": 3310,
-      "highlight": false
-    },
-    {
-      "text": "sun came",
-      "startFrame": 3310,
-      "endFrame": 3322,
-      "highlight": false
-    },
-    {
-      "text": "up.",
-      "startFrame": 3322,
-      "endFrame": 3328,
-      "highlight": false
-    },
-    {
-      "text": "He wanted",
-      "startFrame": 3333,
-      "endFrame": 3346,
-      "highlight": false
-    },
-    {
-      "text": "me scared.",
-      "startFrame": 3346,
-      "endFrame": 3361,
-      "highlight": false
-    },
-    {
-      "text": "Now he",
-      "startFrame": 3361,
-      "endFrame": 3369,
-      "highlight": false
-    },
-    {
-      "text": "sleeps with",
-      "startFrame": 3369,
-      "endFrame": 3386,
-      "highlight": false
-    },
-    {
-      "text": "the lights on.",
-      "startFrame": 3386,
-      "endFrame": 3406,
+      "text": "the bus.",
+      "startFrame": 3016,
+      "endFrame": 3026,
       "highlight": false
     }
   ]
