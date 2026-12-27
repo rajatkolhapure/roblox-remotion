@@ -28,6 +28,7 @@ import {GrandJukeboxVault} from './GrandJukeboxVault';
 import {TitanPantryVault} from './TitanPantryVault';
 import {TitaniumLaserCage} from './TitaniumLaserCage';
 import {SkylineBeaconTower} from './SkylineBeaconTower';
+import {TrailCampfire, IronTrailSafe, PrankSpeakerRig} from './ForestCampProps';
 
 export type HeroModularPropType =
   | 'haystack_mountain'
@@ -47,7 +48,10 @@ export type HeroModularPropType =
   | 'titan_pantry_vault'
   | 'titanium_laser_cage'
   | 'skyline_beacon_tower'
-  | 'grand_vault_oven';
+  | 'grand_vault_oven'
+  | 'trail_campfire'
+  | 'iron_trail_safe'
+  | 'prank_speaker_rig';
 
 export type ModularPropType =
   | StoryPropType
@@ -106,6 +110,9 @@ export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
   'titanium_laser_cage',
   'skyline_beacon_tower',
   'grand_vault_oven',
+  'trail_campfire',
+  'iron_trail_safe',
+  'prank_speaker_rig',
 ];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
@@ -812,6 +819,38 @@ const renderHeroModularProp = (
           accentColor={spec.color || '#d97706'}
           glowColor={spec.label || '#f59e0b'}
           unlocked={spec.label === 'unlocked' || spec.label === 'open' || (typeof currentBeatIndex === 'number' && currentBeatIndex >= 16)}
+        />
+      );
+    case 'trail_campfire':
+      return (
+        <TrailCampfire
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          color={spec.color}
+        />
+      );
+    case 'iron_trail_safe':
+      return (
+        <IronTrailSafe
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          color={spec.color || '#334155'}
+          open={spec.label === 'open' || spec.label === 'unlocked'}
+          currentBeatIndex={currentBeatIndex}
+        />
+      );
+    case 'prank_speaker_rig':
+      return (
+        <PrankSpeakerRig
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          color={spec.color}
         />
       );
     default:

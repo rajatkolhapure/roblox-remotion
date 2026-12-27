@@ -290,5 +290,26 @@
       "human"
     ],
     "title": "Carter Bought My Family Bakery Just To Fire Me On Camera"
+  },
+  {
+    "timestamp": "2026-12-27T13:20:00.000Z",
+    "genre": "teen_prank_mystery",
+    "startLocation": "ShadowForest_Sunset",
+    "locationsUsed": [
+      "ShadowForest_Sunset",
+      "ShadowForest_Night",
+      "SecretSleepBunker_Night",
+      "ShadowForest_Morning"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "VIP_Heir_Julian",
+      "Hero_GreenEye_Ally",
+      "Police_Chief_Stone"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Derek Locked Me In The Woods With A Fake Ghost"
   }
 ]

@@ -1,298 +1,286 @@
 {
-  "title": "Carter Bought My Family Bakery Just To Fire Me On Camera",
-  "captionStyle": "classic_pop",
-  "timeOfDay": "morning",
-  "voiceStyle": "am_adam_helium",
-  "storyTone": "dramatic_twist",
-  "cameraStyle": "dynamic",
+  "title": "Derek Locked Me In The Woods With A Fake Ghost",
+  "genre": "teen_prank_mystery",
+  "durationPreset": "epic_120s",
   "beats": [
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "leo",
-      "text": "Carter bought my family bakery just to fire me on camera.",
-      "sfx": "boom",
-      "pitchBoost": 1.02
+      "speaker": "kai",
+      "text": "Derek locked me in the woods with a fake ghost.",
+      "sfx": "boom"
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "carter",
-      "text": "Pack your apron, Leo! My five million followers are watching your downfall!",
-      "sfx": "thud",
-      "pitchBoost": 1.05
+      "speaker": "derek",
+      "text": "Stay until sunrise, Kai. Or beg on my live video!",
+      "sfx": "pop",
+      "pitchBoost": 1.03
     },
     {
       "id": "beat_3",
-      "scene": "hook",
-      "speaker": "carter",
-      "text": "Sign the lease surrender right now, or my crew tears this shop down!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.05
+      "scene": "setup",
+      "speaker": "kai",
+      "text": "Three hundred kids from school were watching his phone stream.",
+      "sfx": "tick"
     },
     {
       "id": "beat_4",
-      "scene": "hook",
-      "speaker": "leo",
-      "text": "I crossed my arms and smiled at Carter's shiny gold live-stream phone.",
-      "sfx": "chime",
+      "scene": "setup",
+      "speaker": "derek",
+      "text": "Wait till the campfire dies. That shadow wakes up hungry.",
+      "sfx": "warn_beep",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_5",
-      "scene": "escalation",
-      "speaker": "ruby",
-      "text": "Leo, he really bought the deed! His bulldozers are parked outside!",
-      "sfx": "pop",
+      "scene": "setup",
+      "speaker": "maya",
+      "text": "Derek stole your trail key and hid it somewhere close.",
+      "sfx": "soft_drop",
       "pitchBoost": 1.08
     },
     {
       "id": "beat_6",
-      "scene": "escalation",
-      "speaker": "carter",
-      "text": "Listen to your assistant, Leo! I own the ovens, the dough, and the recipes!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.05
+      "scene": "setup",
+      "speaker": "kai",
+      "text": "I smiled and checked the bright orange cord in the grass.",
+      "sfx": "chime"
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "speaker": "leo",
-      "text": "You bought the building lease, Carter. You never checked the town charter.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
+      "speaker": "kai",
+      "text": "Real ghosts do not plug into a wall socket, Derek.",
+      "sfx": "pop"
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "carter",
-      "text": "I do not care about some dusty charter! Hand over the secret recipe safe!",
-      "sfx": "thud",
-      "pitchBoost": 1.05
+      "speaker": "derek",
+      "text": "Stop talking smart and look at the trees behind you!",
+      "sfx": "alarm",
+      "pitchBoost": 1.01
     },
     {
       "id": "beat_9",
-      "scene": "confrontation",
-      "speaker": "carter",
-      "text": "My family bakery empire is going to sell your buns across the globe!",
-      "sfx": "scan",
-      "pitchBoost": 1.05
+      "scene": "escalation",
+      "speaker": "kai",
+      "text": "A loud speaker box started blasting creepy screaming noises.",
+      "sfx": "boom"
     },
     {
       "id": "beat_10",
-      "scene": "confrontation",
-      "speaker": "leo",
-      "text": "The recipe is locked inside my grandfather's giant vault oven right behind you.",
-      "sfx": "pop",
-      "pitchBoost": 1.02
-    },
-    {
-      "id": "beat_11",
-      "scene": "confrontation",
-      "speaker": "carter",
-      "text": "Finally! A secret iron vault hidden inside an old brick oven!",
-      "sfx": "chime",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_12",
-      "scene": "confrontation",
-      "speaker": "ruby",
-      "text": "Leo, no! If Carter opens that titanium wheel, the secret is gone forever!",
+      "scene": "escalation",
+      "speaker": "maya",
+      "text": "A red flashing light blinked right above the tripod speaker.",
       "sfx": "warn_beep",
       "pitchBoost": 1.08
     },
     {
+      "id": "beat_11",
+      "scene": "escalation",
+      "speaker": "kai",
+      "text": "Everyone in the chat thought I would sprint straight home.",
+      "sfx": "tick"
+    },
+    {
+      "id": "beat_12",
+      "scene": "discovery",
+      "speaker": "kai",
+      "text": "Instead, I walked straight up to the heavy iron trail safe.",
+      "sfx": "thud"
+    },
+    {
       "id": "beat_13",
-      "scene": "vault_standoff",
-      "speaker": "leo",
-      "text": "Go ahead, Carter. Spin the brass vault wheel and claim your prize.",
-      "sfx": "chime",
+      "scene": "discovery",
+      "speaker": "derek",
+      "text": "Hey! Leave that ranger lockbox alone! You cannot open it!",
+      "sfx": "pop",
       "pitchBoost": 1.02
     },
     {
       "id": "beat_14",
-      "scene": "vault_standoff",
-      "speaker": "carter",
-      "text": "Watch closely, stream chat! The legendary billion-dollar pastry secret is mine!",
-      "sfx": "thud",
-      "pitchBoost": 1.05
+      "scene": "discovery",
+      "speaker": "kai",
+      "text": "I spun the brass wheel using the date carved on Derek's lock.",
+      "sfx": "chime"
     },
     {
       "id": "beat_15",
-      "scene": "vault_standoff",
-      "speaker": "leo",
-      "text": "Carter grabbed the heavy wheel and cranked the gears with all his strength.",
-      "sfx": "scan",
-      "pitchBoost": 1.02
+      "scene": "discovery",
+      "speaker": "maya",
+      "text": "The heavy iron door swung wide open with a glowing gold key!",
+      "sfx": "finale_swell",
+      "pitchBoost": 1.08
     },
     {
       "id": "beat_16",
-      "scene": "vault_reveal",
-      "speaker": "carter",
-      "text": "The locking pins snapped open with a deep mechanical echo through the bakery.",
-      "sfx": "boom",
-      "pitchBoost": 1.05
+      "scene": "discovery",
+      "speaker": "kai",
+      "text": "That gold key opened the hidden hatch right under the roots.",
+      "sfx": "pop"
     },
     {
       "id": "beat_17",
-      "scene": "vault_reveal",
-      "speaker": "leo",
-      "text": "Twin steam valves hissed white clouds as the heavy vault doors swung wide.",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.02
+      "scene": "discovery",
+      "speaker": "maya",
+      "text": "There is a whole secret camp bunker underneath this clearing!",
+      "sfx": "chime",
+      "pitchBoost": 1.08
     },
     {
       "id": "beat_18",
-      "scene": "vault_reveal",
-      "speaker": "carter",
-      "text": "What is this?! Where is the gold recipe book?! There is only a metal box!",
-      "sfx": "thud",
-      "pitchBoost": 1.05
+      "scene": "twist",
+      "speaker": "kai",
+      "text": "We slipped inside before Derek even zoomed in with his camera.",
+      "sfx": "soft_drop"
     },
     {
       "id": "beat_19",
-      "scene": "deed_reversal",
-      "speaker": "ruby",
-      "text": "Wait! Look at the giant electronic display lighting up inside the vault!",
+      "scene": "twist",
+      "speaker": "maya",
+      "text": "Whoa, there is a giant bed, warm lamps, and free snacks!",
       "sfx": "chime",
-      "pitchBoost": 1.08
+      "pitchBoost": 1.09
     },
     {
       "id": "beat_20",
-      "scene": "deed_reversal",
-      "speaker": "leo",
-      "text": "That is not a recipe box, Carter. That is an automated city deed registry.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
+      "scene": "twist",
+      "speaker": "kai",
+      "text": "Even better, there is a camp power box on the desk.",
+      "sfx": "scan"
     },
     {
       "id": "beat_21",
-      "scene": "deed_reversal",
-      "speaker": "carter",
-      "text": "You are lying! I paid two million dollars for the full property rights!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.05
+      "scene": "twist",
+      "speaker": "kai",
+      "text": "While Derek bragged outside, I pulled the big switch down.",
+      "sfx": "thud"
     },
     {
       "id": "beat_22",
-      "scene": "deed_reversal",
-      "speaker": "leo",
-      "text": "Grandfather donated this bakery building to the city historical trust forty years ago.",
-      "sfx": "pop",
-      "pitchBoost": 1.02
+      "scene": "counter",
+      "speaker": "derek",
+      "text": "Wait a second. Why did my ghost speaker just die?",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.0
     },
     {
       "id": "beat_23",
-      "scene": "landmark_trap",
-      "speaker": "leo",
-      "text": "Your private landlord had no legal right to sell a public protected landmark.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
+      "scene": "counter",
+      "speaker": "kai",
+      "text": "Then I flipped on the loud park siren from down here.",
+      "sfx": "siren_short"
     },
     {
       "id": "beat_24",
-      "scene": "landmark_trap",
-      "speaker": "carter",
-      "text": "No! No way! The contract I signed on camera was completely valid!",
-      "sfx": "thud",
-      "pitchBoost": 1.05
+      "scene": "counter",
+      "speaker": "maya",
+      "text": "Listen! That alarm reaches all the way to Ranger Cole's cabin.",
+      "sfx": "siren_full",
+      "pitchBoost": 1.08
     },
     {
       "id": "beat_25",
-      "scene": "landmark_trap",
-      "speaker": "leo",
-      "text": "When you forced open the vault, you triggered the landmark emergency legal broadcast.",
-      "sfx": "scan",
-      "pitchBoost": 1.02
+      "scene": "counter",
+      "speaker": "derek",
+      "text": "Hold on, who turned on all the flashing lights? I am leaving!",
+      "sfx": "alarm",
+      "pitchBoost": 1.04
     },
     {
       "id": "beat_26",
-      "scene": "fine_penalty",
-      "speaker": "carter",
-      "text": "Wait, why is my phone buzzing with ten thousand angry bank notifications?!",
-      "sfx": "alarm",
-      "pitchBoost": 1.05
+      "scene": "climax",
+      "speaker": "cole",
+      "text": "Freeze right there, kid! Drop that orange cord and phone now!",
+      "sfx": "siren_short",
+      "pitchBoost": 0.94
     },
     {
       "id": "beat_27",
-      "scene": "fine_penalty",
-      "speaker": "ruby",
-      "text": "Carter, your live-stream card just got charged for historic landmark break-in!",
+      "scene": "climax",
+      "speaker": "derek",
+      "text": "Ranger Cole, it was not me! A ghost scared us both!",
+      "sfx": "pop",
+      "pitchBoost": 1.06
+    },
+    {
+      "id": "beat_28",
+      "scene": "climax",
+      "speaker": "cole",
+      "text": "Funny, because you are holding the remote to that stolen speaker.",
+      "sfx": "thud",
+      "pitchBoost": 0.94
+    },
+    {
+      "id": "beat_29",
+      "scene": "climax",
+      "speaker": "kai",
+      "text": "I walked back out of the bunker with a calm smile.",
+      "sfx": "chime"
+    },
+    {
+      "id": "beat_30",
+      "scene": "climax",
+      "speaker": "kai",
+      "text": "Check the camp video screen, sir. It caught the whole prank.",
+      "sfx": "scan"
+    },
+    {
+      "id": "beat_31",
+      "scene": "climax",
+      "speaker": "maya",
+      "text": "And three hundred kids just clipped Derek begging on his stream!",
       "sfx": "pop",
       "pitchBoost": 1.08
     },
     {
-      "id": "beat_28",
-      "scene": "fine_penalty",
-      "speaker": "carter",
-      "text": "Fifty thousand dollar penalty?! Dad is going to cancel my trust fund!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_29",
-      "scene": "police_arrival",
-      "speaker": "stone",
-      "text": "Step away from that vault door, Carter! Police Chief Stone is on scene!",
-      "sfx": "siren_short",
-      "pitchBoost": 0.95
-    },
-    {
-      "id": "beat_30",
-      "scene": "police_arrival",
-      "speaker": "carter",
-      "text": "Officer, you have it wrong! I am the landlord! Leo is trespassing!",
-      "sfx": "cuffs",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_31",
-      "scene": "police_arrival",
-      "speaker": "stone",
-      "text": "The city registry already confirmed it. You attempted to destroy a historic monument.",
-      "sfx": "gavel",
-      "pitchBoost": 0.95
-    },
-    {
       "id": "beat_32",
-      "scene": "justice_twist",
-      "speaker": "carter",
-      "text": "Please, Leo! Tell the Chief we were just filming a hype video!",
-      "sfx": "thud",
+      "scene": "climax",
+      "speaker": "derek",
+      "text": "Kai, please tell your viewers it was just a joke!",
+      "sfx": "soft_drop",
       "pitchBoost": 1.05
     },
     {
       "id": "beat_33",
-      "scene": "justice_twist",
-      "speaker": "leo",
-      "text": "You tried to steal a family legacy on camera, Carter. Now face the consequences.",
-      "sfx": "chime",
-      "pitchBoost": 1.02
+      "scene": "climax",
+      "speaker": "cole",
+      "text": "You broke camp curfew and wired a loud horn to park power.",
+      "sfx": "gavel",
+      "pitchBoost": 0.93
     },
     {
       "id": "beat_34",
-      "scene": "justice_twist",
-      "speaker": "stone",
-      "text": "You are under arrest for commercial fraud and landmark vandalism, kid. Let us go.",
-      "sfx": "siren_full",
-      "pitchBoost": 0.95
+      "scene": "climax",
+      "speaker": "cole",
+      "text": "Welcome to thirty days of picking up pine cones, young man.",
+      "sfx": "cuffs",
+      "pitchBoost": 0.94
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "ruby",
-      "text": "The whole chat is donating to restore the bakery! We hit number one trending!",
-      "sfx": "pop",
+      "speaker": "maya",
+      "text": "Best sleepover ever, Kai. You literally slept in a hidden room.",
+      "sfx": "chime",
       "pitchBoost": 1.08
     },
     {
       "id": "beat_36",
       "scene": "finale",
-      "speaker": "leo",
-      "text": "Warm cinnamon buns for everyone on the street! The bakery is staying open forever!",
-      "sfx": "finale_swell",
-      "pitchBoost": 1.02
+      "speaker": "kai",
+      "text": "I tossed Derek a tiny flashlight as the sun came up.",
+      "sfx": "pop"
+    },
+    {
+      "id": "beat_37",
+      "scene": "finale",
+      "speaker": "kai",
+      "text": "He wanted me scared. Now he sleeps with the lights on.",
+      "sfx": "finale_swell"
     }
   ]
 }
