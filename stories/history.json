@@ -331,5 +331,24 @@
       "human"
     ],
     "title": "Chloe Blamed Me For Smashing Her Dad's Gold Sports Car"
+  },
+  {
+    "timestamp": "2026-12-27T18:30:00.000Z",
+    "genre": "arcade_outsmart",
+    "startLocation": "ArcadeHall_Day",
+    "locationsUsed": [
+      "ArcadeHall_Day",
+      "ArcadeHall_Night"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "CEO_Sterling",
+      "Diner_Server_Ruby",
+      "Street_Skater_Leo"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "The Arcade Boss Rigged The Giant Claw Machine Until I Won"
   }
 ]

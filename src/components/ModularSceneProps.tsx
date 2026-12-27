@@ -34,6 +34,13 @@ import {
   GateCameraPole,
   ReplayScreenBoard,
 } from './SportsCarEvidenceSetpieces';
+import {
+  GiantClawMachine,
+  CheatButtonDesk,
+  RedCheatWire,
+  PrizeTicketPile,
+  PrizeBikeStand,
+} from './ArcadeClawSetpieces';
 
 export type HeroModularPropType =
   | 'haystack_mountain'
@@ -59,7 +66,12 @@ export type HeroModularPropType =
   | 'prank_speaker_rig'
   | 'gold_sports_car'
   | 'gate_camera_pole'
-  | 'replay_screen_board';
+  | 'replay_screen_board'
+  | 'giant_claw_machine'
+  | 'cheat_button_desk'
+  | 'red_cheat_wire'
+  | 'prize_ticket_pile'
+  | 'prize_bike_stand';
 
 export type ModularPropType =
   | StoryPropType
@@ -124,6 +136,11 @@ export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
   'gold_sports_car',
   'gate_camera_pole',
   'replay_screen_board',
+  'giant_claw_machine',
+  'cheat_button_desk',
+  'red_cheat_wire',
+  'prize_ticket_pile',
+  'prize_bike_stand',
 ];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
@@ -893,6 +910,54 @@ const renderHeroModularProp = (
           rotation={rot}
           scale={sc}
           currentBeatIndex={currentBeatIndex}
+        />
+      );
+    case 'giant_claw_machine':
+      return (
+        <GiantClawMachine
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          color={spec.color}
+          currentBeatIndex={currentBeatIndex}
+        />
+      );
+    case 'cheat_button_desk':
+      return (
+        <CheatButtonDesk
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          currentBeatIndex={currentBeatIndex}
+        />
+      );
+    case 'red_cheat_wire':
+      return (
+        <RedCheatWire
+          key={key}
+          position={spec.position}
+          scale={sc}
+          currentBeatIndex={currentBeatIndex}
+        />
+      );
+    case 'prize_ticket_pile':
+      return (
+        <PrizeTicketPile
+          key={key}
+          position={spec.position}
+          scale={sc}
+          currentBeatIndex={currentBeatIndex}
+        />
+      );
+    case 'prize_bike_stand':
+      return (
+        <PrizeBikeStand
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
         />
       );
     default:

@@ -23,7 +23,8 @@ export type BaseLocationId =
   | 'PrincipalsOffice'
   | 'CourtroomInterior'
   | 'CyberNeonArena'
-  | 'RetroDiner';
+  | 'RetroDiner'
+  | 'ArcadeHall';
 
 export interface SceneVariant {
   id: string;
@@ -68,6 +69,7 @@ const REALISTIC_BASE_LOCATIONS: Record<
   CourtroomInterior: {title: 'Municipal Courtroom', isExterior: false, primaryColor: '#78350f'},
   CyberNeonArena: {title: 'Cyberpunk Neon Arena', isExterior: true, primaryColor: '#06b6d4'},
   RetroDiner: {title: 'Starlight Retro Diner', isExterior: false, primaryColor: '#e11d48'},
+  ArcadeHall: {title: 'Sunny Retro Arcade Hall', isExterior: false, primaryColor: '#ef4444'},
 };
 
 interface MoodPack {
@@ -178,9 +180,12 @@ for (const baseId of Object.keys(REALISTIC_BASE_LOCATIONS) as BaseLocationId[]) 
         mood: pack.mood,
         accentColor: pack.accentColor,
         fogTint: pack.fogTint,
-        defaultProps: meta.isExterior
-          ? pack.exteriorProps(meta.primaryColor)
-          : pack.interiorProps(meta.primaryColor),
+        defaultProps:
+          baseId === 'ArcadeHall'
+            ? []
+            : meta.isExterior
+              ? pack.exteriorProps(meta.primaryColor)
+              : pack.interiorProps(meta.primaryColor),
       },
     ]);
   }

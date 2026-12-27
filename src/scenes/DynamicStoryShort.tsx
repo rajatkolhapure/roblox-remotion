@@ -21,6 +21,7 @@ import {
   CourtroomInterior,
   CyberNeonArena,
   RetroDiner,
+  ArcadeHall,
   MansionNeighborhood,
   MayorsVault,
   RobloxTown,
@@ -433,6 +434,12 @@ const BG_SLOTS_BY_LOCATION: Record<
     {pos: [-4.8, 0.02, 4.4], rotY: 0.8, pose: 'crossedArms', face: 'smug'},
     {pos: [4.8, 0.02, 4.4], rotY: -0.8, pose: 'idle', face: 'happy'},
   ],
+  ArcadeHall: [
+    {pos: [-8.0, 0.02, -3.2], rotY: -Math.PI / 2, pose: 'talk', face: 'happy'},
+    {pos: [8.0, 0.02, -2.8], rotY: Math.PI / 2, pose: 'idle', face: 'calmSmile'},
+    {pos: [-8.2, 0.02, 2.8], rotY: 1.05, pose: 'wave', face: 'bigSmile'},
+    {pos: [8.0, 0.02, 2.4], rotY: -1.05, pose: 'crossedArms', face: 'neutral'},
+  ],
 };
 
 const SEED_BASE =
@@ -464,6 +471,7 @@ const INTERIOR_BOUNDS_KEYS: Partial<Record<BaseLocationId, RoomCameraId>> = {
   PrincipalsOffice: 'PrincipalsOffice',
   CourtroomInterior: 'CourtroomInterior',
   RetroDiner: 'RetroDiner',
+  ArcadeHall: 'ArcadeHall',
 };
 
 export const DynamicStoryShort: React.FC = () => {
@@ -606,6 +614,7 @@ export const DynamicStoryShort: React.FC = () => {
         {location === 'CourtroomInterior' && <CourtroomInterior dramatic={isAlert || skyMode === 'night'} />}
         {location === 'CyberNeonArena' && <CyberNeonArena mood={skyMode === 'sunset' ? 'sunset' : skyMode === 'day' ? 'day' : 'night'} />}
         {location === 'RetroDiner' && <RetroDiner night={skyMode === 'night'} hideDefaultJukebox={true} />}
+        {location === 'ArcadeHall' && <ArcadeHall mood={skyMode === 'night' ? 'night' : skyMode === 'sunset' ? 'sunset' : 'day'} />}
 
         {/* === AI MODULAR SCENE PROPS === */}
         <ModularSceneProps props={mergedProps} currentBeatIndex={safeBeatIdx} />
