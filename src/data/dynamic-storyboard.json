@@ -1,12 +1,12 @@
 {
   "version": "1.0",
-  "title": "Carter Bought My Family Bakery Just To Fire Me On Camera",
+  "title": "Derek Locked Me In The Woods With A Fake Ghost",
   "captionStyle": "classic_pop",
   "characters": [
     {
-      "id": "leo",
-      "name": "Leo",
-      "presetId": "Hero_GoldEye_Prodigy",
+      "id": "kai",
+      "name": "Kai",
+      "presetId": "Hero_BlueEye_Academy",
       "outfit": "School_Blazer_Girl",
       "hair": "Black_Messy_Anime",
       "skinColor": "#F5DEC9",
@@ -15,24 +15,24 @@
       "wearingShades": false,
       "bevelStyle": "crisp",
       "heroUniform": "academy_navy",
-      "eyeColorPower": "#facc15",
+      "eyeColorPower": "#38bdf8",
       "heroAccessory": {
         "emblem": "eye",
-        "cuffColor": "#fef08a"
+        "cuffColor": "#bae6fd"
       },
       "details": {
         "watch": true
       }
     },
     {
-      "id": "carter",
-      "name": "Carter",
+      "id": "derek",
+      "name": "Derek",
       "presetId": "VIP_Heir_Julian",
       "outfit": "Casual_Bacon_Jacket",
       "hair": "Blonde",
       "skinColor": "#F2CCA8",
       "archetype": "human",
-      "heightScale": 1.05,
+      "heightScale": 1.04,
       "wearingShades": false,
       "bevelStyle": "rounded",
       "accentColor": "#ef4444",
@@ -45,27 +45,29 @@
       }
     },
     {
-      "id": "ruby",
-      "name": "Ruby",
-      "presetId": "Diner_Server_Ruby",
+      "id": "maya",
+      "name": "Maya",
+      "presetId": "Hero_GreenEye_Ally",
       "outfit": "School_Cardigan",
       "hair": "Cute_Girl",
       "skinColor": "#F2CCA8",
       "archetype": "human",
-      "heightScale": 0.98,
+      "heightScale": 0.97,
       "wearingShades": false,
       "bevelStyle": "rounded",
-      "accentColor": "#f59e0b",
+      "eyeColorPower": "#4ade80",
+      "accentColor": "#4ade80",
       "outfitTrim": {
-        "collar": true
+        "collar": true,
+        "cuffs": true
       }
     },
     {
-      "id": "stone",
-      "name": "Chief Stone",
+      "id": "cole",
+      "name": "Ranger Cole",
       "presetId": "Police_Chief_Stone",
-      "outfit": "Business_Navy_Suit",
-      "hair": "Brown_Short",
+      "outfit": "Police_Blue",
+      "hair": "Bacon_Brown",
       "hatPath": "assets/accessories/hats/Police_Hat_14.glb",
       "skinColor": "#E0BB95",
       "archetype": "human",
@@ -78,79 +80,79 @@
       }
     }
   ],
-  "bgSeedBase": 8100,
+  "bgSeedBase": 9200,
   "beats": [
     {
       "id": "beat_1",
       "scene": "hook",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "leo",
-      "text": "Carter bought my family bakery just to fire me on camera.",
+      "location": "ShadowForest_Sunset",
+      "mood": "sunset",
+      "speaker": "kai",
+      "text": "Derek locked me in the woods with a fake ghost.",
       "camera": {
         "start": {
           "pos": [
-            -0.5,
-            2.6,
-            4.8
+            -0.6,
+            3.3,
+            9.6
           ],
           "lookAt": [
-            -0.6,
-            1.6,
-            -3.6
+            -0.4,
+            1.5,
+            -1.6
           ],
-          "fov": 48
+          "fov": 46
         },
         "end": {
           "pos": [
-            -1.0,
-            2.4,
-            3.2
+            -1.1,
+            2.8,
+            7.6
           ],
           "lookAt": [
-            -1.4,
-            1.5,
-            -3.6
+            -1.0,
+            1.55,
+            0.2
           ],
-          "fov": 45
+          "fov": 44
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.6
           ],
-          "rotY": 0.35,
-          "pose": "talk",
+          "rotY": 0.25,
+          "pose": "crossedArms",
           "face": "smug"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            1.8,
+            2.2,
             0.0,
-            -3.6
+            0.4
           ],
           "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
+          "pose": "point",
+          "face": "laugh"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -3.8,
             0.0,
-            -4.2
+            0.9
           ],
-          "rotY": 0.6,
+          "rotY": 0.55,
           "pose": "idle",
-          "face": "woah"
+          "face": "confused"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -159,134 +161,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.4,
+            -1.6
+          ],
+          "spread": [
+            4.5,
+            2.5,
+            4.5
+          ],
+          "count": 18
         }
       ]
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "carter",
-      "text": "Pack your apron, Leo! My five million followers are watching your downfall!",
+      "location": "ShadowForest_Sunset",
+      "mood": "sunset",
+      "speaker": "derek",
+      "text": "Stay until sunrise, Kai. Or beg on my live video!",
       "camera": {
         "start": {
           "pos": [
-            1.0,
-            2.3,
-            2.6
+            3.6,
+            2.6,
+            9.2
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            2.2,
+            1.55,
+            0.4
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            1.2,
-            2.2,
-            1.8
+            3.11,
+            2.45,
+            8.0
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            2.2,
+            1.55,
+            0.4
           ],
-          "fov": 43
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.6
           ],
           "rotY": 0.35,
           "pose": "crossedArms",
-          "face": "smug"
+          "face": "calmSmile"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            1.8,
+            2.2,
             0.0,
-            -3.6
+            0.4
           ],
-          "rotY": -0.45,
-          "pose": "point",
-          "face": "smug"
+          "rotY": -0.3,
+          "pose": "talk",
+          "face": "laugh"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -3.8,
             0.0,
-            -4.2
+            0.9
           ],
-          "rotY": 0.6,
+          "rotY": 0.5,
           "pose": "idle",
-          "face": "woah"
+          "face": "hmph"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -295,406 +311,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.4,
+            -1.6
+          ],
+          "spread": [
+            4.5,
+            2.5,
+            4.5
+          ],
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_3",
-      "scene": "hook",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "carter",
-      "text": "Sign the lease surrender right now, or my crew tears this shop down!",
+      "scene": "setup",
+      "location": "ShadowForest_Sunset",
+      "mood": "sunset",
+      "speaker": "kai",
+      "text": "Three hundred kids from school were watching his phone stream.",
       "camera": {
         "start": {
           "pos": [
-            1.0,
-            2.3,
-            2.6
+            0.2,
+            3.4,
+            10.6
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            1.2,
-            2.2,
-            1.8
-          ],
-          "lookAt": [
-            1.8,
-            1.5,
-            -3.6
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "leo": {
-          "pos": [
-            -1.8,
             0.0,
-            -3.6
-          ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "carter": {
-          "pos": [
-            1.8,
-            0.0,
-            -3.6
-          ],
-          "rotY": -0.45,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
-          "face": "woah"
-        },
-        "stone": {
-          "pos": [
-            8.0,
-            0.0,
-            -20.0
-          ],
-          "rotY": 0.0,
-          "pose": "idle",
-          "face": "neutral"
-        }
-      },
-      "props": [
-        {
-          "type": "grand_vault_oven",
-          "position": [
-            4.5,
-            0.0,
-            -6.8
-          ],
-          "rotation": [
-            0.0,
-            -0.15,
-            0.0
-          ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
-        },
-        {
-          "type": "potted_plant",
-          "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
-        }
-      ]
-    },
-    {
-      "id": "beat_4",
-      "scene": "hook",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "leo",
-      "text": "I crossed my arms and smiled at Carter's shiny gold live-stream phone.",
-      "camera": {
-        "start": {
-          "pos": [
-            -1.0,
-            2.3,
-            2.6
-          ],
-          "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -1.2,
-            2.2,
-            1.8
-          ],
-          "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "leo": {
-          "pos": [
-            -1.8,
-            0.0,
-            -3.6
-          ],
-          "rotY": 0.35,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "carter": {
-          "pos": [
-            1.8,
-            0.0,
-            -3.6
-          ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
-          "face": "woah"
-        },
-        "stone": {
-          "pos": [
-            8.0,
-            0.0,
-            -20.0
-          ],
-          "rotY": 0.0,
-          "pose": "idle",
-          "face": "neutral"
-        }
-      },
-      "props": [
-        {
-          "type": "grand_vault_oven",
-          "position": [
-            4.5,
-            0.0,
-            -6.8
-          ],
-          "rotation": [
-            0.0,
-            -0.15,
-            0.0
-          ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
-        },
-        {
-          "type": "potted_plant",
-          "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
-        }
-      ]
-    },
-    {
-      "id": "beat_5",
-      "scene": "escalation",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "ruby",
-      "text": "Leo, he really bought the deed! His bulldozers are parked outside!",
-      "camera": {
-        "start": {
-          "pos": [
-            -3.2,
-            2.3,
-            1.8
-          ],
-          "lookAt": [
-            -4.6,
-            1.5,
-            -4.2
+            1.6,
+            -1.4
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            -3.5,
-            2.2,
-            1.0
+            -0.6,
+            3.1,
+            9.0
           ],
           "lookAt": [
-            -4.6,
-            1.5,
-            -4.2
+            -0.8,
+            1.55,
+            -0.6
           ],
-          "fov": 45
+          "fov": 44
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.6
           ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
+          "rotY": 0.2,
+          "pose": "talk",
           "face": "smug"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            1.8,
+            2.2,
             0.0,
-            -3.6
+            0.4
           ],
-          "rotY": -0.45,
-          "pose": "idle",
+          "rotY": -0.5,
+          "pose": "wave",
           "face": "smug"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -3.8,
             0.0,
-            -4.2
+            0.9
           ],
-          "rotY": 0.6,
-          "pose": "point",
-          "face": "woah"
+          "rotY": 0.55,
+          "pose": "think",
+          "face": "neutral"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -703,134 +461,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.4,
+            -1.6
+          ],
+          "spread": [
+            4.5,
+            2.5,
+            4.5
+          ],
+          "count": 18
         }
       ]
     },
     {
-      "id": "beat_6",
-      "scene": "escalation",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "carter",
-      "text": "Listen to your assistant, Leo! I own the ovens, the dough, and the recipes!",
+      "id": "beat_4",
+      "scene": "setup",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "derek",
+      "text": "Wait till the campfire dies. That shadow wakes up hungry.",
       "camera": {
         "start": {
           "pos": [
-            1.0,
-            2.3,
-            2.6
+            3.8,
+            2.7,
+            9.6
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            2.2,
+            1.55,
+            0.4
           ],
-          "fov": 44
+          "fov": 45
         },
         "end": {
           "pos": [
-            1.2,
-            2.2,
-            1.8
+            3.24,
+            2.55,
+            8.4
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            2.2,
+            1.55,
+            0.4
           ],
           "fov": 43
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.6
           ],
-          "rotY": 0.35,
+          "rotY": 0.3,
           "pose": "crossedArms",
-          "face": "smug"
+          "face": "calmSmile"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            1.8,
+            2.2,
             0.0,
-            -3.6
+            0.4
           ],
-          "rotY": -0.45,
+          "rotY": -0.35,
           "pose": "point",
           "face": "smug"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -3.8,
             0.0,
-            -4.2
+            0.9
           ],
-          "rotY": 0.6,
+          "rotY": 0.5,
           "pose": "idle",
           "face": "woah"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -839,134 +611,448 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.5,
+            3.0,
+            5.5
+          ],
+          "count": 22
+        }
+      ]
+    },
+    {
+      "id": "beat_5",
+      "scene": "setup",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "maya",
+      "text": "Derek stole your trail key and hid it somewhere close.",
+      "camera": {
+        "start": {
+          "pos": [
+            -5.0,
+            2.6,
+            9.7
+          ],
+          "lookAt": [
+            -3.8,
+            1.55,
+            0.9
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -4.58,
+            2.45,
+            8.5
+          ],
+          "lookAt": [
+            -3.8,
+            1.55,
+            0.9
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kai": {
+          "pos": [
+            -1.8,
+            0.0,
+            0.6
+          ],
+          "rotY": -0.45,
+          "pose": "idle",
+          "face": "calmSmile"
+        },
+        "derek": {
+          "pos": [
+            2.2,
+            0.0,
+            0.4
+          ],
+          "rotY": -0.4,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "maya": {
+          "pos": [
+            -3.8,
+            0.0,
+            0.9
+          ],
+          "rotY": 0.45,
+          "pose": "talk",
+          "face": "confused"
+        },
+        "cole": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      },
+      "props": [
+        {
+          "type": "trail_campfire",
+          "position": [
+            0.0,
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.38,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
+        },
+        {
+          "type": "park_bench",
+          "position": [
+            4.3,
+            0.0,
+            -4.8
+          ],
+          "rotation": [
+            0.0,
+            -0.45,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.0,
+            2.5,
+            5.0
+          ],
+          "count": 18
+        }
+      ]
+    },
+    {
+      "id": "beat_6",
+      "scene": "setup",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "I smiled and checked the bright orange cord in the grass.",
+      "camera": {
+        "start": {
+          "pos": [
+            0.4,
+            2.8,
+            7.2
+          ],
+          "lookAt": [
+            1.4,
+            1.1,
+            -1.6
+          ],
+          "fov": 45
+        },
+        "end": {
+          "pos": [
+            1.0,
+            2.4,
+            5.8
+          ],
+          "lookAt": [
+            2.4,
+            1.1,
+            -2.8
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kai": {
+          "pos": [
+            -1.2,
+            0.0,
+            0.6
+          ],
+          "rotY": 0.55,
+          "pose": "point",
+          "face": "smug"
+        },
+        "derek": {
+          "pos": [
+            2.6,
+            0.0,
+            0.8
+          ],
+          "rotY": -0.45,
+          "pose": "idle",
+          "face": "confused"
+        },
+        "maya": {
+          "pos": [
+            -3.8,
+            0.0,
+            1.1
+          ],
+          "rotY": 0.55,
+          "pose": "idle",
+          "face": "woah"
+        },
+        "cole": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        }
+      },
+      "props": [
+        {
+          "type": "trail_campfire",
+          "position": [
+            0.0,
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.38,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
+        },
+        {
+          "type": "park_bench",
+          "position": [
+            4.3,
+            0.0,
+            -4.8
+          ],
+          "rotation": [
+            0.0,
+            -0.45,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.0,
+            2.5,
+            5.0
+          ],
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "leo",
-      "text": "You bought the building lease, Carter. You never checked the town charter.",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "Real ghosts do not plug into a wall socket, Derek.",
       "camera": {
         "start": {
           "pos": [
-            -1.0,
-            2.3,
-            2.6
+            -2.4,
+            2.5,
+            8.8
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            -1.4,
+            1.55,
+            0.6
           ],
-          "fov": 44
+          "fov": 42
         },
         "end": {
           "pos": [
-            -1.2,
-            2.2,
-            1.8
+            -2.05,
+            2.35,
+            7.6
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            -1.4,
+            1.55,
+            0.6
           ],
-          "fov": 43
+          "fov": 40
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            -1.4,
             0.0,
-            -3.6
+            0.6
           ],
-          "rotY": 0.35,
+          "rotY": 0.4,
           "pose": "talk",
-          "face": "smug"
+          "face": "yeah"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            1.8,
+            2.4,
             0.0,
-            -3.6
+            0.6
           ],
-          "rotY": -0.45,
+          "rotY": -0.5,
           "pose": "idle",
-          "face": "smug"
+          "face": "hmph"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -3.9,
             0.0,
-            -4.2
+            1.1
           ],
-          "rotY": 0.6,
+          "rotY": 0.55,
           "pose": "idle",
-          "face": "woah"
+          "face": "laugh"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -975,134 +1061,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.0,
+            2.5,
+            5.0
+          ],
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "carter",
-      "text": "I do not care about some dusty charter! Hand over the secret recipe safe!",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "derek",
+      "text": "Stop talking smart and look at the trees behind you!",
       "camera": {
         "start": {
           "pos": [
-            1.0,
-            2.3,
-            2.6
+            3.7,
+            2.6,
+            9.0
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            2.4,
+            1.55,
+            0.6
           ],
-          "fov": 44
+          "fov": 43
         },
         "end": {
           "pos": [
-            1.2,
-            2.2,
-            1.8
+            3.25,
+            2.45,
+            7.8
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            2.4,
+            1.55,
+            0.6
           ],
-          "fov": 43
+          "fov": 41
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            -1.4,
             0.0,
-            -3.6
+            0.6
           ],
-          "rotY": 0.35,
+          "rotY": 0.4,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            1.8,
+            2.4,
             0.0,
-            -3.6
+            0.6
           ],
           "rotY": -0.45,
-          "pose": "point",
-          "face": "smug"
+          "pose": "angry",
+          "face": "angry"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -3.9,
             0.0,
-            -4.2
+            1.1
           ],
-          "rotY": 0.6,
+          "rotY": 0.55,
           "pose": "idle",
-          "face": "woah"
+          "face": "neutral"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -1111,134 +1211,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.0,
+            2.5,
+            5.0
+          ],
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_9",
-      "scene": "confrontation",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "carter",
-      "text": "My family bakery empire is going to sell your buns across the globe!",
+      "scene": "escalation",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "A loud speaker box started blasting creepy screaming noises.",
       "camera": {
         "start": {
           "pos": [
-            1.0,
-            2.3,
-            2.6
+            1.2,
+            3.0,
+            6.2
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            2.9,
+            2.2,
+            -3.5
           ],
-          "fov": 44
+          "fov": 45
         },
         "end": {
           "pos": [
-            1.2,
-            2.2,
-            1.8
+            1.8,
+            2.8,
+            4.4
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            3.0,
+            2.4,
+            -3.5
           ],
-          "fov": 43
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.4
           ],
-          "rotY": 0.35,
+          "rotY": 0.6,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            1.8,
+            2.0,
             0.0,
-            -3.6
+            0.8
           ],
-          "rotY": -0.45,
+          "rotY": -0.5,
           "pose": "talk",
-          "face": "smug"
+          "face": "laugh"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -4.0,
             0.0,
-            -4.2
+            1.2
           ],
-          "rotY": 0.6,
-          "pose": "idle",
+          "rotY": 0.55,
+          "pose": "shocked",
           "face": "woah"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -1247,134 +1361,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.0,
+            2.5,
+            5.0
+          ],
+          "count": 20
         }
       ]
     },
     {
       "id": "beat_10",
-      "scene": "confrontation",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "leo",
-      "text": "The recipe is locked inside my grandfather's giant vault oven right behind you.",
+      "scene": "escalation",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "maya",
+      "text": "A red flashing light blinked right above the tripod speaker.",
       "camera": {
         "start": {
           "pos": [
-            -1.0,
-            2.3,
-            2.6
+            -4.6,
+            2.6,
+            9.6
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            -3.6,
+            1.55,
+            1.0
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            -1.2,
-            2.2,
-            1.8
+            -4.25,
+            2.45,
+            8.4
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            -3.6,
+            1.55,
+            1.0
           ],
-          "fov": 43
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            -1.2,
             0.0,
-            -3.6
+            0.2
           ],
-          "rotY": 0.35,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "carter": {
-          "pos": [
-            1.8,
-            0.0,
-            -3.6
-          ],
-          "rotY": -0.45,
+          "rotY": 0.45,
           "pose": "idle",
-          "face": "smug"
+          "face": "calmSmile"
         },
-        "ruby": {
+        "derek": {
           "pos": [
-            -4.6,
+            2.2,
             0.0,
-            -4.2
+            0.7
           ],
-          "rotY": 0.6,
+          "rotY": -0.5,
           "pose": "idle",
-          "face": "woah"
+          "face": "hmph"
         },
-        "stone": {
+        "maya": {
           "pos": [
-            8.0,
+            -3.6,
             0.0,
-            -20.0
+            1.0
+          ],
+          "rotY": 0.45,
+          "pose": "point",
+          "face": "yeah"
+        },
+        "cole": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -1383,134 +1511,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.0,
+            2.5,
+            5.0
+          ],
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_11",
-      "scene": "confrontation",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "carter",
-      "text": "Finally! A secret iron vault hidden inside an old brick oven!",
+      "scene": "escalation",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "derek",
+      "text": "Five hundred viewers! Say goodbye to your cool reputation, Kai!",
       "camera": {
         "start": {
           "pos": [
-            1.0,
-            2.3,
-            2.6
+            3.5,
+            2.5,
+            8.9
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            2.2,
+            1.55,
+            0.7
           ],
-          "fov": 44
+          "fov": 43
         },
         "end": {
           "pos": [
-            1.2,
-            2.2,
-            1.8
+            3.05,
+            2.35,
+            7.7
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            2.2,
+            1.55,
+            0.7
           ],
-          "fov": 43
+          "fov": 41
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            -1.2,
             0.0,
-            -3.6
+            0.2
           ],
-          "rotY": 0.35,
+          "rotY": 0.45,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            1.8,
+            2.2,
             0.0,
-            -3.6
+            0.7
           ],
           "rotY": -0.45,
           "pose": "talk",
-          "face": "smug"
+          "face": "laugh"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -3.6,
             0.0,
-            -4.2
+            1.0
           ],
-          "rotY": 0.6,
+          "rotY": 0.45,
           "pose": "idle",
-          "face": "woah"
+          "face": "hmph"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -1519,134 +1661,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.0,
+            2.5,
+            5.0
+          ],
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_12",
-      "scene": "confrontation",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "ruby",
-      "text": "Leo, no! If Carter opens that titanium wheel, the secret is gone forever!",
+      "scene": "escalation",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "maya",
+      "text": "Funny, Derek. Your hands are shaking harder than the camera.",
       "camera": {
         "start": {
           "pos": [
-            -3.2,
-            2.3,
-            1.8
+            -4.6,
+            2.5,
+            9.2
           ],
           "lookAt": [
-            -4.6,
-            1.5,
-            -4.2
+            -3.6,
+            1.55,
+            1.0
           ],
-          "fov": 46
+          "fov": 43
         },
         "end": {
           "pos": [
-            -3.5,
-            2.2,
-            1.0
+            -4.25,
+            2.35,
+            8.0
           ],
           "lookAt": [
-            -4.6,
-            1.5,
-            -4.2
+            -3.6,
+            1.55,
+            1.0
           ],
-          "fov": 45
+          "fov": 41
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            -1.2,
             0.0,
-            -3.6
+            0.2
           ],
-          "rotY": 0.35,
+          "rotY": -0.25,
           "pose": "crossedArms",
-          "face": "smug"
+          "face": "calmSmile"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            1.8,
+            2.2,
             0.0,
-            -3.6
+            0.7
           ],
           "rotY": -0.45,
           "pose": "idle",
+          "face": "confused"
+        },
+        "maya": {
+          "pos": [
+            -3.6,
+            0.0,
+            1.0
+          ],
+          "rotY": 0.45,
+          "pose": "talk",
           "face": "smug"
         },
-        "ruby": {
+        "cole": {
           "pos": [
-            -4.6,
+            16.0,
             0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "talk",
-          "face": "woah"
-        },
-        "stone": {
-          "pos": [
-            8.0,
-            0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -1655,134 +1811,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.0,
+            2.5,
+            5.0
+          ],
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_13",
-      "scene": "vault_standoff",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "leo",
-      "text": "Go ahead, Carter. Spin the brass vault wheel and claim your prize.",
+      "scene": "escalation",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "Everyone in the chat thought I would sprint straight home.",
       "camera": {
         "start": {
           "pos": [
-            -1.0,
-            2.3,
-            2.6
+            0.0,
+            3.6,
+            11.2
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            -0.2,
+            1.6,
+            -2.0
           ],
-          "fov": 44
+          "fov": 48
         },
         "end": {
           "pos": [
-            -1.2,
-            2.2,
-            1.8
+            -0.8,
+            3.2,
+            9.4
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            -1.2,
+            1.55,
+            -2.2
           ],
-          "fov": 43
+          "fov": 45
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            -1.5,
             0.0,
-            -3.6
+            -0.4
           ],
-          "rotY": 0.35,
-          "pose": "talk",
+          "rotY": 0.15,
+          "pose": "walk",
           "face": "smug"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            3.2,
+            2.2,
             0.0,
-            -4.8
+            0.6
           ],
-          "rotY": -0.1,
-          "pose": "idle",
+          "rotY": -0.5,
+          "pose": "crossedArms",
           "face": "smug"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -3.8,
             0.0,
-            -4.2
+            1.0
           ],
-          "rotY": 0.6,
+          "rotY": 0.5,
           "pose": "idle",
-          "face": "woah"
+          "face": "happy"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -1791,134 +1961,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.5,
+            2.8,
+            5.5
+          ],
+          "count": 20
         }
       ]
     },
     {
       "id": "beat_14",
-      "scene": "vault_standoff",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "carter",
-      "text": "Watch closely, stream chat! The legendary billion-dollar pastry secret is mine!",
+      "scene": "discovery",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "Instead, I walked straight up to the heavy iron trail safe.",
       "camera": {
         "start": {
           "pos": [
+            -1.2,
             3.0,
-            2.3,
-            -0.6
+            4.6
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            -2.5,
+            1.55,
+            -4.6
           ],
-          "fov": 44
+          "fov": 45
         },
         "end": {
           "pos": [
-            3.1,
-            2.2,
-            -1.5
+            -1.6,
+            2.7,
+            3.0
           ],
           "lookAt": [
-            3.3,
-            1.65,
+            -2.6,
+            1.55,
             -4.8
           ],
-          "fov": 43
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            -2.6
           ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
+          "rotY": -0.35,
+          "pose": "walk",
           "face": "smug"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            3.2,
+            2.4,
             0.0,
-            -4.8
+            0.4
           ],
-          "rotY": -0.1,
-          "pose": "point",
-          "face": "smug"
+          "rotY": -0.6,
+          "pose": "idle",
+          "face": "confused"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -3.8,
             0.0,
-            -4.2
+            0.6
           ],
-          "rotY": 0.6,
+          "rotY": 0.3,
           "pose": "idle",
           "face": "woah"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -1927,134 +2111,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            4.5,
+            2.5,
+            4.5
+          ],
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_15",
-      "scene": "vault_standoff",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "leo",
-      "text": "Carter grabbed the heavy wheel and cranked the gears with all his strength.",
+      "scene": "discovery",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "derek",
+      "text": "Hey! Leave that ranger lockbox alone! You cannot open it!",
       "camera": {
         "start": {
           "pos": [
-            -1.0,
-            2.3,
-            2.6
+            3.6,
+            2.5,
+            8.6
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            2.4,
+            1.55,
+            0.4
           ],
-          "fov": 44
+          "fov": 43
         },
         "end": {
           "pos": [
-            -1.2,
-            2.2,
-            1.8
+            3.18,
+            2.35,
+            7.4
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            2.4,
+            1.55,
+            0.4
           ],
-          "fov": 43
+          "fov": 41
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            -2.6
+          ],
+          "rotY": -0.25,
+          "pose": "think",
+          "face": "calmSmile"
+        },
+        "derek": {
+          "pos": [
+            2.4,
+            0.0,
+            0.4
+          ],
+          "rotY": -0.55,
+          "pose": "shocked",
+          "face": "scared"
+        },
+        "maya": {
+          "pos": [
+            -3.8,
+            0.0,
+            0.6
           ],
           "rotY": 0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "carter": {
-          "pos": [
-            3.2,
-            0.0,
-            -4.8
-          ],
-          "rotY": -0.1,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
           "pose": "idle",
-          "face": "woah"
+          "face": "smug"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -2063,152 +2261,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "closed"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
         }
       ],
       "vfx": [
         {
           "type": "floating_embers",
           "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
             4.5,
             2.5,
-            -5.5
+            4.5
           ],
-          "count": 40,
-          "spread": [
-            2.5,
-            2.0,
-            2.0
-          ],
-          "color": "#f59e0b",
-          "active": true
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_16",
-      "scene": "vault_reveal",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "carter",
-      "text": "The locking pins snapped open with a deep mechanical echo through the bakery.",
+      "scene": "discovery",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "I spun the brass wheel using the date carved on Derek's lock.",
       "camera": {
         "start": {
           "pos": [
-            3.0,
-            2.3,
-            -0.6
+            -0.8,
+            2.8,
+            3.8
           ],
           "lookAt": [
-            3.3,
-            1.65,
+            -2.5,
+            1.55,
             -4.8
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            3.1,
-            2.2,
-            -1.5
+            -1.4,
+            2.5,
+            2.5
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            -2.7,
+            1.55,
+            -4.9
           ],
-          "fov": 43
+          "fov": 41
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            -2.8
           ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "carter": {
-          "pos": [
-            3.2,
-            0.0,
-            -4.8
-          ],
-          "rotY": -0.1,
+          "rotY": -0.35,
           "pose": "point",
           "face": "smug"
         },
-        "ruby": {
+        "derek": {
           "pos": [
-            -4.6,
+            2.4,
             0.0,
-            -4.2
+            0.4
           ],
-          "rotY": 0.6,
+          "rotY": -0.55,
           "pose": "idle",
-          "face": "woah"
+          "face": "ohMy"
         },
-        "stone": {
+        "maya": {
           "pos": [
-            8.0,
+            -3.8,
             0.0,
-            -20.0
+            0.6
+          ],
+          "rotY": 0.3,
+          "pose": "idle",
+          "face": "happy"
+        },
+        "cole": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -2217,152 +2411,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
         }
       ],
       "vfx": [
         {
           "type": "floating_embers",
           "center": [
-            4.5,
-            2.5,
-            -5.5
+            -2.9,
+            1.5,
+            -5.0
           ],
-          "count": 40,
           "spread": [
             2.5,
             2.0,
-            2.0
+            2.5
           ],
-          "color": "#f59e0b",
-          "active": true
+          "count": 18
         }
       ]
     },
     {
       "id": "beat_17",
-      "scene": "vault_reveal",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "leo",
-      "text": "Twin steam valves hissed white clouds as the heavy vault doors swung wide.",
+      "scene": "discovery",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "maya",
+      "text": "The heavy iron door swung wide open with a glowing gold key!",
       "camera": {
         "start": {
           "pos": [
-            -1.0,
-            2.3,
-            2.6
+            -0.6,
+            2.9,
+            4.2
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            -2.5,
+            1.55,
+            -4.6
           ],
-          "fov": 44
+          "fov": 45
         },
         "end": {
           "pos": [
             -1.2,
-            2.2,
-            1.8
+            2.5,
+            2.6
           ],
           "lookAt": [
-            -1.8,
+            -2.7,
             1.5,
-            -3.6
+            -4.8
           ],
-          "fov": 43
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            -1.4,
             0.0,
-            -3.6
+            -2.6
+          ],
+          "rotY": -0.25,
+          "pose": "yeah",
+          "face": "bigSmile"
+        },
+        "derek": {
+          "pos": [
+            2.4,
+            0.0,
+            0.4
+          ],
+          "rotY": -0.55,
+          "pose": "scared",
+          "face": "shocked"
+        },
+        "maya": {
+          "pos": [
+            -3.6,
+            0.0,
+            -0.4
           ],
           "rotY": 0.35,
-          "pose": "crossedArms",
-          "face": "smug"
+          "pose": "wave",
+          "face": "bigSmile"
         },
-        "carter": {
+        "cole": {
           "pos": [
-            3.2,
+            16.0,
             0.0,
-            -4.8
-          ],
-          "rotY": -0.1,
-          "pose": "point",
-          "face": "smug"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
-          "face": "woah"
-        },
-        "stone": {
-          "pos": [
-            8.0,
-            0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -2371,152 +2561,158 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        },
+        {
+          "type": "gold_key",
+          "position": [
+            -1.2,
+            1.35,
+            -3.2
+          ],
+          "scale": 1.15,
+          "color": "gold"
         }
       ],
       "vfx": [
         {
           "type": "floating_embers",
           "center": [
-            4.5,
-            2.5,
-            -5.5
+            -2.9,
+            1.6,
+            -4.8
           ],
-          "count": 40,
           "spread": [
-            2.5,
-            2.0,
-            2.0
+            2.6,
+            2.2,
+            2.6
           ],
-          "color": "#f59e0b",
-          "active": true
+          "count": 20
         }
       ]
     },
     {
       "id": "beat_18",
-      "scene": "vault_reveal",
-      "location": "BakeryInterior_Morning",
-      "mood": "morning",
-      "speaker": "carter",
-      "text": "What is this?! Where is the gold recipe book?! There is only a metal box!",
+      "scene": "discovery",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "That gold key opened the hidden hatch right under the roots.",
       "camera": {
         "start": {
           "pos": [
-            3.0,
-            2.3,
-            -0.6
+            -0.4,
+            2.5,
+            6.0
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            -1.4,
+            1.55,
+            -2.2
           ],
-          "fov": 44
+          "fov": 43
         },
         "end": {
           "pos": [
-            3.1,
-            2.2,
-            -1.5
+            -0.75,
+            2.35,
+            4.8
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            -1.4,
+            1.55,
+            -2.2
           ],
-          "fov": 43
+          "fov": 41
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            -1.4,
             0.0,
-            -3.6
+            -2.2
           ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
+          "rotY": 0.25,
+          "pose": "talk",
           "face": "smug"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            3.2,
+            2.4,
             0.0,
-            -4.8
+            0.4
           ],
-          "rotY": -0.1,
-          "pose": "talk",
+          "rotY": -0.55,
+          "pose": "idle",
           "face": "shocked"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -3.6,
             0.0,
-            -4.2
+            -0.4
           ],
-          "rotY": 0.6,
+          "rotY": 0.35,
           "pose": "idle",
-          "face": "woah"
+          "face": "happy"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -2525,152 +2721,158 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        },
+        {
+          "type": "gold_key",
+          "position": [
+            -1.2,
+            1.35,
+            -3.2
+          ],
+          "scale": 1.15,
+          "color": "gold"
         }
       ],
       "vfx": [
         {
           "type": "floating_embers",
           "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
             4.5,
             2.5,
-            -5.5
+            4.5
           ],
-          "count": 40,
-          "spread": [
-            2.5,
-            2.0,
-            2.0
-          ],
-          "color": "#f59e0b",
-          "active": true
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_19",
-      "scene": "deed_reversal",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "ruby",
-      "text": "Wait! Look at the giant electronic display lighting up inside the vault!",
+      "scene": "discovery",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "maya",
+      "text": "There is a whole secret camp bunker underneath this clearing!",
       "camera": {
         "start": {
           "pos": [
-            -3.2,
-            2.3,
-            1.8
+            -4.6,
+            2.6,
+            8.0
           ],
           "lookAt": [
-            -4.6,
-            1.5,
-            -4.2
+            -3.6,
+            1.55,
+            -0.4
           ],
-          "fov": 46
+          "fov": 44
         },
         "end": {
           "pos": [
-            -3.5,
-            2.2,
-            1.0
+            -4.25,
+            2.45,
+            6.8
           ],
           "lookAt": [
-            -4.6,
-            1.5,
-            -4.2
+            -3.6,
+            1.55,
+            -0.4
           ],
-          "fov": 45
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            -1.4,
             0.0,
-            -3.6
+            -2.2
           ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
+          "rotY": 0.1,
+          "pose": "idle",
           "face": "smug"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            3.2,
+            2.4,
             0.0,
-            -4.8
+            0.4
           ],
-          "rotY": -0.1,
+          "rotY": -0.55,
           "pose": "idle",
-          "face": "shocked"
+          "face": "confused"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -3.6,
             0.0,
-            -4.2
+            -0.4
           ],
-          "rotY": 0.6,
+          "rotY": 0.45,
           "pose": "point",
-          "face": "happy"
+          "face": "woah"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -2679,134 +2881,158 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        },
+        {
+          "type": "gold_key",
+          "position": [
+            -1.2,
+            1.35,
+            -3.2
+          ],
+          "scale": 1.15,
+          "color": "gold"
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            4.5,
+            2.5,
+            4.5
+          ],
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_20",
-      "scene": "deed_reversal",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "leo",
-      "text": "That is not a recipe box, Carter. That is an automated city deed registry.",
+      "scene": "twist",
+      "location": "SecretSleepBunker_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "We slipped inside before Derek even zoomed in with his camera.",
       "camera": {
         "start": {
           "pos": [
-            -1.0,
-            2.3,
-            2.6
+            -0.2,
+            3.8,
+            9.6
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            0.0,
+            1.9,
+            -3.5
           ],
-          "fov": 44
+          "fov": 48
         },
         "end": {
           "pos": [
-            -1.2,
-            2.2,
-            1.8
+            -0.5,
+            3.2,
+            7.6
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            -0.4,
+            1.8,
+            -2.6
           ],
-          "fov": 43
+          "fov": 46
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.8
           ],
           "rotY": 0.35,
           "pose": "talk",
           "face": "smug"
         },
-        "carter": {
+        "maya": {
           "pos": [
-            3.2,
+            1.8,
             0.0,
-            -4.8
+            0.9
           ],
-          "rotY": -0.1,
-          "pose": "idle",
-          "face": "shocked"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
+          "rotY": -0.4,
+          "pose": "walk",
           "face": "happy"
         },
-        "stone": {
+        "derek": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "cole": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -2815,134 +3041,143 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "security_desk",
           "position": [
-            4.5,
+            3.4,
             0.0,
-            -6.8
+            -2.5
           ],
           "rotation": [
             0.0,
-            -0.15,
+            -0.4,
             0.0
           ],
           "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "color": "#334155"
+        },
+        {
+          "type": "holo_terminal",
+          "position": [
+            3.4,
+            1.05,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            -0.4,
+            0.0
+          ],
+          "scale": 0.85,
+          "color": "#38bdf8"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -3.4,
+            0.0,
+            -2.0
+          ],
+          "scale": 0.95,
+          "color": "gold"
+        },
+        {
+          "type": "boombox",
+          "position": [
+            -3.2,
+            0.0,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            0.45,
+            0.0
+          ],
+          "scale": 0.95,
+          "color": "blue"
         },
         {
           "type": "potted_plant",
           "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
             5.2,
             0.0,
-            4.2
+            1.6
           ],
           "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
+          "color": "#16a34a"
         }
       ]
     },
     {
       "id": "beat_21",
-      "scene": "deed_reversal",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "carter",
-      "text": "You are lying! I paid two million dollars for the full property rights!",
+      "scene": "twist",
+      "location": "SecretSleepBunker_Night",
+      "mood": "night",
+      "speaker": "maya",
+      "text": "Whoa, there is a giant bed, warm lamps, and free snacks!",
       "camera": {
         "start": {
           "pos": [
-            3.0,
-            2.3,
-            -0.6
+            3.2,
+            2.8,
+            8.5
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            1.8,
+            1.55,
+            0.9
           ],
-          "fov": 44
+          "fov": 45
         },
         "end": {
           "pos": [
-            3.1,
-            2.2,
-            -1.5
+            2.71,
+            2.65,
+            7.5
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            1.8,
+            1.55,
+            0.9
           ],
           "fov": 43
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.8
           ],
-          "rotY": 0.35,
+          "rotY": 0.4,
           "pose": "crossedArms",
-          "face": "smug"
+          "face": "calmSmile"
         },
-        "carter": {
+        "maya": {
           "pos": [
-            3.2,
+            1.8,
             0.0,
-            -4.8
+            0.9
           ],
-          "rotY": -0.1,
-          "pose": "shocked",
-          "face": "shocked"
+          "rotY": -0.35,
+          "pose": "wave",
+          "face": "bigSmile"
         },
-        "ruby": {
+        "derek": {
           "pos": [
-            -4.6,
+            16.0,
             0.0,
-            -4.2
+            -24.0
           ],
-          "rotY": 0.6,
+          "rotY": 0.0,
           "pose": "idle",
-          "face": "happy"
+          "face": "neutral"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -2951,134 +3186,143 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "security_desk",
           "position": [
-            4.5,
+            3.4,
             0.0,
-            -6.8
+            -2.5
           ],
           "rotation": [
             0.0,
-            -0.15,
+            -0.4,
             0.0
           ],
           "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "color": "#334155"
+        },
+        {
+          "type": "holo_terminal",
+          "position": [
+            3.4,
+            1.05,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            -0.4,
+            0.0
+          ],
+          "scale": 0.85,
+          "color": "#38bdf8"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -3.4,
+            0.0,
+            -2.0
+          ],
+          "scale": 0.95,
+          "color": "gold"
+        },
+        {
+          "type": "boombox",
+          "position": [
+            -3.2,
+            0.0,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            0.45,
+            0.0
+          ],
+          "scale": 0.95,
+          "color": "blue"
         },
         {
           "type": "potted_plant",
           "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
             5.2,
             0.0,
-            4.2
+            1.6
           ],
           "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
+          "color": "#16a34a"
         }
       ]
     },
     {
       "id": "beat_22",
-      "scene": "deed_reversal",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "leo",
-      "text": "Grandfather donated this bakery building to the city historical trust forty years ago.",
+      "scene": "twist",
+      "location": "SecretSleepBunker_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "I grabbed a cold soda and pulled up the live monitor.",
       "camera": {
         "start": {
           "pos": [
-            -1.0,
-            2.3,
-            2.6
+            -3.0,
+            2.8,
+            8.4
           ],
           "lookAt": [
             -1.8,
-            1.5,
-            -3.6
+            1.55,
+            0.8
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            -1.2,
-            2.2,
-            1.8
+            -2.58,
+            2.65,
+            7.4
           ],
           "lookAt": [
             -1.8,
-            1.5,
-            -3.6
+            1.55,
+            0.8
           ],
-          "fov": 43
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.8
           ],
           "rotY": 0.35,
           "pose": "talk",
           "face": "smug"
         },
-        "carter": {
+        "maya": {
           "pos": [
-            3.2,
+            1.8,
             0.0,
-            -4.8
+            0.9
           ],
-          "rotY": -0.1,
-          "pose": "idle",
-          "face": "shocked"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
+          "rotY": -0.4,
           "pose": "idle",
           "face": "happy"
         },
-        "stone": {
+        "derek": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "cole": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -3087,134 +3331,143 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "security_desk",
           "position": [
-            4.5,
+            3.4,
             0.0,
-            -6.8
+            -2.5
           ],
           "rotation": [
             0.0,
-            -0.15,
+            -0.4,
             0.0
           ],
           "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "color": "#334155"
+        },
+        {
+          "type": "holo_terminal",
+          "position": [
+            3.4,
+            1.05,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            -0.4,
+            0.0
+          ],
+          "scale": 0.85,
+          "color": "#38bdf8"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -3.4,
+            0.0,
+            -2.0
+          ],
+          "scale": 0.95,
+          "color": "gold"
+        },
+        {
+          "type": "boombox",
+          "position": [
+            -3.2,
+            0.0,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            0.45,
+            0.0
+          ],
+          "scale": 0.95,
+          "color": "blue"
         },
         {
           "type": "potted_plant",
           "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
             5.2,
             0.0,
-            4.2
+            1.6
           ],
           "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
+          "color": "#16a34a"
         }
       ]
     },
     {
       "id": "beat_23",
-      "scene": "landmark_trap",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "leo",
-      "text": "Your private landlord had no legal right to sell a public protected landmark.",
+      "scene": "twist",
+      "location": "SecretSleepBunker_Night",
+      "mood": "night",
+      "speaker": "maya",
+      "text": "Look! He is literally talking to an empty campfire right now!",
       "camera": {
         "start": {
           "pos": [
-            -1.0,
-            2.3,
-            2.6
+            3.1,
+            2.8,
+            8.5
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            1.8,
+            1.55,
+            0.9
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            -1.2,
-            2.2,
-            1.8
+            2.65,
+            2.65,
+            7.5
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            1.8,
+            1.55,
+            0.9
           ],
-          "fov": 43
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.8
           ],
-          "rotY": 0.35,
-          "pose": "talk",
-          "face": "smug"
+          "rotY": 0.4,
+          "pose": "crossedArms",
+          "face": "yeah"
         },
-        "carter": {
+        "maya": {
           "pos": [
-            3.2,
+            1.8,
             0.0,
-            -4.8
+            0.9
           ],
-          "rotY": -0.1,
+          "rotY": -0.35,
+          "pose": "point",
+          "face": "laugh"
+        },
+        "derek": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
+          ],
+          "rotY": 0.0,
           "pose": "idle",
-          "face": "shocked"
+          "face": "neutral"
         },
-        "ruby": {
+        "cole": {
           "pos": [
-            -4.6,
+            16.0,
             0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
-          "face": "happy"
-        },
-        "stone": {
-          "pos": [
-            8.0,
-            0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -3223,134 +3476,143 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "security_desk",
           "position": [
-            4.5,
+            3.4,
             0.0,
-            -6.8
+            -2.5
           ],
           "rotation": [
             0.0,
-            -0.15,
+            -0.4,
             0.0
           ],
           "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "color": "#334155"
+        },
+        {
+          "type": "holo_terminal",
+          "position": [
+            3.4,
+            1.05,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            -0.4,
+            0.0
+          ],
+          "scale": 0.85,
+          "color": "#38bdf8"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -3.4,
+            0.0,
+            -2.0
+          ],
+          "scale": 0.95,
+          "color": "gold"
+        },
+        {
+          "type": "boombox",
+          "position": [
+            -3.2,
+            0.0,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            0.45,
+            0.0
+          ],
+          "scale": 0.95,
+          "color": "blue"
         },
         {
           "type": "potted_plant",
           "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
             5.2,
             0.0,
-            4.2
+            1.6
           ],
           "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
+          "color": "#16a34a"
         }
       ]
     },
     {
       "id": "beat_24",
-      "scene": "landmark_trap",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "carter",
-      "text": "No! No way! The contract I signed on camera was completely valid!",
+      "scene": "twist",
+      "location": "SecretSleepBunker_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "Even better, there is a camp power box on the desk.",
       "camera": {
         "start": {
           "pos": [
+            0.6,
             3.0,
-            2.3,
-            -0.6
+            7.8
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            2.2,
+            1.6,
+            -2.0
           ],
-          "fov": 44
+          "fov": 45
         },
         "end": {
           "pos": [
-            3.1,
-            2.2,
-            -1.5
+            1.2,
+            2.7,
+            6.2
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            2.8,
+            1.6,
+            -2.3
           ],
           "fov": 43
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            -1.2,
             0.0,
-            -3.6
+            0.6
           ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
+          "rotY": 0.55,
+          "pose": "point",
           "face": "smug"
         },
-        "carter": {
+        "maya": {
           "pos": [
-            3.2,
+            1.8,
             0.0,
-            -4.8
+            0.9
           ],
-          "rotY": -0.1,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
+          "rotY": -0.4,
           "pose": "idle",
           "face": "happy"
         },
-        "stone": {
+        "derek": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "cole": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -3359,134 +3621,143 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "security_desk",
           "position": [
-            4.5,
+            3.4,
             0.0,
-            -6.8
+            -2.5
           ],
           "rotation": [
             0.0,
-            -0.15,
+            -0.4,
             0.0
           ],
           "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "color": "#334155"
+        },
+        {
+          "type": "holo_terminal",
+          "position": [
+            3.4,
+            1.05,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            -0.4,
+            0.0
+          ],
+          "scale": 0.85,
+          "color": "#38bdf8"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -3.4,
+            0.0,
+            -2.0
+          ],
+          "scale": 0.95,
+          "color": "gold"
+        },
+        {
+          "type": "boombox",
+          "position": [
+            -3.2,
+            0.0,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            0.45,
+            0.0
+          ],
+          "scale": 0.95,
+          "color": "blue"
         },
         {
           "type": "potted_plant",
           "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
             5.2,
             0.0,
-            4.2
+            1.6
           ],
           "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
+          "color": "#16a34a"
         }
       ]
     },
     {
       "id": "beat_25",
-      "scene": "landmark_trap",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "leo",
-      "text": "When you forced open the vault, you triggered the landmark emergency legal broadcast.",
+      "scene": "twist",
+      "location": "SecretSleepBunker_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "While Derek bragged outside, I pulled the big switch down.",
       "camera": {
         "start": {
           "pos": [
-            -1.0,
-            2.3,
-            2.6
+            0.2,
+            2.9,
+            7.4
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            1.6,
+            1.6,
+            -1.6
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            -1.2,
-            2.2,
-            1.8
+            0.8,
+            2.6,
+            5.8
           ],
           "lookAt": [
-            -1.8,
-            1.5,
-            -3.6
+            2.0,
+            1.6,
+            -2.0
           ],
-          "fov": 43
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            0.8,
             0.0,
-            -3.6
+            0.2
           ],
-          "rotY": 0.35,
+          "rotY": 0.5,
           "pose": "talk",
+          "face": "yeah"
+        },
+        "maya": {
+          "pos": [
+            -2.2,
+            0.0,
+            0.9
+          ],
+          "rotY": 0.45,
+          "pose": "idle",
           "face": "smug"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            3.2,
+            16.0,
             0.0,
-            -4.8
+            -24.0
           ],
-          "rotY": -0.1,
+          "rotY": 0.0,
           "pose": "idle",
-          "face": "shocked"
+          "face": "neutral"
         },
-        "ruby": {
+        "cole": {
           "pos": [
-            -4.6,
+            16.0,
             0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
-          "face": "happy"
-        },
-        "stone": {
-          "pos": [
-            8.0,
-            0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -3495,134 +3766,143 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "security_desk",
           "position": [
-            4.5,
+            3.4,
             0.0,
-            -6.8
+            -2.5
           ],
           "rotation": [
             0.0,
-            -0.15,
+            -0.4,
             0.0
           ],
           "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "color": "#334155"
+        },
+        {
+          "type": "holo_terminal",
+          "position": [
+            3.4,
+            1.05,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            -0.4,
+            0.0
+          ],
+          "scale": 0.85,
+          "color": "#38bdf8"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -3.4,
+            0.0,
+            -2.0
+          ],
+          "scale": 0.95,
+          "color": "gold"
+        },
+        {
+          "type": "boombox",
+          "position": [
+            -3.2,
+            0.0,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            0.45,
+            0.0
+          ],
+          "scale": 0.95,
+          "color": "blue"
         },
         {
           "type": "potted_plant",
           "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
             5.2,
             0.0,
-            4.2
+            1.6
           ],
           "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
+          "color": "#16a34a"
         }
       ]
     },
     {
       "id": "beat_26",
-      "scene": "fine_penalty",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "carter",
-      "text": "Wait, why is my phone buzzing with ten thousand angry bank notifications?!",
+      "scene": "counter",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "derek",
+      "text": "Wait a second. Why did my ghost speaker just die?",
       "camera": {
         "start": {
           "pos": [
-            3.0,
-            2.3,
-            -0.6
+            3.4,
+            2.6,
+            9.2
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            2.2,
+            1.55,
+            0.4
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            3.1,
-            2.2,
-            -1.5
+            2.98,
+            2.45,
+            8.0
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            2.2,
+            1.55,
+            0.4
           ],
-          "fov": 43
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            16.0,
             0.0,
-            -3.6
+            -24.0
           ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "carter": {
-          "pos": [
-            3.2,
-            0.0,
-            -4.8
-          ],
-          "rotY": -0.1,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
+          "rotY": 0.0,
           "pose": "idle",
-          "face": "happy"
+          "face": "neutral"
         },
-        "stone": {
+        "derek": {
           "pos": [
-            8.0,
+            2.2,
             0.0,
-            -20.0
+            0.4
+          ],
+          "rotY": -0.35,
+          "pose": "shocked",
+          "face": "confused"
+        },
+        "maya": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "cole": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -3631,134 +3911,148 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.4,
+            -1.6
+          ],
+          "spread": [
+            4.5,
+            2.5,
+            4.5
+          ],
+          "count": 14
         }
       ]
     },
     {
       "id": "beat_27",
-      "scene": "fine_penalty",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "ruby",
-      "text": "Carter, your live-stream card just got charged for historic landmark break-in!",
+      "scene": "counter",
+      "location": "SecretSleepBunker_Night",
+      "mood": "stormy",
+      "speaker": "kai",
+      "text": "Then I flipped on the loud park siren from down here.",
       "camera": {
         "start": {
           "pos": [
-            -3.2,
-            2.3,
-            1.8
+            -0.6,
+            2.8,
+            8.0
           ],
           "lookAt": [
-            -4.6,
-            1.5,
-            -4.2
+            0.6,
+            1.55,
+            0.4
           ],
-          "fov": 46
+          "fov": 44
         },
         "end": {
           "pos": [
-            -3.5,
-            2.2,
-            1.0
+            -0.18,
+            2.65,
+            7.0
           ],
           "lookAt": [
-            -4.6,
-            1.5,
-            -4.2
+            0.6,
+            1.55,
+            0.4
           ],
-          "fov": 45
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            0.6,
             0.0,
-            -3.6
+            0.4
           ],
           "rotY": 0.35,
-          "pose": "crossedArms",
+          "pose": "talk",
           "face": "smug"
         },
-        "carter": {
+        "maya": {
           "pos": [
-            3.2,
+            -2.4,
             0.0,
-            -4.8
+            0.8
           ],
-          "rotY": -0.1,
+          "rotY": 0.4,
+          "pose": "laugh",
+          "face": "laugh"
+        },
+        "derek": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
+          ],
+          "rotY": 0.0,
           "pose": "idle",
-          "face": "shocked"
+          "face": "neutral"
         },
-        "ruby": {
+        "cole": {
           "pos": [
-            -4.6,
+            16.0,
             0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "point",
-          "face": "bigSmile"
-        },
-        "stone": {
-          "pos": [
-            8.0,
-            0.0,
-            -20.0
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -3767,134 +4061,143 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "security_desk",
           "position": [
-            4.5,
+            3.4,
             0.0,
-            -6.8
+            -2.5
           ],
           "rotation": [
             0.0,
-            -0.15,
+            -0.4,
             0.0
           ],
           "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "color": "#334155"
+        },
+        {
+          "type": "holo_terminal",
+          "position": [
+            3.4,
+            1.05,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            -0.4,
+            0.0
+          ],
+          "scale": 0.85,
+          "color": "#38bdf8"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -3.4,
+            0.0,
+            -2.0
+          ],
+          "scale": 0.95,
+          "color": "gold"
+        },
+        {
+          "type": "boombox",
+          "position": [
+            -3.2,
+            0.0,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            0.45,
+            0.0
+          ],
+          "scale": 0.95,
+          "color": "blue"
         },
         {
           "type": "potted_plant",
           "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
             5.2,
             0.0,
-            4.2
+            1.6
           ],
           "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
+          "color": "#16a34a"
         }
       ]
     },
     {
       "id": "beat_28",
-      "scene": "fine_penalty",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "carter",
-      "text": "Fifty thousand dollar penalty?! Dad is going to cancel my trust fund!",
+      "scene": "counter",
+      "location": "SecretSleepBunker_Night",
+      "mood": "stormy",
+      "speaker": "maya",
+      "text": "Listen! That alarm reaches all the way to Ranger Cole's cabin.",
       "camera": {
         "start": {
           "pos": [
-            3.0,
-            2.3,
-            -0.6
+            -3.6,
+            2.8,
+            8.4
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            -2.4,
+            1.55,
+            0.8
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            3.1,
-            2.2,
-            -1.5
+            -3.18,
+            2.65,
+            7.4
           ],
           "lookAt": [
-            3.3,
-            1.65,
-            -4.8
+            -2.4,
+            1.55,
+            0.8
           ],
-          "fov": 43
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            0.6,
             0.0,
-            -3.6
+            0.4
           ],
-          "rotY": 0.35,
+          "rotY": -0.35,
           "pose": "crossedArms",
-          "face": "smug"
+          "face": "yeah"
         },
-        "carter": {
+        "maya": {
           "pos": [
-            3.2,
+            -2.4,
             0.0,
-            -4.8
+            0.8
           ],
-          "rotY": -0.1,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
+          "rotY": 0.4,
+          "pose": "talk",
           "face": "bigSmile"
         },
-        "stone": {
+        "derek": {
           "pos": [
-            8.0,
+            16.0,
             0.0,
-            -20.0
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "cole": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
           ],
           "rotY": 0.0,
           "pose": "idle",
@@ -3903,1160 +4206,2169 @@
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "security_desk",
           "position": [
-            4.5,
+            3.4,
             0.0,
-            -6.8
+            -2.5
           ],
           "rotation": [
             0.0,
-            -0.15,
+            -0.4,
             0.0
           ],
           "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "color": "#334155"
+        },
+        {
+          "type": "holo_terminal",
+          "position": [
+            3.4,
+            1.05,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            -0.4,
+            0.0
+          ],
+          "scale": 0.85,
+          "color": "#38bdf8"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -3.4,
+            0.0,
+            -2.0
+          ],
+          "scale": 0.95,
+          "color": "gold"
+        },
+        {
+          "type": "boombox",
+          "position": [
+            -3.2,
+            0.0,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            0.45,
+            0.0
+          ],
+          "scale": 0.95,
+          "color": "blue"
         },
         {
           "type": "potted_plant",
           "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
             5.2,
             0.0,
-            4.2
+            1.6
           ],
           "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
+          "color": "#16a34a"
         }
       ]
     },
     {
       "id": "beat_29",
-      "scene": "police_arrival",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "stone",
-      "text": "Step away from that vault door, Carter! Police Chief Stone is on scene!",
+      "scene": "counter",
+      "location": "ShadowForest_Night",
+      "mood": "stormy",
+      "speaker": "derek",
+      "text": "Hold on, who turned on all the flashing lights? I am leaving!",
       "camera": {
         "start": {
           "pos": [
-            -0.2,
-            2.4,
-            3.8
+            3.3,
+            2.6,
+            9.4
           ],
           "lookAt": [
-            -0.2,
-            1.7,
-            -1.8
+            2.0,
+            1.55,
+            0.6
           ],
-          "fov": 46
+          "fov": 44
         },
         "end": {
           "pos": [
-            -0.2,
-            2.3,
-            2.8
+            2.85,
+            2.45,
+            8.2
           ],
           "lookAt": [
-            -0.2,
-            1.7,
-            -1.8
+            2.0,
+            1.55,
+            0.6
           ],
-          "fov": 44
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            16.0,
             0.0,
-            -3.6
+            -24.0
           ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "carter": {
-          "pos": [
-            3.2,
-            0.0,
-            -4.8
-          ],
-          "rotY": -0.1,
+          "rotY": 0.0,
           "pose": "idle",
+          "face": "neutral"
+        },
+        "derek": {
+          "pos": [
+            2.0,
+            0.0,
+            0.6
+          ],
+          "rotY": -0.2,
+          "pose": "scared",
           "face": "scared"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            16.0,
             0.0,
-            -4.2
+            -24.0
           ],
-          "rotY": 0.6,
+          "rotY": 0.0,
           "pose": "idle",
-          "face": "bigSmile"
+          "face": "neutral"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            -0.2,
+            -0.8,
             0.0,
-            -1.8
+            -3.2
           ],
-          "rotY": 0.2,
-          "pose": "talk",
+          "rotY": 0.4,
+          "pose": "walk",
           "face": "angry"
         }
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.0,
+            2.5,
+            5.0
+          ],
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_30",
-      "scene": "police_arrival",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "carter",
-      "text": "Officer, you have it wrong! I am the landlord! Leo is trespassing!",
+      "scene": "climax",
+      "location": "ShadowForest_Night",
+      "mood": "stormy",
+      "speaker": "cole",
+      "text": "Freeze right there, kid! Drop that orange cord and phone now!",
       "camera": {
         "start": {
           "pos": [
-            1.0,
-            2.3,
-            2.6
+            -1.6,
+            2.8,
+            6.4
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            -0.6,
+            1.55,
+            -2.6
           ],
-          "fov": 44
+          "fov": 45
         },
         "end": {
           "pos": [
-            1.2,
-            2.2,
-            1.8
+            -1.25,
+            2.65,
+            5.2
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            -0.6,
+            1.55,
+            -2.6
           ],
           "fov": 43
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            16.0,
             0.0,
-            -3.6
+            -24.0
           ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "carter": {
-          "pos": [
-            1.8,
-            0.0,
-            -3.6
-          ],
-          "rotY": -0.45,
-          "pose": "shocked",
-          "face": "scared"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
-          "face": "bigSmile"
-        },
-        "stone": {
-          "pos": [
-            -0.2,
-            0.0,
-            -1.8
-          ],
-          "rotY": 0.2,
+          "rotY": 0.0,
           "pose": "idle",
           "face": "neutral"
+        },
+        "derek": {
+          "pos": [
+            2.2,
+            0.0,
+            0.6
+          ],
+          "rotY": -0.65,
+          "pose": "scared",
+          "face": "ohMy"
+        },
+        "maya": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "cole": {
+          "pos": [
+            -0.6,
+            0.0,
+            -2.6
+          ],
+          "rotY": 0.55,
+          "pose": "point",
+          "face": "angry"
         }
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.0,
+            2.5,
+            5.0
+          ],
+          "count": 16
         }
       ]
     },
     {
       "id": "beat_31",
-      "scene": "police_arrival",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "stone",
-      "text": "The city registry already confirmed it. You attempted to destroy a historic monument.",
+      "scene": "climax",
+      "location": "SecretSleepBunker_Night",
+      "mood": "stormy",
+      "speaker": "kai",
+      "text": "Hey Derek, your scary ghost forgot to pay the electric bill.",
       "camera": {
         "start": {
           "pos": [
-            -0.2,
-            2.4,
-            3.8
+            -0.4,
+            2.8,
+            8.0
           ],
           "lookAt": [
-            -0.2,
-            1.7,
-            -1.8
+            0.6,
+            1.55,
+            0.4
           ],
-          "fov": 46
+          "fov": 44
         },
         "end": {
           "pos": [
-            -0.2,
-            2.3,
-            2.8
+            -0.05,
+            2.65,
+            7.0
           ],
           "lookAt": [
-            -0.2,
-            1.7,
-            -1.8
+            0.6,
+            1.55,
+            0.4
           ],
-          "fov": 44
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            0.6,
             0.0,
-            -3.6
+            0.4
           ],
           "rotY": 0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "carter": {
-          "pos": [
-            1.8,
-            0.0,
-            -3.6
-          ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "scared"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
-          "face": "bigSmile"
-        },
-        "stone": {
-          "pos": [
-            -0.2,
-            0.0,
-            -1.8
-          ],
-          "rotY": 0.2,
           "pose": "talk",
-          "face": "angry"
+          "face": "yeah"
+        },
+        "maya": {
+          "pos": [
+            -2.4,
+            0.0,
+            0.8
+          ],
+          "rotY": 0.4,
+          "pose": "idle",
+          "face": "laugh"
+        },
+        "derek": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "cole": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
         }
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "security_desk",
           "position": [
-            4.5,
+            3.4,
             0.0,
-            -6.8
+            -2.5
           ],
           "rotation": [
             0.0,
-            -0.15,
+            -0.4,
             0.0
           ],
           "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "color": "#334155"
+        },
+        {
+          "type": "holo_terminal",
+          "position": [
+            3.4,
+            1.05,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            -0.4,
+            0.0
+          ],
+          "scale": 0.85,
+          "color": "#38bdf8"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -3.4,
+            0.0,
+            -2.0
+          ],
+          "scale": 0.95,
+          "color": "gold"
+        },
+        {
+          "type": "boombox",
+          "position": [
+            -3.2,
+            0.0,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            0.45,
+            0.0
+          ],
+          "scale": 0.95,
+          "color": "blue"
         },
         {
           "type": "potted_plant",
           "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
             5.2,
             0.0,
-            4.2
+            1.6
           ],
           "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
+          "color": "#16a34a"
         }
       ]
     },
     {
       "id": "beat_32",
-      "scene": "justice_twist",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "carter",
-      "text": "Please, Leo! Tell the Chief we were just filming a hype video!",
+      "scene": "climax",
+      "location": "SecretSleepBunker_Night",
+      "mood": "stormy",
+      "speaker": "maya",
+      "text": "His whole chat just went wild over that roast!",
       "camera": {
         "start": {
           "pos": [
-            1.0,
-            2.3,
-            2.6
+            -3.4,
+            2.8,
+            8.4
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
+            -2.4,
+            1.55,
+            0.8
           ],
           "fov": 44
         },
         "end": {
           "pos": [
-            1.2,
-            2.2,
-            1.8
+            -3.05,
+            2.65,
+            7.4
           ],
           "lookAt": [
-            1.8,
-            1.5,
-            -3.6
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "leo": {
-          "pos": [
-            -1.8,
-            0.0,
-            -3.6
-          ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "carter": {
-          "pos": [
-            1.8,
-            0.0,
-            -3.6
-          ],
-          "rotY": -0.45,
-          "pose": "shocked",
-          "face": "scared"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
-          "face": "bigSmile"
-        },
-        "stone": {
-          "pos": [
-            -0.2,
-            0.0,
-            -1.8
-          ],
-          "rotY": 0.2,
-          "pose": "idle",
-          "face": "neutral"
-        }
-      },
-      "props": [
-        {
-          "type": "grand_vault_oven",
-          "position": [
-            4.5,
-            0.0,
-            -6.8
-          ],
-          "rotation": [
-            0.0,
-            -0.15,
-            0.0
-          ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
-        },
-        {
-          "type": "potted_plant",
-          "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
-          ],
-          "scale": 1.0,
-          "color": "#334155"
-        }
-      ]
-    },
-    {
-      "id": "beat_33",
-      "scene": "justice_twist",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "leo",
-      "text": "You tried to steal a family legacy on camera, Carter. Now face the consequences.",
-      "camera": {
-        "start": {
-          "pos": [
-            -1.7,
-            2.3,
-            2.2
-          ],
-          "lookAt": [
-            -1.8,
+            -2.4,
             1.55,
-            -3.6
-          ],
-          "fov": 43
-        },
-        "end": {
-          "pos": [
-            -1.75,
-            2.2,
-            1.4
-          ],
-          "lookAt": [
-            -1.8,
-            1.55,
-            -3.6
+            0.8
           ],
           "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            0.6,
             0.0,
-            -3.6
+            0.4
           ],
-          "rotY": 0.35,
-          "pose": "talk",
-          "face": "yeah"
+          "rotY": -0.3,
+          "pose": "crossedArms",
+          "face": "smug"
         },
-        "carter": {
+        "maya": {
           "pos": [
-            1.8,
+            -2.4,
             0.0,
-            -3.6
+            0.8
           ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "scared"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
+          "rotY": 0.4,
+          "pose": "wave",
           "face": "bigSmile"
         },
-        "stone": {
+        "derek": {
           "pos": [
-            -0.2,
+            16.0,
             0.0,
-            -1.8
+            -24.0
           ],
-          "rotY": 0.2,
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "cole": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
+          ],
+          "rotY": 0.0,
           "pose": "idle",
           "face": "neutral"
         }
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "security_desk",
           "position": [
-            4.5,
+            3.4,
             0.0,
-            -6.8
+            -2.5
           ],
           "rotation": [
             0.0,
-            -0.15,
+            -0.4,
             0.0
           ],
           "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "color": "#334155"
+        },
+        {
+          "type": "holo_terminal",
+          "position": [
+            3.4,
+            1.05,
+            -2.5
+          ],
+          "rotation": [
+            0.0,
+            -0.4,
+            0.0
+          ],
+          "scale": 0.85,
+          "color": "#38bdf8"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -3.4,
+            0.0,
+            -2.0
+          ],
+          "scale": 0.95,
+          "color": "gold"
+        },
+        {
+          "type": "boombox",
+          "position": [
+            -3.2,
+            0.0,
+            1.2
+          ],
+          "rotation": [
+            0.0,
+            0.45,
+            0.0
+          ],
+          "scale": 0.95,
+          "color": "blue"
         },
         {
           "type": "potted_plant",
           "position": [
-            -6.8,
-            0.0,
-            2.5
-          ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
             5.2,
             0.0,
-            4.2
+            1.6
           ],
           "scale": 1.1,
-          "color": "#b45309"
+          "color": "#16a34a"
+        }
+      ]
+    },
+    {
+      "id": "beat_33",
+      "scene": "climax",
+      "location": "ShadowForest_Night",
+      "mood": "stormy",
+      "speaker": "derek",
+      "text": "Ranger Cole, it was not me! A ghost scared us both!",
+      "camera": {
+        "start": {
+          "pos": [
+            3.5,
+            2.6,
+            9.0
+          ],
+          "lookAt": [
+            2.2,
+            1.55,
+            0.6
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            3.05,
+            2.45,
+            7.8
+          ],
+          "lookAt": [
+            2.2,
+            1.55,
+            0.6
+          ],
+          "fov": 41
+        }
+      },
+      "actors": {
+        "kai": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "derek": {
+          "pos": [
+            2.2,
+            0.0,
+            0.6
+          ],
+          "rotY": -0.65,
+          "pose": "talk",
+          "face": "crying"
+        },
+        "maya": {
+          "pos": [
+            16.0,
+            0.0,
+            -24.0
+          ],
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "cole": {
+          "pos": [
+            -0.6,
+            0.0,
+            -2.6
+          ],
+          "rotY": 0.55,
+          "pose": "crossedArms",
+          "face": "angry"
+        }
+      },
+      "props": [
+        {
+          "type": "trail_campfire",
+          "position": [
+            0.0,
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
         },
         {
-          "type": "trash_bin",
+          "type": "iron_trail_safe",
           "position": [
-            6.8,
+            -2.9,
             0.0,
-            1.8
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.38,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#334155",
+          "label": "open"
+        },
+        {
+          "type": "park_bench",
+          "position": [
+            4.3,
+            0.0,
+            -4.8
+          ],
+          "rotation": [
+            0.0,
+            -0.45,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
         }
       ]
     },
     {
       "id": "beat_34",
-      "scene": "justice_twist",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "stone",
-      "text": "You are under arrest for commercial fraud and landmark vandalism, kid. Let us go.",
+      "scene": "climax",
+      "location": "ShadowForest_Night",
+      "mood": "stormy",
+      "speaker": "cole",
+      "text": "Funny, because you are holding the remote to that stolen speaker.",
       "camera": {
         "start": {
           "pos": [
-            -0.2,
-            2.4,
-            3.8
+            -1.8,
+            2.8,
+            6.0
           ],
           "lookAt": [
-            -0.2,
-            1.7,
-            -1.8
+            -0.6,
+            1.55,
+            -2.6
           ],
-          "fov": 46
+          "fov": 44
         },
         "end": {
           "pos": [
-            -0.2,
-            2.3,
-            2.8
+            -1.38,
+            2.65,
+            4.8
           ],
           "lookAt": [
-            -0.2,
-            1.7,
-            -1.8
+            -0.6,
+            1.55,
+            -2.6
           ],
-          "fov": 44
+          "fov": 42
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
-            -1.8,
+            16.0,
             0.0,
-            -3.6
+            -24.0
           ],
-          "rotY": 0.35,
-          "pose": "crossedArms",
-          "face": "smug"
+          "rotY": 0.0,
+          "pose": "idle",
+          "face": "neutral"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            1.8,
+            2.2,
             0.0,
-            -3.6
+            0.6
           ],
-          "rotY": -0.45,
+          "rotY": -0.65,
           "pose": "idle",
           "face": "scared"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            16.0,
             0.0,
-            -4.2
+            -24.0
           ],
-          "rotY": 0.6,
+          "rotY": 0.0,
           "pose": "idle",
-          "face": "bigSmile"
+          "face": "neutral"
         },
-        "stone": {
+        "cole": {
           "pos": [
-            -0.2,
+            -0.6,
             0.0,
-            -1.8
+            -2.6
           ],
-          "rotY": 0.2,
+          "rotY": 0.55,
           "pose": "talk",
           "face": "angry"
         }
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
         }
       ]
     },
     {
       "id": "beat_35",
-      "scene": "finale",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "ruby",
-      "text": "The whole chat is donating to restore the bakery! We hit number one trending!",
+      "scene": "climax",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "I walked back out of the bunker with a calm smile.",
       "camera": {
         "start": {
           "pos": [
-            -3.2,
-            2.3,
-            1.8
+            -0.4,
+            3.3,
+            9.8
           ],
           "lookAt": [
-            -4.6,
-            1.5,
-            -4.2
+            -1.0,
+            1.6,
+            -0.4
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            -3.5,
-            2.2,
-            1.0
+            -1.2,
+            2.8,
+            7.6
           ],
           "lookAt": [
-            -4.6,
-            1.5,
-            -4.2
+            -1.6,
+            1.55,
+            0.4
           ],
-          "fov": 45
+          "fov": 44
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.4
           ],
           "rotY": 0.35,
-          "pose": "crossedArms",
+          "pose": "walk",
+          "face": "calmSmile"
+        },
+        "derek": {
+          "pos": [
+            2.2,
+            0.0,
+            0.6
+          ],
+          "rotY": -0.65,
+          "pose": "idle",
+          "face": "shocked"
+        },
+        "maya": {
+          "pos": [
+            -4.2,
+            0.0,
+            0.8
+          ],
+          "rotY": 0.45,
+          "pose": "idle",
           "face": "smug"
         },
-        "carter": {
-          "pos": [
-            1.8,
-            0.0,
-            -3.6
-          ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "scared"
-        },
-        "ruby": {
-          "pos": [
-            -4.6,
-            0.0,
-            -4.2
-          ],
-          "rotY": 0.6,
-          "pose": "talk",
-          "face": "bigSmile"
-        },
-        "stone": {
+        "cole": {
           "pos": [
             -0.2,
             0.0,
-            -1.8
+            -3.2
           ],
-          "rotY": 0.2,
+          "rotY": 0.1,
           "pose": "idle",
           "face": "neutral"
         }
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            5.0,
+            2.5,
+            5.0
+          ],
+          "count": 18
         }
       ]
     },
     {
       "id": "beat_36",
-      "scene": "finale",
-      "location": "BakeryInterior_Day",
-      "mood": "day",
-      "speaker": "leo",
-      "text": "Warm cinnamon buns for everyone on the street! The bakery is staying open forever!",
+      "scene": "climax",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "kai",
+      "text": "Check the camp video screen, sir. It caught the whole prank.",
       "camera": {
         "start": {
           "pos": [
-            -1.7,
-            2.3,
-            2.2
+            -2.8,
+            2.6,
+            8.8
           ],
           "lookAt": [
             -1.8,
             1.55,
-            -3.6
+            0.4
           ],
           "fov": 43
         },
         "end": {
           "pos": [
-            -1.75,
-            2.2,
-            1.4
+            -2.45,
+            2.45,
+            7.6
           ],
           "lookAt": [
             -1.8,
             1.55,
-            -3.6
+            0.4
           ],
-          "fov": 42
+          "fov": 41
         }
       },
       "actors": {
-        "leo": {
+        "kai": {
           "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.4
           ],
-          "rotY": 0.35,
+          "rotY": 0.25,
           "pose": "talk",
-          "face": "yeah"
+          "face": "smug"
         },
-        "carter": {
+        "derek": {
           "pos": [
-            1.8,
+            2.2,
             0.0,
-            -3.6
+            0.6
           ],
-          "rotY": -0.45,
+          "rotY": -0.65,
           "pose": "idle",
-          "face": "scared"
+          "face": "crying"
         },
-        "ruby": {
+        "maya": {
           "pos": [
-            -4.6,
+            -4.2,
             0.0,
-            -4.2
+            0.8
           ],
-          "rotY": 0.6,
+          "rotY": 0.45,
           "pose": "idle",
-          "face": "bigSmile"
+          "face": "happy"
         },
-        "stone": {
+        "cole": {
           "pos": [
             -0.2,
             0.0,
-            -1.8
+            -3.2
           ],
-          "rotY": 0.2,
-          "pose": "idle",
+          "rotY": -0.35,
+          "pose": "nod",
           "face": "neutral"
         }
       },
       "props": [
         {
-          "type": "grand_vault_oven",
+          "type": "trail_campfire",
           "position": [
-            4.5,
             0.0,
-            -6.8
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
           ],
           "rotation": [
             0.0,
-            -0.15,
+            0.38,
             0.0
           ],
-          "scale": 1.05,
-          "color": "#d97706",
-          "label": "unlocked"
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
         },
         {
-          "type": "potted_plant",
+          "type": "park_bench",
           "position": [
-            -6.8,
+            4.3,
             0.0,
-            2.5
+            -4.8
           ],
-          "scale": 1.2,
-          "color": "#15803d"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            -5.2,
+          "rotation": [
             0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "cafe_table",
-          "position": [
-            5.2,
-            0.0,
-            4.2
-          ],
-          "scale": 1.1,
-          "color": "#b45309"
-        },
-        {
-          "type": "trash_bin",
-          "position": [
-            6.8,
-            0.0,
-            1.8
+            -0.45,
+            0.0
           ],
           "scale": 1.0,
-          "color": "#334155"
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
         }
       ],
       "vfx": [
         {
-          "type": "aura_ribbon",
-          "position": [
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            4.5,
+            2.5,
+            4.5
+          ],
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "beat_37",
+      "scene": "climax",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "maya",
+      "text": "And three hundred kids just clipped Derek begging on his stream!",
+      "camera": {
+        "start": {
+          "pos": [
+            -5.0,
+            2.6,
+            9.4
+          ],
+          "lookAt": [
+            -4.2,
+            1.55,
+            0.8
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -4.72,
+            2.45,
+            8.2
+          ],
+          "lookAt": [
+            -4.2,
+            1.55,
+            0.8
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kai": {
+          "pos": [
             -1.8,
             0.0,
-            -3.6
+            0.4
           ],
-          "color": "#facc15",
-          "active": true
+          "rotY": -0.3,
+          "pose": "crossedArms",
+          "face": "yeah"
+        },
+        "derek": {
+          "pos": [
+            2.2,
+            0.0,
+            0.6
+          ],
+          "rotY": -0.65,
+          "pose": "idle",
+          "face": "scared"
+        },
+        "maya": {
+          "pos": [
+            -4.2,
+            0.0,
+            0.8
+          ],
+          "rotY": 0.45,
+          "pose": "laugh",
+          "face": "laugh"
+        },
+        "cole": {
+          "pos": [
+            -0.2,
+            0.0,
+            -3.2
+          ],
+          "rotY": 0.25,
+          "pose": "idle",
+          "face": "smug"
+        }
+      },
+      "props": [
+        {
+          "type": "trail_campfire",
+          "position": [
+            0.0,
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.38,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
+        },
+        {
+          "type": "park_bench",
+          "position": [
+            4.3,
+            0.0,
+            -4.8
+          ],
+          "rotation": [
+            0.0,
+            -0.45,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ]
+    },
+    {
+      "id": "beat_38",
+      "scene": "climax",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "derek",
+      "text": "Kai, please tell your viewers it was just a joke!",
+      "camera": {
+        "start": {
+          "pos": [
+            3.4,
+            2.6,
+            9.0
+          ],
+          "lookAt": [
+            2.2,
+            1.55,
+            0.6
+          ],
+          "fov": 43
+        },
+        "end": {
+          "pos": [
+            2.98,
+            2.45,
+            7.8
+          ],
+          "lookAt": [
+            2.2,
+            1.55,
+            0.6
+          ],
+          "fov": 41
+        }
+      },
+      "actors": {
+        "kai": {
+          "pos": [
+            -1.8,
+            0.0,
+            0.4
+          ],
+          "rotY": 0.45,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "derek": {
+          "pos": [
+            2.2,
+            0.0,
+            0.6
+          ],
+          "rotY": -0.65,
+          "pose": "sad",
+          "face": "crying"
+        },
+        "maya": {
+          "pos": [
+            -4.2,
+            0.0,
+            0.8
+          ],
+          "rotY": 0.45,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "cole": {
+          "pos": [
+            -0.2,
+            0.0,
+            -3.2
+          ],
+          "rotY": 0.45,
+          "pose": "idle",
+          "face": "angry"
+        }
+      },
+      "props": [
+        {
+          "type": "trail_campfire",
+          "position": [
+            0.0,
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.38,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
+        },
+        {
+          "type": "park_bench",
+          "position": [
+            4.3,
+            0.0,
+            -4.8
+          ],
+          "rotation": [
+            0.0,
+            -0.45,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ]
+    },
+    {
+      "id": "beat_39",
+      "scene": "climax",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "cole",
+      "text": "You broke camp curfew and wired a loud horn to park power.",
+      "camera": {
+        "start": {
+          "pos": [
+            -1.0,
+            2.8,
+            5.6
+          ],
+          "lookAt": [
+            -0.2,
+            1.55,
+            -3.2
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -0.72,
+            2.65,
+            4.4
+          ],
+          "lookAt": [
+            -0.2,
+            1.55,
+            -3.2
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kai": {
+          "pos": [
+            -1.8,
+            0.0,
+            0.4
+          ],
+          "rotY": 0.2,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "derek": {
+          "pos": [
+            2.2,
+            0.0,
+            0.6
+          ],
+          "rotY": -0.65,
+          "pose": "sad",
+          "face": "ohMy"
+        },
+        "maya": {
+          "pos": [
+            -4.2,
+            0.0,
+            0.8
+          ],
+          "rotY": 0.45,
+          "pose": "idle",
+          "face": "smug"
+        },
+        "cole": {
+          "pos": [
+            -0.2,
+            0.0,
+            -3.2
+          ],
+          "rotY": 0.45,
+          "pose": "point",
+          "face": "angry"
+        }
+      },
+      "props": [
+        {
+          "type": "trail_campfire",
+          "position": [
+            0.0,
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.38,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
+        },
+        {
+          "type": "park_bench",
+          "position": [
+            4.3,
+            0.0,
+            -4.8
+          ],
+          "rotation": [
+            0.0,
+            -0.45,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ]
+    },
+    {
+      "id": "beat_40",
+      "scene": "climax",
+      "location": "ShadowForest_Night",
+      "mood": "night",
+      "speaker": "cole",
+      "text": "Welcome to thirty days of picking up pine cones, young man.",
+      "camera": {
+        "start": {
+          "pos": [
+            0.4,
+            3.2,
+            9.2
+          ],
+          "lookAt": [
+            0.4,
+            1.5,
+            -1.0
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            0.8,
+            2.8,
+            7.2
+          ],
+          "lookAt": [
+            0.8,
+            1.5,
+            -0.8
+          ],
+          "fov": 44
+        }
+      },
+      "actors": {
+        "kai": {
+          "pos": [
+            -1.8,
+            0.0,
+            0.4
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
+          "face": "yeah"
+        },
+        "derek": {
+          "pos": [
+            2.2,
+            0.0,
+            0.6
+          ],
+          "rotY": -0.65,
+          "pose": "sad",
+          "face": "crying"
+        },
+        "maya": {
+          "pos": [
+            -4.2,
+            0.0,
+            0.8
+          ],
+          "rotY": 0.45,
+          "pose": "wave",
+          "face": "bigSmile"
+        },
+        "cole": {
+          "pos": [
+            -0.2,
+            0.0,
+            -3.2
+          ],
+          "rotY": 0.45,
+          "pose": "talk",
+          "face": "smug"
+        }
+      },
+      "props": [
+        {
+          "type": "trail_campfire",
+          "position": [
+            0.0,
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.38,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
+        },
+        {
+          "type": "park_bench",
+          "position": [
+            4.3,
+            0.0,
+            -4.8
+          ],
+          "rotation": [
+            0.0,
+            -0.45,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#78350f"
+        },
+        {
+          "type": "prank_speaker_rig",
+          "position": [
+            3.0,
+            0.0,
+            -3.5
+          ],
+          "rotation": [
+            0.0,
+            -0.35,
+            0.0
+          ],
+          "scale": 0.96
+        }
+      ],
+      "vfx": [
+        {
+          "type": "floating_embers",
+          "center": [
+            0,
+            1.5,
+            -1.6
+          ],
+          "spread": [
+            4.5,
+            2.5,
+            4.5
+          ],
+          "count": 14
+        }
+      ]
+    },
+    {
+      "id": "beat_41",
+      "scene": "finale",
+      "location": "ShadowForest_Morning",
+      "mood": "morning",
+      "speaker": "maya",
+      "text": "Best sleepover ever, Kai. You literally slept in a hidden room.",
+      "camera": {
+        "start": {
+          "pos": [
+            -4.4,
+            2.6,
+            9.4
+          ],
+          "lookAt": [
+            -3.6,
+            1.55,
+            0.8
+          ],
+          "fov": 44
+        },
+        "end": {
+          "pos": [
+            -4.12,
+            2.45,
+            8.2
+          ],
+          "lookAt": [
+            -3.6,
+            1.55,
+            0.8
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kai": {
+          "pos": [
+            -1.2,
+            0.0,
+            0.4
+          ],
+          "rotY": -0.25,
+          "pose": "crossedArms",
+          "face": "yeah"
+        },
+        "derek": {
+          "pos": [
+            2.5,
+            0.0,
+            0.7
+          ],
+          "rotY": -0.65,
+          "pose": "sad",
+          "face": "tired"
+        },
+        "maya": {
+          "pos": [
+            -3.6,
+            0.0,
+            0.8
+          ],
+          "rotY": 0.4,
+          "pose": "wave",
+          "face": "bigSmile"
+        },
+        "cole": {
+          "pos": [
+            0.4,
+            0.0,
+            -3.5
+          ],
+          "rotY": 0.45,
+          "pose": "idle",
+          "face": "calmSmile"
+        }
+      },
+      "props": [
+        {
+          "type": "trail_campfire",
+          "position": [
+            0.0,
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.38,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
+        },
+        {
+          "type": "park_bench",
+          "position": [
+            4.3,
+            0.0,
+            -4.8
+          ],
+          "rotation": [
+            0.0,
+            -0.45,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#78350f"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -0.8,
+            0.0,
+            0.8
+          ],
+          "scale": 0.85,
+          "color": "cyan"
+        }
+      ]
+    },
+    {
+      "id": "beat_42",
+      "scene": "finale",
+      "location": "ShadowForest_Morning",
+      "mood": "morning",
+      "speaker": "kai",
+      "text": "I tossed Derek a tiny flashlight as the sun came up.",
+      "camera": {
+        "start": {
+          "pos": [
+            0.0,
+            3.0,
+            9.2
+          ],
+          "lookAt": [
+            0.0,
+            1.55,
+            0.2
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            -0.6,
+            2.7,
+            7.6
+          ],
+          "lookAt": [
+            -0.8,
+            1.55,
+            0.3
+          ],
+          "fov": 44
+        }
+      },
+      "actors": {
+        "kai": {
+          "pos": [
+            -1.2,
+            0.0,
+            0.4
+          ],
+          "rotY": 0.4,
+          "pose": "point",
+          "face": "smug"
+        },
+        "derek": {
+          "pos": [
+            2.5,
+            0.0,
+            0.7
+          ],
+          "rotY": -0.65,
+          "pose": "idle",
+          "face": "tired"
+        },
+        "maya": {
+          "pos": [
+            -3.6,
+            0.0,
+            0.8
+          ],
+          "rotY": 0.4,
+          "pose": "idle",
+          "face": "laugh"
+        },
+        "cole": {
+          "pos": [
+            0.4,
+            0.0,
+            -3.5
+          ],
+          "rotY": 0.45,
+          "pose": "crossedArms",
+          "face": "happy"
+        }
+      },
+      "props": [
+        {
+          "type": "trail_campfire",
+          "position": [
+            0.0,
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.38,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
+        },
+        {
+          "type": "park_bench",
+          "position": [
+            4.3,
+            0.0,
+            -4.8
+          ],
+          "rotation": [
+            0.0,
+            -0.45,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#78350f"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -0.8,
+            0.0,
+            0.8
+          ],
+          "scale": 0.85,
+          "color": "cyan"
+        }
+      ]
+    },
+    {
+      "id": "beat_43",
+      "scene": "finale",
+      "location": "ShadowForest_Morning",
+      "mood": "morning",
+      "speaker": "kai",
+      "text": "He wanted me scared. Now he sleeps with the lights on.",
+      "camera": {
+        "start": {
+          "pos": [
+            -0.6,
+            2.9,
+            8.8
+          ],
+          "lookAt": [
+            -1.0,
+            1.55,
+            0.2
+          ],
+          "fov": 45
+        },
+        "end": {
+          "pos": [
+            -1.0,
+            2.6,
+            7.0
+          ],
+          "lookAt": [
+            -1.2,
+            1.6,
+            0.4
+          ],
+          "fov": 42
+        }
+      },
+      "actors": {
+        "kai": {
+          "pos": [
+            -1.2,
+            0.0,
+            0.4
+          ],
+          "rotY": 0.12,
+          "pose": "yeah",
+          "face": "smug"
+        },
+        "derek": {
+          "pos": [
+            2.5,
+            0.0,
+            0.7
+          ],
+          "rotY": -0.65,
+          "pose": "sad",
+          "face": "crying"
+        },
+        "maya": {
+          "pos": [
+            -3.6,
+            0.0,
+            0.8
+          ],
+          "rotY": 0.4,
+          "pose": "wave",
+          "face": "bigSmile"
+        },
+        "cole": {
+          "pos": [
+            0.4,
+            0.0,
+            -3.5
+          ],
+          "rotY": 0.45,
+          "pose": "crossedArms",
+          "face": "happy"
+        }
+      },
+      "props": [
+        {
+          "type": "trail_campfire",
+          "position": [
+            0.0,
+            0.0,
+            -1.6
+          ],
+          "scale": 1.08
+        },
+        {
+          "type": "iron_trail_safe",
+          "position": [
+            -2.9,
+            0.0,
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.38,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#334155",
+          "label": "open"
+        },
+        {
+          "type": "park_bench",
+          "position": [
+            4.3,
+            0.0,
+            -4.8
+          ],
+          "rotation": [
+            0.0,
+            -0.45,
+            0.0
+          ],
+          "scale": 1.0,
+          "color": "#78350f"
+        },
+        {
+          "type": "gift_box",
+          "position": [
+            -0.8,
+            0.0,
+            0.8
+          ],
+          "scale": 0.85,
+          "color": "cyan"
         }
       ]
     }

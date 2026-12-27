@@ -79,21 +79,37 @@
       "pitchBoost": 1.08
     },
     {
-      "id": "beat_11",
+      "scene": "escalation",
+      "speaker": "derek",
+      "text": "Five hundred viewers! Say goodbye to your cool reputation, Kai!",
+      "sfx": "pop",
+      "pitchBoost": 1.03,
+      "id": "beat_11"
+    },
+    {
+      "scene": "escalation",
+      "speaker": "maya",
+      "text": "Funny, Derek. Your hands are shaking harder than the camera.",
+      "sfx": "chime",
+      "pitchBoost": 1.08,
+      "id": "beat_12"
+    },
+    {
+      "id": "beat_13",
       "scene": "escalation",
       "speaker": "kai",
       "text": "Everyone in the chat thought I would sprint straight home.",
       "sfx": "tick"
     },
     {
-      "id": "beat_12",
+      "id": "beat_14",
       "scene": "discovery",
       "speaker": "kai",
       "text": "Instead, I walked straight up to the heavy iron trail safe.",
       "sfx": "thud"
     },
     {
-      "id": "beat_13",
+      "id": "beat_15",
       "scene": "discovery",
       "speaker": "derek",
       "text": "Hey! Leave that ranger lockbox alone! You cannot open it!",
@@ -101,14 +117,14 @@
       "pitchBoost": 1.02
     },
     {
-      "id": "beat_14",
+      "id": "beat_16",
       "scene": "discovery",
       "speaker": "kai",
       "text": "I spun the brass wheel using the date carved on Derek's lock.",
       "sfx": "chime"
     },
     {
-      "id": "beat_15",
+      "id": "beat_17",
       "scene": "discovery",
       "speaker": "maya",
       "text": "The heavy iron door swung wide open with a glowing gold key!",
@@ -116,14 +132,14 @@
       "pitchBoost": 1.08
     },
     {
-      "id": "beat_16",
+      "id": "beat_18",
       "scene": "discovery",
       "speaker": "kai",
       "text": "That gold key opened the hidden hatch right under the roots.",
       "sfx": "pop"
     },
     {
-      "id": "beat_17",
+      "id": "beat_19",
       "scene": "discovery",
       "speaker": "maya",
       "text": "There is a whole secret camp bunker underneath this clearing!",
@@ -131,14 +147,14 @@
       "pitchBoost": 1.08
     },
     {
-      "id": "beat_18",
+      "id": "beat_20",
       "scene": "twist",
       "speaker": "kai",
       "text": "We slipped inside before Derek even zoomed in with his camera.",
       "sfx": "soft_drop"
     },
     {
-      "id": "beat_19",
+      "id": "beat_21",
       "scene": "twist",
       "speaker": "maya",
       "text": "Whoa, there is a giant bed, warm lamps, and free snacks!",
@@ -146,21 +162,36 @@
       "pitchBoost": 1.09
     },
     {
-      "id": "beat_20",
+      "scene": "twist",
+      "speaker": "kai",
+      "text": "I grabbed a cold soda and pulled up the live monitor.",
+      "sfx": "pop",
+      "id": "beat_22"
+    },
+    {
+      "scene": "twist",
+      "speaker": "maya",
+      "text": "Look! He is literally talking to an empty campfire right now!",
+      "sfx": "chime",
+      "pitchBoost": 1.09,
+      "id": "beat_23"
+    },
+    {
+      "id": "beat_24",
       "scene": "twist",
       "speaker": "kai",
       "text": "Even better, there is a camp power box on the desk.",
       "sfx": "scan"
     },
     {
-      "id": "beat_21",
+      "id": "beat_25",
       "scene": "twist",
       "speaker": "kai",
       "text": "While Derek bragged outside, I pulled the big switch down.",
       "sfx": "thud"
     },
     {
-      "id": "beat_22",
+      "id": "beat_26",
       "scene": "counter",
       "speaker": "derek",
       "text": "Wait a second. Why did my ghost speaker just die?",
@@ -168,14 +199,14 @@
       "pitchBoost": 1.0
     },
     {
-      "id": "beat_23",
+      "id": "beat_27",
       "scene": "counter",
       "speaker": "kai",
       "text": "Then I flipped on the loud park siren from down here.",
       "sfx": "siren_short"
     },
     {
-      "id": "beat_24",
+      "id": "beat_28",
       "scene": "counter",
       "speaker": "maya",
       "text": "Listen! That alarm reaches all the way to Ranger Cole's cabin.",
@@ -183,7 +214,7 @@
       "pitchBoost": 1.08
     },
     {
-      "id": "beat_25",
+      "id": "beat_29",
       "scene": "counter",
       "speaker": "derek",
       "text": "Hold on, who turned on all the flashing lights? I am leaving!",
@@ -191,7 +222,7 @@
       "pitchBoost": 1.04
     },
     {
-      "id": "beat_26",
+      "id": "beat_30",
       "scene": "climax",
       "speaker": "cole",
       "text": "Freeze right there, kid! Drop that orange cord and phone now!",
@@ -199,7 +230,22 @@
       "pitchBoost": 0.94
     },
     {
-      "id": "beat_27",
+      "scene": "climax",
+      "speaker": "kai",
+      "text": "Hey Derek, your scary ghost forgot to pay the electric bill.",
+      "sfx": "pop",
+      "id": "beat_31"
+    },
+    {
+      "scene": "climax",
+      "speaker": "maya",
+      "text": "His whole chat just went wild over that roast!",
+      "sfx": "chime",
+      "pitchBoost": 1.08,
+      "id": "beat_32"
+    },
+    {
+      "id": "beat_33",
       "scene": "climax",
       "speaker": "derek",
       "text": "Ranger Cole, it was not me! A ghost scared us both!",
@@ -207,7 +253,7 @@
       "pitchBoost": 1.06
     },
     {
-      "id": "beat_28",
+      "id": "beat_34",
       "scene": "climax",
       "speaker": "cole",
       "text": "Funny, because you are holding the remote to that stolen speaker.",
@@ -215,21 +261,21 @@
       "pitchBoost": 0.94
     },
     {
-      "id": "beat_29",
+      "id": "beat_35",
       "scene": "climax",
       "speaker": "kai",
       "text": "I walked back out of the bunker with a calm smile.",
       "sfx": "chime"
     },
     {
-      "id": "beat_30",
+      "id": "beat_36",
       "scene": "climax",
       "speaker": "kai",
       "text": "Check the camp video screen, sir. It caught the whole prank.",
       "sfx": "scan"
     },
     {
-      "id": "beat_31",
+      "id": "beat_37",
       "scene": "climax",
       "speaker": "maya",
       "text": "And three hundred kids just clipped Derek begging on his stream!",
@@ -237,7 +283,7 @@
       "pitchBoost": 1.08
     },
     {
-      "id": "beat_32",
+      "id": "beat_38",
       "scene": "climax",
       "speaker": "derek",
       "text": "Kai, please tell your viewers it was just a joke!",
@@ -245,7 +291,7 @@
       "pitchBoost": 1.05
     },
     {
-      "id": "beat_33",
+      "id": "beat_39",
       "scene": "climax",
       "speaker": "cole",
       "text": "You broke camp curfew and wired a loud horn to park power.",
@@ -253,7 +299,7 @@
       "pitchBoost": 0.93
     },
     {
-      "id": "beat_34",
+      "id": "beat_40",
       "scene": "climax",
       "speaker": "cole",
       "text": "Welcome to thirty days of picking up pine cones, young man.",
@@ -261,7 +307,7 @@
       "pitchBoost": 0.94
     },
     {
-      "id": "beat_35",
+      "id": "beat_41",
       "scene": "finale",
       "speaker": "maya",
       "text": "Best sleepover ever, Kai. You literally slept in a hidden room.",
@@ -269,14 +315,14 @@
       "pitchBoost": 1.08
     },
     {
-      "id": "beat_36",
+      "id": "beat_42",
       "scene": "finale",
       "speaker": "kai",
       "text": "I tossed Derek a tiny flashlight as the sun came up.",
       "sfx": "pop"
     },
     {
-      "id": "beat_37",
+      "id": "beat_43",
       "scene": "finale",
       "speaker": "kai",
       "text": "He wanted me scared. Now he sleeps with the lights on.",

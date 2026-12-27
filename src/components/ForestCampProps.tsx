@@ -219,7 +219,7 @@ export const IronTrailSafe: React.FC<IronTrailSafeProps> = ({
   currentBeatIndex = 0,
 }) => {
   const frame = useCurrentFrame();
-  const isOpened = open || currentBeatIndex >= 11;
+  const isOpened = open || currentBeatIndex >= 15;
   const doorAngle = isOpened ? -1.42 : 0;
   const keyBob = Math.sin(frame * 0.12) * 0.08;
   const wheelSpin = isOpened ? 1.8 : 0;
