@@ -294,9 +294,9 @@
   {
     "timestamp": "2026-12-27T13:20:00.000Z",
     "genre": "teen_prank_mystery",
-    "startLocation": "ShadowForest_Sunset",
+    "startLocation": "ShadowForest_GoldenHour",
     "locationsUsed": [
-      "ShadowForest_Sunset",
+      "ShadowForest_GoldenHour",
       "ShadowForest_Night",
       "SecretSleepBunker_Night",
       "ShadowForest_Morning"

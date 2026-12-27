@@ -28,8 +28,9 @@
       "id": "derek",
       "name": "Derek",
       "presetId": "VIP_Heir_Julian",
-      "outfit": "Casual_Bacon_Jacket",
+      "outfit": "Street_Hoodie_Green",
       "hair": "Blonde",
+      "hatPath": null,
       "skinColor": "#F2CCA8",
       "archetype": "human",
       "heightScale": 1.04,
@@ -67,7 +68,7 @@
       "name": "Ranger Cole",
       "presetId": "Police_Chief_Stone",
       "outfit": "Police_Blue",
-      "hair": "Bacon_Brown",
+      "hair": "Brown_Floof",
       "hatPath": "assets/accessories/hats/Police_Hat_14.glb",
       "skinColor": "#E0BB95",
       "archetype": "human",
@@ -85,36 +86,36 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "location": "ShadowForest_Sunset",
-      "mood": "sunset",
+      "location": "ShadowForest_GoldenHour",
+      "mood": "golden_hour",
       "speaker": "kai",
       "text": "Derek locked me in the woods with a fake ghost.",
       "camera": {
         "start": {
           "pos": [
-            -0.6,
-            3.3,
+            0.2,
+            3.6,
+            11.4
+          ],
+          "lookAt": [
+            0.0,
+            1.55,
+            -1.6
+          ],
+          "fov": 48
+        },
+        "end": {
+          "pos": [
+            -0.4,
+            3.2,
             9.6
           ],
           "lookAt": [
             -0.4,
-            1.5,
-            -1.6
+            1.55,
+            -1.2
           ],
           "fov": 46
-        },
-        "end": {
-          "pos": [
-            -1.1,
-            2.8,
-            7.6
-          ],
-          "lookAt": [
-            -1.0,
-            1.55,
-            0.2
-          ],
-          "fov": 44
         }
       },
       "actors": {
@@ -235,8 +236,8 @@
     {
       "id": "beat_2",
       "scene": "hook",
-      "location": "ShadowForest_Sunset",
-      "mood": "sunset",
+      "location": "ShadowForest_GoldenHour",
+      "mood": "golden_hour",
       "speaker": "derek",
       "text": "Stay until sunrise, Kai. Or beg on my live video!",
       "camera": {
@@ -385,8 +386,8 @@
     {
       "id": "beat_3",
       "scene": "setup",
-      "location": "ShadowForest_Sunset",
-      "mood": "sunset",
+      "location": "ShadowForest_GoldenHour",
+      "mood": "golden_hour",
       "speaker": "kai",
       "text": "Three hundred kids from school were watching his phone stream.",
       "camera": {
@@ -1292,29 +1293,29 @@
       "camera": {
         "start": {
           "pos": [
-            1.2,
-            3.0,
-            6.2
+            0.6,
+            3.4,
+            8.8
           ],
           "lookAt": [
-            2.9,
-            2.2,
-            -3.5
+            2.4,
+            2.0,
+            -3.2
           ],
-          "fov": 45
+          "fov": 48
         },
         "end": {
           "pos": [
-            1.8,
-            2.8,
-            4.4
+            1.1,
+            3.1,
+            7.2
           ],
           "lookAt": [
-            3.0,
-            2.4,
-            -3.5
+            2.6,
+            2.0,
+            -3.3
           ],
-          "fov": 42
+          "fov": 45
         }
       },
       "actors": {
@@ -2972,29 +2973,29 @@
       "camera": {
         "start": {
           "pos": [
-            -0.2,
-            3.8,
-            9.6
+            0.0,
+            3.9,
+            11.0
           ],
           "lookAt": [
             0.0,
-            1.9,
-            -3.5
+            1.85,
+            -2.4
           ],
-          "fov": 48
+          "fov": 52
         },
         "end": {
           "pos": [
-            -0.5,
-            3.2,
-            7.6
+            -0.2,
+            3.6,
+            9.8
           ],
           "lookAt": [
-            -0.4,
+            0.0,
             1.8,
-            -2.6
+            -2.0
           ],
-          "fov": 46
+          "fov": 50
         }
       },
       "actors": {
@@ -6252,29 +6253,29 @@
       "camera": {
         "start": {
           "pos": [
-            -0.6,
-            2.9,
-            8.8
+            -0.2,
+            3.3,
+            10.8
           ],
           "lookAt": [
-            -1.0,
+            -0.4,
             1.55,
-            0.2
+            -0.8
           ],
-          "fov": 45
+          "fov": 48
         },
         "end": {
           "pos": [
-            -1.0,
-            2.6,
-            7.0
+            -0.6,
+            3.0,
+            9.0
           ],
           "lookAt": [
-            -1.2,
-            1.6,
-            0.4
+            -0.6,
+            1.55,
+            -0.5
           ],
-          "fov": 42
+          "fov": 46
         }
       },
       "actors": {

@@ -95,7 +95,26 @@ export const ShadowForest: React.FC<ShadowForestProps> = ({
   return (
     <group>
       <RobloxSkybox mode={mood} />
-      <fog attach="fog" args={['#0d0a1a', 14, 48]} />
+      <fog
+        attach="fog"
+        args={
+          mood === 'day'
+            ? ['#cbd5e1', 28, 72]
+            : mood === 'sunset'
+              ? ['#3b2a26', 24, 62]
+              : ['#182038', 22, 60]
+        }
+      />
+      <hemisphereLight
+        args={
+          mood === 'day'
+            ? ['#e0f2fe', '#365314', 0.65]
+            : mood === 'sunset'
+              ? ['#fed7aa', '#292524', 0.55]
+              : ['#93c5fd', '#1e293b', 0.58]
+        }
+      />
+      <pointLight position={[0, 2.2, -1.6]} color="#fb923c" intensity={14} distance={14} />
 
       {/* Mossy Forest Clearing Ground */}
       <RBox args={[52, 0.8, 52]} radius={0.1} position={[0, -0.4, 0]} castShadow={false}>
