@@ -1,8 +1,8 @@
 {
   "fps": 30,
   "sampleRate": 24000,
-  "durationInSeconds": 125.972,
-  "durationInFrames": 3780,
+  "durationInSeconds": 98.79,
+  "durationInFrames": 2964,
   "voiceStyle": "am_adam_helium",
   "voice": "am_adam",
   "baseSpeed": 0.94,
@@ -11,1755 +11,1519 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "leo",
-      "text": "Carter bought my family bakery just to fire me on camera.",
+      "speaker": "kai",
+      "text": "Derek locked me in the woods with a fake ghost.",
       "startFrame": 6,
-      "endFrame": 89,
+      "endFrame": 63,
       "startSec": 0.2,
-      "endSec": 2.977
+      "endSec": 2.11
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "carter",
-      "text": "Pack your apron, Leo! My five million followers are watching your downfall!",
-      "startFrame": 94,
-      "endFrame": 193,
-      "startSec": 3.137,
-      "endSec": 6.42
+      "speaker": "derek",
+      "text": "Stay until sunrise, Kai. Or beg on my live video!",
+      "startFrame": 68,
+      "endFrame": 147,
+      "startSec": 2.27,
+      "endSec": 4.914
     },
     {
       "id": "beat_3",
-      "scene": "hook",
-      "speaker": "carter",
-      "text": "Sign the lease surrender right now, or my crew tears this shop down!",
-      "startFrame": 197,
-      "endFrame": 288,
-      "startSec": 6.58,
-      "endSec": 9.59
+      "scene": "setup",
+      "speaker": "kai",
+      "text": "Three hundred kids from school were watching his phone stream.",
+      "startFrame": 152,
+      "endFrame": 228,
+      "startSec": 5.074,
+      "endSec": 7.585
     },
     {
       "id": "beat_4",
-      "scene": "hook",
-      "speaker": "leo",
-      "text": "I crossed my arms and smiled at Carter's shiny gold live-stream phone.",
-      "startFrame": 293,
-      "endFrame": 390,
-      "startSec": 9.75,
-      "endSec": 13.014
+      "scene": "setup",
+      "speaker": "derek",
+      "text": "Wait till the campfire dies. That shadow wakes up hungry.",
+      "startFrame": 232,
+      "endFrame": 312,
+      "startSec": 7.745,
+      "endSec": 10.401
     },
     {
       "id": "beat_5",
-      "scene": "escalation",
-      "speaker": "ruby",
-      "text": "Leo, he really bought the deed! His bulldozers are parked outside!",
-      "startFrame": 395,
-      "endFrame": 483,
-      "startSec": 13.175,
-      "endSec": 16.111
+      "scene": "setup",
+      "speaker": "maya",
+      "text": "Derek stole your trail key and hid it somewhere close.",
+      "startFrame": 317,
+      "endFrame": 380,
+      "startSec": 10.561,
+      "endSec": 12.678
     },
     {
       "id": "beat_6",
-      "scene": "escalation",
-      "speaker": "carter",
-      "text": "Listen to your assistant, Leo! I own the ovens, the dough, and the recipes!",
-      "startFrame": 488,
-      "endFrame": 590,
-      "startSec": 16.271,
-      "endSec": 19.66
+      "scene": "setup",
+      "speaker": "kai",
+      "text": "I smiled and checked the bright orange cord in the grass.",
+      "startFrame": 385,
+      "endFrame": 457,
+      "startSec": 12.838,
+      "endSec": 15.222
     },
     {
       "id": "beat_7",
       "scene": "escalation",
-      "speaker": "leo",
-      "text": "You bought the building lease, Carter. You never checked the town charter.",
-      "startFrame": 595,
-      "endFrame": 677,
-      "startSec": 19.82,
-      "endSec": 22.561
+      "speaker": "kai",
+      "text": "Real ghosts do not plug into a wall socket, Derek.",
+      "startFrame": 461,
+      "endFrame": 532,
+      "startSec": 15.382,
+      "endSec": 17.748
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "carter",
-      "text": "I do not care about some dusty charter! Hand over the secret recipe safe!",
-      "startFrame": 682,
-      "endFrame": 783,
-      "startSec": 22.721,
-      "endSec": 26.091
+      "speaker": "derek",
+      "text": "Stop talking smart and look at the trees behind you!",
+      "startFrame": 537,
+      "endFrame": 605,
+      "startSec": 17.908,
+      "endSec": 20.165
     },
     {
       "id": "beat_9",
-      "scene": "confrontation",
-      "speaker": "carter",
-      "text": "My family bakery empire is going to sell your buns across the globe!",
-      "startFrame": 788,
-      "endFrame": 880,
-      "startSec": 26.251,
-      "endSec": 29.336
+      "scene": "escalation",
+      "speaker": "kai",
+      "text": "A loud speaker box started blasting creepy screaming noises.",
+      "startFrame": 610,
+      "endFrame": 695,
+      "startSec": 20.325,
+      "endSec": 23.171
     },
     {
       "id": "beat_10",
-      "scene": "confrontation",
-      "speaker": "leo",
-      "text": "The recipe is locked inside my grandfather's giant vault oven right behind you.",
-      "startFrame": 885,
-      "endFrame": 995,
-      "startSec": 29.496,
-      "endSec": 33.183
+      "scene": "escalation",
+      "speaker": "maya",
+      "text": "A red flashing light blinked right above the tripod speaker.",
+      "startFrame": 700,
+      "endFrame": 777,
+      "startSec": 23.331,
+      "endSec": 25.894
     },
     {
       "id": "beat_11",
-      "scene": "confrontation",
-      "speaker": "carter",
-      "text": "Finally! A secret iron vault hidden inside an old brick oven!",
-      "startFrame": 1000,
-      "endFrame": 1084,
-      "startSec": 33.343,
-      "endSec": 36.122
+      "scene": "escalation",
+      "speaker": "kai",
+      "text": "Everyone in the chat thought I would sprint straight home.",
+      "startFrame": 782,
+      "endFrame": 844,
+      "startSec": 26.054,
+      "endSec": 28.127
     },
     {
       "id": "beat_12",
-      "scene": "confrontation",
-      "speaker": "ruby",
-      "text": "Leo, no! If Carter opens that titanium wheel, the secret is gone forever!",
-      "startFrame": 1088,
-      "endFrame": 1195,
-      "startSec": 36.282,
-      "endSec": 39.831
+      "scene": "discovery",
+      "speaker": "kai",
+      "text": "Instead, I walked straight up to the heavy iron trail safe.",
+      "startFrame": 849,
+      "endFrame": 923,
+      "startSec": 28.287,
+      "endSec": 30.762
     },
     {
       "id": "beat_13",
-      "scene": "vault_standoff",
-      "speaker": "leo",
-      "text": "Go ahead, Carter. Spin the brass vault wheel and claim your prize.",
-      "startFrame": 1200,
-      "endFrame": 1290,
-      "startSec": 39.991,
-      "endSec": 42.983
+      "scene": "discovery",
+      "speaker": "derek",
+      "text": "Hey! Leave that ranger lockbox alone! You cannot open it!",
+      "startFrame": 928,
+      "endFrame": 1012,
+      "startSec": 30.922,
+      "endSec": 33.72
     },
     {
       "id": "beat_14",
-      "scene": "vault_standoff",
-      "speaker": "carter",
-      "text": "Watch closely, stream chat! The legendary billion-dollar pastry secret is mine!",
-      "startFrame": 1294,
-      "endFrame": 1407,
-      "startSec": 43.143,
-      "endSec": 46.901
+      "scene": "discovery",
+      "speaker": "kai",
+      "text": "I spun the brass wheel using the date carved on Derek's lock.",
+      "startFrame": 1016,
+      "endFrame": 1099,
+      "startSec": 33.88,
+      "endSec": 36.641
     },
     {
       "id": "beat_15",
-      "scene": "vault_standoff",
-      "speaker": "leo",
-      "text": "Carter grabbed the heavy wheel and cranked the gears with all his strength.",
-      "startFrame": 1412,
-      "endFrame": 1496,
-      "startSec": 47.061,
-      "endSec": 49.855
+      "scene": "discovery",
+      "speaker": "maya",
+      "text": "The heavy iron door swung wide open with a glowing gold key!",
+      "startFrame": 1104,
+      "endFrame": 1180,
+      "startSec": 36.801,
+      "endSec": 39.346
     },
     {
       "id": "beat_16",
-      "scene": "vault_reveal",
-      "speaker": "carter",
-      "text": "The locking pins snapped open with a deep mechanical echo through the bakery.",
-      "startFrame": 1500,
-      "endFrame": 1602,
-      "startSec": 50.015,
-      "endSec": 53.391
+      "scene": "discovery",
+      "speaker": "kai",
+      "text": "That gold key opened the hidden hatch right under the roots.",
+      "startFrame": 1185,
+      "endFrame": 1258,
+      "startSec": 39.506,
+      "endSec": 41.936
     },
     {
       "id": "beat_17",
-      "scene": "vault_reveal",
-      "speaker": "leo",
-      "text": "Twin steam valves hissed white clouds as the heavy vault doors swung wide.",
-      "startFrame": 1607,
-      "endFrame": 1710,
-      "startSec": 53.551,
-      "endSec": 56.995
+      "scene": "discovery",
+      "speaker": "maya",
+      "text": "There is a whole secret camp bunker underneath this clearing!",
+      "startFrame": 1263,
+      "endFrame": 1332,
+      "startSec": 42.096,
+      "endSec": 44.411
     },
     {
       "id": "beat_18",
-      "scene": "vault_reveal",
-      "speaker": "carter",
-      "text": "What is this?! Where is the gold recipe book?! There is only a metal box!",
-      "startFrame": 1715,
-      "endFrame": 1811,
-      "startSec": 57.155,
-      "endSec": 60.353
+      "scene": "twist",
+      "speaker": "kai",
+      "text": "We slipped inside before Derek even zoomed in with his camera.",
+      "startFrame": 1337,
+      "endFrame": 1415,
+      "startSec": 44.571,
+      "endSec": 47.154
     },
     {
       "id": "beat_19",
-      "scene": "deed_reversal",
-      "speaker": "ruby",
-      "text": "Wait! Look at the giant electronic display lighting up inside the vault!",
-      "startFrame": 1815,
-      "endFrame": 1901,
-      "startSec": 60.513,
-      "endSec": 63.355
+      "scene": "twist",
+      "speaker": "maya",
+      "text": "Whoa, there is a giant bed, warm lamps, and free snacks!",
+      "startFrame": 1419,
+      "endFrame": 1491,
+      "startSec": 47.314,
+      "endSec": 49.695
     },
     {
       "id": "beat_20",
-      "scene": "deed_reversal",
-      "speaker": "leo",
-      "text": "That is not a recipe box, Carter. That is an automated city deed registry.",
-      "startFrame": 1905,
-      "endFrame": 2015,
-      "startSec": 63.515,
-      "endSec": 67.16
+      "scene": "twist",
+      "speaker": "kai",
+      "text": "Even better, there is a camp power box on the desk.",
+      "startFrame": 1496,
+      "endFrame": 1565,
+      "startSec": 49.855,
+      "endSec": 52.18
     },
     {
       "id": "beat_21",
-      "scene": "deed_reversal",
-      "speaker": "carter",
-      "text": "You are lying! I paid two million dollars for the full property rights!",
-      "startFrame": 2020,
-      "endFrame": 2107,
-      "startSec": 67.32,
-      "endSec": 70.243
+      "scene": "twist",
+      "speaker": "kai",
+      "text": "While Derek bragged outside, I pulled the big switch down.",
+      "startFrame": 1570,
+      "endFrame": 1647,
+      "startSec": 52.34,
+      "endSec": 54.917
     },
     {
       "id": "beat_22",
-      "scene": "deed_reversal",
-      "speaker": "leo",
-      "text": "Grandfather donated this bakery building to the city historical trust forty years ago.",
-      "startFrame": 2112,
-      "endFrame": 2237,
-      "startSec": 70.403,
-      "endSec": 74.58
+      "scene": "counter",
+      "speaker": "derek",
+      "text": "Wait a second. Why did my ghost speaker just die?",
+      "startFrame": 1652,
+      "endFrame": 1722,
+      "startSec": 55.077,
+      "endSec": 57.384
     },
     {
       "id": "beat_23",
-      "scene": "landmark_trap",
-      "speaker": "leo",
-      "text": "Your private landlord had no legal right to sell a public protected landmark.",
-      "startFrame": 2242,
-      "endFrame": 2348,
-      "startSec": 74.74,
-      "endSec": 78.263
+      "scene": "counter",
+      "speaker": "kai",
+      "text": "Then I flipped on the loud park siren from down here.",
+      "startFrame": 1726,
+      "endFrame": 1793,
+      "startSec": 57.544,
+      "endSec": 59.783
     },
     {
       "id": "beat_24",
-      "scene": "landmark_trap",
-      "speaker": "carter",
-      "text": "No! No way! The contract I signed on camera was completely valid!",
-      "startFrame": 2353,
-      "endFrame": 2446,
-      "startSec": 78.423,
-      "endSec": 81.518
+      "scene": "counter",
+      "speaker": "maya",
+      "text": "Listen! That alarm reaches all the way to Ranger Cole's cabin.",
+      "startFrame": 1798,
+      "endFrame": 1879,
+      "startSec": 59.943,
+      "endSec": 62.646
     },
     {
       "id": "beat_25",
-      "scene": "landmark_trap",
-      "speaker": "leo",
-      "text": "When you forced open the vault, you triggered the landmark emergency legal broadcast.",
-      "startFrame": 2450,
-      "endFrame": 2561,
-      "startSec": 81.678,
-      "endSec": 85.38
+      "scene": "counter",
+      "speaker": "derek",
+      "text": "Hold on, who turned on all the flashing lights? I am leaving!",
+      "startFrame": 1884,
+      "endFrame": 1961,
+      "startSec": 62.806,
+      "endSec": 65.369
     },
     {
       "id": "beat_26",
-      "scene": "fine_penalty",
-      "speaker": "carter",
-      "text": "Wait, why is my phone buzzing with ten thousand angry bank notifications?!",
-      "startFrame": 2566,
-      "endFrame": 2662,
-      "startSec": 85.54,
-      "endSec": 88.743
+      "scene": "climax",
+      "speaker": "cole",
+      "text": "Freeze right there, kid! Drop that orange cord and phone now!",
+      "startFrame": 1966,
+      "endFrame": 2054,
+      "startSec": 65.529,
+      "endSec": 68.458
     },
     {
       "id": "beat_27",
-      "scene": "fine_penalty",
-      "speaker": "ruby",
-      "text": "Carter, your live-stream card just got charged for historic landmark break-in!",
-      "startFrame": 2667,
-      "endFrame": 2767,
-      "startSec": 88.903,
-      "endSec": 92.231
+      "scene": "climax",
+      "speaker": "derek",
+      "text": "Ranger Cole, it was not me! A ghost scared us both!",
+      "startFrame": 2059,
+      "endFrame": 2128,
+      "startSec": 68.618,
+      "endSec": 70.945
     },
     {
       "id": "beat_28",
-      "scene": "fine_penalty",
-      "speaker": "carter",
-      "text": "Fifty thousand dollar penalty?! Dad is going to cancel my trust fund!",
-      "startFrame": 2772,
-      "endFrame": 2863,
-      "startSec": 92.391,
-      "endSec": 95.448
+      "scene": "climax",
+      "speaker": "cole",
+      "text": "Funny, because you are holding the remote to that stolen speaker.",
+      "startFrame": 2133,
+      "endFrame": 2216,
+      "startSec": 71.105,
+      "endSec": 73.864
     },
     {
       "id": "beat_29",
-      "scene": "police_arrival",
-      "speaker": "stone",
-      "text": "Step away from that vault door, Carter! Police Chief Stone is on scene!",
-      "startFrame": 2868,
-      "endFrame": 2969,
-      "startSec": 95.608,
-      "endSec": 98.965
+      "scene": "climax",
+      "speaker": "kai",
+      "text": "I walked back out of the bunker with a calm smile.",
+      "startFrame": 2221,
+      "endFrame": 2280,
+      "startSec": 74.024,
+      "endSec": 75.991
     },
     {
       "id": "beat_30",
-      "scene": "police_arrival",
-      "speaker": "carter",
-      "text": "Officer, you have it wrong! I am the landlord! Leo is trespassing!",
-      "startFrame": 2974,
-      "endFrame": 3059,
-      "startSec": 99.125,
-      "endSec": 101.966
+      "scene": "climax",
+      "speaker": "kai",
+      "text": "Check the camp video screen, sir. It caught the whole prank.",
+      "startFrame": 2285,
+      "endFrame": 2360,
+      "startSec": 76.151,
+      "endSec": 78.652
     },
     {
       "id": "beat_31",
-      "scene": "police_arrival",
-      "speaker": "stone",
-      "text": "The city registry already confirmed it. You attempted to destroy a historic monument.",
-      "startFrame": 3064,
-      "endFrame": 3192,
-      "startSec": 102.126,
-      "endSec": 106.404
+      "scene": "climax",
+      "speaker": "maya",
+      "text": "And three hundred kids just clipped Derek begging on his stream!",
+      "startFrame": 2364,
+      "endFrame": 2436,
+      "startSec": 78.812,
+      "endSec": 81.191
     },
     {
       "id": "beat_32",
-      "scene": "justice_twist",
-      "speaker": "carter",
-      "text": "Please, Leo! Tell the Chief we were just filming a hype video!",
-      "startFrame": 3197,
-      "endFrame": 3274,
-      "startSec": 106.564,
-      "endSec": 109.148
+      "scene": "climax",
+      "speaker": "derek",
+      "text": "Kai, please tell your viewers it was just a joke!",
+      "startFrame": 2441,
+      "endFrame": 2500,
+      "startSec": 81.351,
+      "endSec": 83.341
     },
     {
       "id": "beat_33",
-      "scene": "justice_twist",
-      "speaker": "leo",
-      "text": "You tried to steal a family legacy on camera, Carter. Now face the consequences.",
-      "startFrame": 3279,
-      "endFrame": 3394,
-      "startSec": 109.308,
-      "endSec": 113.127
+      "scene": "climax",
+      "speaker": "cole",
+      "text": "You broke camp curfew and wired a loud horn to park power.",
+      "startFrame": 2505,
+      "endFrame": 2600,
+      "startSec": 83.501,
+      "endSec": 86.674
     },
     {
       "id": "beat_34",
-      "scene": "justice_twist",
-      "speaker": "stone",
-      "text": "You are under arrest for commercial fraud and landmark vandalism, kid. Let us go.",
-      "startFrame": 3399,
-      "endFrame": 3526,
-      "startSec": 113.287,
-      "endSec": 117.517
+      "scene": "climax",
+      "speaker": "cole",
+      "text": "Welcome to thirty days of picking up pine cones, young man.",
+      "startFrame": 2605,
+      "endFrame": 2692,
+      "startSec": 86.834,
+      "endSec": 89.726
     },
     {
       "id": "beat_35",
       "scene": "finale",
-      "speaker": "ruby",
-      "text": "The whole chat is donating to restore the bakery! We hit number one trending!",
-      "startFrame": 3530,
-      "endFrame": 3632,
-      "startSec": 117.677,
-      "endSec": 121.057
+      "speaker": "maya",
+      "text": "Best sleepover ever, Kai. You literally slept in a hidden room.",
+      "startFrame": 2697,
+      "endFrame": 2776,
+      "startSec": 89.886,
+      "endSec": 92.532
     },
     {
       "id": "beat_36",
       "scene": "finale",
-      "speaker": "leo",
-      "text": "Warm cinnamon buns for everyone on the street! The bakery is staying open forever!",
-      "startFrame": 3637,
-      "endFrame": 3749,
-      "startSec": 121.217,
-      "endSec": 124.962
+      "speaker": "kai",
+      "text": "I tossed Derek a tiny flashlight as the sun came up.",
+      "startFrame": 2781,
+      "endFrame": 2855,
+      "startSec": 92.692,
+      "endSec": 95.178
+    },
+    {
+      "id": "beat_37",
+      "scene": "finale",
+      "speaker": "kai",
+      "text": "He wanted me scared. Now he sleeps with the lights on.",
+      "startFrame": 2860,
+      "endFrame": 2933,
+      "startSec": 95.338,
+      "endSec": 97.78
     }
   ],
   "captions": [
     {
-      "text": "Carter bought",
+      "text": "Derek locked",
       "startFrame": 6,
-      "endFrame": 27,
+      "endFrame": 23,
       "highlight": false
     },
     {
-      "text": "my family bakery",
-      "startFrame": 27,
-      "endFrame": 52,
+      "text": "me in",
+      "startFrame": 23,
+      "endFrame": 29,
       "highlight": false
     },
     {
-      "text": "just to",
-      "startFrame": 52,
+      "text": "the woods with",
+      "startFrame": 29,
+      "endFrame": 47,
+      "highlight": false
+    },
+    {
+      "text": "a fake ghost.",
+      "startFrame": 47,
       "endFrame": 63,
       "highlight": false
     },
     {
-      "text": "fire me",
-      "startFrame": 63,
-      "endFrame": 73,
+      "text": "Stay until",
+      "startFrame": 68,
+      "endFrame": 86,
       "highlight": false
     },
     {
-      "text": "on camera.",
-      "startFrame": 73,
-      "endFrame": 89,
+      "text": "sunrise, Kai.",
+      "startFrame": 86,
+      "endFrame": 110,
       "highlight": false
     },
     {
-      "text": "Pack your",
-      "startFrame": 94,
-      "endFrame": 106,
+      "text": "Or beg on",
+      "startFrame": 110,
+      "endFrame": 124,
       "highlight": false
     },
     {
-      "text": "apron, Leo!",
-      "startFrame": 106,
-      "endFrame": 122,
+      "text": "my live video!",
+      "startFrame": 124,
+      "endFrame": 147,
       "highlight": false
     },
     {
-      "text": "My five million",
-      "startFrame": 122,
-      "endFrame": 142,
+      "text": "Three hundred",
+      "startFrame": 152,
+      "endFrame": 169,
       "highlight": false
     },
     {
-      "text": "followers are",
-      "startFrame": 142,
-      "endFrame": 160,
+      "text": "kids from",
+      "startFrame": 169,
+      "endFrame": 181,
       "highlight": false
     },
     {
-      "text": "watching your",
-      "startFrame": 160,
-      "endFrame": 179,
+      "text": "school were",
+      "startFrame": 181,
+      "endFrame": 195,
       "highlight": false
     },
     {
-      "text": "downfall!",
-      "startFrame": 179,
-      "endFrame": 193,
+      "text": "watching his",
+      "startFrame": 195,
+      "endFrame": 211,
       "highlight": false
     },
     {
-      "text": "Sign the",
-      "startFrame": 197,
-      "endFrame": 209,
+      "text": "phone stream.",
+      "startFrame": 211,
+      "endFrame": 228,
       "highlight": false
     },
     {
-      "text": "lease surrender",
-      "startFrame": 209,
-      "endFrame": 231,
-      "highlight": false
-    },
-    {
-      "text": "right now,",
-      "startFrame": 231,
+      "text": "Wait till",
+      "startFrame": 232,
       "endFrame": 246,
       "highlight": false
     },
     {
-      "text": "or my crew",
+      "text": "the campfire",
       "startFrame": 246,
-      "endFrame": 259,
+      "endFrame": 264,
       "highlight": false
     },
     {
-      "text": "tears this",
-      "startFrame": 259,
-      "endFrame": 273,
+      "text": "dies. That",
+      "startFrame": 264,
+      "endFrame": 279,
       "highlight": false
     },
     {
-      "text": "shop down!",
-      "startFrame": 273,
-      "endFrame": 288,
+      "text": "shadow wakes",
+      "startFrame": 279,
+      "endFrame": 297,
       "highlight": false
     },
     {
-      "text": "I crossed",
-      "startFrame": 293,
-      "endFrame": 306,
+      "text": "up hungry.",
+      "startFrame": 297,
+      "endFrame": 312,
       "highlight": false
     },
     {
-      "text": "my arms and",
-      "startFrame": 306,
-      "endFrame": 321,
+      "text": "Derek stole",
+      "startFrame": 317,
+      "endFrame": 331,
       "highlight": false
     },
     {
-      "text": "smiled at",
-      "startFrame": 321,
-      "endFrame": 334,
+      "text": "your trail",
+      "startFrame": 331,
+      "endFrame": 344,
       "highlight": false
     },
     {
-      "text": "Carter's shiny",
-      "startFrame": 334,
-      "endFrame": 356,
+      "text": "key and",
+      "startFrame": 344,
+      "endFrame": 352,
       "highlight": false
     },
     {
-      "text": "gold",
-      "startFrame": 356,
-      "endFrame": 362,
+      "text": "hid it",
+      "startFrame": 352,
+      "endFrame": 359,
       "highlight": false
     },
     {
-      "text": "live-stream",
-      "startFrame": 362,
+      "text": "somewhere",
+      "startFrame": 359,
+      "endFrame": 372,
+      "highlight": false
+    },
+    {
+      "text": "close.",
+      "startFrame": 372,
       "endFrame": 380,
       "highlight": false
     },
     {
-      "text": "phone.",
-      "startFrame": 380,
-      "endFrame": 390,
+      "text": "I smiled",
+      "startFrame": 385,
+      "endFrame": 396,
       "highlight": false
     },
     {
-      "text": "Leo, he",
-      "startFrame": 395,
-      "endFrame": 405,
+      "text": "and checked the",
+      "startFrame": 396,
+      "endFrame": 416,
       "highlight": false
     },
     {
-      "text": "really bought",
-      "startFrame": 405,
-      "endFrame": 424,
+      "text": "bright orange",
+      "startFrame": 416,
+      "endFrame": 434,
       "highlight": false
     },
     {
-      "text": "the deed! His",
-      "startFrame": 424,
-      "endFrame": 441,
+      "text": "cord in",
+      "startFrame": 434,
+      "endFrame": 443,
       "highlight": false
     },
     {
-      "text": "bulldozers are",
-      "startFrame": 441,
-      "endFrame": 461,
+      "text": "the grass.",
+      "startFrame": 443,
+      "endFrame": 457,
       "highlight": false
     },
     {
-      "text": "parked outside!",
+      "text": "Real ghosts",
       "startFrame": 461,
-      "endFrame": 483,
+      "endFrame": 479,
       "highlight": false
     },
     {
-      "text": "Listen to",
-      "startFrame": 488,
+      "text": "do not",
+      "startFrame": 479,
+      "endFrame": 487,
+      "highlight": false
+    },
+    {
+      "text": "plug into",
+      "startFrame": 487,
       "endFrame": 501,
       "highlight": false
     },
     {
-      "text": "your assistant,",
+      "text": "a wall socket,",
       "startFrame": 501,
-      "endFrame": 524,
+      "endFrame": 522,
       "highlight": false
     },
     {
-      "text": "Leo! I",
-      "startFrame": 524,
+      "text": "Derek.",
+      "startFrame": 522,
       "endFrame": 532,
       "highlight": false
     },
     {
-      "text": "own the",
-      "startFrame": 532,
-      "endFrame": 542,
+      "text": "Stop talking",
+      "startFrame": 537,
+      "endFrame": 555,
       "highlight": false
     },
     {
-      "text": "ovens, the",
-      "startFrame": 542,
-      "endFrame": 557,
+      "text": "smart and",
+      "startFrame": 555,
+      "endFrame": 567,
       "highlight": false
     },
     {
-      "text": "dough, and",
-      "startFrame": 557,
-      "endFrame": 572,
+      "text": "look at",
+      "startFrame": 567,
+      "endFrame": 577,
       "highlight": false
     },
     {
-      "text": "the recipes!",
-      "startFrame": 572,
-      "endFrame": 590,
+      "text": "the trees behind",
+      "startFrame": 577,
+      "endFrame": 599,
       "highlight": false
     },
     {
-      "text": "You bought",
-      "startFrame": 595,
-      "endFrame": 606,
+      "text": "you!",
+      "startFrame": 599,
+      "endFrame": 605,
       "highlight": false
     },
     {
-      "text": "the building",
-      "startFrame": 606,
-      "endFrame": 621,
+      "text": "A loud speaker",
+      "startFrame": 610,
+      "endFrame": 629,
       "highlight": false
     },
     {
-      "text": "lease, Carter.",
-      "startFrame": 621,
-      "endFrame": 638,
+      "text": "box started",
+      "startFrame": 629,
+      "endFrame": 646,
       "highlight": false
     },
     {
-      "text": "You never",
-      "startFrame": 638,
-      "endFrame": 648,
+      "text": "blasting creepy",
+      "startFrame": 646,
+      "endFrame": 669,
       "highlight": false
     },
     {
-      "text": "checked the",
-      "startFrame": 648,
-      "endFrame": 661,
+      "text": "screaming",
+      "startFrame": 669,
+      "endFrame": 684,
       "highlight": false
     },
     {
-      "text": "town charter.",
-      "startFrame": 661,
-      "endFrame": 677,
+      "text": "noises.",
+      "startFrame": 684,
+      "endFrame": 695,
       "highlight": false
     },
     {
-      "text": "I do",
-      "startFrame": 682,
-      "endFrame": 687,
+      "text": "A red flashing",
+      "startFrame": 700,
+      "endFrame": 718,
       "highlight": false
     },
     {
-      "text": "not care about",
-      "startFrame": 687,
-      "endFrame": 707,
+      "text": "light blinked",
+      "startFrame": 718,
+      "endFrame": 736,
       "highlight": false
     },
     {
-      "text": "some dusty",
-      "startFrame": 707,
-      "endFrame": 722,
+      "text": "right above",
+      "startFrame": 736,
+      "endFrame": 751,
       "highlight": false
     },
     {
-      "text": "charter! Hand",
-      "startFrame": 722,
-      "endFrame": 742,
+      "text": "the tripod",
+      "startFrame": 751,
+      "endFrame": 765,
       "highlight": false
     },
     {
-      "text": "over the",
-      "startFrame": 742,
-      "endFrame": 754,
+      "text": "speaker.",
+      "startFrame": 765,
+      "endFrame": 777,
       "highlight": false
     },
     {
-      "text": "secret recipe",
-      "startFrame": 754,
-      "endFrame": 774,
+      "text": "Everyone in",
+      "startFrame": 782,
+      "endFrame": 794,
       "highlight": false
     },
     {
-      "text": "safe!",
-      "startFrame": 774,
-      "endFrame": 783,
+      "text": "the chat thought",
+      "startFrame": 794,
+      "endFrame": 812,
       "highlight": false
     },
     {
-      "text": "My family bakery",
-      "startFrame": 788,
-      "endFrame": 811,
+      "text": "I would",
+      "startFrame": 812,
+      "endFrame": 820,
       "highlight": false
     },
     {
-      "text": "empire is",
-      "startFrame": 811,
-      "endFrame": 824,
+      "text": "sprint straight",
+      "startFrame": 820,
+      "endFrame": 837,
       "highlight": false
     },
     {
-      "text": "going to",
-      "startFrame": 824,
-      "endFrame": 835,
+      "text": "home.",
+      "startFrame": 837,
+      "endFrame": 844,
       "highlight": false
     },
     {
-      "text": "sell your",
-      "startFrame": 835,
-      "endFrame": 849,
-      "highlight": false
-    },
-    {
-      "text": "buns across",
+      "text": "Instead, I",
       "startFrame": 849,
-      "endFrame": 865,
+      "endFrame": 862,
       "highlight": false
     },
     {
-      "text": "the globe!",
-      "startFrame": 865,
-      "endFrame": 880,
+      "text": "walked straight",
+      "startFrame": 862,
+      "endFrame": 883,
       "highlight": false
     },
     {
-      "text": "The recipe is",
-      "startFrame": 885,
-      "endFrame": 903,
+      "text": "up to",
+      "startFrame": 883,
+      "endFrame": 890,
       "highlight": false
     },
     {
-      "text": "locked inside",
-      "startFrame": 903,
+      "text": "the heavy iron",
+      "startFrame": 890,
+      "endFrame": 908,
+      "highlight": false
+    },
+    {
+      "text": "trail safe.",
+      "startFrame": 908,
       "endFrame": 923,
       "highlight": false
     },
     {
-      "text": "my",
-      "startFrame": 923,
-      "endFrame": 926,
+      "text": "Hey! Leave",
+      "startFrame": 928,
+      "endFrame": 943,
       "highlight": false
     },
     {
-      "text": "grandfather's",
-      "startFrame": 926,
-      "endFrame": 948,
+      "text": "that ranger",
+      "startFrame": 943,
+      "endFrame": 961,
       "highlight": false
     },
     {
-      "text": "giant vault",
-      "startFrame": 948,
-      "endFrame": 964,
+      "text": "lockbox alone!",
+      "startFrame": 961,
+      "endFrame": 984,
       "highlight": false
     },
     {
-      "text": "oven right",
-      "startFrame": 964,
-      "endFrame": 979,
+      "text": "You cannot",
+      "startFrame": 984,
+      "endFrame": 999,
       "highlight": false
     },
     {
-      "text": "behind you.",
-      "startFrame": 979,
-      "endFrame": 995,
+      "text": "open it!",
+      "startFrame": 999,
+      "endFrame": 1012,
       "highlight": false
     },
     {
-      "text": "Finally! A",
-      "startFrame": 1000,
-      "endFrame": 1015,
+      "text": "I spun",
+      "startFrame": 1016,
+      "endFrame": 1025,
       "highlight": false
     },
     {
-      "text": "secret iron",
-      "startFrame": 1015,
-      "endFrame": 1031,
+      "text": "the brass wheel",
+      "startFrame": 1025,
+      "endFrame": 1046,
       "highlight": false
     },
     {
-      "text": "vault hidden",
-      "startFrame": 1031,
-      "endFrame": 1049,
+      "text": "using the",
+      "startFrame": 1046,
+      "endFrame": 1059,
       "highlight": false
     },
     {
-      "text": "inside an",
-      "startFrame": 1049,
-      "endFrame": 1062,
-      "highlight": false
-    },
-    {
-      "text": "old brick",
-      "startFrame": 1062,
+      "text": "date carved",
+      "startFrame": 1059,
       "endFrame": 1076,
       "highlight": false
     },
     {
-      "text": "oven!",
+      "text": "on Derek's lock.",
       "startFrame": 1076,
-      "endFrame": 1084,
+      "endFrame": 1099,
       "highlight": false
     },
     {
-      "text": "Leo, no!",
-      "startFrame": 1088,
-      "endFrame": 1101,
+      "text": "The heavy iron",
+      "startFrame": 1104,
+      "endFrame": 1123,
       "highlight": false
     },
     {
-      "text": "If Carter",
-      "startFrame": 1101,
-      "endFrame": 1115,
+      "text": "door swung",
+      "startFrame": 1123,
+      "endFrame": 1137,
       "highlight": false
     },
     {
-      "text": "opens that",
-      "startFrame": 1115,
-      "endFrame": 1130,
-      "highlight": false
-    },
-    {
-      "text": "titanium wheel,",
-      "startFrame": 1130,
-      "endFrame": 1155,
-      "highlight": false
-    },
-    {
-      "text": "the secret is",
-      "startFrame": 1155,
-      "endFrame": 1174,
-      "highlight": false
-    },
-    {
-      "text": "gone forever!",
-      "startFrame": 1174,
-      "endFrame": 1195,
-      "highlight": false
-    },
-    {
-      "text": "Go ahead,",
-      "startFrame": 1200,
-      "endFrame": 1213,
-      "highlight": false
-    },
-    {
-      "text": "Carter. Spin",
-      "startFrame": 1213,
-      "endFrame": 1231,
-      "highlight": false
-    },
-    {
-      "text": "the brass vault",
-      "startFrame": 1231,
-      "endFrame": 1252,
-      "highlight": false
-    },
-    {
-      "text": "wheel and",
-      "startFrame": 1252,
-      "endFrame": 1265,
-      "highlight": false
-    },
-    {
-      "text": "claim your",
-      "startFrame": 1265,
-      "endFrame": 1280,
-      "highlight": false
-    },
-    {
-      "text": "prize.",
-      "startFrame": 1280,
-      "endFrame": 1290,
-      "highlight": false
-    },
-    {
-      "text": "Watch closely,",
-      "startFrame": 1294,
-      "endFrame": 1316,
-      "highlight": false
-    },
-    {
-      "text": "stream chat!",
-      "startFrame": 1316,
-      "endFrame": 1334,
-      "highlight": false
-    },
-    {
-      "text": "The legendary",
-      "startFrame": 1334,
-      "endFrame": 1353,
-      "highlight": false
-    },
-    {
-      "text": "billion-dollar",
-      "startFrame": 1353,
-      "endFrame": 1376,
-      "highlight": false
-    },
-    {
-      "text": "pastry secret",
-      "startFrame": 1376,
-      "endFrame": 1396,
-      "highlight": false
-    },
-    {
-      "text": "is mine!",
-      "startFrame": 1396,
-      "endFrame": 1407,
-      "highlight": false
-    },
-    {
-      "text": "Carter grabbed",
-      "startFrame": 1412,
-      "endFrame": 1429,
-      "highlight": false
-    },
-    {
-      "text": "the heavy wheel",
-      "startFrame": 1429,
-      "endFrame": 1446,
-      "highlight": false
-    },
-    {
-      "text": "and cranked the",
-      "startFrame": 1446,
-      "endFrame": 1464,
-      "highlight": false
-    },
-    {
-      "text": "gears with",
-      "startFrame": 1464,
-      "endFrame": 1476,
-      "highlight": false
-    },
-    {
-      "text": "all his",
-      "startFrame": 1476,
-      "endFrame": 1484,
-      "highlight": false
-    },
-    {
-      "text": "strength.",
-      "startFrame": 1484,
-      "endFrame": 1496,
-      "highlight": false
-    },
-    {
-      "text": "The locking pins",
-      "startFrame": 1500,
-      "endFrame": 1522,
-      "highlight": false
-    },
-    {
-      "text": "snapped open",
-      "startFrame": 1522,
-      "endFrame": 1539,
+      "text": "wide open",
+      "startFrame": 1137,
+      "endFrame": 1149,
       "highlight": false
     },
     {
       "text": "with a",
-      "startFrame": 1539,
-      "endFrame": 1547,
+      "startFrame": 1149,
+      "endFrame": 1157,
       "highlight": false
     },
     {
-      "text": "deep mechanical",
-      "startFrame": 1547,
-      "endFrame": 1569,
+      "text": "glowing gold",
+      "startFrame": 1157,
+      "endFrame": 1174,
       "highlight": false
     },
     {
-      "text": "echo through",
-      "startFrame": 1569,
-      "endFrame": 1586,
+      "text": "key!",
+      "startFrame": 1174,
+      "endFrame": 1180,
       "highlight": false
     },
     {
-      "text": "the bakery.",
-      "startFrame": 1586,
-      "endFrame": 1602,
+      "text": "That gold",
+      "startFrame": 1185,
+      "endFrame": 1197,
       "highlight": false
     },
     {
-      "text": "Twin steam",
-      "startFrame": 1607,
-      "endFrame": 1622,
+      "text": "key opened",
+      "startFrame": 1197,
+      "endFrame": 1210,
       "highlight": false
     },
     {
-      "text": "valves hissed",
-      "startFrame": 1622,
-      "endFrame": 1642,
+      "text": "the hidden hatch",
+      "startFrame": 1210,
+      "endFrame": 1230,
       "highlight": false
     },
     {
-      "text": "white clouds",
-      "startFrame": 1642,
-      "endFrame": 1660,
+      "text": "right under",
+      "startFrame": 1230,
+      "endFrame": 1245,
       "highlight": false
     },
     {
-      "text": "as the",
-      "startFrame": 1660,
-      "endFrame": 1668,
-      "highlight": false
-    },
-    {
-      "text": "heavy vault",
-      "startFrame": 1668,
-      "endFrame": 1685,
-      "highlight": false
-    },
-    {
-      "text": "doors swung",
-      "startFrame": 1685,
-      "endFrame": 1702,
-      "highlight": false
-    },
-    {
-      "text": "wide.",
-      "startFrame": 1702,
-      "endFrame": 1710,
-      "highlight": false
-    },
-    {
-      "text": "What is",
-      "startFrame": 1715,
-      "endFrame": 1724,
-      "highlight": false
-    },
-    {
-      "text": "this?! Where",
-      "startFrame": 1724,
-      "endFrame": 1742,
-      "highlight": false
-    },
-    {
-      "text": "is the gold",
-      "startFrame": 1742,
-      "endFrame": 1757,
-      "highlight": false
-    },
-    {
-      "text": "recipe book?!",
-      "startFrame": 1757,
-      "endFrame": 1776,
+      "text": "the roots.",
+      "startFrame": 1245,
+      "endFrame": 1258,
       "highlight": false
     },
     {
       "text": "There is",
-      "startFrame": 1776,
-      "endFrame": 1788,
+      "startFrame": 1263,
+      "endFrame": 1272,
       "highlight": false
     },
     {
-      "text": "only a",
-      "startFrame": 1788,
-      "endFrame": 1796,
+      "text": "a whole secret",
+      "startFrame": 1272,
+      "endFrame": 1288,
       "highlight": false
     },
     {
-      "text": "metal box!",
-      "startFrame": 1796,
-      "endFrame": 1811,
+      "text": "camp bunker",
+      "startFrame": 1288,
+      "endFrame": 1302,
       "highlight": false
     },
     {
-      "text": "Wait! Look",
+      "text": "underneath this",
+      "startFrame": 1302,
+      "endFrame": 1320,
+      "highlight": false
+    },
+    {
+      "text": "clearing!",
+      "startFrame": 1320,
+      "endFrame": 1332,
+      "highlight": false
+    },
+    {
+      "text": "We slipped",
+      "startFrame": 1337,
+      "endFrame": 1351,
+      "highlight": false
+    },
+    {
+      "text": "inside before",
+      "startFrame": 1351,
+      "endFrame": 1368,
+      "highlight": false
+    },
+    {
+      "text": "Derek even",
+      "startFrame": 1368,
+      "endFrame": 1382,
+      "highlight": false
+    },
+    {
+      "text": "zoomed in",
+      "startFrame": 1382,
+      "endFrame": 1394,
+      "highlight": false
+    },
+    {
+      "text": "with his",
+      "startFrame": 1394,
+      "endFrame": 1404,
+      "highlight": false
+    },
+    {
+      "text": "camera.",
+      "startFrame": 1404,
+      "endFrame": 1415,
+      "highlight": false
+    },
+    {
+      "text": "Whoa, there",
+      "startFrame": 1419,
+      "endFrame": 1435,
+      "highlight": false
+    },
+    {
+      "text": "is a giant",
+      "startFrame": 1435,
+      "endFrame": 1447,
+      "highlight": false
+    },
+    {
+      "text": "bed, warm",
+      "startFrame": 1447,
+      "endFrame": 1460,
+      "highlight": false
+    },
+    {
+      "text": "lamps, and",
+      "startFrame": 1460,
+      "endFrame": 1474,
+      "highlight": false
+    },
+    {
+      "text": "free snacks!",
+      "startFrame": 1474,
+      "endFrame": 1491,
+      "highlight": false
+    },
+    {
+      "text": "Even better,",
+      "startFrame": 1496,
+      "endFrame": 1514,
+      "highlight": false
+    },
+    {
+      "text": "there is",
+      "startFrame": 1514,
+      "endFrame": 1526,
+      "highlight": false
+    },
+    {
+      "text": "a camp power",
+      "startFrame": 1526,
+      "endFrame": 1543,
+      "highlight": false
+    },
+    {
+      "text": "box on",
+      "startFrame": 1543,
+      "endFrame": 1552,
+      "highlight": false
+    },
+    {
+      "text": "the desk.",
+      "startFrame": 1552,
+      "endFrame": 1565,
+      "highlight": false
+    },
+    {
+      "text": "While Derek",
+      "startFrame": 1570,
+      "endFrame": 1586,
+      "highlight": false
+    },
+    {
+      "text": "bragged",
+      "startFrame": 1586,
+      "endFrame": 1597,
+      "highlight": false
+    },
+    {
+      "text": "outside, I",
+      "startFrame": 1597,
+      "endFrame": 1611,
+      "highlight": false
+    },
+    {
+      "text": "pulled the",
+      "startFrame": 1611,
+      "endFrame": 1625,
+      "highlight": false
+    },
+    {
+      "text": "big switch",
+      "startFrame": 1625,
+      "endFrame": 1640,
+      "highlight": false
+    },
+    {
+      "text": "down.",
+      "startFrame": 1640,
+      "endFrame": 1647,
+      "highlight": false
+    },
+    {
+      "text": "Wait a",
+      "startFrame": 1652,
+      "endFrame": 1661,
+      "highlight": false
+    },
+    {
+      "text": "second. Why",
+      "startFrame": 1661,
+      "endFrame": 1678,
+      "highlight": false
+    },
+    {
+      "text": "did my",
+      "startFrame": 1678,
+      "endFrame": 1687,
+      "highlight": false
+    },
+    {
+      "text": "ghost speaker",
+      "startFrame": 1687,
+      "endFrame": 1708,
+      "highlight": false
+    },
+    {
+      "text": "just die?",
+      "startFrame": 1708,
+      "endFrame": 1722,
+      "highlight": false
+    },
+    {
+      "text": "Then I",
+      "startFrame": 1726,
+      "endFrame": 1734,
+      "highlight": false
+    },
+    {
+      "text": "flipped on",
+      "startFrame": 1734,
+      "endFrame": 1748,
+      "highlight": false
+    },
+    {
+      "text": "the loud park",
+      "startFrame": 1748,
+      "endFrame": 1765,
+      "highlight": false
+    },
+    {
+      "text": "siren from",
+      "startFrame": 1765,
+      "endFrame": 1779,
+      "highlight": false
+    },
+    {
+      "text": "down here.",
+      "startFrame": 1779,
+      "endFrame": 1793,
+      "highlight": false
+    },
+    {
+      "text": "Listen! That",
+      "startFrame": 1798,
+      "endFrame": 1815,
+      "highlight": false
+    },
+    {
+      "text": "alarm reaches",
       "startFrame": 1815,
-      "endFrame": 1828,
+      "endFrame": 1834,
       "highlight": false
     },
     {
-      "text": "at the giant",
-      "startFrame": 1828,
-      "endFrame": 1842,
+      "text": "all the",
+      "startFrame": 1834,
+      "endFrame": 1844,
       "highlight": false
     },
     {
-      "text": "electronic",
-      "startFrame": 1842,
-      "endFrame": 1856,
+      "text": "way to",
+      "startFrame": 1844,
+      "endFrame": 1851,
       "highlight": false
     },
     {
-      "text": "display",
-      "startFrame": 1856,
-      "endFrame": 1866,
+      "text": "Ranger Cole's",
+      "startFrame": 1851,
+      "endFrame": 1870,
       "highlight": false
     },
     {
-      "text": "lighting up",
-      "startFrame": 1866,
-      "endFrame": 1880,
+      "text": "cabin.",
+      "startFrame": 1870,
+      "endFrame": 1879,
       "highlight": false
     },
     {
-      "text": "inside the",
-      "startFrame": 1880,
-      "endFrame": 1892,
+      "text": "Hold on,",
+      "startFrame": 1884,
+      "endFrame": 1895,
       "highlight": false
     },
     {
-      "text": "vault!",
-      "startFrame": 1892,
-      "endFrame": 1901,
+      "text": "who turned",
+      "startFrame": 1895,
+      "endFrame": 1909,
       "highlight": false
     },
     {
-      "text": "That is",
-      "startFrame": 1905,
-      "endFrame": 1916,
+      "text": "on all the",
+      "startFrame": 1909,
+      "endFrame": 1921,
       "highlight": false
     },
     {
-      "text": "not a recipe",
-      "startFrame": 1916,
-      "endFrame": 1934,
+      "text": "flashing",
+      "startFrame": 1921,
+      "endFrame": 1933,
       "highlight": false
     },
     {
-      "text": "box, Carter.",
-      "startFrame": 1934,
-      "endFrame": 1954,
+      "text": "lights? I",
+      "startFrame": 1933,
+      "endFrame": 1946,
       "highlight": false
     },
     {
-      "text": "That is",
-      "startFrame": 1954,
-      "endFrame": 1965,
+      "text": "am leaving!",
+      "startFrame": 1946,
+      "endFrame": 1961,
       "highlight": false
     },
     {
-      "text": "an automated city",
-      "startFrame": 1965,
-      "endFrame": 1992,
+      "text": "Freeze right",
+      "startFrame": 1966,
+      "endFrame": 1985,
       "highlight": false
     },
     {
-      "text": "deed registry.",
-      "startFrame": 1992,
-      "endFrame": 2015,
+      "text": "there, kid!",
+      "startFrame": 1985,
+      "endFrame": 2002,
       "highlight": false
     },
     {
-      "text": "You are",
-      "startFrame": 2020,
-      "endFrame": 2029,
+      "text": "Drop that",
+      "startFrame": 2002,
+      "endFrame": 2016,
       "highlight": false
     },
     {
-      "text": "lying! I",
-      "startFrame": 2029,
-      "endFrame": 2039,
+      "text": "orange cord",
+      "startFrame": 2016,
+      "endFrame": 2033,
       "highlight": false
     },
     {
-      "text": "paid two",
-      "startFrame": 2039,
-      "endFrame": 2049,
+      "text": "and phone now!",
+      "startFrame": 2033,
+      "endFrame": 2054,
       "highlight": false
     },
     {
-      "text": "million dollars",
-      "startFrame": 2049,
-      "endFrame": 2070,
+      "text": "Ranger Cole,",
+      "startFrame": 2059,
+      "endFrame": 2077,
       "highlight": false
     },
     {
-      "text": "for the full",
-      "startFrame": 2070,
-      "endFrame": 2085,
+      "text": "it was",
+      "startFrame": 2077,
+      "endFrame": 2086,
       "highlight": false
     },
     {
-      "text": "property",
-      "startFrame": 2085,
-      "endFrame": 2097,
+      "text": "not me! A",
+      "startFrame": 2086,
+      "endFrame": 2098,
       "highlight": false
     },
     {
-      "text": "rights!",
-      "startFrame": 2097,
-      "endFrame": 2107,
+      "text": "ghost scared",
+      "startFrame": 2098,
+      "endFrame": 2116,
       "highlight": false
     },
     {
-      "text": "Grandfather",
-      "startFrame": 2112,
-      "endFrame": 2131,
+      "text": "us both!",
+      "startFrame": 2116,
+      "endFrame": 2128,
       "highlight": false
     },
     {
-      "text": "donated this",
-      "startFrame": 2131,
-      "endFrame": 2149,
+      "text": "Funny, because",
+      "startFrame": 2133,
+      "endFrame": 2153,
       "highlight": false
     },
     {
-      "text": "bakery building",
-      "startFrame": 2149,
-      "endFrame": 2173,
+      "text": "you are",
+      "startFrame": 2153,
+      "endFrame": 2162,
       "highlight": false
     },
     {
-      "text": "to the city",
-      "startFrame": 2173,
-      "endFrame": 2188,
+      "text": "holding the",
+      "startFrame": 2162,
+      "endFrame": 2177,
       "highlight": false
     },
     {
-      "text": "historical",
-      "startFrame": 2188,
-      "endFrame": 2205,
+      "text": "remote to",
+      "startFrame": 2177,
+      "endFrame": 2189,
       "highlight": false
     },
     {
-      "text": "trust forty",
-      "startFrame": 2205,
-      "endFrame": 2222,
+      "text": "that stolen",
+      "startFrame": 2189,
+      "endFrame": 2204,
       "highlight": false
     },
     {
-      "text": "years ago.",
-      "startFrame": 2222,
-      "endFrame": 2237,
+      "text": "speaker.",
+      "startFrame": 2204,
+      "endFrame": 2216,
       "highlight": false
     },
     {
-      "text": "Your private",
-      "startFrame": 2242,
-      "endFrame": 2260,
+      "text": "I walked",
+      "startFrame": 2221,
+      "endFrame": 2231,
       "highlight": false
     },
     {
-      "text": "landlord had",
-      "startFrame": 2260,
-      "endFrame": 2278,
+      "text": "back out",
+      "startFrame": 2231,
+      "endFrame": 2241,
       "highlight": false
     },
     {
-      "text": "no legal",
-      "startFrame": 2278,
-      "endFrame": 2289,
+      "text": "of the bunker",
+      "startFrame": 2241,
+      "endFrame": 2258,
       "highlight": false
     },
     {
-      "text": "right to",
-      "startFrame": 2289,
-      "endFrame": 2301,
+      "text": "with a",
+      "startFrame": 2258,
+      "endFrame": 2265,
       "highlight": false
     },
     {
-      "text": "sell a",
-      "startFrame": 2301,
-      "endFrame": 2309,
+      "text": "calm smile.",
+      "startFrame": 2265,
+      "endFrame": 2280,
       "highlight": false
     },
     {
-      "text": "public",
-      "startFrame": 2309,
-      "endFrame": 2319,
+      "text": "Check the",
+      "startFrame": 2285,
+      "endFrame": 2297,
       "highlight": false
     },
     {
-      "text": "protected",
-      "startFrame": 2319,
-      "endFrame": 2333,
+      "text": "camp video",
+      "startFrame": 2297,
+      "endFrame": 2310,
       "highlight": false
     },
     {
-      "text": "landmark.",
-      "startFrame": 2333,
-      "endFrame": 2348,
+      "text": "screen, sir.",
+      "startFrame": 2310,
+      "endFrame": 2327,
       "highlight": false
     },
     {
-      "text": "No! No",
-      "startFrame": 2353,
-      "endFrame": 2361,
+      "text": "It caught",
+      "startFrame": 2327,
+      "endFrame": 2339,
       "highlight": false
     },
     {
-      "text": "way! The",
-      "startFrame": 2361,
-      "endFrame": 2373,
+      "text": "the whole prank.",
+      "startFrame": 2339,
+      "endFrame": 2360,
       "highlight": false
     },
     {
-      "text": "contract I",
-      "startFrame": 2373,
-      "endFrame": 2389,
+      "text": "And three hundred",
+      "startFrame": 2364,
+      "endFrame": 2384,
       "highlight": false
     },
     {
-      "text": "signed on",
-      "startFrame": 2389,
-      "endFrame": 2403,
+      "text": "kids just",
+      "startFrame": 2384,
+      "endFrame": 2395,
       "highlight": false
     },
     {
-      "text": "camera was",
-      "startFrame": 2403,
-      "endFrame": 2418,
+      "text": "clipped Derek",
+      "startFrame": 2395,
+      "endFrame": 2411,
       "highlight": false
     },
     {
-      "text": "completely",
-      "startFrame": 2418,
-      "endFrame": 2435,
+      "text": "begging on",
+      "startFrame": 2411,
+      "endFrame": 2423,
       "highlight": false
     },
     {
-      "text": "valid!",
-      "startFrame": 2435,
-      "endFrame": 2446,
+      "text": "his stream!",
+      "startFrame": 2423,
+      "endFrame": 2436,
       "highlight": false
     },
     {
-      "text": "When you",
-      "startFrame": 2450,
-      "endFrame": 2461,
+      "text": "Kai, please",
+      "startFrame": 2441,
+      "endFrame": 2455,
       "highlight": false
     },
     {
-      "text": "forced open",
-      "startFrame": 2461,
-      "endFrame": 2476,
+      "text": "tell your",
+      "startFrame": 2455,
+      "endFrame": 2467,
       "highlight": false
     },
     {
-      "text": "the vault, you",
-      "startFrame": 2476,
-      "endFrame": 2494,
+      "text": "viewers it",
+      "startFrame": 2467,
+      "endFrame": 2481,
       "highlight": false
     },
     {
-      "text": "triggered the",
-      "startFrame": 2494,
-      "endFrame": 2513,
+      "text": "was just a",
+      "startFrame": 2481,
+      "endFrame": 2493,
       "highlight": false
     },
     {
-      "text": "landmark",
-      "startFrame": 2513,
-      "endFrame": 2525,
+      "text": "joke!",
+      "startFrame": 2493,
+      "endFrame": 2500,
       "highlight": false
     },
     {
-      "text": "emergency legal",
-      "startFrame": 2525,
-      "endFrame": 2546,
+      "text": "You broke",
+      "startFrame": 2505,
+      "endFrame": 2521,
       "highlight": false
     },
     {
-      "text": "broadcast.",
-      "startFrame": 2546,
-      "endFrame": 2561,
+      "text": "camp curfew",
+      "startFrame": 2521,
+      "endFrame": 2541,
       "highlight": false
     },
     {
-      "text": "Wait, why",
-      "startFrame": 2566,
-      "endFrame": 2578,
+      "text": "and wired a",
+      "startFrame": 2541,
+      "endFrame": 2560,
       "highlight": false
     },
     {
-      "text": "is my phone",
-      "startFrame": 2578,
-      "endFrame": 2592,
+      "text": "loud horn",
+      "startFrame": 2560,
+      "endFrame": 2576,
       "highlight": false
     },
     {
-      "text": "buzzing with",
-      "startFrame": 2592,
-      "endFrame": 2609,
+      "text": "to park power.",
+      "startFrame": 2576,
+      "endFrame": 2600,
       "highlight": false
     },
     {
-      "text": "ten thousand",
-      "startFrame": 2609,
-      "endFrame": 2626,
+      "text": "Welcome to",
+      "startFrame": 2605,
+      "endFrame": 2621,
       "highlight": false
     },
     {
-      "text": "angry bank",
-      "startFrame": 2626,
+      "text": "thirty days",
+      "startFrame": 2621,
       "endFrame": 2639,
       "highlight": false
     },
     {
-      "text": "notifications?!",
+      "text": "of picking up",
       "startFrame": 2639,
-      "endFrame": 2662,
+      "endFrame": 2658,
       "highlight": false
     },
     {
-      "text": "Carter, your",
-      "startFrame": 2667,
-      "endFrame": 2683,
+      "text": "pine cones,",
+      "startFrame": 2658,
+      "endFrame": 2676,
       "highlight": false
     },
     {
-      "text": "live-stream",
-      "startFrame": 2683,
-      "endFrame": 2699,
+      "text": "young man.",
+      "startFrame": 2676,
+      "endFrame": 2692,
       "highlight": false
     },
     {
-      "text": "card just",
-      "startFrame": 2699,
-      "endFrame": 2711,
+      "text": "Best sleepover",
+      "startFrame": 2697,
+      "endFrame": 2716,
       "highlight": false
     },
     {
-      "text": "got charged",
-      "startFrame": 2711,
-      "endFrame": 2726,
+      "text": "ever, Kai.",
+      "startFrame": 2716,
+      "endFrame": 2730,
       "highlight": false
     },
     {
-      "text": "for historic",
-      "startFrame": 2726,
-      "endFrame": 2742,
+      "text": "You literally",
+      "startFrame": 2730,
+      "endFrame": 2748,
       "highlight": false
     },
     {
-      "text": "landmark",
-      "startFrame": 2742,
-      "endFrame": 2754,
+      "text": "slept in",
+      "startFrame": 2748,
+      "endFrame": 2758,
       "highlight": false
     },
     {
-      "text": "break-in!",
-      "startFrame": 2754,
-      "endFrame": 2767,
+      "text": "a hidden room.",
+      "startFrame": 2758,
+      "endFrame": 2776,
       "highlight": false
     },
     {
-      "text": "Fifty thousand",
-      "startFrame": 2772,
-      "endFrame": 2792,
+      "text": "I tossed",
+      "startFrame": 2781,
+      "endFrame": 2793,
       "highlight": false
     },
     {
-      "text": "dollar",
-      "startFrame": 2792,
-      "endFrame": 2802,
+      "text": "Derek a",
+      "startFrame": 2793,
+      "endFrame": 2804,
       "highlight": false
     },
     {
-      "text": "penalty?! Dad",
-      "startFrame": 2802,
-      "endFrame": 2821,
+      "text": "tiny flashlight",
+      "startFrame": 2804,
+      "endFrame": 2829,
       "highlight": false
     },
     {
-      "text": "is going to",
-      "startFrame": 2821,
-      "endFrame": 2835,
+      "text": "as the",
+      "startFrame": 2829,
+      "endFrame": 2838,
       "highlight": false
     },
     {
-      "text": "cancel my",
-      "startFrame": 2835,
-      "endFrame": 2848,
+      "text": "sun came",
+      "startFrame": 2838,
+      "endFrame": 2850,
       "highlight": false
     },
     {
-      "text": "trust fund!",
-      "startFrame": 2848,
-      "endFrame": 2863,
+      "text": "up.",
+      "startFrame": 2850,
+      "endFrame": 2855,
       "highlight": false
     },
     {
-      "text": "Step away",
-      "startFrame": 2868,
-      "endFrame": 2882,
+      "text": "He wanted",
+      "startFrame": 2860,
+      "endFrame": 2873,
       "highlight": false
     },
     {
-      "text": "from that",
-      "startFrame": 2882,
-      "endFrame": 2896,
+      "text": "me scared.",
+      "startFrame": 2873,
+      "endFrame": 2888,
       "highlight": false
     },
     {
-      "text": "vault door,",
-      "startFrame": 2896,
+      "text": "Now he",
+      "startFrame": 2888,
+      "endFrame": 2897,
+      "highlight": false
+    },
+    {
+      "text": "sleeps with",
+      "startFrame": 2897,
       "endFrame": 2913,
       "highlight": false
     },
     {
-      "text": "Carter! Police",
+      "text": "the lights on.",
       "startFrame": 2913,
-      "endFrame": 2935,
-      "highlight": false
-    },
-    {
-      "text": "Chief Stone",
-      "startFrame": 2935,
-      "endFrame": 2952,
-      "highlight": false
-    },
-    {
-      "text": "is on scene!",
-      "startFrame": 2952,
-      "endFrame": 2969,
-      "highlight": false
-    },
-    {
-      "text": "Officer, you",
-      "startFrame": 2974,
-      "endFrame": 2991,
-      "highlight": false
-    },
-    {
-      "text": "have it",
-      "startFrame": 2991,
-      "endFrame": 3000,
-      "highlight": false
-    },
-    {
-      "text": "wrong! I",
-      "startFrame": 3000,
-      "endFrame": 3011,
-      "highlight": false
-    },
-    {
-      "text": "am the",
-      "startFrame": 3011,
-      "endFrame": 3019,
-      "highlight": false
-    },
-    {
-      "text": "landlord! Leo",
-      "startFrame": 3019,
-      "endFrame": 3037,
-      "highlight": false
-    },
-    {
-      "text": "is trespassing!",
-      "startFrame": 3037,
-      "endFrame": 3059,
-      "highlight": false
-    },
-    {
-      "text": "The city registry",
-      "startFrame": 3064,
-      "endFrame": 3090,
-      "highlight": false
-    },
-    {
-      "text": "already",
-      "startFrame": 3090,
-      "endFrame": 3102,
-      "highlight": false
-    },
-    {
-      "text": "confirmed it.",
-      "startFrame": 3102,
-      "endFrame": 3124,
-      "highlight": false
-    },
-    {
-      "text": "You attempted",
-      "startFrame": 3124,
-      "endFrame": 3145,
-      "highlight": false
-    },
-    {
-      "text": "to destroy a",
-      "startFrame": 3145,
-      "endFrame": 3162,
-      "highlight": false
-    },
-    {
-      "text": "historic",
-      "startFrame": 3162,
-      "endFrame": 3176,
-      "highlight": false
-    },
-    {
-      "text": "monument.",
-      "startFrame": 3176,
-      "endFrame": 3192,
-      "highlight": false
-    },
-    {
-      "text": "Please, Leo!",
-      "startFrame": 3197,
-      "endFrame": 3214,
-      "highlight": false
-    },
-    {
-      "text": "Tell the",
-      "startFrame": 3214,
-      "endFrame": 3224,
-      "highlight": false
-    },
-    {
-      "text": "Chief we",
-      "startFrame": 3224,
-      "endFrame": 3235,
-      "highlight": false
-    },
-    {
-      "text": "were just filming",
-      "startFrame": 3235,
-      "endFrame": 3258,
-      "highlight": false
-    },
-    {
-      "text": "a hype video!",
-      "startFrame": 3258,
-      "endFrame": 3274,
-      "highlight": false
-    },
-    {
-      "text": "You tried",
-      "startFrame": 3279,
-      "endFrame": 3293,
-      "highlight": false
-    },
-    {
-      "text": "to steal a",
-      "startFrame": 3293,
-      "endFrame": 3307,
-      "highlight": false
-    },
-    {
-      "text": "family legacy",
-      "startFrame": 3307,
-      "endFrame": 3327,
-      "highlight": false
-    },
-    {
-      "text": "on camera,",
-      "startFrame": 3327,
-      "endFrame": 3343,
-      "highlight": false
-    },
-    {
-      "text": "Carter. Now",
-      "startFrame": 3343,
-      "endFrame": 3360,
-      "highlight": false
-    },
-    {
-      "text": "face the",
-      "startFrame": 3360,
-      "endFrame": 3372,
-      "highlight": false
-    },
-    {
-      "text": "consequences.",
-      "startFrame": 3372,
-      "endFrame": 3394,
-      "highlight": false
-    },
-    {
-      "text": "You are",
-      "startFrame": 3399,
-      "endFrame": 3410,
-      "highlight": false
-    },
-    {
-      "text": "under arrest",
-      "startFrame": 3410,
-      "endFrame": 3430,
-      "highlight": false
-    },
-    {
-      "text": "for commercial",
-      "startFrame": 3430,
-      "endFrame": 3455,
-      "highlight": false
-    },
-    {
-      "text": "fraud and",
-      "startFrame": 3455,
-      "endFrame": 3470,
-      "highlight": false
-    },
-    {
-      "text": "landmark",
-      "startFrame": 3470,
-      "endFrame": 3484,
-      "highlight": false
-    },
-    {
-      "text": "vandalism, kid.",
-      "startFrame": 3484,
-      "endFrame": 3511,
-      "highlight": false
-    },
-    {
-      "text": "Let us",
-      "startFrame": 3511,
-      "endFrame": 3520,
-      "highlight": false
-    },
-    {
-      "text": "go.",
-      "startFrame": 3520,
-      "endFrame": 3526,
-      "highlight": false
-    },
-    {
-      "text": "The whole chat",
-      "startFrame": 3530,
-      "endFrame": 3549,
-      "highlight": false
-    },
-    {
-      "text": "is donating to",
-      "startFrame": 3549,
-      "endFrame": 3568,
-      "highlight": false
-    },
-    {
-      "text": "restore the",
-      "startFrame": 3568,
-      "endFrame": 3584,
-      "highlight": false
-    },
-    {
-      "text": "bakery! We",
-      "startFrame": 3584,
-      "endFrame": 3598,
-      "highlight": false
-    },
-    {
-      "text": "hit number",
-      "startFrame": 3598,
-      "endFrame": 3613,
-      "highlight": false
-    },
-    {
-      "text": "one trending!",
-      "startFrame": 3613,
-      "endFrame": 3632,
-      "highlight": false
-    },
-    {
-      "text": "Warm cinnamon",
-      "startFrame": 3637,
-      "endFrame": 3656,
-      "highlight": false
-    },
-    {
-      "text": "buns for",
-      "startFrame": 3656,
-      "endFrame": 3667,
-      "highlight": false
-    },
-    {
-      "text": "everyone on",
-      "startFrame": 3667,
-      "endFrame": 3684,
-      "highlight": false
-    },
-    {
-      "text": "the street! The",
-      "startFrame": 3684,
-      "endFrame": 3705,
-      "highlight": false
-    },
-    {
-      "text": "bakery is",
-      "startFrame": 3705,
-      "endFrame": 3718,
-      "highlight": false
-    },
-    {
-      "text": "staying open",
-      "startFrame": 3718,
-      "endFrame": 3736,
-      "highlight": false
-    },
-    {
-      "text": "forever!",
-      "startFrame": 3736,
-      "endFrame": 3749,
+      "endFrame": 2933,
       "highlight": false
     }
   ]
