@@ -96,19 +96,27 @@
       "id": "beat_13",
       "scene": "escalation",
       "speaker": "chloe",
+      "text": "That post was chipped last summer! Everyone here knows it!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.13
+    },
+    {
+      "id": "beat_14",
+      "scene": "escalation",
+      "speaker": "chloe",
       "text": "Someone else probably bumped that post last week! Prove it!",
       "sfx": "warn_beep",
       "pitchBoost": 1.12
     },
     {
-      "id": "beat_14",
+      "id": "beat_15",
       "scene": "discovery",
       "speaker": "leo",
       "text": "I smiled and tapped the red blinking camera on top of the gate.",
       "sfx": "chime"
     },
     {
-      "id": "beat_15",
+      "id": "beat_16",
       "scene": "discovery",
       "speaker": "nina",
       "text": "That new lot camera records every car entering before first bell!",
@@ -116,7 +124,7 @@
       "pitchBoost": 1.08
     },
     {
-      "id": "beat_16",
+      "id": "beat_17",
       "scene": "discovery",
       "speaker": "chloe",
       "text": "Wait, no! That little camera never even works in the morning!",
@@ -124,14 +132,14 @@
       "pitchBoost": 1.13
     },
     {
-      "id": "beat_17",
+      "id": "beat_18",
       "scene": "discovery",
       "speaker": "leo",
       "text": "The little red light has been blinking at us this whole time.",
       "sfx": "pop"
     },
     {
-      "id": "beat_18",
+      "id": "beat_19",
       "scene": "confrontation",
       "speaker": "harper",
       "text": "WHO SCRATCHED MY GOLD SPORTS CAR BEFORE SCHOOL EVEN STARTED?",
@@ -139,7 +147,7 @@
       "pitchBoost": 0.92
     },
     {
-      "id": "beat_19",
+      "id": "beat_20",
       "scene": "confrontation",
       "speaker": "chloe",
       "text": "Dad, it was Leo! He rammed his red bike straight into the hood!",
@@ -147,7 +155,7 @@
       "pitchBoost": 1.14
     },
     {
-      "id": "beat_20",
+      "id": "beat_21",
       "scene": "confrontation",
       "speaker": "harper",
       "text": "You better have a good excuse, kid. This bumper costs a fortune.",
@@ -155,21 +163,29 @@
       "pitchBoost": 0.93
     },
     {
-      "id": "beat_21",
+      "id": "beat_22",
       "scene": "confrontation",
       "speaker": "leo",
       "text": "No excuses needed, Mr. Harper. Just two minutes of video.",
       "sfx": "chime"
     },
     {
-      "id": "beat_22",
+      "id": "beat_23",
+      "scene": "confrontation",
+      "speaker": "harper",
+      "text": "Two minutes. If this proves nothing, you are paying the full bill.",
+      "sfx": "tick",
+      "pitchBoost": 0.92
+    },
+    {
+      "id": "beat_24",
       "scene": "confrontation",
       "speaker": "leo",
       "text": "Nina unlocked the gate box and plugged in the big replay screen.",
       "sfx": "scan"
     },
     {
-      "id": "beat_23",
+      "id": "beat_25",
       "scene": "reveal",
       "speaker": "nina",
       "text": "Playing back seven forty-two this morning, right in front of you.",
@@ -177,14 +193,14 @@
       "pitchBoost": 1.07
     },
     {
-      "id": "beat_24",
+      "id": "beat_26",
       "scene": "reveal",
       "speaker": "leo",
       "text": "Every kid leaned in close as the green screen lit up bright.",
       "sfx": "chime"
     },
     {
-      "id": "beat_25",
+      "id": "beat_27",
       "scene": "reveal",
       "speaker": "harper",
       "text": "Wait a minute. That is not a bike coming through the gate.",
@@ -192,14 +208,14 @@
       "pitchBoost": 0.94
     },
     {
-      "id": "beat_26",
+      "id": "beat_28",
       "scene": "reveal",
       "speaker": "leo",
       "text": "On screen, Chloe drove in way too fast while checking her mirror.",
       "sfx": "tick"
     },
     {
-      "id": "beat_27",
+      "id": "beat_29",
       "scene": "reveal",
       "speaker": "chloe",
       "text": "Okay, pause it! Turn that stupid screen off right this second!",
@@ -207,14 +223,21 @@
       "pitchBoost": 1.15
     },
     {
-      "id": "beat_28",
+      "id": "beat_30",
       "scene": "reveal",
       "speaker": "leo",
       "text": "Then boom. The gold bumper smacked right into that yellow post.",
       "sfx": "boom"
     },
     {
-      "id": "beat_29",
+      "id": "beat_31",
+      "scene": "reveal",
+      "speaker": "leo",
+      "text": "Look at the front wheels. Turned straight into the yellow post.",
+      "sfx": "scan"
+    },
+    {
+      "id": "beat_32",
       "scene": "twist",
       "speaker": "harper",
       "text": "Chloe, you backed into the pole and blamed an innocent kid?",
@@ -222,14 +245,14 @@
       "pitchBoost": 0.91
     },
     {
-      "id": "beat_30",
+      "id": "beat_33",
       "scene": "twist",
       "speaker": "leo",
       "text": "Even better, sir. Check the timestamp after she got out.",
       "sfx": "chime"
     },
     {
-      "id": "beat_31",
+      "id": "beat_34",
       "scene": "twist",
       "speaker": "nina",
       "text": "She shoved a spare red bike helmet under the wheel on purpose!",
@@ -237,7 +260,7 @@
       "pitchBoost": 1.09
     },
     {
-      "id": "beat_32",
+      "id": "beat_35",
       "scene": "twist",
       "speaker": "chloe",
       "text": "Dad, I only did it because I knew you would take my keys!",
@@ -245,7 +268,7 @@
       "pitchBoost": 1.11
     },
     {
-      "id": "beat_33",
+      "id": "beat_36",
       "scene": "finale",
       "speaker": "harper",
       "text": "Hand me the keys, Chloe. You are riding the bus all semester.",
@@ -253,7 +276,7 @@
       "pitchBoost": 0.92
     },
     {
-      "id": "beat_34",
+      "id": "beat_37",
       "scene": "finale",
       "speaker": "harper",
       "text": "And Leo, thanks for fixing my daughter's bad story so fast.",
@@ -261,14 +284,22 @@
       "pitchBoost": 0.94
     },
     {
-      "id": "beat_35",
+      "id": "beat_38",
+      "scene": "finale",
+      "speaker": "harper",
+      "text": "I am buying your whole bike club brand new tools this Friday.",
+      "sfx": "chime",
+      "pitchBoost": 0.95
+    },
+    {
+      "id": "beat_39",
       "scene": "finale",
       "speaker": "leo",
       "text": "Next time, Chloe, try parking far away from the blinking camera.",
       "sfx": "finale_swell"
     },
     {
-      "id": "beat_36",
+      "id": "beat_40",
       "scene": "finale",
       "speaker": "nina",
       "text": "The whole parking lot cheered as Chloe stomped straight to the bus.",
