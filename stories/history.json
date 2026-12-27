@@ -311,5 +311,25 @@
       "human"
     ],
     "title": "Derek Locked Me In The Woods With A Fake Ghost"
+  },
+  {
+    "timestamp": "2026-12-27T14:20:00.000Z",
+    "genre": "school_mystery",
+    "startLocation": "SchoolExterior_Day",
+    "locationsUsed": [
+      "SchoolExterior_Day",
+      "SchoolExterior_GoldenHour",
+      "MansionNeighborhood_Sunset"
+    ],
+    "presetsUsed": [
+      "Hero_GoldEye_Prodigy",
+      "Hero_Crimson_Rival",
+      "Diner_Server_Ruby",
+      "CEO_Sterling"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Chloe Blamed Me For Smashing Her Dad's Gold Sports Car"
   }
 ]

@@ -1,332 +1,279 @@
 {
-  "title": "Derek Locked Me In The Woods With A Fake Ghost",
-  "genre": "teen_prank_mystery",
+  "title": "Chloe Blamed Me For Smashing Her Dad's Gold Sports Car",
+  "genre": "school_mystery",
   "durationPreset": "epic_120s",
   "beats": [
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "kai",
-      "text": "Derek locked me in the woods with a fake ghost.",
+      "speaker": "leo",
+      "text": "Chloe blamed me for smashing her dad's gold sports car.",
       "sfx": "boom"
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "derek",
-      "text": "Stay until sunrise, Kai. Or beg on my live video!",
+      "speaker": "chloe",
+      "text": "Everyone look! Leo slammed my front bumper right by the gate!",
       "sfx": "pop",
-      "pitchBoost": 1.03
+      "pitchBoost": 1.12
     },
     {
       "id": "beat_3",
       "scene": "setup",
-      "speaker": "kai",
-      "text": "Three hundred kids from school were watching his phone stream.",
+      "speaker": "leo",
+      "text": "A whole crowd of students pulled out their phones and stared.",
       "sfx": "tick"
     },
     {
       "id": "beat_4",
       "scene": "setup",
-      "speaker": "derek",
-      "text": "Wait till the campfire dies. That shadow wakes up hungry.",
+      "speaker": "chloe",
+      "text": "Pay for the paint job right now, or you are off the team!",
       "sfx": "warn_beep",
-      "pitchBoost": 1.02
+      "pitchBoost": 1.13
     },
     {
       "id": "beat_5",
       "scene": "setup",
-      "speaker": "maya",
-      "text": "Derek stole your trail key and hid it somewhere close.",
+      "speaker": "nina",
+      "text": "Hold on, Chloe. Leo's backpack was locked inside since seven.",
       "sfx": "soft_drop",
       "pitchBoost": 1.08
     },
     {
       "id": "beat_6",
       "scene": "setup",
-      "speaker": "kai",
-      "text": "I smiled and checked the bright orange cord in the grass.",
+      "speaker": "leo",
+      "text": "I stayed calm and walked slowly around the shiny gold hood.",
       "sfx": "chime"
     },
     {
       "id": "beat_7",
-      "scene": "escalation",
-      "speaker": "kai",
-      "text": "Real ghosts do not plug into a wall socket, Derek.",
+      "scene": "setup",
+      "speaker": "leo",
+      "text": "Funny thing, Chloe. This scratch does not point toward my bike.",
       "sfx": "pop"
     },
     {
       "id": "beat_8",
       "scene": "escalation",
-      "speaker": "derek",
-      "text": "Stop talking smart and look at the trees behind you!",
+      "speaker": "chloe",
+      "text": "Stop making stuff up! My dad will be here in two minutes!",
       "sfx": "alarm",
-      "pitchBoost": 1.01
+      "pitchBoost": 1.14
     },
     {
       "id": "beat_9",
       "scene": "escalation",
-      "speaker": "kai",
-      "text": "A loud speaker box started blasting creepy screaming noises.",
-      "sfx": "boom"
+      "speaker": "leo",
+      "text": "A deep black dent ran right down the passenger side bumper.",
+      "sfx": "thud"
     },
     {
       "id": "beat_10",
       "scene": "escalation",
-      "speaker": "maya",
-      "text": "A red flashing light blinked right above the tripod speaker.",
-      "sfx": "warn_beep",
+      "speaker": "nina",
+      "text": "Wait a second. Is that bright yellow paint on the cracked fender?",
+      "sfx": "chime",
       "pitchBoost": 1.08
     },
     {
+      "id": "beat_11",
       "scene": "escalation",
-      "speaker": "derek",
-      "text": "Five hundred viewers! Say goodbye to your cool reputation, Kai!",
-      "sfx": "pop",
-      "pitchBoost": 1.03,
-      "id": "beat_11"
+      "speaker": "leo",
+      "text": "I pointed straight at the tall striped parking gate pole.",
+      "sfx": "scan"
     },
     {
+      "id": "beat_12",
       "scene": "escalation",
-      "speaker": "maya",
-      "text": "Funny, Derek. Your hands are shaking harder than the camera.",
-      "sfx": "chime",
-      "pitchBoost": 1.08,
-      "id": "beat_12"
+      "speaker": "leo",
+      "text": "The yellow cement post at the bottom had fresh gold paint.",
+      "sfx": "pop"
     },
     {
       "id": "beat_13",
       "scene": "escalation",
-      "speaker": "kai",
-      "text": "Everyone in the chat thought I would sprint straight home.",
-      "sfx": "tick"
+      "speaker": "chloe",
+      "text": "Someone else probably bumped that post last week! Prove it!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.12
     },
     {
       "id": "beat_14",
       "scene": "discovery",
-      "speaker": "kai",
-      "text": "Instead, I walked straight up to the heavy iron trail safe.",
-      "sfx": "thud"
+      "speaker": "leo",
+      "text": "I smiled and tapped the red blinking camera on top of the gate.",
+      "sfx": "chime"
     },
     {
       "id": "beat_15",
       "scene": "discovery",
-      "speaker": "derek",
-      "text": "Hey! Leave that ranger lockbox alone! You cannot open it!",
+      "speaker": "nina",
+      "text": "That new lot camera records every car entering before first bell!",
       "sfx": "pop",
-      "pitchBoost": 1.02
+      "pitchBoost": 1.08
     },
     {
       "id": "beat_16",
       "scene": "discovery",
-      "speaker": "kai",
-      "text": "I spun the brass wheel using the date carved on Derek's lock.",
-      "sfx": "chime"
+      "speaker": "chloe",
+      "text": "Wait, no! That little camera never even works in the morning!",
+      "sfx": "tick",
+      "pitchBoost": 1.13
     },
     {
       "id": "beat_17",
       "scene": "discovery",
-      "speaker": "maya",
-      "text": "The heavy iron door swung wide open with a glowing gold key!",
-      "sfx": "finale_swell",
-      "pitchBoost": 1.08
-    },
-    {
-      "id": "beat_18",
-      "scene": "discovery",
-      "speaker": "kai",
-      "text": "That gold key opened the hidden hatch right under the roots.",
+      "speaker": "leo",
+      "text": "The little red light has been blinking at us this whole time.",
       "sfx": "pop"
     },
     {
+      "id": "beat_18",
+      "scene": "confrontation",
+      "speaker": "harper",
+      "text": "WHO SCRATCHED MY GOLD SPORTS CAR BEFORE SCHOOL EVEN STARTED?",
+      "sfx": "boom",
+      "pitchBoost": 0.92
+    },
+    {
       "id": "beat_19",
-      "scene": "discovery",
-      "speaker": "maya",
-      "text": "There is a whole secret camp bunker underneath this clearing!",
-      "sfx": "chime",
-      "pitchBoost": 1.08
+      "scene": "confrontation",
+      "speaker": "chloe",
+      "text": "Dad, it was Leo! He rammed his red bike straight into the hood!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.14
     },
     {
       "id": "beat_20",
-      "scene": "twist",
-      "speaker": "kai",
-      "text": "We slipped inside before Derek even zoomed in with his camera.",
-      "sfx": "soft_drop"
+      "scene": "confrontation",
+      "speaker": "harper",
+      "text": "You better have a good excuse, kid. This bumper costs a fortune.",
+      "sfx": "thud",
+      "pitchBoost": 0.93
     },
     {
       "id": "beat_21",
-      "scene": "twist",
-      "speaker": "maya",
-      "text": "Whoa, there is a giant bed, warm lamps, and free snacks!",
-      "sfx": "chime",
-      "pitchBoost": 1.09
+      "scene": "confrontation",
+      "speaker": "leo",
+      "text": "No excuses needed, Mr. Harper. Just two minutes of video.",
+      "sfx": "chime"
     },
     {
-      "scene": "twist",
-      "speaker": "kai",
-      "text": "I grabbed a cold soda and pulled up the live monitor.",
-      "sfx": "pop",
-      "id": "beat_22"
-    },
-    {
-      "scene": "twist",
-      "speaker": "maya",
-      "text": "Look! He is literally talking to an empty campfire right now!",
-      "sfx": "chime",
-      "pitchBoost": 1.09,
-      "id": "beat_23"
-    },
-    {
-      "id": "beat_24",
-      "scene": "twist",
-      "speaker": "kai",
-      "text": "Even better, there is a camp power box on the desk.",
+      "id": "beat_22",
+      "scene": "confrontation",
+      "speaker": "leo",
+      "text": "Nina unlocked the gate box and plugged in the big replay screen.",
       "sfx": "scan"
     },
     {
+      "id": "beat_23",
+      "scene": "reveal",
+      "speaker": "nina",
+      "text": "Playing back seven forty-two this morning, right in front of you.",
+      "sfx": "pop",
+      "pitchBoost": 1.07
+    },
+    {
+      "id": "beat_24",
+      "scene": "reveal",
+      "speaker": "leo",
+      "text": "Every kid leaned in close as the green screen lit up bright.",
+      "sfx": "chime"
+    },
+    {
       "id": "beat_25",
-      "scene": "twist",
-      "speaker": "kai",
-      "text": "While Derek bragged outside, I pulled the big switch down.",
-      "sfx": "thud"
-    },
-    {
-      "id": "beat_26",
-      "scene": "counter",
-      "speaker": "derek",
-      "text": "Wait a second. Why did my ghost speaker just die?",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.0
-    },
-    {
-      "id": "beat_27",
-      "scene": "counter",
-      "speaker": "kai",
-      "text": "Then I flipped on the loud park siren from down here.",
-      "sfx": "siren_short"
-    },
-    {
-      "id": "beat_28",
-      "scene": "counter",
-      "speaker": "maya",
-      "text": "Listen! That alarm reaches all the way to Ranger Cole's cabin.",
-      "sfx": "siren_full",
-      "pitchBoost": 1.08
-    },
-    {
-      "id": "beat_29",
-      "scene": "counter",
-      "speaker": "derek",
-      "text": "Hold on, who turned on all the flashing lights? I am leaving!",
-      "sfx": "alarm",
-      "pitchBoost": 1.04
-    },
-    {
-      "id": "beat_30",
-      "scene": "climax",
-      "speaker": "cole",
-      "text": "Freeze right there, kid! Drop that orange cord and phone now!",
-      "sfx": "siren_short",
+      "scene": "reveal",
+      "speaker": "harper",
+      "text": "Wait a minute. That is not a bike coming through the gate.",
+      "sfx": "soft_drop",
       "pitchBoost": 0.94
     },
     {
-      "scene": "climax",
-      "speaker": "kai",
-      "text": "Hey Derek, your scary ghost forgot to pay the electric bill.",
-      "sfx": "pop",
-      "id": "beat_31"
+      "id": "beat_26",
+      "scene": "reveal",
+      "speaker": "leo",
+      "text": "On screen, Chloe drove in way too fast while checking her mirror.",
+      "sfx": "tick"
     },
     {
-      "scene": "climax",
-      "speaker": "maya",
-      "text": "His whole chat just went wild over that roast!",
-      "sfx": "chime",
-      "pitchBoost": 1.08,
-      "id": "beat_32"
+      "id": "beat_27",
+      "scene": "reveal",
+      "speaker": "chloe",
+      "text": "Okay, pause it! Turn that stupid screen off right this second!",
+      "sfx": "alarm",
+      "pitchBoost": 1.15
+    },
+    {
+      "id": "beat_28",
+      "scene": "reveal",
+      "speaker": "leo",
+      "text": "Then boom. The gold bumper smacked right into that yellow post.",
+      "sfx": "boom"
+    },
+    {
+      "id": "beat_29",
+      "scene": "twist",
+      "speaker": "harper",
+      "text": "Chloe, you backed into the pole and blamed an innocent kid?",
+      "sfx": "thud",
+      "pitchBoost": 0.91
+    },
+    {
+      "id": "beat_30",
+      "scene": "twist",
+      "speaker": "leo",
+      "text": "Even better, sir. Check the timestamp after she got out.",
+      "sfx": "chime"
+    },
+    {
+      "id": "beat_31",
+      "scene": "twist",
+      "speaker": "nina",
+      "text": "She shoved a spare red bike helmet under the wheel on purpose!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.09
+    },
+    {
+      "id": "beat_32",
+      "scene": "twist",
+      "speaker": "chloe",
+      "text": "Dad, I only did it because I knew you would take my keys!",
+      "sfx": "soft_drop",
+      "pitchBoost": 1.11
     },
     {
       "id": "beat_33",
-      "scene": "climax",
-      "speaker": "derek",
-      "text": "Ranger Cole, it was not me! A ghost scared us both!",
-      "sfx": "pop",
-      "pitchBoost": 1.06
+      "scene": "finale",
+      "speaker": "harper",
+      "text": "Hand me the keys, Chloe. You are riding the bus all semester.",
+      "sfx": "gavel",
+      "pitchBoost": 0.92
     },
     {
       "id": "beat_34",
-      "scene": "climax",
-      "speaker": "cole",
-      "text": "Funny, because you are holding the remote to that stolen speaker.",
-      "sfx": "thud",
+      "scene": "finale",
+      "speaker": "harper",
+      "text": "And Leo, thanks for fixing my daughter's bad story so fast.",
+      "sfx": "chime",
       "pitchBoost": 0.94
     },
     {
       "id": "beat_35",
-      "scene": "climax",
-      "speaker": "kai",
-      "text": "I walked back out of the bunker with a calm smile.",
-      "sfx": "chime"
+      "scene": "finale",
+      "speaker": "leo",
+      "text": "Next time, Chloe, try parking far away from the blinking camera.",
+      "sfx": "finale_swell"
     },
     {
       "id": "beat_36",
-      "scene": "climax",
-      "speaker": "kai",
-      "text": "Check the camp video screen, sir. It caught the whole prank.",
-      "sfx": "scan"
-    },
-    {
-      "id": "beat_37",
-      "scene": "climax",
-      "speaker": "maya",
-      "text": "And three hundred kids just clipped Derek begging on his stream!",
+      "scene": "finale",
+      "speaker": "nina",
+      "text": "The whole parking lot cheered as Chloe stomped straight to the bus.",
       "sfx": "pop",
       "pitchBoost": 1.08
-    },
-    {
-      "id": "beat_38",
-      "scene": "climax",
-      "speaker": "derek",
-      "text": "Kai, please tell your viewers it was just a joke!",
-      "sfx": "soft_drop",
-      "pitchBoost": 1.05
-    },
-    {
-      "id": "beat_39",
-      "scene": "climax",
-      "speaker": "cole",
-      "text": "You broke camp curfew and wired a loud horn to park power.",
-      "sfx": "gavel",
-      "pitchBoost": 0.93
-    },
-    {
-      "id": "beat_40",
-      "scene": "climax",
-      "speaker": "cole",
-      "text": "Welcome to thirty days of picking up pine cones, young man.",
-      "sfx": "cuffs",
-      "pitchBoost": 0.94
-    },
-    {
-      "id": "beat_41",
-      "scene": "finale",
-      "speaker": "maya",
-      "text": "Best sleepover ever, Kai. You literally slept in a hidden room.",
-      "sfx": "chime",
-      "pitchBoost": 1.08
-    },
-    {
-      "id": "beat_42",
-      "scene": "finale",
-      "speaker": "kai",
-      "text": "I tossed Derek a tiny flashlight as the sun came up.",
-      "sfx": "pop"
-    },
-    {
-      "id": "beat_43",
-      "scene": "finale",
-      "speaker": "kai",
-      "text": "He wanted me scared. Now he sleeps with the lights on.",
-      "sfx": "finale_swell"
     }
   ]
 }

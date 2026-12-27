@@ -29,6 +29,11 @@ import {TitanPantryVault} from './TitanPantryVault';
 import {TitaniumLaserCage} from './TitaniumLaserCage';
 import {SkylineBeaconTower} from './SkylineBeaconTower';
 import {TrailCampfire, IronTrailSafe, PrankSpeakerRig} from './ForestCampProps';
+import {
+  GoldSportsCar,
+  GateCameraPole,
+  ReplayScreenBoard,
+} from './SportsCarEvidenceSetpieces';
 
 export type HeroModularPropType =
   | 'haystack_mountain'
@@ -51,7 +56,10 @@ export type HeroModularPropType =
   | 'grand_vault_oven'
   | 'trail_campfire'
   | 'iron_trail_safe'
-  | 'prank_speaker_rig';
+  | 'prank_speaker_rig'
+  | 'gold_sports_car'
+  | 'gate_camera_pole'
+  | 'replay_screen_board';
 
 export type ModularPropType =
   | StoryPropType
@@ -113,6 +121,9 @@ export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
   'trail_campfire',
   'iron_trail_safe',
   'prank_speaker_rig',
+  'gold_sports_car',
+  'gate_camera_pole',
+  'replay_screen_board',
 ];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
@@ -851,6 +862,37 @@ const renderHeroModularProp = (
           rotation={rot}
           scale={sc}
           color={spec.color}
+        />
+      );
+    case 'gold_sports_car':
+      return (
+        <GoldSportsCar
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          color={spec.color}
+          currentBeatIndex={currentBeatIndex}
+        />
+      );
+    case 'gate_camera_pole':
+      return (
+        <GateCameraPole
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          currentBeatIndex={currentBeatIndex}
+        />
+      );
+    case 'replay_screen_board':
+      return (
+        <ReplayScreenBoard
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          currentBeatIndex={currentBeatIndex}
         />
       );
     default:
