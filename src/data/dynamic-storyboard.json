@@ -1,129 +1,12 @@
 {
   "version": "1.0",
-  "title": "The Arcade Boss Rigged The Giant Claw Machine Until I Won",
+  "title": "Blake Framed Me For The Crown Until Blue Ink Ruined Him",
   "captionStyle": "classic_pop",
-  "bgSeedBase": 5300,
-  "sceneProps": [
-    {
-      "type": "giant_claw_machine",
-      "position": [
-        -2.2,
-        0.0,
-        -4.6
-      ],
-      "color": "#dc2626",
-      "scale": 1.0
-    },
-    {
-      "type": "cheat_button_desk",
-      "position": [
-        5.1,
-        0.0,
-        -4.9
-      ],
-      "scale": 1.0
-    },
-    {
-      "type": "red_cheat_wire",
-      "position": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "scale": 1.0
-    },
-    {
-      "type": "prize_bike_stand",
-      "position": [
-        -7.0,
-        0.0,
-        -7.8
-      ],
-      "rotation": [
-        0,
-        0.55,
-        0
-      ],
-      "scale": 1.0
-    },
-    {
-      "type": "trash_bin",
-      "position": [
-        -6.8,
-        0.0,
-        -2.0
-      ],
-      "color": "#475569",
-      "scale": 1.0
-    },
-    {
-      "type": "prize_ticket_pile",
-      "position": [
-        -3.3,
-        0.0,
-        -1.9
-      ],
-      "scale": 1.0
-    },
-    {
-      "type": "prize_ticket_pile",
-      "position": [
-        -0.2,
-        0.0,
-        -1.4
-      ],
-      "scale": 0.9
-    },
-    {
-      "type": "cafe_table",
-      "position": [
-        7.8,
-        0.0,
-        6.2
-      ],
-      "color": "#92400e",
-      "scale": 0.95
-    },
-    {
-      "type": "park_bench",
-      "position": [
-        -7.8,
-        0.0,
-        6.6
-      ],
-      "color": "#92400e",
-      "rotation": [
-        0,
-        1.15,
-        0
-      ],
-      "scale": 0.95
-    },
-    {
-      "type": "potted_plant",
-      "position": [
-        8.8,
-        0.0,
-        -8.8
-      ],
-      "color": "#16a34a",
-      "scale": 1.0
-    },
-    {
-      "type": "trophy_pedestal",
-      "position": [
-        -4.8,
-        0.0,
-        -8.8
-      ],
-      "color": "#facc15",
-      "scale": 0.85
-    }
-  ],
+  "bgSeedBase": 6200,
   "characters": [
     {
-      "id": "sam",
-      "name": "Sam",
+      "id": "noah",
+      "name": "Noah",
       "presetId": "Hero_BlueEye_Academy",
       "outfit": "School_Blazer_Girl",
       "hair": "Black_Messy_Anime",
@@ -136,41 +19,41 @@
       "heroUniform": "academy_navy",
       "eyeColorPower": "#38bdf8",
       "heroAccessory": {
-        "emblem": "star",
+        "emblem": "eye",
+        "cuffColor": "#f8fafc",
         "scarf": true,
-        "scarfColor": "#38bdf8",
-        "cuffColor": "#f8fafc"
+        "scarfColor": "#38bdf8"
       },
       "details": {
         "watch": true
       }
     },
     {
-      "id": "rocco",
-      "name": "Rocco",
-      "presetId": "CEO_Sterling",
+      "id": "blake",
+      "name": "Blake",
+      "presetId": "WallStreet_Broker_Blake",
       "outfit": "Office_RedTie",
       "hair": "Black_Messy_Anime",
       "hatPath": null,
       "skinColor": "#E6B891",
       "archetype": "human",
-      "heightScale": 1.08,
+      "heightScale": 1.02,
       "wearingShades": false,
       "bevelStyle": "rounded",
-      "accentColor": "#ef4444",
+      "accentColor": "#f8fafc",
       "outfitTrim": {
-        "collar": true,
-        "belt": true
+        "cuffs": true,
+        "accentColor": "#f8fafc"
       },
       "details": {
         "watch": true,
-        "pocketSquare": true
+        "glasses": true
       }
     },
     {
-      "id": "maya",
-      "name": "Maya",
-      "presetId": "Diner_Server_Ruby",
+      "id": "zoe",
+      "name": "Zoe",
+      "presetId": "Library_Bookworm_Iris",
       "outfit": "School_Cardigan",
       "hair": "Blonde_Bob",
       "hatPath": null,
@@ -179,31 +62,35 @@
       "heightScale": 0.96,
       "wearingShades": false,
       "bevelStyle": "rounded",
-      "accentColor": "#ec4899",
+      "accentColor": "#0d9488",
       "outfitTrim": {
         "collar": true,
-        "cuffs": true
+        "scarf": true,
+        "accentColor": "#0d9488"
+      },
+      "details": {
+        "glasses": true
       }
     },
     {
-      "id": "tyler",
-      "name": "Tyler",
-      "presetId": "Street_Skater_Leo",
-      "outfit": "Casual_Bacon_Jacket",
-      "hair": "Brown_Floof",
-      "hatPath": null,
-      "skinColor": "#D9A173",
+      "id": "miller",
+      "name": "Guard Miller",
+      "presetId": "Officer_Miller",
+      "outfit": "Police_Blue",
+      "hair": "Bacon_Brown",
+      "hatPath": "assets/accessories/hats/Police_Hat_14.glb",
+      "skinColor": "#F5DEC9",
       "archetype": "human",
-      "heightScale": 1.02,
+      "heightScale": 1.08,
       "wearingShades": false,
       "bevelStyle": "rounded",
-      "accentColor": "#f59e0b",
+      "accentColor": "#1d4ed8",
       "outfitTrim": {
-        "cuffs": true,
-        "belt": true
+        "belt": true,
+        "accentColor": "#1e293b"
       },
       "details": {
-        "headphones": true
+        "watch": true
       }
     }
   ],
@@ -211,399 +98,697 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "location": "ArcadeHall_Day",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "sam",
-      "text": "The arcade boss laughed when I tried his rigged claw machine.",
+      "speaker": "noah",
+      "text": "Blake yelled I stole the museum crown and called the guard.",
       "startFrame": 6,
-      "endFrame": 84,
+      "endFrame": 82,
       "camera": {
         "start": {
           "pos": [
-            0.4,
-            4.0,
-            10.8
+            0.0,
+            4.15,
+            10.35
           ],
           "lookAt": [
-            0.4,
-            3.1,
-            -4.2
+            0.0,
+            1.95,
+            -0.6
           ],
-          "fov": 58
+          "fov": 56
         },
         "end": {
           "pos": [
-            0.1,
-            3.8,
-            9.6
+            -0.3,
+            3.85,
+            9.5
           ],
           "lookAt": [
-            0.2,
-            3.0,
-            -4.2
+            0.0,
+            1.9,
+            -0.7
           ],
-          "fov": 56
+          "fov": 54
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -1.8,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 0.25,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "open_backpack",
+          "position": [
+            -0.15,
+            0.0,
+            2.35
+          ],
+          "scale": 1.1,
+          "rotation": [
+            0,
+            0.22,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            3.4,
+            1.65,
             0.02,
-            -2.4
+            1.95
+          ],
+          "rotY": -1.571,
+          "pose": "point",
+          "face": "angry"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
+          "pose": "shocked",
+          "face": "ohMy"
+        },
+        "miller": {
+          "pos": [
+            3.75,
+            0.02,
+            -1.65
           ],
           "rotY": -0.55,
-          "pose": "laugh",
-          "face": "laugh"
-        },
-        "maya": {
-          "pos": [
-            -5.6,
-            0.02,
-            0.6
-          ],
-          "rotY": 0.6,
-          "pose": "idle",
-          "face": "confused"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            4.0
-          ],
-          "rotY": 0.4,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "pose": "walk",
+          "face": "angry"
         }
       }
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "location": "ArcadeHall_Day",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "rocco",
-      "text": "Step right up, Sam! Five bucks for one tiny try!",
-      "startFrame": 89,
-      "endFrame": 172,
+      "speaker": "blake",
+      "text": "Check Noah's backpack right now! That crown just vanished!",
+      "startFrame": 87,
+      "endFrame": 160,
       "camera": {
         "start": {
           "pos": [
-            2.2,
-            3.1,
-            5.4
+            -0.45,
+            3.25,
+            8.8
           ],
           "lookAt": [
-            4.3,
-            2.0,
-            -3.1
+            1.25,
+            1.75,
+            1.4
           ],
-          "fov": 46
+          "fov": 49
         },
         "end": {
           "pos": [
-            2.5,
-            2.9,
-            4.5
+            -0.15,
+            3.1,
+            8.1
           ],
           "lookAt": [
-            4.3,
-            2.0,
-            -3.1
+            1.3,
+            1.72,
+            1.45
           ],
-          "fov": 44
+          "fov": 47
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 0.9,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "open_backpack",
+          "position": [
+            -0.15,
+            0.0,
+            2.35
+          ],
+          "scale": 1.15,
+          "rotation": [
+            0,
+            0.22,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            1.65,
             0.02,
-            -3.1
+            1.95
           ],
-          "rotY": -0.45,
-          "pose": "talk",
-          "face": "bigSmile"
+          "rotY": -1.571,
+          "pose": "point",
+          "face": "angry"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -5.4,
+            -3.75,
             0.02,
-            -0.2
+            -1.65
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "confused"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.75,
             0.02,
-            3.0
+            -1.65
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "talk",
+          "face": "confused"
         }
       }
     },
     {
       "id": "beat_3",
       "scene": "setup",
-      "location": "ArcadeHall_Day",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "sam",
-      "text": "Inside the tall glass case sat one shiny gold prize box.",
-      "startFrame": 177,
-      "endFrame": 270,
+      "speaker": "noah",
+      "text": "Rich kid Blake smirked in his dark suit and bright red tie.",
+      "startFrame": 164,
+      "endFrame": 246,
       "camera": {
         "start": {
           "pos": [
-            -1.2,
-            4.2,
-            4.6
+            0.1,
+            3.1,
+            8.2
           ],
           "lookAt": [
-            -1.9,
-            3.6,
-            -4.5
+            1.45,
+            1.85,
+            1.85
           ],
-          "fov": 44
+          "fov": 48
         },
         "end": {
           "pos": [
-            -1.5,
-            4.1,
-            3.2
+            0.35,
+            2.95,
+            7.5
           ],
           "lookAt": [
-            -1.7,
-            3.3,
-            -4.5
+            1.55,
+            1.85,
+            1.9
           ],
-          "fov": 42
+          "fov": 46
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 2.9,
-          "pose": "think",
-          "face": "calmSmile"
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
         },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
           ],
-          "rotY": -0.45,
-          "pose": "idle",
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
           "face": "smug"
         },
-        "maya": {
+        "blake": {
           "pos": [
-            -5.4,
+            1.65,
             0.02,
-            -0.2
+            1.95
+          ],
+          "rotY": -0.2,
+          "pose": "handsOnHips",
+          "face": "smug"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
           ],
           "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
           "pose": "crossedArms",
           "face": "hmph"
+        },
+        "miller": {
+          "pos": [
+            3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": -0.55,
+          "pose": "idle",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_4",
       "scene": "setup",
-      "location": "ArcadeHall_Day",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "sam",
-      "text": "The glowing sign on top promised five hundred dollars to the winner.",
-      "startFrame": 274,
-      "endFrame": 358,
+      "speaker": "noah",
+      "text": "Guard Miller rushed over in his blue uniform and guard cap.",
+      "startFrame": 251,
+      "endFrame": 336,
       "camera": {
         "start": {
           "pos": [
-            0.8,
-            4.9,
-            6.2
+            -1.15,
+            3.9,
+            10.1
           ],
           "lookAt": [
-            -2.1,
-            6.2,
-            -4.4
+            0.55,
+            1.9,
+            -0.55
           ],
-          "fov": 46
+          "fov": 55
         },
         "end": {
           "pos": [
-            0.4,
-            5.1,
-            5.0
+            -0.75,
+            3.65,
+            9.3
           ],
           "lookAt": [
-            -2.1,
-            6.4,
-            -4.4
+            0.85,
+            1.9,
+            -0.45
           ],
-          "fov": 44
+          "fov": 53
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 2.9,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.85,
+            0.02,
+            2.1
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "blake": {
+          "pos": [
+            1.85,
+            0.02,
+            2.45
+          ],
+          "rotY": -0.35,
           "pose": "point",
           "face": "smug"
         },
-        "rocco": {
+        "zoe": {
           "pos": [
-            4.3,
+            -3.75,
             0.02,
-            -3.1
-          ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
+            -1.65
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "ohMy"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            2.95,
             0.02,
-            3.0
+            -0.55
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.52,
+          "pose": "walk",
+          "face": "angry"
         }
       }
     },
     {
       "id": "beat_5",
       "scene": "setup",
-      "location": "ArcadeHall_Day",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "tyler",
-      "text": "Save your cash! I just wasted forty bucks on that scam!",
-      "startFrame": 363,
+      "speaker": "miller",
+      "text": "FREEZE! Nobody leaves this hall until that gold crown turns up!",
+      "startFrame": 341,
       "endFrame": 435,
       "camera": {
         "start": {
           "pos": [
-            -2.6,
-            3.1,
-            8.8
-          ],
-          "lookAt": [
-            -4.5,
-            2.0,
-            1.8
-          ],
-          "fov": 46
-        },
-        "end": {
-          "pos": [
-            -2.9,
-            2.9,
+            0.95,
+            3.25,
             7.6
           ],
           "lookAt": [
-            -4.5,
-            2.0,
-            1.8
+            2.8,
+            1.9,
+            -0.55
           ],
-          "fov": 44
+          "fov": 47
+        },
+        "end": {
+          "pos": [
+            1.25,
+            3.05,
+            6.9
+          ],
+          "lookAt": [
+            2.85,
+            1.9,
+            -0.5
+          ],
+          "fov": 45
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": -0.65,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.85,
+            0.02,
+            2.1
+          ],
+          "rotY": 0.35,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            1.95,
             0.02,
-            -3.1
+            2.65
           ],
-          "rotY": -0.45,
-          "pose": "idle",
+          "rotY": -0.35,
+          "pose": "crossedArms",
           "face": "smug"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -6.4,
+            -3.75,
             0.02,
-            -0.8
+            -1.65
           ],
           "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
+          "pose": "shocked",
+          "face": "ohMy"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -4.5,
+            2.95,
             0.02,
-            1.8
+            -0.45
           ],
-          "rotY": 0.45,
-          "pose": "angry",
+          "rotY": -0.25,
+          "pose": "stopHand",
           "face": "angry"
         }
       }
@@ -611,3039 +796,5752 @@
     {
       "id": "beat_6",
       "scene": "setup",
-      "location": "ArcadeHall_Day",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "sam",
-      "text": "Tyler kicked the trash bin and tossed his empty cup down.",
-      "startFrame": 440,
-      "endFrame": 518,
+      "speaker": "noah",
+      "text": "Ten minutes ago, that gold diamond crown shone inside this glass case.",
+      "startFrame": 439,
+      "endFrame": 540,
       "camera": {
         "start": {
           "pos": [
-            -2.4,
-            3.1,
-            5.2
+            -0.4,
+            3.65,
+            6.1
           ],
           "lookAt": [
-            -5.9,
-            1.7,
-            -1.6
+            0.0,
+            2.7,
+            -2.2
           ],
-          "fov": 46
+          "fov": 50
         },
         "end": {
           "pos": [
-            -2.8,
-            2.9,
-            4.4
+            0.35,
+            3.45,
+            5.1
           ],
           "lookAt": [
-            -6.1,
-            1.6,
-            -1.7
+            0.0,
+            2.85,
+            -2.2
           ],
-          "fov": 44
+          "fov": 46
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_display_case",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": -1.2,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -2.4,
+            0.02,
+            1.65
+          ],
+          "rotY": 2.584,
+          "pose": "think",
+          "face": "calmSmile"
+        },
+        "blake": {
+          "pos": [
+            3.65,
+            0.02,
+            -4.65
+          ],
+          "rotY": -0.98,
+          "pose": "leanIn",
+          "face": "smug"
+        },
+        "zoe": {
+          "pos": [
+            -3.95,
+            0.02,
+            -1.75
+          ],
+          "rotY": 0.55,
           "pose": "idle",
           "face": "neutral"
         },
-        "rocco": {
+        "miller": {
           "pos": [
-            4.3,
+            4.05,
             0.02,
-            -3.1
+            -0.95
           ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
-        },
-        "maya": {
-          "pos": [
-            -5.8,
-            0.02,
-            2.6
-          ],
-          "rotY": 0.2,
-          "pose": "shocked",
-          "face": "woah"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            -1.3
-          ],
-          "rotY": -1.1,
-          "pose": "angry",
-          "face": "angry"
+          "rotY": -0.55,
+          "pose": "handsOnHips",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_7",
       "scene": "setup",
-      "location": "ArcadeHall_Day",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "rocco",
-      "text": "Bad luck, Tyler! You just have slow hands, little man.",
-      "startFrame": 522,
-      "endFrame": 604,
+      "speaker": "noah",
+      "text": "Now the glass lid hung open above an empty velvet cushion.",
+      "startFrame": 545,
+      "endFrame": 627,
       "camera": {
         "start": {
           "pos": [
-            2.2,
-            3.1,
-            5.2
+            0.4,
+            3.9,
+            5.9
           ],
           "lookAt": [
-            4.3,
-            2.0,
-            -3.1
+            0.0,
+            2.75,
+            -2.2
           ],
-          "fov": 46
+          "fov": 50
         },
         "end": {
           "pos": [
-            2.5,
-            2.9,
-            4.4
+            -0.25,
+            3.6,
+            5.0
           ],
           "lookAt": [
-            4.3,
-            2.1,
-            -3.1
+            0.0,
+            2.8,
+            -2.2
           ],
-          "fov": 44
+          "fov": 47
         }
       },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            0.15,
+            0.01,
+            -0.25
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            0.2,
+            0
+          ]
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
-            -2.0,
+            -2.35,
             0.02,
-            -0.4
+            1.55
           ],
-          "rotY": 0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
-          ],
-          "rotY": -0.6,
-          "pose": "laugh",
-          "face": "smug"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
+          "rotY": 0.65,
+          "pose": "point",
           "face": "calmSmile"
         },
-        "tyler": {
+        "blake": {
           "pos": [
-            -5.2,
+            2.25,
             0.02,
-            3.0
+            1.85
           ],
-          "rotY": 1.1,
-          "pose": "angry",
+          "rotY": -0.35,
+          "pose": "crossedArms",
           "face": "hmph"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
+          "pose": "shocked",
+          "face": "woah"
+        },
+        "miller": {
+          "pos": [
+            3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": -0.55,
+          "pose": "think",
+          "face": "shocked"
         }
       }
     },
     {
       "id": "beat_8",
       "scene": "setup",
-      "location": "ArcadeHall_Day",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "maya",
-      "text": "Hold on, Sam. Nobody has won that gold box all year.",
-      "startFrame": 609,
-      "endFrame": 688,
+      "speaker": "zoe",
+      "text": "Wait! Noah never even crossed the red velvet rope, Guard Miller!",
+      "startFrame": 632,
+      "endFrame": 711,
       "camera": {
         "start": {
           "pos": [
-            -3.2,
-            3.1,
-            7.6
-          ],
-          "lookAt": [
-            -5.1,
-            2.0,
-            0.2
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            -3.6,
-            2.9,
+            -0.9,
+            3.15,
             6.4
           ],
           "lookAt": [
-            -5.1,
-            2.0,
-            0.2
+            -3.15,
+            1.85,
+            -1.5
           ],
-          "fov": 42
+          "fov": 49
+        },
+        "end": {
+          "pos": [
+            -1.15,
+            3.0,
+            5.7
+          ],
+          "lookAt": [
+            -3.25,
+            1.85,
+            -1.4
+          ],
+          "fov": 47
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": -1.1,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            1.65,
             0.02,
-            -3.1
+            1.95
           ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
-        },
-        "maya": {
-          "pos": [
-            -5.2,
-            0.02,
-            0.2
-          ],
-          "rotY": 0.9,
-          "pose": "talk",
-          "face": "scared"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
+          "rotY": -0.35,
           "pose": "crossedArms",
           "face": "hmph"
+        },
+        "zoe": {
+          "pos": [
+            -3.35,
+            0.02,
+            -1.25
+          ],
+          "rotY": 0.35,
+          "pose": "stopHand",
+          "face": "angry"
+        },
+        "miller": {
+          "pos": [
+            3.65,
+            0.02,
+            -1.45
+          ],
+          "rotY": -0.55,
+          "pose": "think",
+          "face": "confused"
         }
       }
     },
     {
       "id": "beat_9",
       "scene": "setup",
-      "location": "ArcadeHall_Day",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "sam",
-      "text": "I crossed my arms and smiled at Rocco behind his prize desk.",
-      "startFrame": 693,
-      "endFrame": 782,
+      "speaker": "noah",
+      "text": "My smart friend Zoe stepped up in her teal scarf and glasses.",
+      "startFrame": 716,
+      "endFrame": 801,
       "camera": {
         "start": {
           "pos": [
-            -0.5,
-            3.1,
+            -0.95,
+            3.2,
             6.8
           ],
           "lookAt": [
-            -2.0,
-            2.1,
-            -0.4
+            -3.1,
+            1.85,
+            -0.9
           ],
-          "fov": 45
+          "fov": 47
         },
         "end": {
           "pos": [
-            -0.9,
-            2.9,
-            5.8
+            -1.15,
+            3.0,
+            6.1
           ],
           "lookAt": [
-            -2.0,
-            2.1,
-            -0.4
+            -3.15,
+            1.85,
+            -0.9
           ],
-          "fov": 43
+          "fov": 45
         }
       },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
-            -2.0,
+            -1.5,
             0.02,
-            -0.4
+            2.15
           ],
-          "rotY": 0.95,
+          "rotY": -0.25,
+          "pose": "nod",
+          "face": "happy"
+        },
+        "blake": {
+          "pos": [
+            1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": -0.35,
           "pose": "crossedArms",
-          "face": "smug"
+          "face": "disgusted"
         },
-        "rocco": {
+        "zoe": {
           "pos": [
-            4.3,
+            -3.25,
             0.02,
-            -3.1
-          ],
-          "rotY": -0.9,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
+            -0.95
           ],
           "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "pose": "handsOnHips",
+          "face": "calmSmile"
+        },
+        "miller": {
+          "pos": [
+            3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": -0.55,
+          "pose": "handsOnHips",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_10",
       "scene": "stakes",
-      "location": "ArcadeHall_Day",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "rocco",
-      "text": "Grab it in one try, and every kid plays free all month!",
-      "startFrame": 787,
-      "endFrame": 874,
+      "speaker": "blake",
+      "text": "Quiet, Zoe! If Noah took it, he owes fifty thousand bucks!",
+      "startFrame": 806,
+      "endFrame": 889,
       "camera": {
         "start": {
           "pos": [
-            2.4,
+            -0.35,
             3.1,
-            5.4
+            8.2
           ],
           "lookAt": [
-            4.3,
-            2.1,
-            -3.1
+            1.55,
+            1.9,
+            1.75
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            2.7,
-            2.9,
-            4.4
+            0.1,
+            2.95,
+            7.5
           ],
           "lookAt": [
-            4.3,
-            2.1,
-            -3.1
+            1.6,
+            1.9,
+            1.8
           ],
           "fov": 44
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 0.9,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            1.65,
             0.02,
-            -3.1
+            1.95
           ],
-          "rotY": -0.4,
+          "rotY": -2.159,
           "pose": "point",
-          "face": "yeah"
+          "face": "angry"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -5.4,
+            -3.75,
             0.02,
-            -0.2
+            -1.65
           ],
           "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
           "pose": "crossedArms",
           "face": "hmph"
+        },
+        "miller": {
+          "pos": [
+            3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": -0.55,
+          "pose": "idle",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_11",
       "scene": "stakes",
-      "location": "ArcadeHall_Day",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "rocco",
-      "text": "Miss it, and you sweep this whole arcade floor all summer!",
-      "startFrame": 879,
-      "endFrame": 959,
+      "speaker": "noah",
+      "text": "Arrest and expulsion? In my navy coat and sky-blue scarf, I smiled.",
+      "startFrame": 893,
+      "endFrame": 1002,
       "camera": {
         "start": {
           "pos": [
-            6.6,
-            3.1,
-            4.4
+            -0.35,
+            2.75,
+            7.4
           ],
           "lookAt": [
-            4.2,
-            2.1,
-            -3.2
+            -1.6,
+            1.85,
+            1.9
           ],
-          "fov": 46
+          "fov": 44
         },
         "end": {
           "pos": [
-            6.2,
-            3.0,
-            3.6
+            -0.65,
+            2.6,
+            6.6
           ],
           "lookAt": [
-            4.2,
-            2.1,
-            -3.2
+            -1.62,
+            1.9,
+            1.92
           ],
-          "fov": 44
+          "fov": 42
         }
       },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
-            -2.0,
+            -1.65,
             0.02,
-            -0.4
+            1.95
           ],
-          "rotY": 0.3,
+          "rotY": 0.16,
           "pose": "crossedArms",
-          "face": "smug"
+          "face": "calmSmile",
+          "expressions": [
+            {
+              "atFrame": 947,
+              "face": "smug"
+            }
+          ]
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            1.65,
             0.02,
-            -3.1
+            1.95
           ],
-          "rotY": -0.45,
-          "pose": "angry",
-          "face": "laugh"
+          "rotY": -0.35,
+          "pose": "handsOnHips",
+          "face": "angry"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -5.4,
+            -3.75,
             0.02,
-            -0.2
+            -1.65
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.75,
             0.02,
-            3.0
+            -1.65
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "idle",
+          "face": "confused"
         }
       }
     },
     {
       "id": "beat_12",
-      "scene": "stakes",
-      "location": "ArcadeHall_Day",
+      "scene": "discovery",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "maya",
-      "text": "Please do not take that bet! Rocco is playing dirty!",
-      "startFrame": 964,
-      "endFrame": 1035,
+      "speaker": "noah",
+      "text": "Clue one: the lock hung bent, pried open without the brass key.",
+      "startFrame": 1006,
+      "endFrame": 1092,
       "camera": {
         "start": {
           "pos": [
-            -2.6,
-            3.0,
-            7.6
-          ],
-          "lookAt": [
-            -5.2,
-            2.0,
-            -0.2
-          ],
-          "fov": 45
-        },
-        "end": {
-          "pos": [
-            -3.0,
-            2.9,
+            0.3,
+            3.3,
             6.4
           ],
           "lookAt": [
-            -5.2,
-            2.0,
-            -0.2
+            0.15,
+            1.95,
+            -0.8
           ],
-          "fov": 43
+          "fov": 52
+        },
+        "end": {
+          "pos": [
+            0.05,
+            3.05,
+            5.5
+          ],
+          "lookAt": [
+            0.3,
+            1.8,
+            -0.6
+          ],
+          "fov": 50
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": -0.85,
-          "pose": "crossedArms",
-          "face": "calmSmile"
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
         },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
           ],
-          "rotY": -0.45,
-          "pose": "idle",
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "brass_museum_key",
+          "position": [
+            1.05,
+            0.01,
+            0.55
+          ],
+          "scale": 1.65,
+          "rotation": [
+            0,
+            0.35,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.7,
+            0.02,
+            1.6
+          ],
+          "rotY": 0.5,
+          "pose": "point",
           "face": "smug"
         },
-        "maya": {
+        "blake": {
           "pos": [
-            -5.4,
+            1.65,
             0.02,
-            -0.2
+            1.95
           ],
-          "rotY": 0.85,
-          "pose": "scared",
-          "face": "ohMy"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
+          "rotY": -0.35,
+          "pose": "idle",
           "face": "hmph"
+        },
+        "zoe": {
+          "pos": [
+            -3.85,
+            0.02,
+            -1.7
+          ],
+          "rotY": 0.55,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "miller": {
+          "pos": [
+            3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": -0.55,
+          "pose": "think",
+          "face": "confused"
         }
       }
     },
     {
       "id": "beat_13",
-      "scene": "stakes",
-      "location": "ArcadeHall_Day",
+      "scene": "discovery",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "sam",
-      "text": "Deal, Rocco. Watch me take that gold box on try one.",
-      "startFrame": 1039,
-      "endFrame": 1123,
+      "speaker": "noah",
+      "text": "Clue two: wet blue ink smeared right across that velvet cushion.",
+      "startFrame": 1097,
+      "endFrame": 1180,
       "camera": {
         "start": {
           "pos": [
             -0.4,
-            3.1,
-            6.6
+            3.65,
+            5.9
           ],
           "lookAt": [
-            -2.0,
-            2.1,
-            -0.4
+            0.05,
+            1.8,
+            -1.65
           ],
-          "fov": 44
+          "fov": 50
         },
         "end": {
           "pos": [
-            -0.8,
-            2.9,
-            5.4
+            -0.1,
+            3.45,
+            5.0
           ],
           "lookAt": [
-            -2.0,
-            2.1,
-            -0.4
+            0.05,
+            1.75,
+            -1.75
           ],
-          "fov": 42
+          "fov": 48
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 0.75,
-          "pose": "point",
-          "face": "yeah"
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
         },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
           ],
-          "rotY": -0.85,
-          "pose": "laugh",
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            0.1,
+            0.01,
+            -0.15
+          ],
+          "scale": 1.35,
+          "rotation": [
+            0,
+            0.15,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.9,
+            0.02,
+            1.65
+          ],
+          "rotY": 0.65,
+          "pose": "point",
           "face": "smug"
         },
-        "maya": {
+        "blake": {
           "pos": [
-            -5.4,
+            1.65,
             0.02,
-            -0.2
+            1.95
+          ],
+          "rotY": -0.35,
+          "pose": "idle",
+          "face": "ohMy"
+        },
+        "zoe": {
+          "pos": [
+            -3.85,
+            0.02,
+            -1.7
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.75,
             0.02,
-            3.0
+            -1.65
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "leanIn",
+          "face": "woah"
         }
       }
     },
     {
       "id": "beat_14",
-      "scene": "stakes",
-      "location": "ArcadeHall_Day",
+      "scene": "discovery",
+      "location": "GrandMuseumHall_Day",
       "mood": "day",
-      "speaker": "tyler",
-      "text": "Oh man, I cannot wait to watch you sweep my popcorn.",
-      "startFrame": 1128,
-      "endFrame": 1196,
+      "speaker": "noah",
+      "text": "Clue three: one twelve-dollar toy crown vanished from the gift shop shelf.",
+      "startFrame": 1185,
+      "endFrame": 1283,
       "camera": {
         "start": {
           "pos": [
-            0.4,
-            3.1,
-            8.2
+            -0.6,
+            3.65,
+            5.6
           ],
           "lookAt": [
-            2.4,
-            2.0,
-            1.4
+            -8.8,
+            2.2,
+            -1.8
           ],
-          "fov": 45
+          "fov": 52
         },
         "end": {
           "pos": [
-            0.8,
-            2.9,
-            7.2
+            -1.4,
+            3.35,
+            4.8
           ],
           "lookAt": [
-            2.4,
-            2.0,
-            1.4
+            -9.6,
+            2.15,
+            -2.0
           ],
-          "fov": 43
+          "fov": 50
         }
       },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "evidence_receipt",
+          "position": [
+            -4.6,
+            0.01,
+            -0.3
+          ],
+          "scale": 1.35,
+          "rotation": [
+            0,
+            0.4,
+            0
+          ],
+          "label": "MUSEUM SHOP"
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
-            -2.0,
+            -3.6,
             0.02,
-            -0.4
+            1.15
           ],
-          "rotY": 0.6,
+          "rotY": -1.25,
+          "pose": "point",
+          "face": "smug"
+        },
+        "blake": {
+          "pos": [
+            1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": -0.35,
           "pose": "crossedArms",
-          "face": "smug"
+          "face": "hmph"
         },
-        "rocco": {
+        "zoe": {
           "pos": [
-            4.3,
+            -4.6,
             0.02,
-            -3.1
+            -2.5
           ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
+          "rotY": -1.1,
+          "pose": "think",
+          "face": "ohMy"
         },
-        "maya": {
+        "miller": {
           "pos": [
-            -5.4,
+            3.75,
             0.02,
-            -0.2
+            -1.65
           ],
-          "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            2.4,
-            0.02,
-            1.4
-          ],
-          "rotY": -0.5,
-          "pose": "laugh",
-          "face": "laugh"
+          "rotY": -0.55,
+          "pose": "handsOnHips",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_15",
-      "scene": "discovery",
-      "location": "ArcadeHall_Day",
-      "mood": "day",
-      "speaker": "sam",
-      "text": "Kids crowded around the bright arcade floor to watch the bet.",
-      "startFrame": 1201,
-      "endFrame": 1283,
+      "scene": "twist_1",
+      "location": "GrandMuseumHall_GoldenHour",
+      "mood": "golden_hour",
+      "speaker": "blake",
+      "text": "Stop stalling! Guard Miller, dump his backpack on the floor!",
+      "startFrame": 1288,
+      "endFrame": 1365,
       "camera": {
         "start": {
           "pos": [
-            -4.2,
-            4.9,
-            10.6
+            -0.35,
+            3.2,
+            8.6
           ],
           "lookAt": [
-            -0.2,
-            2.6,
-            -3.6
+            1.45,
+            1.8,
+            1.7
           ],
-          "fov": 56
+          "fov": 48
         },
         "end": {
           "pos": [
-            -3.4,
-            4.6,
-            9.6
+            0.1,
+            3.05,
+            7.9
           ],
           "lookAt": [
-            -0.2,
-            2.5,
-            -3.6
+            1.5,
+            1.8,
+            1.75
           ],
-          "fov": 54
+          "fov": 46
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 0.2,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "open_backpack",
+          "position": [
+            -0.15,
+            0.0,
+            1.85
+          ],
+          "scale": 1.15,
+          "rotation": [
+            0,
+            0.1,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
           "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            1.65,
             0.02,
-            -3.1
+            1.95
           ],
-          "rotY": -0.6,
-          "pose": "crossedArms",
-          "face": "smug"
+          "rotY": -1.626,
+          "pose": "point",
+          "face": "angry"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -5.4,
+            -3.75,
             0.02,
-            -0.2
+            -1.65
           ],
-          "rotY": 0.5,
-          "pose": "talk",
+          "rotY": 0.55,
+          "pose": "idle",
           "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.75,
             0.02,
-            3.0
+            -1.65
           ],
-          "rotY": 0.4,
-          "pose": "wave",
-          "face": "happy"
+          "rotY": -0.55,
+          "pose": "nod",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_16",
-      "scene": "discovery",
-      "location": "ArcadeHall_Day",
-      "mood": "day",
-      "speaker": "sam",
-      "text": "I stayed super calm and stared straight at the metal claw.",
-      "startFrame": 1288,
-      "endFrame": 1361,
+      "scene": "twist_1",
+      "location": "GrandMuseumHall_GoldenHour",
+      "mood": "golden_hour",
+      "speaker": "noah",
+      "text": "Sunlight turned gold as Miller opened my navy backpack down low.",
+      "startFrame": 1369,
+      "endFrame": 1466,
       "camera": {
         "start": {
           "pos": [
-            0.8,
-            3.4,
-            4.8
+            0.05,
+            4.15,
+            10.1
           ],
           "lookAt": [
-            -2.0,
-            3.4,
-            -3.8
+            0.25,
+            1.85,
+            0.3
           ],
-          "fov": 46
+          "fov": 56
         },
         "end": {
           "pos": [
-            0.3,
-            3.3,
-            3.8
+            -0.15,
+            3.75,
+            9.0
           ],
           "lookAt": [
-            -2.1,
-            3.8,
-            -4.4
+            0.3,
+            1.75,
+            0.45
           ],
-          "fov": 44
+          "fov": 54
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -1.8,
-            0.02,
-            -0.8
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 2.95,
-          "pose": "think",
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "open_backpack",
+          "position": [
+            -0.05,
+            0.0,
+            1.35
+          ],
+          "scale": 1.25,
+          "rotation": [
+            0,
+            0.08,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -2.05,
+            0.02,
+            1.85
+          ],
+          "rotY": 0.45,
+          "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            3.75,
             0.02,
-            -3.1
+            2.25
           ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
+          "rotY": -0.35,
+          "pose": "leanIn",
+          "face": "laugh"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -5.4,
+            -3.75,
             0.02,
-            -0.2
+            -1.65
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            1.45,
             0.02,
-            3.0
+            0.25
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.938,
+          "pose": "leanIn",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_17",
-      "scene": "discovery",
-      "location": "ArcadeHall_Day",
-      "mood": "day",
-      "speaker": "sam",
-      "text": "Last turn, the claw grabbed tight, then dropped near the top.",
-      "startFrame": 1365,
-      "endFrame": 1445,
+      "scene": "twist_1",
+      "location": "GrandMuseumHall_GoldenHour",
+      "mood": "golden_hour",
+      "speaker": "miller",
+      "text": "Wait a second! There IS a shiny gold crown in here!",
+      "startFrame": 1471,
+      "endFrame": 1549,
       "camera": {
         "start": {
           "pos": [
-            -0.6,
-            4.8,
-            4.2
+            -0.3,
+            3.3,
+            7.6
           ],
           "lookAt": [
-            -2.2,
-            4.6,
-            -4.6
+            1.15,
+            1.65,
+            0.65
           ],
-          "fov": 44
+          "fov": 50
         },
         "end": {
           "pos": [
-            -1.2,
-            4.7,
-            3.0
+            0.05,
+            3.1,
+            6.8
           ],
           "lookAt": [
-            -2.2,
-            4.4,
-            -4.6
+            1.25,
+            1.65,
+            0.6
           ],
-          "fov": 42
+          "fov": 48
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 3.0,
-          "pose": "think",
-          "face": "neutral"
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
         },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
           ],
-          "rotY": -0.45,
-          "pose": "idle",
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "open_backpack",
+          "position": [
+            -0.25,
+            0.0,
+            1.2
+          ],
+          "scale": 1.18,
+          "rotation": [
+            0,
+            0.12,
+            0
+          ]
+        },
+        {
+          "type": "fake_plastic_crown",
+          "position": [
+            0.45,
+            0.01,
+            1.55
+          ],
+          "scale": 1.22,
+          "rotation": [
+            0,
+            0.35,
+            0
+          ],
+          "label": "$12"
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -2.05,
+            0.02,
+            1.85
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
           "face": "smug"
         },
-        "maya": {
+        "blake": {
           "pos": [
-            -5.4,
+            3.55,
             0.02,
-            -0.2
+            2.25
+          ],
+          "rotY": -0.35,
+          "pose": "celebrate",
+          "face": "bigSmile"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            1.65,
             0.02,
-            3.0
+            0.05
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.873,
+          "pose": "shocked",
+          "face": "shocked"
         }
       }
     },
     {
       "id": "beat_18",
-      "scene": "discovery",
-      "location": "ArcadeHall_Day",
-      "mood": "day",
-      "speaker": "sam",
-      "text": "So I looked down past the glass, right along the carpet.",
-      "startFrame": 1450,
-      "endFrame": 1526,
+      "scene": "twist_1",
+      "location": "GrandMuseumHall_GoldenHour",
+      "mood": "golden_hour",
+      "speaker": "blake",
+      "text": "HAHA! Caught him! That is the museum crown! Arrest him now!",
+      "startFrame": 1554,
+      "endFrame": 1625,
       "camera": {
         "start": {
           "pos": [
-            1.8,
-            2.6,
-            4.8
+            -0.25,
+            3.1,
+            8.2
           ],
           "lookAt": [
-            0.4,
-            0.9,
-            -3.8
+            1.55,
+            1.85,
+            1.75
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            1.5,
-            2.1,
-            3.4
+            0.1,
+            2.95,
+            7.5
           ],
           "lookAt": [
-            0.7,
-            0.6,
-            -4.0
+            1.6,
+            1.85,
+            1.8
           ],
           "fov": 44
         }
       },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "open_backpack",
+          "position": [
+            -0.25,
+            0.0,
+            1.2
+          ],
+          "scale": 1.12,
+          "rotation": [
+            0,
+            0.12,
+            0
+          ]
+        },
+        {
+          "type": "fake_plastic_crown",
+          "position": [
+            0.45,
+            0.01,
+            1.55
+          ],
+          "scale": 1.2,
+          "rotation": [
+            0,
+            0.35,
+            0
+          ],
+          "label": "$12"
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
-            -0.4,
+            -1.65,
             0.02,
-            -0.9
+            1.95
           ],
-          "rotY": 2.5,
-          "pose": "point",
+          "rotY": 0.35,
+          "pose": "crossedArms",
           "face": "smug"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            1.65,
             0.02,
-            -3.1
+            1.95
           ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
+          "rotY": -0.35,
+          "pose": "laugh",
+          "face": "laugh",
+          "expressions": [
+            {
+              "atFrame": 1589,
+              "face": "bigSmile"
+            }
+          ]
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -5.4,
+            -3.75,
             0.02,
-            -0.2
+            -1.65
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.75,
             0.02,
-            3.0
+            -1.65
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "think",
+          "face": "confused"
         }
       }
     },
     {
       "id": "beat_19",
-      "scene": "discovery",
-      "location": "ArcadeHall_Day",
-      "mood": "day",
-      "speaker": "sam",
-      "text": "One thick red wire snaked straight out the bottom side panel.",
-      "startFrame": 1531,
-      "endFrame": 1613,
+      "scene": "twist_1",
+      "location": "GrandMuseumHall_GoldenHour",
+      "mood": "golden_hour",
+      "speaker": "zoe",
+      "text": "Wait, Noah! Why was a shiny crown inside your backpack?",
+      "startFrame": 1630,
+      "endFrame": 1696,
       "camera": {
         "start": {
           "pos": [
-            1.0,
-            1.8,
-            1.4
+            -0.85,
+            3.1,
+            6.4
           ],
           "lookAt": [
-            0.8,
-            0.35,
-            -4.1
+            -3.1,
+            1.85,
+            -0.9
           ],
-          "fov": 48
+          "fov": 46
         },
         "end": {
           "pos": [
-            1.4,
-            1.5,
-            0.4
+            -1.15,
+            2.95,
+            5.7
           ],
           "lookAt": [
-            1.2,
-            0.3,
-            -4.0
+            -3.15,
+            1.85,
+            -0.9
           ],
-          "fov": 46
+          "fov": 44
         }
       },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "open_backpack",
+          "position": [
+            -0.25,
+            0.0,
+            1.2
+          ],
+          "scale": 1.12,
+          "rotation": [
+            0,
+            0.12,
+            0
+          ]
+        },
+        {
+          "type": "fake_plastic_crown",
+          "position": [
+            0.45,
+            0.01,
+            1.55
+          ],
+          "scale": 1.2,
+          "rotation": [
+            0,
+            0.35,
+            0
+          ],
+          "label": "$12"
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
-            -0.8,
+            -1.5,
             0.02,
-            -0.8
+            2.1
           ],
-          "rotY": 2.2,
-          "pose": "point",
-          "face": "yeah"
-        },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
-          ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
+          "rotY": -0.35,
+          "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "tyler": {
+        "blake": {
           "pos": [
-            -5.2,
+            1.65,
             0.02,
-            3.0
+            1.95
           ],
-          "rotY": 0.2,
+          "rotY": -0.35,
           "pose": "crossedArms",
           "face": "hmph"
+        },
+        "zoe": {
+          "pos": [
+            -3.25,
+            0.02,
+            -0.95
+          ],
+          "rotY": 0.45,
+          "pose": "shrug",
+          "face": "confused"
+        },
+        "miller": {
+          "pos": [
+            3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": -0.55,
+          "pose": "handsOnHips",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_20",
-      "scene": "discovery",
-      "location": "ArcadeHall_Day",
-      "mood": "day",
-      "speaker": "maya",
-      "text": "Wait a second! That red wire runs right under Rocco's desk!",
-      "startFrame": 1617,
-      "endFrame": 1697,
+      "scene": "twist_1",
+      "location": "GrandMuseumHall_GoldenHour",
+      "mood": "golden_hour",
+      "speaker": "noah",
+      "text": "I kept my arms crossed and told Miller to drop it.",
+      "startFrame": 1701,
+      "endFrame": 1771,
       "camera": {
         "start": {
           "pos": [
-            -1.0,
-            2.9,
-            5.8
+            0.1,
+            2.85,
+            7.6
           ],
           "lookAt": [
-            0.2,
-            1.4,
-            -3.6
+            -1.35,
+            1.85,
+            1.75
           ],
-          "fov": 48
+          "fov": 44
         },
         "end": {
           "pos": [
-            -0.6,
-            2.6,
-            4.8
+            -0.25,
+            2.75,
+            6.9
           ],
           "lookAt": [
-            1.6,
-            1.2,
-            -3.8
+            -1.45,
+            1.85,
+            1.8
           ],
-          "fov": 46
+          "fov": 42
         }
       },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "open_backpack",
+          "position": [
+            -0.25,
+            0.0,
+            1.2
+          ],
+          "scale": 1.1,
+          "rotation": [
+            0,
+            0.12,
+            0
+          ]
+        },
+        {
+          "type": "fake_plastic_crown",
+          "position": [
+            0.25,
+            0.01,
+            1.65
+          ],
+          "scale": 1.25,
+          "rotation": [
+            0,
+            0.2,
+            0
+          ],
+          "label": "$12"
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
-            -0.1,
+            -1.65,
             0.02,
-            -0.6
+            1.95
           ],
-          "rotY": 1.0,
+          "rotY": 0.32,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            2.1,
             0.02,
-            -3.1
+            2.2
           ],
-          "rotY": -0.45,
+          "rotY": -0.35,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
           "pose": "idle",
-          "face": "smug"
+          "face": "neutral"
         },
-        "maya": {
+        "miller": {
           "pos": [
-            -2.8,
+            2.65,
             0.02,
-            -0.6
+            -0.75
           ],
-          "rotY": 1.15,
-          "pose": "point",
-          "face": "shocked"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "talk",
+          "face": "confused"
         }
       }
     },
     {
       "id": "beat_21",
-      "scene": "plan",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "sam",
-      "text": "Right next to Rocco's black shoe sat a glowing red foot button.",
-      "startFrame": 1701,
-      "endFrame": 1791,
+      "scene": "twist_1",
+      "location": "GrandMuseumHall_GoldenHour",
+      "mood": "golden_hour",
+      "speaker": "noah",
+      "text": "BOING! Instead of heavy gold, it bounced like hollow plastic!",
+      "startFrame": 1776,
+      "endFrame": 1857,
       "camera": {
         "start": {
           "pos": [
-            1.4,
-            1.85,
-            0.8
+            0.2,
+            2.35,
+            6.7
           ],
           "lookAt": [
-            3.3,
-            0.75,
-            -3.65
+            0.0,
+            0.95,
+            1.15
           ],
-          "fov": 45
+          "fov": 49
         },
         "end": {
           "pos": [
-            1.7,
-            1.55,
-            -0.2
+            -0.2,
+            2.15,
+            5.8
           ],
           "lookAt": [
-            3.15,
-            0.45,
-            -3.85
+            0.05,
+            0.85,
+            1.2
           ],
-          "fov": 43
+          "fov": 47
         }
       },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "fake_plastic_crown",
+          "position": [
+            0.0,
+            0.01,
+            1.25
+          ],
+          "scale": 1.48,
+          "rotation": [
+            0,
+            0.55,
+            0
+          ],
+          "label": "$12"
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
             -2.0,
             0.02,
-            -0.4
+            1.65
           ],
-          "rotY": 0.3,
+          "rotY": 0.35,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            3.6,
+            2.05,
             0.02,
-            -3.15
+            1.7
           ],
-          "rotY": -0.4,
-          "pose": "idle",
-          "face": "smug"
+          "rotY": -0.35,
+          "pose": "shocked",
+          "face": "woah"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -5.4,
+            -3.85,
             0.02,
-            -0.2
+            -1.7
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.85,
             0.02,
-            3.0
+            -1.7
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "shocked",
+          "face": "ohMy"
         }
       }
     },
     {
       "id": "beat_22",
-      "scene": "plan",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "sam",
-      "text": "Every time a kid got close, Rocco tapped it real quiet.",
-      "startFrame": 1795,
-      "endFrame": 1879,
+      "scene": "twist_1",
+      "location": "GrandMuseumHall_GoldenHour",
+      "mood": "golden_hour",
+      "speaker": "noah",
+      "text": "A bright red twelve-dollar price tag dangled right off its rim.",
+      "startFrame": 1862,
+      "endFrame": 1951,
       "camera": {
         "start": {
           "pos": [
-            1.2,
-            3.1,
-            4.6
+            0.4,
+            2.65,
+            5.65
           ],
           "lookAt": [
-            3.8,
-            1.6,
-            -3.5
+            0.25,
+            0.85,
+            1.35
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            1.6,
-            2.8,
-            3.6
+            0.15,
+            2.45,
+            4.95
           ],
           "lookAt": [
-            3.7,
-            1.5,
-            -3.6
+            0.25,
+            0.78,
+            1.42
           ],
           "fov": 44
         }
       },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "fake_plastic_crown",
+          "position": [
+            -0.15,
+            0.01,
+            1.35
+          ],
+          "scale": 1.52,
+          "rotation": [
+            0,
+            -0.25,
+            0
+          ],
+          "label": "$12"
+        },
+        {
+          "type": "evidence_receipt",
+          "position": [
+            1.05,
+            0.01,
+            1.85
+          ],
+          "scale": 1.35,
+          "rotation": [
+            0,
+            0.15,
+            0
+          ],
+          "label": "MUSEUM SHOP"
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
-            -2.0,
+            -2.15,
             0.02,
-            -0.4
+            1.6
           ],
-          "rotY": 0.3,
-          "pose": "crossedArms",
-          "face": "smug"
+          "rotY": 0.35,
+          "pose": "point",
+          "face": "yeah"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            3.6,
+            1.65,
             0.02,
-            -3.15
+            1.95
           ],
-          "rotY": -0.6,
-          "pose": "talk",
-          "face": "smug"
+          "rotY": -0.35,
+          "pose": "scared",
+          "face": "shocked"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -5.4,
+            -3.85,
             0.02,
-            -0.2
+            -1.7
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.75,
             0.02,
-            3.0
+            -1.65
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "leanIn",
+          "face": "woah"
         }
       }
     },
     {
       "id": "beat_23",
-      "scene": "plan",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "sam",
-      "text": "That sneaky button made the claw open up and drop the prize.",
-      "startFrame": 1884,
-      "endFrame": 1962,
+      "scene": "twist_1",
+      "location": "GrandMuseumHall_GoldenHour",
+      "mood": "golden_hour",
+      "speaker": "blake",
+      "text": "He hid the real one! Lock the doors and check Zoe!",
+      "startFrame": 1955,
+      "endFrame": 2025,
       "camera": {
         "start": {
           "pos": [
-            1.2,
-            3.2,
-            3.4
+            -0.3,
+            3.15,
+            8.2
           ],
           "lookAt": [
-            1.2,
-            1.1,
-            -4.1
-          ],
-          "fov": 50
-        },
-        "end": {
-          "pos": [
-            1.2,
-            2.4,
-            2.2
-          ],
-          "lookAt": [
-            1.2,
-            0.8,
-            -4.1
-          ],
-          "fov": 48
-        }
-      },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
-          ],
-          "rotY": 1.4,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
-          ],
-          "rotY": -0.7,
-          "pose": "idle",
-          "face": "smug"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
-        }
-      }
-    },
-    {
-      "id": "beat_24",
-      "scene": "plan",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "rocco",
-      "text": "Are you playing, Sam, or just staring at my shiny shoes?",
-      "startFrame": 1967,
-      "endFrame": 2051,
-      "camera": {
-        "start": {
-          "pos": [
-            2.0,
-            3.1,
-            4.4
-          ],
-          "lookAt": [
-            3.6,
-            2.0,
-            -3.15
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            2.3,
-            2.9,
-            3.5
-          ],
-          "lookAt": [
-            3.6,
-            2.0,
-            -3.15
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
-          ],
-          "rotY": 0.9,
-          "pose": "crossedArms",
-          "face": "calmSmile"
-        },
-        "rocco": {
-          "pos": [
-            3.6,
-            0.02,
-            -3.15
-          ],
-          "rotY": -0.55,
-          "pose": "point",
-          "face": "angry"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
-        }
-      }
-    },
-    {
-      "id": "beat_25",
-      "scene": "plan",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "sam",
-      "text": "I whispered to Maya to slip behind the tall green plant.",
-      "startFrame": 2056,
-      "endFrame": 2130,
-      "camera": {
-        "start": {
-          "pos": [
-            -2.8,
-            3.1,
-            6.2
-          ],
-          "lookAt": [
-            -2.2,
-            2.1,
-            -0.8
+            1.55,
+            1.9,
+            1.75
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            -2.4,
+            0.15,
             3.0,
-            5.4
+            7.5
           ],
           "lookAt": [
-            -1.2,
-            2.0,
-            -2.5
+            1.6,
+            1.9,
+            1.8
+          ],
+          "fov": 44
+        }
+      },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "fake_plastic_crown",
+          "position": [
+            -0.1,
+            0.01,
+            1.5
+          ],
+          "scale": 1.3,
+          "rotation": [
+            0,
+            -0.25,
+            0
+          ],
+          "label": "$12"
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "blake": {
+          "pos": [
+            1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": -2.159,
+          "pose": "point",
+          "face": "angry"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
+          "pose": "stopHand",
+          "face": "shocked"
+        },
+        "miller": {
+          "pos": [
+            3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": -0.55,
+          "pose": "handsOnHips",
+          "face": "neutral"
+        }
+      }
+    },
+    {
+      "id": "beat_24",
+      "scene": "twist_1",
+      "location": "GrandMuseumHall_GoldenHour",
+      "mood": "golden_hour",
+      "speaker": "miller",
+      "text": "Fair enough! Every door stays locked until we check all bags!",
+      "startFrame": 2030,
+      "endFrame": 2118,
+      "camera": {
+        "start": {
+          "pos": [
+            0.85,
+            3.25,
+            7.2
+          ],
+          "lookAt": [
+            3.05,
+            1.9,
+            -1.05
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            1.1,
+            3.05,
+            6.45
+          ],
+          "lookAt": [
+            3.1,
+            1.9,
+            -1.0
           ],
           "fov": 45
         }
       },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
-            -2.0,
+            -1.65,
             0.02,
-            -0.4
+            1.95
           ],
-          "rotY": -1.1,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
-          ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
-        },
-        "maya": {
-          "pos": [
-            -4.8,
-            0.02,
-            -0.2
-          ],
-          "rotY": 1.25,
-          "pose": "nod",
-          "face": "smug"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
+          "rotY": 0.35,
           "pose": "crossedArms",
-          "face": "hmph"
+          "face": "calmSmile"
+        },
+        "blake": {
+          "pos": [
+            1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": -0.35,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
+          "pose": "idle",
+          "face": "confused"
+        },
+        "miller": {
+          "pos": [
+            3.15,
+            0.02,
+            -1.05
+          ],
+          "rotY": -0.35,
+          "pose": "stopHand",
+          "face": "angry"
+        }
+      }
+    },
+    {
+      "id": "beat_25",
+      "scene": "twist_1",
+      "location": "GrandMuseumHall_GoldenHour",
+      "mood": "golden_hour",
+      "speaker": "noah",
+      "text": "Blake thought he trapped us. He just locked himself inside.",
+      "startFrame": 2123,
+      "endFrame": 2202,
+      "camera": {
+        "start": {
+          "pos": [
+            0.1,
+            3.0,
+            8.6
+          ],
+          "lookAt": [
+            -1.15,
+            1.9,
+            1.45
+          ],
+          "fov": 48
+        },
+        "end": {
+          "pos": [
+            -0.45,
+            2.75,
+            7.3
+          ],
+          "lookAt": [
+            -1.45,
+            1.9,
+            1.75
+          ],
+          "fov": 45
+        }
+      },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
+          "face": "smug",
+          "expressions": [
+            {
+              "atFrame": 2162,
+              "face": "yeah"
+            }
+          ]
+        },
+        "blake": {
+          "pos": [
+            1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": -0.35,
+          "pose": "handsOnHips",
+          "face": "smug"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "miller": {
+          "pos": [
+            3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": -0.55,
+          "pose": "handsOnHips",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_26",
-      "scene": "plan",
-      "location": "ArcadeHall_Night",
+      "scene": "twist_2",
+      "location": "GrandMuseumHall_Night",
       "mood": "night",
-      "speaker": "sam",
-      "text": "I held up one shiny coin so every eye stayed on me.",
-      "startFrame": 2135,
-      "endFrame": 2212,
+      "speaker": "noah",
+      "text": "Closing bells echoed, and Miller flipped the hall lamps down dim.",
+      "startFrame": 2207,
+      "endFrame": 2297,
       "camera": {
         "start": {
           "pos": [
-            -0.2,
-            3.2,
-            5.8
+            0.0,
+            4.6,
+            10.3
           ],
           "lookAt": [
-            -1.8,
-            2.2,
-            -0.6
+            0.0,
+            2.3,
+            -1.8
           ],
-          "fov": 44
+          "fov": 56
         },
         "end": {
           "pos": [
-            -0.6,
-            3.0,
-            4.8
+            0.4,
+            4.2,
+            9.2
           ],
           "lookAt": [
-            -1.8,
-            2.2,
-            -0.6
+            0.0,
+            2.15,
+            -1.6
           ],
-          "fov": 42
+          "fov": 54
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -1.8,
-            0.02,
-            -0.6
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 0.4,
-          "pose": "wave",
-          "face": "yeah"
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
         },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
           ],
-          "rotY": -0.8,
-          "pose": "think",
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            0.15,
+            0.01,
+            -0.25
+          ],
+          "scale": 1.25,
+          "rotation": [
+            0,
+            0.15,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "blake": {
+          "pos": [
+            1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": -0.35,
+          "pose": "idle",
           "face": "confused"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -5.4,
+            -3.75,
             0.02,
-            -0.2
+            -1.65
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.65,
             0.02,
-            3.0
+            -1.5
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "talk",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_27",
-      "scene": "plan",
-      "location": "ArcadeHall_Night",
+      "scene": "twist_2",
+      "location": "GrandMuseumHall_Night",
       "mood": "night",
-      "speaker": "tyler",
-      "text": "Wait a minute, why is Rocco sweating so hard right now?",
-      "startFrame": 2217,
-      "endFrame": 2291,
+      "speaker": "noah",
+      "text": "I picked up the broken ink tag beside that blue ink puddle.",
+      "startFrame": 2302,
+      "endFrame": 2384,
       "camera": {
         "start": {
           "pos": [
-            -1.8,
-            3.1,
-            8.6
+            -0.4,
+            3.05,
+            5.95
           ],
           "lookAt": [
-            -1.2,
-            2.0,
-            0.4
+            0.05,
+            1.15,
+            0.2
           ],
-          "fov": 50
+          "fov": 49
         },
         "end": {
           "pos": [
-            -1.4,
-            3.0,
-            7.6
+            -0.1,
+            2.85,
+            5.1
           ],
           "lookAt": [
-            -0.4,
-            2.0,
-            -0.6
+            0.1,
+            1.05,
+            0.22
           ],
-          "fov": 48
+          "fov": 47
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 0.3,
-          "pose": "crossedArms",
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            0.15,
+            0.01,
+            0.25
+          ],
+          "scale": 1.45,
+          "rotation": [
+            0,
+            0.15,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.75,
+            0.02,
+            1.35
+          ],
+          "rotY": 2.096,
+          "pose": "leanIn",
           "face": "smug"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            3.6,
+            1.65,
             0.02,
-            -3.15
+            1.95
           ],
-          "rotY": -0.6,
+          "rotY": -0.35,
           "pose": "idle",
-          "face": "scared"
+          "face": "ohMy"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -6.4,
+            -3.85,
             0.02,
-            -1.2
+            -1.7
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -4.2,
+            3.75,
             0.02,
-            1.8
+            -1.65
           ],
-          "rotY": 0.7,
-          "pose": "talk",
+          "rotY": -0.55,
+          "pose": "leanIn",
           "face": "confused"
         }
       }
     },
     {
       "id": "beat_28",
-      "scene": "plan",
-      "location": "ArcadeHall_Night",
+      "scene": "twist_2",
+      "location": "GrandMuseumHall_Night",
       "mood": "night",
-      "speaker": "maya",
-      "text": "Got it! That red plug popped right out with one gentle tug!",
-      "startFrame": 2296,
-      "endFrame": 2366,
+      "speaker": "miller",
+      "text": "Only my brass key unlocks it. Pry it, blue ink bursts!",
+      "startFrame": 2389,
+      "endFrame": 2479,
       "camera": {
         "start": {
           "pos": [
-            0.3,
-            2.8,
-            3.2
+            0.75,
+            3.1,
+            6.7
           ],
           "lookAt": [
-            1.4,
-            1.45,
-            -4.2
+            2.45,
+            1.65,
+            -0.65
           ],
           "fov": 50
         },
         "end": {
           "pos": [
-            0.5,
-            2.5,
-            2.4
+            1.0,
+            2.95,
+            5.9
           ],
           "lookAt": [
-            1.4,
-            1.35,
-            -4.15
+            2.55,
+            1.65,
+            -0.65
           ],
           "fov": 48
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 0.3,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            0.15,
+            0.01,
+            -0.25
+          ],
+          "scale": 1.25,
+          "rotation": [
+            0,
+            0.15,
+            0
+          ]
+        },
+        {
+          "type": "brass_museum_key",
+          "position": [
+            1.55,
+            0.01,
+            0.1
+          ],
+          "scale": 1.65,
+          "rotation": [
+            0,
+            -0.25,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            3.6,
+            1.85,
             0.02,
-            -3.15
+            2.15
           ],
-          "rotY": -0.9,
+          "rotY": -0.35,
+          "pose": "scared",
+          "face": "ohMy"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
           "pose": "idle",
-          "face": "confused"
+          "face": "neutral"
         },
-        "maya": {
+        "miller": {
           "pos": [
-            1.35,
+            3.15,
             0.02,
-            -4.65
+            -1.15
           ],
-          "rotY": 0.15,
-          "pose": "point",
-          "face": "yeah"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.35,
+          "pose": "talk",
+          "face": "angry"
         }
       }
     },
     {
       "id": "beat_29",
-      "scene": "plan",
-      "location": "ArcadeHall_Night",
+      "scene": "twist_2",
+      "location": "GrandMuseumHall_Night",
       "mood": "night",
-      "speaker": "sam",
-      "text": "Maya stepped back with her phone aimed straight at Rocco's shoe.",
-      "startFrame": 2371,
-      "endFrame": 2444,
+      "speaker": "noah",
+      "text": "And that bright blue stain stays on your hands all week.",
+      "startFrame": 2484,
+      "endFrame": 2551,
       "camera": {
         "start": {
           "pos": [
-            -1.6,
-            3.0,
-            4.8
+            0.1,
+            2.95,
+            7.6
           ],
           "lookAt": [
-            1.6,
-            1.8,
-            -1.8
+            -1.15,
+            1.85,
+            1.45
           ],
           "fov": 46
         },
         "end": {
           "pos": [
-            -1.2,
+            -0.3,
             2.8,
-            4.0
+            6.9
           ],
           "lookAt": [
-            2.0,
-            1.7,
-            -2.0
+            -1.25,
+            1.85,
+            1.55
           ],
           "fov": 44
         }
       },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            0.15,
+            0.01,
+            -0.2
+          ],
+          "scale": 1.35,
+          "rotation": [
+            0,
+            0.15,
+            0
+          ]
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
-            -2.0,
+            -1.65,
             0.02,
-            -0.4
+            1.85
           ],
-          "rotY": 0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rocco": {
-          "pos": [
-            3.6,
-            0.02,
-            -3.15
-          ],
-          "rotY": -0.6,
-          "pose": "idle",
-          "face": "confused"
-        },
-        "maya": {
-          "pos": [
-            0.6,
-            0.02,
-            -0.6
-          ],
-          "rotY": 1.0,
+          "rotY": 0.45,
           "pose": "point",
           "face": "smug"
         },
-        "tyler": {
+        "blake": {
           "pos": [
-            -5.2,
+            1.65,
             0.02,
-            3.0
+            1.95
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.35,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "miller": {
+          "pos": [
+            3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": -0.55,
+          "pose": "nod",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_30",
-      "scene": "showdown",
-      "location": "ArcadeHall_Night",
+      "scene": "twist_2",
+      "location": "GrandMuseumHall_Night",
       "mood": "night",
-      "speaker": "sam",
-      "text": "I slid my coin in and steered the joystick right over it.",
-      "startFrame": 2449,
-      "endFrame": 2521,
+      "speaker": "noah",
+      "text": "My blue eyes locked on Blake. Take your hands out now!",
+      "startFrame": 2556,
+      "endFrame": 2632,
       "camera": {
         "start": {
           "pos": [
-            1.2,
-            3.3,
-            4.2
+            -0.15,
+            2.75,
+            7.2
           ],
           "lookAt": [
-            -1.8,
-            2.7,
-            -3.9
+            -1.45,
+            1.9,
+            1.85
           ],
-          "fov": 46
+          "fov": 43
         },
         "end": {
           "pos": [
-            0.6,
-            3.4,
-            3.4
+            -0.45,
+            2.65,
+            6.45
           ],
           "lookAt": [
-            -1.9,
-            3.1,
-            -4.3
+            -1.55,
+            1.92,
+            1.9
           ],
-          "fov": 44
+          "fov": 41
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -1.4,
-            0.02,
-            -2.0
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 3.05,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 1.571,
           "pose": "point",
           "face": "smug"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            1.65,
             0.02,
-            -3.1
+            1.95
           ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
+          "rotY": -1.571,
+          "pose": "scared",
+          "face": "ohMy"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -5.4,
+            -3.75,
             0.02,
-            -0.2
+            -1.65
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.75,
             0.02,
-            3.0
+            -1.65
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "handsOnHips",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_31",
-      "scene": "showdown",
-      "location": "ArcadeHall_Night",
+      "scene": "twist_2",
+      "location": "GrandMuseumHall_Night",
       "mood": "night",
-      "speaker": "sam",
-      "text": "The metal claw drifted slowly right above the shiny gold box.",
-      "startFrame": 2526,
-      "endFrame": 2617,
+      "speaker": "blake",
+      "text": "No way! My hands are clean! Keep away from me!",
+      "startFrame": 2636,
+      "endFrame": 2696,
       "camera": {
         "start": {
           "pos": [
-            -0.4,
-            5.2,
-            4.4
+            -0.25,
+            3.05,
+            8.0
           ],
           "lookAt": [
-            -1.6,
-            4.4,
-            -4.4
+            1.55,
+            1.85,
+            1.75
           ],
-          "fov": 44
+          "fov": 45
         },
         "end": {
           "pos": [
-            -0.9,
-            5.0,
-            3.0
+            0.15,
+            2.95,
+            7.3
           ],
           "lookAt": [
-            -1.6,
-            4.1,
-            -4.4
+            1.6,
+            1.85,
+            1.8
           ],
-          "fov": 42
+          "fov": 43
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -1.4,
-            0.02,
-            -2.0
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 3.0,
-          "pose": "think",
-          "face": "calmSmile"
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
         },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
           ],
-          "rotY": -0.45,
-          "pose": "idle",
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
           "face": "smug"
         },
-        "maya": {
+        "blake": {
           "pos": [
-            -5.4,
+            1.65,
             0.02,
-            -0.2
+            1.95
+          ],
+          "rotY": -0.35,
+          "pose": "stopHand",
+          "face": "scared",
+          "expressions": [
+            {
+              "atFrame": 2666,
+              "face": "angry"
+            }
+          ]
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
           ],
           "rotY": 0.55,
           "pose": "idle",
-          "face": "calmSmile"
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.75,
             0.02,
-            3.0
+            -1.65
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "handsOnHips",
+          "face": "neutral"
         }
       }
     },
     {
       "id": "beat_32",
-      "scene": "showdown",
-      "location": "ArcadeHall_Night",
+      "scene": "twist_2",
+      "location": "GrandMuseumHall_Night",
       "mood": "night",
-      "speaker": "sam",
-      "text": "I tapped the drop button once and kept my face cool.",
-      "startFrame": 2622,
-      "endFrame": 2693,
+      "speaker": "noah",
+      "text": "Blake backed up hard and slammed into the tall marble statue!",
+      "startFrame": 2700,
+      "endFrame": 2784,
       "camera": {
         "start": {
           "pos": [
-            1.4,
-            3.3,
-            3.4
+            0.5,
+            3.85,
+            3.6
           ],
           "lookAt": [
-            -1.7,
-            3.1,
-            -4.1
-          ],
-          "fov": 46
-        },
-        "end": {
-          "pos": [
-            0.9,
-            3.1,
-            2.6
-          ],
-          "lookAt": [
-            -1.7,
-            3.1,
-            -4.2
-          ],
-          "fov": 44
-        }
-      },
-      "actors": {
-        "sam": {
-          "pos": [
-            -1.4,
-            0.02,
-            -2.0
-          ],
-          "rotY": 3.05,
-          "pose": "talk",
-          "face": "smug"
-        },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
-          ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
-        }
-      }
-    },
-    {
-      "id": "beat_33",
-      "scene": "showdown",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "sam",
-      "text": "CLANK! All three hooks locked around the gold box real tight!",
-      "startFrame": 2698,
-      "endFrame": 2780,
-      "camera": {
-        "start": {
-          "pos": [
-            -0.3,
-            3.9,
-            3.8
-          ],
-          "lookAt": [
-            -1.55,
-            3.3,
-            -4.4
-          ],
-          "fov": 42
-        },
-        "end": {
-          "pos": [
-            -0.7,
-            3.8,
-            2.6
-          ],
-          "lookAt": [
-            -1.55,
-            3.2,
-            -4.4
-          ],
-          "fov": 40
-        }
-      },
-      "actors": {
-        "sam": {
-          "pos": [
-            -1.4,
-            0.02,
-            -2.0
-          ],
-          "rotY": 3.0,
-          "pose": "yeah",
-          "face": "yeah"
-        },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
-          ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
-        }
-      }
-    },
-    {
-      "id": "beat_34",
-      "scene": "showdown",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "tyler",
-      "text": "NO WAY! It actually lifted that heavy box halfway up!",
-      "startFrame": 2785,
-      "endFrame": 2857,
-      "camera": {
-        "start": {
-          "pos": [
-            -2.4,
-            3.2,
-            8.8
-          ],
-          "lookAt": [
-            -4.2,
-            2.0,
-            2.0
-          ],
-          "fov": 46
-        },
-        "end": {
-          "pos": [
-            -2.7,
-            3.0,
-            7.6
-          ],
-          "lookAt": [
-            -4.2,
-            2.0,
-            2.0
-          ],
-          "fov": 44
-        }
-      },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
-          ],
-          "rotY": 0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
-          ],
-          "rotY": -0.45,
-          "pose": "idle",
-          "face": "smug"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -4.4,
-            0.02,
-            2.2
-          ],
-          "rotY": 0.45,
-          "pose": "shocked",
-          "face": "shocked"
-        }
-      }
-    },
-    {
-      "id": "beat_35",
-      "scene": "showdown",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "rocco",
-      "text": "Not on my watch, kid! Bye bye, gold box!",
-      "startFrame": 2862,
-      "endFrame": 2935,
-      "camera": {
-        "start": {
-          "pos": [
-            2.0,
-            3.0,
-            4.2
-          ],
-          "lookAt": [
-            3.6,
-            1.9,
-            -3.2
-          ],
-          "fov": 45
-        },
-        "end": {
-          "pos": [
-            2.3,
-            2.7,
-            3.2
-          ],
-          "lookAt": [
-            3.5,
-            1.7,
-            -3.3
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
-          ],
-          "rotY": 0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rocco": {
-          "pos": [
-            3.6,
-            0.02,
-            -3.15
-          ],
-          "rotY": -0.45,
-          "pose": "angry",
-          "face": "angry"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
-        }
-      }
-    },
-    {
-      "id": "beat_36",
-      "scene": "showdown",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "sam",
-      "text": "Rocco slammed his shoe down hard on his hidden red button.",
-      "startFrame": 2940,
-      "endFrame": 3016,
-      "camera": {
-        "start": {
-          "pos": [
-            1.5,
-            1.65,
-            0.2
-          ],
-          "lookAt": [
-            3.2,
-            0.55,
-            -3.7
-          ],
-          "fov": 44
-        },
-        "end": {
-          "pos": [
-            1.7,
-            1.45,
-            -0.5
-          ],
-          "lookAt": [
-            3.1,
-            0.4,
-            -3.85
-          ],
-          "fov": 42
-        }
-      },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
-          ],
-          "rotY": 0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rocco": {
-          "pos": [
-            3.6,
-            0.02,
-            -3.15
-          ],
-          "rotY": -0.5,
-          "pose": "angry",
-          "face": "scared"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
-        }
-      }
-    },
-    {
-      "id": "beat_37",
-      "scene": "showdown",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "sam",
-      "text": "Nothing happened! The claw kept sliding smoothly toward the drop hole!",
-      "startFrame": 3020,
-      "endFrame": 3114,
-      "camera": {
-        "start": {
-          "pos": [
-            0.4,
-            4.9,
-            5.2
-          ],
-          "lookAt": [
-            -2.2,
-            4.8,
-            -4.4
-          ],
-          "fov": 46
-        },
-        "end": {
-          "pos": [
-            -0.4,
-            4.8,
-            4.2
-          ],
-          "lookAt": [
-            -2.6,
-            4.8,
-            -4.4
-          ],
-          "fov": 44
-        }
-      },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.2,
-            0.02,
-            -0.8
-          ],
-          "rotY": 0.15,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
-          ],
-          "rotY": -0.9,
-          "pose": "shocked",
-          "face": "ohMy"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
-        }
-      }
-    },
-    {
-      "id": "beat_38",
-      "scene": "showdown",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "rocco",
-      "text": "WAIT! WHY IS MY DROP BUTTON NOT WORKING?!",
-      "startFrame": 3119,
-      "endFrame": 3179,
-      "camera": {
-        "start": {
-          "pos": [
-            2.0,
-            3.0,
-            4.2
-          ],
-          "lookAt": [
-            3.6,
-            2.0,
-            -3.15
-          ],
-          "fov": 45
-        },
-        "end": {
-          "pos": [
-            2.3,
-            2.9,
-            3.2
-          ],
-          "lookAt": [
-            3.6,
-            2.0,
-            -3.15
-          ],
-          "fov": 43
-        }
-      },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
-          ],
-          "rotY": 0.3,
-          "pose": "crossedArms",
-          "face": "smug"
-        },
-        "rocco": {
-          "pos": [
-            3.6,
-            0.02,
-            -3.15
-          ],
-          "rotY": -0.5,
-          "pose": "shocked",
-          "face": "shocked"
-        },
-        "maya": {
-          "pos": [
-            -5.4,
-            0.02,
-            -0.2
-          ],
-          "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
-        },
-        "tyler": {
-          "pos": [
-            -5.2,
-            0.02,
-            3.0
-          ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
-        }
-      }
-    },
-    {
-      "id": "beat_39",
-      "scene": "finale",
-      "location": "ArcadeHall_Night",
-      "mood": "night",
-      "speaker": "sam",
-      "text": "The whole arcade went dead quiet and stared straight at Rocco.",
-      "startFrame": 3184,
-      "endFrame": 3264,
-      "camera": {
-        "start": {
-          "pos": [
-            -4.2,
-            4.3,
-            9.8
-          ],
-          "lookAt": [
-            0.8,
-            2.2,
-            -3.2
-          ],
-          "fov": 54
-        },
-        "end": {
-          "pos": [
-            -3.6,
-            4.0,
-            9.0
-          ],
-          "lookAt": [
-            1.2,
-            2.1,
-            -3.2
+            3.95,
+            2.8,
+            -5.3
           ],
           "fov": 52
+        },
+        "end": {
+          "pos": [
+            1.05,
+            3.6,
+            2.6
+          ],
+          "lookAt": [
+            4.1,
+            2.75,
+            -5.4
+          ],
+          "fov": 50
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 0.9,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            2.65,
+            0.01,
+            -3.55
+          ],
+          "scale": 1.15,
+          "rotation": [
+            0,
+            0.3,
+            0
+          ]
+        },
+        {
+          "type": "ink_stained_duffel",
+          "position": [
+            1.95,
+            0.01,
+            -2.1
+          ],
+          "scale": 1.15,
+          "rotation": [
+            0,
+            -0.45,
+            0
+          ],
+          "label": "BLAKE"
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.65
+          ],
+          "rotY": 2.447,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            3.6,
+            3.35,
             0.02,
-            -3.15
+            -4.35
           ],
-          "rotY": -0.7,
-          "pose": "scared",
-          "face": "scared"
+          "rotY": -0.38,
+          "pose": "shocked",
+          "face": "shocked"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            0.6,
+            -3.75,
             0.02,
-            -0.6
+            -1.65
           ],
-          "rotY": 1.0,
-          "pose": "point",
-          "face": "smug"
+          "rotY": 0.55,
+          "pose": "idle",
+          "face": "neutral"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.75,
             0.02,
-            3.0
+            -0.95
           ],
-          "rotY": 0.35,
+          "rotY": -3.024,
           "pose": "shocked",
           "face": "woah"
         }
       }
     },
     {
-      "id": "beat_40",
-      "scene": "finale",
-      "location": "ArcadeHall_Day",
-      "mood": "day",
-      "speaker": "sam",
-      "text": "PLOP! The gold box dropped right into the front prize tray!",
-      "startFrame": 3269,
-      "endFrame": 3347,
+      "id": "beat_33",
+      "scene": "twist_2",
+      "location": "GrandMuseumHall_Night",
+      "mood": "night",
+      "speaker": "zoe",
+      "text": "WHOA! Look at Blake's white cuff! It is soaked bright blue!",
+      "startFrame": 2788,
+      "endFrame": 2858,
       "camera": {
         "start": {
           "pos": [
-            -2.2,
-            2.8,
-            5.4
+            -1.35,
+            3.6,
+            8.9
           ],
           "lookAt": [
-            -2.1,
-            1.55,
-            -2.9
+            0.2,
+            1.85,
+            -1.6
+          ],
+          "fov": 56
+        },
+        "end": {
+          "pos": [
+            -1.15,
+            3.4,
+            8.4
+          ],
+          "lookAt": [
+            0.1,
+            1.85,
+            -1.7
+          ],
+          "fov": 56
+        }
+      },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            2.65,
+            0.01,
+            -3.55
+          ],
+          "scale": 1.25,
+          "rotation": [
+            0,
+            0.3,
+            0
+          ]
+        },
+        {
+          "type": "ink_stained_duffel",
+          "position": [
+            1.95,
+            0.01,
+            -2.1
+          ],
+          "scale": 1.18,
+          "rotation": [
+            0,
+            -0.45,
+            0
+          ],
+          "label": "BLAKE"
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -3.05,
+            0.02,
+            2.95
+          ],
+          "rotY": 0.6,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "blake": {
+          "pos": [
+            2.95,
+            0.02,
+            -3.8
+          ],
+          "rotY": -0.55,
+          "pose": "stopHand",
+          "face": "scared"
+        },
+        "zoe": {
+          "pos": [
+            -1.55,
+            0.02,
+            0.45
+          ],
+          "rotY": 2.328,
+          "pose": "point",
+          "face": "woah"
+        },
+        "miller": {
+          "pos": [
+            3.85,
+            0.02,
+            -0.9
+          ],
+          "rotY": -0.55,
+          "pose": "shocked",
+          "face": "woah"
+        }
+      }
+    },
+    {
+      "id": "beat_34",
+      "scene": "twist_2",
+      "location": "GrandMuseumHall_Night",
+      "mood": "night",
+      "speaker": "noah",
+      "text": "Blue ink also leaked straight out of Blake's dark leather duffel bag.",
+      "startFrame": 2863,
+      "endFrame": 2949,
+      "camera": {
+        "start": {
+          "pos": [
+            -0.35,
+            2.95,
+            6.2
+          ],
+          "lookAt": [
+            0.65,
+            1.05,
+            0.15
+          ],
+          "fov": 49
+        },
+        "end": {
+          "pos": [
+            0.1,
+            2.7,
+            5.2
+          ],
+          "lookAt": [
+            0.75,
+            0.95,
+            0.05
+          ],
+          "fov": 46
+        }
+      },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            0.15,
+            0.01,
+            1.0
+          ],
+          "scale": 1.28,
+          "rotation": [
+            0,
+            0.2,
+            0
+          ]
+        },
+        {
+          "type": "ink_stained_duffel",
+          "position": [
+            1.05,
+            0.01,
+            0.05
+          ],
+          "scale": 1.32,
+          "rotation": [
+            0,
+            -0.25,
+            0
+          ],
+          "label": "BLAKE"
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.85,
+            0.02,
+            1.65
+          ],
+          "rotY": 2.075,
+          "pose": "point",
+          "face": "smug"
+        },
+        "blake": {
+          "pos": [
+            3.15,
+            0.02,
+            -3.6
+          ],
+          "rotY": -0.35,
+          "pose": "scared",
+          "face": "crying"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "miller": {
+          "pos": [
+            3.55,
+            0.02,
+            -0.35
+          ],
+          "rotY": -0.55,
+          "pose": "shocked",
+          "face": "woah"
+        }
+      }
+    },
+    {
+      "id": "beat_35",
+      "scene": "payoff",
+      "location": "GrandMuseumHall_Night",
+      "mood": "night",
+      "speaker": "noah",
+      "text": "Miller unzipped the duffel bag. The real diamond crown shone inside.",
+      "startFrame": 2954,
+      "endFrame": 3060,
+      "camera": {
+        "start": {
+          "pos": [
+            0.2,
+            3.05,
+            6.1
+          ],
+          "lookAt": [
+            0.2,
+            1.1,
+            0.25
           ],
           "fov": 50
         },
         "end": {
           "pos": [
-            -2.4,
-            2.5,
-            4.4
+            -0.15,
+            2.8,
+            5.2
           ],
           "lookAt": [
-            -2.2,
-            1.45,
-            -3.0
+            0.15,
+            1.0,
+            0.3
           ],
           "fov": 48
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            0.15,
+            0.01,
+            1.15
+          ],
+          "scale": 1.12,
+          "rotation": [
+            0,
             0.2,
-            0.02,
-            -0.8
-          ],
-          "rotY": -0.25,
-          "pose": "yeah",
-          "face": "bigSmile"
+            0
+          ]
         },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
+        {
+          "type": "ink_stained_duffel",
+          "position": [
+            1.05,
+            0.01,
+            0.08
           ],
-          "rotY": -0.8,
-          "pose": "sad",
-          "face": "crying"
+          "scale": 1.28,
+          "rotation": [
+            0,
+            -0.22,
+            0
+          ],
+          "label": "BLAKE"
         },
-        "maya": {
+        {
+          "type": "real_gold_crown",
+          "position": [
+            -0.75,
+            0.01,
+            0.55
+          ],
+          "scale": 1.25,
+          "rotation": [
+            0,
+            0.28,
+            0
+          ],
+          "label": "ink"
+        }
+      ],
+      "actors": {
+        "noah": {
           "pos": [
-            -5.4,
+            -2.15,
             0.02,
-            -0.2
+            1.55
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
+          "face": "yeah"
+        },
+        "blake": {
+          "pos": [
+            3.2,
+            0.02,
+            -3.65
+          ],
+          "rotY": -0.35,
+          "pose": "scared",
+          "face": "scared"
+        },
+        "zoe": {
+          "pos": [
+            -3.95,
+            0.02,
+            -1.7
           ],
           "rotY": 0.55,
           "pose": "idle",
+          "face": "neutral"
+        },
+        "miller": {
+          "pos": [
+            2.75,
+            0.02,
+            -0.45
+          ],
+          "rotY": -1.269,
+          "pose": "leanIn",
+          "face": "woah"
+        }
+      }
+    },
+    {
+      "id": "beat_36",
+      "scene": "payoff",
+      "location": "GrandMuseumHall_Night",
+      "mood": "night",
+      "speaker": "noah",
+      "text": "Wet blue ink soaked a white receipt with Blake's name inside.",
+      "startFrame": 3065,
+      "endFrame": 3148,
+      "camera": {
+        "start": {
+          "pos": [
+            -0.45,
+            2.95,
+            5.5
+          ],
+          "lookAt": [
+            0.2,
+            0.8,
+            0.6
+          ],
+          "fov": 47
+        },
+        "end": {
+          "pos": [
+            -0.2,
+            2.7,
+            4.75
+          ],
+          "lookAt": [
+            0.15,
+            0.72,
+            0.65
+          ],
+          "fov": 45
+        }
+      },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "ink_stained_duffel",
+          "position": [
+            1.1,
+            0.01,
+            0.05
+          ],
+          "scale": 1.24,
+          "rotation": [
+            0,
+            -0.2,
+            0
+          ],
+          "label": "BLAKE"
+        },
+        {
+          "type": "evidence_receipt",
+          "position": [
+            -0.45,
+            0.01,
+            1.15
+          ],
+          "scale": 1.55,
+          "rotation": [
+            0,
+            0.25,
+            0
+          ],
+          "label": "BLAKE INK"
+        },
+        {
+          "type": "real_gold_crown",
+          "position": [
+            -0.05,
+            0.01,
+            0.05
+          ],
+          "scale": 1.12,
+          "rotation": [
+            0,
+            0.4,
+            0
+          ],
+          "label": "ink"
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -2.15,
+            0.02,
+            1.55
+          ],
+          "rotY": 0.35,
+          "pose": "point",
+          "face": "smug"
+        },
+        "blake": {
+          "pos": [
+            3.2,
+            0.02,
+            -3.65
+          ],
+          "rotY": -0.35,
+          "pose": "facepalm",
+          "face": "scared"
+        },
+        "zoe": {
+          "pos": [
+            -3.95,
+            0.02,
+            -1.7
+          ],
+          "rotY": 0.55,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "miller": {
+          "pos": [
+            2.75,
+            0.02,
+            -0.45
+          ],
+          "rotY": -0.55,
+          "pose": "nod",
+          "face": "angry"
+        }
+      }
+    },
+    {
+      "id": "beat_37",
+      "scene": "payoff",
+      "location": "GrandMuseumHall_Night",
+      "mood": "night",
+      "speaker": "blake",
+      "text": "WAIT! My dad has money! You cannot cuff me for this!",
+      "startFrame": 3153,
+      "endFrame": 3221,
+      "camera": {
+        "start": {
+          "pos": [
+            -0.15,
+            3.05,
+            8.0
+          ],
+          "lookAt": [
+            1.75,
+            1.85,
+            1.65
+          ],
+          "fov": 46
+        },
+        "end": {
+          "pos": [
+            0.25,
+            2.9,
+            7.25
+          ],
+          "lookAt": [
+            1.8,
+            1.85,
+            1.7
+          ],
+          "fov": 44
+        }
+      },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "ink_stained_duffel",
+          "position": [
+            0.95,
+            0.01,
+            0.05
+          ],
+          "scale": 1.2,
+          "rotation": [
+            0,
+            -0.22,
+            0
+          ],
+          "label": "BLAKE"
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            0.1,
+            0.01,
+            1.1
+          ],
+          "scale": 1.05,
+          "rotation": [
+            0,
+            0.2,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "blake": {
+          "pos": [
+            1.85,
+            0.02,
+            1.75
+          ],
+          "rotY": -0.35,
+          "pose": "scared",
+          "face": "crying"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "miller": {
+          "pos": [
+            3.55,
+            0.02,
+            -0.95
+          ],
+          "rotY": -0.55,
+          "pose": "walk",
+          "face": "angry"
+        }
+      }
+    },
+    {
+      "id": "beat_38",
+      "scene": "payoff",
+      "location": "GrandMuseumHall_Night",
+      "mood": "night",
+      "speaker": "miller",
+      "text": "Save it, Blake. Your dad cannot buy you out of cuffs.",
+      "startFrame": 3225,
+      "endFrame": 3301,
+      "camera": {
+        "start": {
+          "pos": [
+            0.55,
+            3.35,
+            8.6
+          ],
+          "lookAt": [
+            2.45,
+            1.85,
+            0.9
+          ],
+          "fov": 49
+        },
+        "end": {
+          "pos": [
+            0.85,
+            3.15,
+            7.8
+          ],
+          "lookAt": [
+            2.5,
+            1.85,
+            0.85
+          ],
+          "fov": 47
+        }
+      },
+      "props": [
+        {
+          "type": "crown_case_empty",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "ink_stained_duffel",
+          "position": [
+            0.95,
+            0.01,
+            0.05
+          ],
+          "scale": 1.18,
+          "rotation": [
+            0,
+            -0.22,
+            0
+          ],
+          "label": "BLAKE"
+        },
+        {
+          "type": "blue_ink_splash",
+          "position": [
+            0.1,
+            0.01,
+            1.05
+          ],
+          "scale": 1.05,
+          "rotation": [
+            0,
+            0.2,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.85,
+            0.02,
+            1.9
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
+          "face": "smug"
+        },
+        "blake": {
+          "pos": [
+            1.65,
+            0.02,
+            2.15
+          ],
+          "rotY": 0.2,
+          "pose": "handsBehindBack",
+          "face": "sad"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
+          "pose": "idle",
+          "face": "neutral"
+        },
+        "miller": {
+          "pos": [
+            3.55,
+            0.02,
+            -0.35
+          ],
+          "rotY": -0.65,
+          "pose": "crossedArms",
+          "face": "angry"
+        }
+      }
+    },
+    {
+      "id": "beat_39",
+      "scene": "finale",
+      "location": "GrandMuseumHall_Morning",
+      "mood": "morning",
+      "speaker": "noah",
+      "text": "Next morning, bright sunlight filled the museum for our whole class.",
+      "startFrame": 3306,
+      "endFrame": 3392,
+      "camera": {
+        "start": {
+          "pos": [
+            0.0,
+            4.4,
+            10.3
+          ],
+          "lookAt": [
+            0.0,
+            2.25,
+            -1.6
+          ],
+          "fov": 56
+        },
+        "end": {
+          "pos": [
+            -0.35,
+            4.05,
+            9.4
+          ],
+          "lookAt": [
+            0.0,
+            2.1,
+            -1.6
+          ],
+          "fov": 54
+        }
+      },
+      "props": [
+        {
+          "type": "crown_case_restored",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
           "face": "calmSmile"
         },
-        "tyler": {
+        "blake": {
           "pos": [
-            -5.2,
+            6.8,
             0.02,
-            3.0
+            -3.2
           ],
-          "rotY": 0.45,
+          "rotY": -1.25,
+          "pose": "handsBehindBack",
+          "face": "sad"
+        },
+        "zoe": {
+          "pos": [
+            -3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": 0.55,
           "pose": "wave",
-          "face": "laugh"
+          "face": "bigSmile"
+        },
+        "miller": {
+          "pos": [
+            3.75,
+            0.02,
+            -1.65
+          ],
+          "rotY": -0.55,
+          "pose": "handsOnHips",
+          "face": "happy"
+        }
+      }
+    },
+    {
+      "id": "beat_40",
+      "scene": "finale",
+      "location": "GrandMuseumHall_Morning",
+      "mood": "morning",
+      "speaker": "noah",
+      "text": "Miller locked the real gold crown safely inside the glass case.",
+      "startFrame": 3396,
+      "endFrame": 3483,
+      "camera": {
+        "start": {
+          "pos": [
+            -0.2,
+            3.65,
+            6.2
+          ],
+          "lookAt": [
+            0.25,
+            2.6,
+            -2.0
+          ],
+          "fov": 50
+        },
+        "end": {
+          "pos": [
+            0.25,
+            3.45,
+            5.4
+          ],
+          "lookAt": [
+            0.15,
+            2.75,
+            -2.1
+          ],
+          "fov": 47
+        }
+      },
+      "props": [
+        {
+          "type": "crown_case_restored",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "brass_museum_key",
+          "position": [
+            1.55,
+            0.01,
+            -0.35
+          ],
+          "scale": 1.5,
+          "rotation": [
+            0,
+            -0.25,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -2.05,
+            0.02,
+            1.55
+          ],
+          "rotY": 0.35,
+          "pose": "crossedArms",
+          "face": "calmSmile"
+        },
+        "blake": {
+          "pos": [
+            6.8,
+            0.02,
+            -3.2
+          ],
+          "rotY": -1.25,
+          "pose": "handsBehindBack",
+          "face": "sad"
+        },
+        "zoe": {
+          "pos": [
+            -3.65,
+            0.02,
+            -1.45
+          ],
+          "rotY": 0.55,
+          "pose": "celebrate",
+          "face": "happy"
+        },
+        "miller": {
+          "pos": [
+            2.45,
+            0.02,
+            -1.35
+          ],
+          "rotY": -0.85,
+          "pose": "nod",
+          "face": "closedSmile"
         }
       }
     },
     {
       "id": "beat_41",
       "scene": "finale",
-      "location": "ArcadeHall_Day",
-      "mood": "day",
-      "speaker": "maya",
-      "text": "Got it all on video, Rocco! You slammed that cheat button!",
-      "startFrame": 3352,
-      "endFrame": 3425,
+      "location": "GrandMuseumHall_Morning",
+      "mood": "morning",
+      "speaker": "zoe",
+      "text": "Wait, Noah! Why did you have that twelve-dollar toy crown?",
+      "startFrame": 3488,
+      "endFrame": 3555,
       "camera": {
         "start": {
           "pos": [
-            -1.4,
-            3.0,
-            5.6
+            -0.85,
+            3.1,
+            6.4
           ],
           "lookAt": [
-            0.8,
-            2.0,
-            -0.6
+            -3.2,
+            1.85,
+            -0.8
           ],
-          "fov": 44
+          "fov": 47
         },
         "end": {
           "pos": [
-            -1.0,
-            2.9,
-            4.6
+            -1.15,
+            2.95,
+            5.7
           ],
           "lookAt": [
-            0.8,
-            2.0,
-            -0.6
+            -3.25,
+            1.85,
+            -0.8
           ],
-          "fov": 42
+          "fov": 45
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -2.0,
-            0.02,
-            -0.4
+      "props": [
+        {
+          "type": "crown_case_restored",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 0.3,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "fake_plastic_crown",
+          "position": [
+            -0.15,
+            0.01,
+            1.35
+          ],
+          "scale": 1.32,
+          "rotation": [
+            0,
+            -0.25,
+            0
+          ],
+          "label": "$12"
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.45,
+            0.02,
+            2.25
+          ],
+          "rotY": -0.35,
           "pose": "crossedArms",
           "face": "smug"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            6.8,
             0.02,
-            -3.1
+            -3.2
           ],
-          "rotY": -0.85,
-          "pose": "sad",
-          "face": "scared"
+          "rotY": -1.25,
+          "pose": "handsBehindBack",
+          "face": "sad"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            0.6,
+            -3.35,
             0.02,
-            -0.6
+            -0.85
           ],
-          "rotY": 0.85,
-          "pose": "wave",
-          "face": "yeah"
+          "rotY": 0.42,
+          "pose": "shrug",
+          "face": "confused"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.45,
             0.02,
-            3.0
+            -1.35
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "idle",
+          "face": "happy"
         }
       }
     },
     {
       "id": "beat_42",
       "scene": "finale",
-      "location": "ArcadeHall_Day",
-      "mood": "day",
-      "speaker": "sam",
-      "text": "I lifted up the loose red wire and gave him a grin.",
-      "startFrame": 3430,
-      "endFrame": 3504,
+      "location": "GrandMuseumHall_Morning",
+      "mood": "morning",
+      "speaker": "noah",
+      "text": "Because I saw Blake sneak past that velvet rope before closing.",
+      "startFrame": 3560,
+      "endFrame": 3645,
       "camera": {
         "start": {
           "pos": [
-            0.4,
-            2.9,
-            4.8
+            0.2,
+            3.25,
+            8.6
           ],
           "lookAt": [
-            1.6,
-            1.4,
-            -3.2
+            -1.35,
+            1.85,
+            0.9
           ],
           "fov": 48
         },
         "end": {
           "pos": [
-            0.7,
-            2.7,
-            3.8
+            -0.2,
+            3.05,
+            7.6
           ],
           "lookAt": [
-            1.6,
-            1.35,
-            -3.4
+            -1.45,
+            1.85,
+            1.05
           ],
           "fov": 46
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            1.5,
-            0.02,
-            -2.1
+      "props": [
+        {
+          "type": "crown_case_restored",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 0.1,
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -1.6,
+            0.0,
+            -0.15
+          ],
+          "scale": 0.82,
+          "rotation": [
+            0,
+            0.3,
+            0
+          ]
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            2.45
+          ],
+          "rotY": 0.3,
           "pose": "point",
           "face": "smug"
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.3,
+            6.8,
             0.02,
-            -3.1
+            -3.2
           ],
-          "rotY": -0.9,
-          "pose": "sad",
-          "face": "crying"
+          "rotY": -1.25,
+          "pose": "handsBehindBack",
+          "face": "sad"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -5.4,
+            -3.75,
             0.02,
-            -0.2
+            -1.45
           ],
           "rotY": 0.55,
-          "pose": "idle",
-          "face": "calmSmile"
+          "pose": "nod",
+          "face": "woah"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            -5.2,
+            3.45,
             0.02,
-            3.0
+            -1.35
           ],
-          "rotY": 0.2,
-          "pose": "crossedArms",
-          "face": "hmph"
+          "rotY": -0.55,
+          "pose": "nod",
+          "face": "bigSmile"
         }
       }
     },
     {
       "id": "beat_43",
       "scene": "finale",
-      "location": "ArcadeHall_Day",
-      "mood": "day",
-      "speaker": "sam",
-      "text": "I handed Tyler his forty dollars right back from the box.",
-      "startFrame": 3508,
-      "endFrame": 3588,
+      "location": "GrandMuseumHall_Morning",
+      "mood": "morning",
+      "speaker": "noah",
+      "text": "So I bought that gift shop decoy and hid it in my bag.",
+      "startFrame": 3650,
+      "endFrame": 3724,
       "camera": {
         "start": {
           "pos": [
-            0.3,
-            3.2,
-            7.6
+            0.1,
+            3.1,
+            8.4
           ],
           "lookAt": [
-            0.3,
-            2.0,
-            0.5
+            -0.55,
+            1.55,
+            1.45
           ],
-          "fov": 48
+          "fov": 50
         },
         "end": {
           "pos": [
-            0.3,
-            3.0,
-            6.6
+            -0.25,
+            2.9,
+            7.6
           ],
           "lookAt": [
-            0.3,
-            2.0,
-            0.5
+            -0.75,
+            1.55,
+            1.5
           ],
-          "fov": 46
+          "fov": 49
         }
       },
-      "actors": {
-        "sam": {
-          "pos": [
-            -1.4,
-            0.02,
-            0.4
+      "props": [
+        {
+          "type": "crown_case_restored",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
           ],
-          "rotY": 1.35,
-          "pose": "talk",
-          "face": "bigSmile"
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
         },
-        "rocco": {
-          "pos": [
-            4.3,
-            0.02,
-            -3.1
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
           ],
-          "rotY": -0.45,
-          "pose": "idle",
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "open_backpack",
+          "position": [
+            -0.1,
+            0.0,
+            1.55
+          ],
+          "scale": 1.18,
+          "rotation": [
+            0,
+            0.12,
+            0
+          ]
+        },
+        {
+          "type": "fake_plastic_crown",
+          "position": [
+            0.85,
+            0.01,
+            1.85
+          ],
+          "scale": 1.32,
+          "rotation": [
+            0,
+            0.3,
+            0
+          ],
+          "label": "$12"
+        }
+      ],
+      "actors": {
+        "noah": {
+          "pos": [
+            -1.65,
+            0.02,
+            1.95
+          ],
+          "rotY": 0.25,
+          "pose": "talk",
           "face": "smug"
         },
-        "maya": {
+        "blake": {
           "pos": [
-            -5.4,
+            6.8,
             0.02,
-            -0.2
+            -3.2
           ],
-          "rotY": 0.5,
-          "pose": "wave",
-          "face": "happy"
+          "rotY": -1.25,
+          "pose": "handsBehindBack",
+          "face": "sad"
         },
-        "tyler": {
+        "zoe": {
           "pos": [
-            2.0,
+            -3.65,
             0.02,
-            0.6
+            -1.45
           ],
-          "rotY": -1.35,
-          "pose": "wave",
+          "rotY": 0.55,
+          "pose": "laugh",
+          "face": "laugh"
+        },
+        "miller": {
+          "pos": [
+            3.45,
+            0.02,
+            -1.35
+          ],
+          "rotY": -0.55,
+          "pose": "laugh",
           "face": "bigSmile"
         }
       }
@@ -3651,80 +6549,169 @@
     {
       "id": "beat_44",
       "scene": "finale",
-      "location": "ArcadeHall_Day",
-      "mood": "day",
-      "speaker": "sam",
-      "text": "Now turn on those free games, Rocco. All summer belongs to us.",
-      "startFrame": 3593,
-      "endFrame": 3685,
+      "location": "GrandMuseumHall_Morning",
+      "mood": "morning",
+      "speaker": "noah",
+      "text": "I just knew Blake would beg Miller to check my bag first.",
+      "startFrame": 3729,
+      "endFrame": 3802,
       "camera": {
         "start": {
           "pos": [
-            -0.2,
-            4.2,
-            10.6
+            -0.5,
+            2.95,
+            7.6
           ],
           "lookAt": [
-            -0.2,
-            2.9,
-            -3.8
+            -0.95,
+            1.95,
+            0.95
           ],
-          "fov": 58
+          "fov": 46
         },
         "end": {
           "pos": [
             0.0,
-            4.5,
-            10.8
+            4.15,
+            10.2
           ],
           "lookAt": [
-            -0.2,
-            3.0,
-            -3.8
+            0.0,
+            2.25,
+            -1.55
           ],
-          "fov": 60
+          "fov": 56
         }
       },
+      "props": [
+        {
+          "type": "crown_case_restored",
+          "position": [
+            0.0,
+            0.0,
+            -2.2
+          ],
+          "scale": 1.0,
+          "label": "ROYAL CROWN"
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            -3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            0.42,
+            0
+          ]
+        },
+        {
+          "type": "velvet_rope_barrier",
+          "position": [
+            3.15,
+            0.0,
+            -4.45
+          ],
+          "scale": 0.85,
+          "rotation": [
+            0,
+            -0.42,
+            0
+          ]
+        },
+        {
+          "type": "museum_statue",
+          "position": [
+            4.9,
+            0.0,
+            -6.4
+          ],
+          "scale": 1.0,
+          "rotation": [
+            0,
+            -0.35,
+            0
+          ]
+        },
+        {
+          "type": "open_backpack",
+          "position": [
+            -0.1,
+            0.0,
+            1.75
+          ],
+          "scale": 1.12,
+          "rotation": [
+            0,
+            0.15,
+            0
+          ]
+        },
+        {
+          "type": "fake_plastic_crown",
+          "position": [
+            0.95,
+            0.01,
+            2.05
+          ],
+          "scale": 1.25,
+          "rotation": [
+            0,
+            0.3,
+            0
+          ],
+          "label": "$12"
+        }
+      ],
       "actors": {
-        "sam": {
+        "noah": {
           "pos": [
-            -1.6,
+            -1.55,
             0.02,
-            0.0
+            2.05
           ],
-          "rotY": 0.08,
+          "rotY": 0.12,
           "pose": "crossedArms",
-          "face": "yeah"
+          "face": "yeah",
+          "expressions": [
+            {
+              "atFrame": 3765,
+              "face": "smug"
+            }
+          ]
         },
-        "rocco": {
+        "blake": {
           "pos": [
-            4.0,
+            6.8,
             0.02,
-            -2.6
+            -3.2
           ],
-          "rotY": -0.6,
-          "pose": "sad",
-          "face": "crying"
+          "rotY": -1.25,
+          "pose": "handsBehindBack",
+          "face": "sad"
         },
-        "maya": {
+        "zoe": {
           "pos": [
-            -4.6,
+            -3.65,
             0.02,
-            0.8
+            -1.45
           ],
-          "rotY": 0.35,
-          "pose": "wave",
+          "rotY": 0.55,
+          "pose": "celebrate",
           "face": "bigSmile"
         },
-        "tyler": {
+        "miller": {
           "pos": [
-            1.4,
+            3.45,
             0.02,
-            0.6
+            -1.35
           ],
-          "rotY": -0.25,
-          "pose": "wave",
-          "face": "laugh"
+          "rotY": -0.55,
+          "pose": "nod",
+          "face": "happy"
         }
       }
     }
