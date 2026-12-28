@@ -415,49 +415,92 @@ const VALID_SFX = [
   'finale_swell',
 ];
 
+const BANNED_FORMULA_PATTERNS = [
+  {name: 'bought_but_forgot', regex: /\bbought\b[\s\S]{0,60}\bforgot\b/i},
+  {name: 'locked_but_forgot', regex: /\blocked\b[\s\S]{0,60}\bforgot\b/i},
+  {name: 'billionaire_takeover', regex: /\bbillionaire\b[\s\S]{0,60}\b(bought|vault|safe|framed|cafeteria|diner|bakery)\b/i},
+  {name: 'forgot_the_vault_or_safe', regex: /\bforgot\b[\s\S]{0,35}\b(vault|safe|core|key|breaker)\b/i},
+  {name: 'framed_me_for', regex: /\bframed me for\b/i},
+];
+
+function getRecentOverusedTerms(history) {
+  const recent = history.slice(-12);
+  const counts = new Map();
+  const skip = new Set(['the', 'and', 'for', 'with', 'that', 'this', 'his', 'her', 'but', 'not', 'was', 'were', 'from', 'into', 'out', 'she', 'they', 'them', 'you', 'your', 'our', 'until', 'just', 'who', 'what', 'when', 'how', 'one', 'all']);
+  for (const h of recent) {
+    const words = new Set(
+      String(h.title || '')
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, ' ')
+        .split(/\s+/)
+        .filter((w) => w.length >= 4 && !skip.has(w)),
+    );
+    for (const w of words) {
+      counts.set(w, (counts.get(w) || 0) + 1);
+    }
+  }
+  return [...counts.entries()]
+    .filter(([, c]) => c >= 2)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 12)
+    .map(([w]) => w);
+}
+
+function findOverusedTitleFormula(title, history) {
+  const recentTitles = history.slice(-12).map((h) => String(h.title || ''));
+  for (const pat of BANNED_FORMULA_PATTERNS) {
+    if (!pat.regex.test(title)) continue;
+    const recentHits = recentTitles.filter((t) => pat.regex.test(t)).length;
+    if (recentHits >= 1) {
+      return `${pat.name} (already used ${recentHits}x in last 12 videos)`;
+    }
+  }
+  return null;
+}
+
 const GENRE_CATALOG = [
   {
     id: 'teen_outsmart',
-    label: 'Clever Teen Reversals & Viral Setups',
+    label: 'Clever Teen Reversals & Everyday Setups',
     preferredLocations: ['SchoolHallway', 'SchoolClassroom', 'SchoolExterior', 'DanielBedroom', 'BakeryInterior', 'MansionInterior'],
     themes: [
-      'a rich bully locks the MC out of the midnight bakery VIP room, until the MC reveals the deed is in their name',
-      'a strict principal bans phones, so the MC puts the principal’s own secret gaming livestream on the classroom smartboard',
-      'a fake friend leaks a cropped midnight text, until the MC plays the full unedited voice note over the hallway speakers',
-      'a shady mayor raises town taxes to 99 percent, until the MC unlocks the mayor’s secret gold vault on livestream',
+      'a neighbor accuses the MC of scratching their new bike, until the MC checks the morning delivery photo timestamps',
+      'a strict principal bans phones, so the MC submits a completely harmless paper petition that gets the whole school laughing',
+      'a fake friend leaks a cropped group-chat screenshot, until the MC calmly plays the full unedited voice note in front of everyone',
+      'someone keeps stealing the MC’s homemade lunch every Tuesday, so the MC swaps in a harmless sour-candy decoy and waits quietly',
     ],
   },
   {
     id: 'workplace_drama',
-    label: 'Workplace Rivalries, Startups & Office Politics',
-    preferredLocations: ['VIPLounge', 'MayorsVault', 'BakeryInterior', 'MansionInterior'],
+    label: 'First Jobs, Small Businesses & Honest Karma',
+    preferredLocations: ['VIPLounge', 'BakeryInterior', 'MansionInterior', 'SchoolExterior'],
     themes: [
-      'a smug coworker takes credit for the MC’s pitch in front of the boss, until the live demo reveals the MC’s watermark',
-      'a manager tries to frame the MC for a missing bakery register deposit, until the security cam logs expose the manager',
-      'a billionaire tech boss locks the MC out of their own invention, not knowing the MC kept the master admin key',
-      'a rival employee steals the MC’s presentation slides, only for the MC to trigger the hidden live proof on the big screen',
+      'a smug coworker takes credit for the MC’s window display idea, until the owner asks them to explain the tiny sketch hidden behind it',
+      'a new shift lead blames the MC for a shorted tip jar, until the closing receipt proves the shift lead rang up a refund twice',
+      'a picky customer tries to dodge paying for a custom birthday cake, until the baker shows the signed approval photo',
+      'a rival employee swaps the ingredient labels before a morning rush, so the MC calmly tastes one batch and turns it into a bestseller',
     ],
   },
   {
     id: 'mystery_thriller',
-    label: 'Late-Night Mysteries & Secret Rooms',
+    label: 'Late-Night Mysteries & Quiet Clues',
     preferredLocations: ['SecretSleepBunker', 'SchoolBasement', 'ShadowForest', 'MansionInterior'],
     themes: [
-      'three teens get locked in the school basement after curfew, and the MC spots the hidden keypad behind the trophy case',
-      'a sneaky hall monitor plants contraband in the MC’s locker, until the MC checks the reflection on the hallway security cam',
-      'someone steals the golden trophy before midnight, and the MC traces the muddy footprints straight to the team captain',
-      'a mysterious note lures the MC to an underground bunker, where the MC flips the trap on the mastermind',
+      'the lights keep flickering inside the old school gym after practice, and the MC notices fresh muddy footprints leading to a forgotten trophy closet',
+      'a lost wallet shows up in the MC’s locker with a weird scribbled note, and the MC traces the handwriting to a quiet prankster',
+      'someone secretly leaves a warm coffee and a folded origami crane on the library desk every Friday night, and the MC finally stays late to thank them',
+      'a mysterious camping lantern moves across the woods after sunset, and the MC discovers it’s a neighbor’s runaway dog carrying a glow collar',
     ],
   },
   {
     id: 'luxury_flex',
-    label: 'VIP Mansions, Millionaire Flex & Karma',
-    preferredLocations: ['MansionNeighborhood', 'MansionInterior', 'VIPLounge', 'MayorsVault'],
+    label: 'Humility, Quiet Talent & Wholesome Reversals',
+    preferredLocations: ['MansionNeighborhood', 'MansionInterior', 'VIPLounge', 'BakeryInterior'],
     themes: [
-      'a snobby mansion host kicks the MC out for wearing a hoodie, until the valet hands the MC the keys to the rarest hypercar',
-      'a fake influencer claims they own the VIP penthouse, until the MC walks in as the actual building owner',
-      'a spoiled rival tries to outbid the MC at a charity auction, not realizing the MC’s card has no limit',
-      'a strict country club manager bans the MC’s friend, so the MC buys the club’s lease before dinner ends',
+      'a snobby party host laughs at the MC’s scuffed sneakers, until the guest of honor walks straight over and asks to borrow the MC’s sketchbook',
+      'an influencer pretends they baked the charity gala cupcakes, until a little kid asks why they don’t know the secret cinnamon ingredient',
+      'a flashy new student brags about winning a regional art prize, not realizing the MC quietly donated the second-place brush set they borrowed',
+      'a rude VIP cuts in front of an old man at the coffee counter, so the MC pays for the old man’s order and gets the best surprise of the week',
     ],
   },
   {
@@ -465,21 +508,21 @@ const GENRE_CATALOG = [
     label: 'High School Rivalries & Classroom Payoffs',
     preferredLocations: ['SchoolHallway', 'SchoolClassroom', 'SchoolExterior', 'BakeryInterior'],
     themes: [
-      'a mean class president deletes the MC’s project file, not knowing the MC synced a live cloud backup to the projector',
-      'a varsity captain steals the MC’s seat at lunch, until the coach announces the MC is the new starting captain',
-      'a rumor spreads across the school hallway before first period, and the MC shuts it down with one receipt',
-      'a strict substitute teacher gives everyone detention for no reason, until the principal walks in during the MC’s recording',
+      'a jealous classmate accidentally wipes the group slideshow five minutes before class, and the MC calmly pulls up the handwritten backup notes',
+      'the loud captain bets the MC can’t hit a single free throw in front of the bleachers, so the MC shoots one quiet granny shot and nails it',
+      'a rumor spreads across the hallway before homeroom, and the MC disarms it with one calm question that makes everyone rethink it',
+      'two rivals get paired on a science poster and keep sabotaging each other, until a shared mistake forces them to actually work together',
     ],
   },
   {
     id: 'action_heist',
-    label: 'Vault Heists, Undercover Stings & Escapes',
-    preferredLocations: ['MayorsVault', 'SCPContainmentLab', 'RobloxTown', 'SecretSleepBunker'],
+    label: 'Clever Recoveries, Lost Items & Tick-Tock Deadlines',
+    preferredLocations: ['GrandMuseumHall', 'ArcadeHall', 'RobloxTown', 'SecretSleepBunker'],
     themes: [
-      'a corrupt official hides stolen town funds inside a laser-guarded vault, and the MC swaps the briefcase in 15 seconds',
-      'a rival crew tries to double-cross the MC after a museum recovery, only to find their getaway car has no keys',
-      'an undercover detective poses as a delivery driver to catch the town’s slickest scammer red-handed',
-      'the MC breaks into a locked office to recover a stolen scholarship check before the midnight deadline',
+      'the MC has ten minutes before the school bus leaves to track down a missing championship medal hidden somewhere in the courtyard',
+      'a sneaky arcade regular tries to jam the prize chute so nobody wins the last plushie, until the MC spots the loose coin wedge and fixes it',
+      'someone accidentally swaps two identical black backpacks at the museum coat check, and the MC races the closing bell to trade them back',
+      'the class hamster escapes during picture day, and the MC has to coax it back into its carrier before the principal notices',
     ],
   },
   {
@@ -487,10 +530,10 @@ const GENRE_CATALOG = [
     label: 'Absurd Chaos, Pranks & Unhinged Karma',
     preferredLocations: ['BakeryInterior', 'RobloxTown', 'DanielBedroom', 'SchoolClassroom'],
     themes: [
-      'a petty neighbor calls the cops over a lemonade stand, until the MC’s dad turns out to be the mayor’s boss',
-      'a clout-chasing prankster dumps flour on the MC’s shoes, not realizing the MC is recording a live sponsor video',
-      'a bakery rival swaps sugar for salt in the MC’s cake, so the MC swaps the judges’ plates at the last second',
-      'a strict HOA president fines the MC for a skateboard, then trips on their own illegal lawn ornament on camera',
+      'a petty neighbor calls a town meeting over a cardboard lemonade stand, until their own runaway lawn sprinkler ruins their speech',
+      'a clout-chasing prankster tries to scare the MC with a squeaky rubber spider, not realizing the MC keeps calm and trades it for a real plastic gecko',
+      'a bakery rival swaps sugar for salt in a practice batch, so the MC turns the mistake into famous salted pretzels before the judges arrive',
+      'a loud friend bets they can stay silent for an entire lunch period for five bucks, and loses in eleven seconds over a dropped spoon',
     ],
   },
 ];
@@ -1099,6 +1142,7 @@ async function callGemini(apiKey, topicHint, genre, startLocation, history, opti
   const recentNames = new Set(history.slice(-15).flatMap((h) => h.characterNames || []));
   const recentTwists = new Set(history.slice(-6).map((h) => h.twistType).filter(Boolean));
   const recentHooks = new Set(history.slice(-6).map((h) => h.hookPattern).filter(Boolean));
+  const overusedTerms = getRecentOverusedTerms(history);
 
   const twistPool = TWIST_TYPES.filter((t) => !recentTwists.has(t));
   const targetTwist = pickRandom(twistPool.length > 0 ? twistPool : TWIST_TYPES);
@@ -1159,9 +1203,14 @@ Story premise: ${topicHint}
 ARCHETYPES ALLOWED: ${VALID_ARCHETYPES.join(', ')}. Use "human" for normal characters and non-human archetypes/monsters ("demon", "robot", "shadow_entity", "beast", "cinder_worm", "calamity_titan") whenever the story calls for them!
 ${castPresetHint}
 
-DO NOT REPEAT THESE RECENT VIDEOS (plot, props, names, twist, locations, and visual vibe MUST be completely different):
+DO NOT REPEAT THESE RECENT VIDEOS (plot, props, names, twist, locations, title pattern, and visual vibe MUST be completely different):
 ${recentSummary || '(none yet)'}
 Banned recent character names: ${[...recentNames].join(', ') || '(none)'}
+Overused title words to AVOID reusing: ${overusedTerms.join(', ') || '(none)'}
+BANNED OVERUSED TITLE/PLOT FORMULAS (do NOT write any variation of these!):
+- "[Rich guy/Billionaire] bought my [place] but forgot [vault/safe/key]"
+- "[Boss/Rival] locked [place/object] but forgot my [secret item]"
+- "framed me for [crime/stealing]" (unless the specific twist is genuinely fresh)
 Target twist type for THIS story: "${targetTwist}"
 Target opening hook style for THIS story: "${targetHook}"
 
@@ -1175,10 +1224,13 @@ Also include top-level JSON fields:
 - "thumbnailBeatIndex": integer index (NOT 0 unless beat 0 is a huge prop reveal) pointing to the single most visually dramatic hero-prop / reveal beat for the YouTube/Instagram cover!
 - "thumbnailReason": short phrase explaining why that beat pops as a thumbnail
 
-Storytelling craft (make it rich, smooth, and soothing to listen to):
-- Write like a warm, clever teenager telling a great real-life story out loud in simple 5th-7th grade English.
-- Give each scene breathing room with natural spoken rhythm (avoid choppy robotic lists or shouting).
-- End with a genuinely clever, satisfying payoff that rewards the viewer for watching to the end.
+STORYTELLING CRAFT (this is what separates a viral, soothing, memorable story from a shallow one):
+- Voice: Write like a warm, observant, clever teenager telling a true-sounding story to a friend on a quiet evening. Natural spoken rhythm, plain 5th-7th grade English, zero shouting or robotic bullet-list sentences.
+- Real human details: Anchor the story in 1-2 small relatable details early (a faded sticker, a chipped mug, a folded receipt, a quiet habit, a specific time on the clock) so the world feels lived-in and real.
+- Earned payoff (NO cheap deus-ex-machina): Plant a subtle, fair clue inside Beats 2-5. Later, the twist MUST pay off that exact clue so the viewer smiles and thinks "oh, that makes total sense!"
+- Grounded characters: Give the rival a believable human motive (pride, jealousy, trying to cover a mistake, wanting to impress someone) instead of cartoon evil yelling. Keep the MC calm, kind, clever, and confident—never panicked, never bragging in a cringey way.
+- Pacing & emotion: Vary sentence length naturally—mix crisp spoken dialogue lines with smooth, reflective narrator beats. End with a warm, funny, or quietly satisfying final line that lingers after the video loops.
+- Anti-shallow check: Every beat must either (a) move the plot forward, (b) reveal a character detail/clue, or (c) sharpen the tension/emotion. Zero filler beats like "Then things got even crazier."
 
 STRICT RULES:
 1. Beat 1 ("hook_1") MUST be < 12 words, dropping straight into action/conflict or a cheeky PG-13 Instagram-safe hook. Start Beat 1 in "${startLocation}" with cameraPreset "${startCamera}". NO slow "In this town..." setups.
@@ -1255,26 +1307,40 @@ Return ONLY valid JSON matching this structure (no markdown fences):
         'gemini-3.1-flash-lite',
       ];
 
+  const thinkingLevelForModel = (model) => {
+    if (model === 'gemini-3.8-flash') return 'low'; // minimal is unsupported on 3.8
+    if (model === 'gemini-3.6-flash') return 'low';
+    // Lite models default to 'minimal' thinking which causes shallow stories; bump to 'medium'
+    if (model.includes('flash-lite')) return 'medium';
+    return 'low';
+  };
+
   const maxAttemptsPerModel = 2;
   let lastErr = '';
 
   for (const model of modelsToTry) {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+    let useThinkingConfig = true;
 
     for (let attempt = 0; attempt < maxAttemptsPerModel; attempt++) {
-      console.log(`Calling Gemini model: ${model} (attempt ${attempt + 1}/${maxAttemptsPerModel})`);
+      const thinkingLevel = thinkingLevelForModel(model);
+      console.log(
+        `Calling Gemini model: ${model} (attempt ${attempt + 1}/${maxAttemptsPerModel}, thinkingLevel=${useThinkingConfig ? thinkingLevel : 'default'})`,
+      );
       try {
+        const generationConfig = {
+          temperature: 0.95,
+          maxOutputTokens: 24576,
+          responseMimeType: 'application/json',
+          ...(useThinkingConfig ? {thinkingConfig: {thinkingLevel}} : {}),
+        };
         const res = await fetch(url, {
           method: 'POST',
           headers: {'Content-Type': 'application/json'},
-          signal: AbortSignal.timeout(65000),
+          signal: AbortSignal.timeout(120000),
           body: JSON.stringify({
             contents: [{parts: [{text: prompt}]}],
-            generationConfig: {
-              temperature: 0.95,
-              maxOutputTokens: 8192,
-              responseMimeType: 'application/json',
-            },
+            generationConfig,
           }),
         });
 
@@ -1282,6 +1348,11 @@ Return ONLY valid JSON matching this structure (no markdown fences):
           const errBody = await res.text();
           lastErr = `Gemini API failed for ${model} (${res.status}): ${errBody.slice(0, 400)}`;
           console.warn(lastErr);
+          if (res.status === 400 && useThinkingConfig && /thinking/i.test(errBody)) {
+            console.warn(`Retrying ${model} without thinkingConfig...`);
+            useThinkingConfig = false;
+            continue;
+          }
           if (
             res.status === 400 ||
             res.status === 401 ||
@@ -1299,8 +1370,12 @@ Return ONLY valid JSON matching this structure (no markdown fences):
         }
 
         const data = await res.json();
-        const parts = Array.isArray(data?.candidates?.[0]?.content?.parts)
-          ? data.candidates[0].content.parts
+        const candidate = data?.candidates?.[0];
+        const finishReason = candidate?.finishReason || 'UNKNOWN';
+        const blockReason = data?.promptFeedback?.blockReason || null;
+        const usage = data?.usageMetadata || {};
+        const parts = Array.isArray(candidate?.content?.parts)
+          ? candidate.content.parts
           : [];
         const nonThoughtTexts = parts
           .filter((p) => p && !p.thought && typeof p.text === 'string' && p.text.trim())
@@ -1310,12 +1385,18 @@ Return ONLY valid JSON matching this structure (no markdown fences):
             ? nonThoughtTexts[nonThoughtTexts.length - 1]
             : parts.find((p) => typeof p?.text === 'string')?.text;
         if (!rawText) {
-          lastErr = `Gemini returned empty response for ${model}`;
+          const thoughtParts = parts.filter((p) => p?.thought).length;
+          lastErr = `Gemini returned empty response for ${model} (finishReason=${finishReason}, blockReason=${blockReason || 'none'}, parts=${parts.length}, thoughtParts=${thoughtParts}, thoughtsTokens=${usage.thoughtsTokenCount ?? '?'}, outTokens=${usage.candidatesTokenCount ?? '?'})`;
           console.warn(lastErr);
           if (attempt < maxAttemptsPerModel - 1) {
             await sleep(1000);
           }
           continue;
+        }
+        if (finishReason !== 'STOP') {
+          console.warn(
+            `Gemini ${model} finished with finishReason=${finishReason} (thoughtsTokens=${usage.thoughtsTokenCount ?? '?'}, outTokens=${usage.candidatesTokenCount ?? '?'})`,
+          );
         }
 
         const parsed = parseGeminiJson(rawText);
@@ -1329,17 +1410,25 @@ Return ONLY valid JSON matching this structure (no markdown fences):
           console.warn(`Warning: final attempt still contained jargon words: ${jargonHits.join(', ')}`);
         }
 
-        // Originality / anti-repetition gate (retry once if too similar to recent history)
+        // Originality / anti-repetition gate (title similarity, premise similarity, AND title formula)
         const candTitle = String(parsed?.title || '');
         const candPremise = String(parsed?.premiseSummary || '');
-        const recentForSim = history.slice(-20);
-        const dupTitle = recentForSim.find((h) => jaccardSimilarity(candTitle, h.title) >= 0.55);
+        const recentForSim = history.slice(-30);
+        const dupTitle = recentForSim.find((h) => jaccardSimilarity(candTitle, h.title) >= 0.45);
         const dupPremise = candPremise
-          ? recentForSim.find((h) => h.premiseSummary && jaccardSimilarity(candPremise, h.premiseSummary) >= 0.5)
+          ? recentForSim.find((h) => h.premiseSummary && jaccardSimilarity(candPremise, h.premiseSummary) >= 0.42)
           : null;
-        if ((dupTitle || dupPremise) && attempt < maxAttemptsPerModel - 1) {
-          const dupRef = dupTitle ? `title "${dupTitle.title}"` : `premise "${dupPremise.title}"`;
-          throw new Error(`Rejected repetitive story too similar to recent ${dupRef} — regenerating a fresh concept`);
+        const dupFormula = findOverusedTitleFormula(candTitle, history);
+        if ((dupTitle || dupPremise || dupFormula) && attempt < maxAttemptsPerModel - 1) {
+          const dupRef = dupFormula
+            ? `overused title formula "${dupFormula}"`
+            : dupTitle
+              ? `title "${dupTitle.title}"`
+              : `premise "${dupPremise.title}"`;
+          throw new Error(`Rejected repetitive story matching ${dupRef} — regenerating a fresh concept`);
+        }
+        if (dupFormula) {
+          console.warn(`Warning: final attempt still used repeated formula: ${dupFormula}`);
         }
 
         return buildFilesFromGenerated(parsed, genre, startLocation, options, {

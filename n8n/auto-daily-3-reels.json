@@ -1,0 +1,113 @@
+{
+  "name": "Auto Daily 3 Reels (n8n Schedule -> GitHub Actions)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9,14,20 * * *"
+            }
+          ]
+        }
+      },
+      "id": "a1b2c3d4-1001-4000-8000-000000000001",
+      "name": "Schedule 3x Daily (9am, 2pm, 8pm)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -680,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const now = new Date();\n// Convert to IST (+05:30) hour for stable slot rotation\nconst istHour = new Date(now.getTime() + 5.5 * 60 * 60 * 1000).getUTCHours();\nconst daySeed = Math.floor((now.getTime() + 5.5 * 60 * 60 * 1000) / (24 * 60 * 60 * 1000));\nconst slotIdx = istHour < 12 ? 0 : istHour < 18 ? 1 : 2;\n\nconst GENRES = [\n  'teen_outsmart',\n  'school_drama',\n  'mystery_thriller',\n  'luxury_flex',\n  'workplace_drama',\n  'action_heist',\n  'comedy_chaos',\n];\nconst TONES = [\n  'funny_savage',\n  'dramatic_twist',\n  'wholesome_karma',\n  'creepy_mystery',\n  'chaotic_school',\n];\nconst TIMES_BY_SLOT = ['morning', 'day', 'sunset'];\nconst CAPTIONS = ['classic_pop', 'bold_yellow', 'crimson_punch', 'minimal_clean'];\nconst CAMERAS = ['dynamic_cut', 'cinematic_orbit', 'handheld_fast', 'dramatic_zoom'];\nconst ENDINGS = ['twist', 'karma', 'cliffhanger', 'mic_drop'];\nconst DURATIONS = ['standard_60s', 'extended_75s', 'max_88s'];\n\nconst pick = (arr, offset) => arr[(daySeed * 3 + slotIdx + offset) % arr.length];\n\n// Optional: put your Telegram chat_id here to receive completion status callbacks\nconst chatId = 'YOUR_TELEGRAM_CHAT_ID';\n\nconst optionsObj = {\n  character_count: 2 + ((daySeed + slotIdx) % 3),\n  camera_style: pick(CAMERAS, 1),\n  ending_style: pick(ENDINGS, 2),\n};\nif (chatId && chatId !== 'YOUR_TELEGRAM_CHAT_ID') {\n  optionsObj.chat_id = chatId;\n}\n\nreturn [\n  {\n    json: {\n      slot_label: `Day ${daySeed} Slot ${slotIdx + 1}/3`,\n      inputs: {\n        custom_topic: '',\n        genre: pick(GENRES, slotIdx),\n        start_location: '',\n        story_tone: pick(TONES, slotIdx * 2),\n        duration_preset: pick(DURATIONS, 0),\n        voice_style: 'am_adam_helium',\n        caption_style: pick(CAPTIONS, slotIdx),\n        time_of_day: TIMES_BY_SLOT[slotIdx] || 'auto',\n        skip_upload: false,\n        options_json: JSON.stringify(optionsObj),\n      },\n    },\n  },\n];"
+      },
+      "id": "a1b2c3d4-1002-4000-8000-000000000002",
+      "name": "Pick Fresh Daily Slot",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -400,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.github.com/repos/rajatkolhapure/roblox-remotion/actions/workflows/daily-reels.yml/dispatches",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_GITHUB_PAT"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({\n  \"ref\": \"main\",\n  \"inputs\": {\n    \"custom_topic\": $json.inputs.custom_topic,\n    \"genre\": $json.inputs.genre,\n    \"start_location\": $json.inputs.start_location,\n    \"story_tone\": $json.inputs.story_tone,\n    \"duration_preset\": $json.inputs.duration_preset,\n    \"voice_style\": $json.inputs.voice_style,\n    \"caption_style\": $json.inputs.caption_style,\n    \"time_of_day\": $json.inputs.time_of_day,\n    \"skip_upload\": $json.inputs.skip_upload,\n    \"options_json\": $json.inputs.options_json\n  }\n}) }}",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "a1b2c3d4-1003-4000-8000-000000000003",
+      "name": "Trigger GitHub Workflow",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -120,
+        0
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule 3x Daily (9am, 2pm, 8pm)": {
+      "main": [
+        [
+          {
+            "node": "Pick Fresh Daily Slot",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pick Fresh Daily Slot": {
+      "main": [
+        [
+          {
+            "node": "Trigger GitHub Workflow",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Kolkata"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "tags": []
+}
