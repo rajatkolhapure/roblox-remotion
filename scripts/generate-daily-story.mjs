@@ -1007,6 +1007,24 @@ function selectGenreAndStart(history) {
   return {genre, startLocation};
 }
 
+const NON_HUMAN_NAME_SUFFIXES = new Set([
+  'academy', 'prodigy', 'rival', 'ally', 'mc', 'hero', 'blindfold',
+  'blueeye', 'goldeye', 'greeneye', 'crimson', 'shadow', 'knight', 'preset',
+]);
+const FALLBACK_HERO_NAMES = ['Kael', 'Leo', 'Kai', 'Noah', 'Lucas', 'Milo', 'Ezra', 'Arlo', 'Jude', 'Owen'];
+
+function pickDefaultNameFromPreset(presetId, presetCfg) {
+  if (presetCfg?.name && typeof presetCfg.name === 'string' && presetCfg.name.trim()) {
+    return presetCfg.name.trim();
+  }
+  const parts = String(presetId || '').split('_').filter(Boolean);
+  const last = parts[parts.length - 1] || '';
+  if (last && !NON_HUMAN_NAME_SUFFIXES.has(last.toLowerCase())) {
+    return last;
+  }
+  return pickRandom(FALLBACK_HERO_NAMES);
+}
+
 function selectCharacterPresets(history, count) {
   if (CHARACTER_PRESET_IDS.length === 0) return [];
   const recentPresets = new Set(history.slice(-10).flatMap((h) => h.presetsUsed || []));
@@ -1019,8 +1037,7 @@ function selectCharacterPresets(history, count) {
     const freshHeroes = availableHeroIds.filter((id) => !recentPresets.has(id));
     const mcId = pickRandom(freshHeroes.length > 0 ? freshHeroes : availableHeroIds);
     const mcCfg = CHARACTER_PRESETS[mcId];
-    const parts = mcId.split('_');
-    const defaultName = mcCfg.name || parts[parts.length - 1] || 'Kael';
+    const defaultName = pickDefaultNameFromPreset(mcId, mcCfg);
     chosen.push({
       id: mcId,
       defaultName,
@@ -1044,8 +1061,7 @@ function selectCharacterPresets(history, count) {
     }
     used.add(id);
     const cfg = CHARACTER_PRESETS[id];
-    const parts = id.split('_');
-    const defaultName = cfg?.name || parts[parts.length - 1] || id;
+    const defaultName = pickDefaultNameFromPreset(id, cfg);
     chosen.push({
       id,
       defaultName,
@@ -1434,6 +1450,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
         return buildFilesFromGenerated(parsed, genre, startLocation, options, {
           targetTwist,
           targetHook,
+          storyModel: model,
         });
       } catch (err) {
         lastErr = `Gemini request/validation error for ${model}: ${err?.message || err}`;
@@ -1802,10 +1819,12 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {},
   const twistType = sanitizeText(gen?.twistType, meta?.targetTwist || 'swapped_object').slice(0, 48);
   const hookPattern = sanitizeText(gen?.hookPattern, meta?.targetHook || 'accused_in_public').slice(0, 48);
   const premiseSummary = sanitizeText(gen?.premiseSummary, '').slice(0, 220);
+  const storyModel = sanitizeText(meta?.storyModel, 'unknown').slice(0, 64);
 
   return {
     ttsScript: {
       title,
+      storyModel,
       captionStyle,
       timeOfDay,
       voiceStyle,
@@ -1816,6 +1835,7 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {},
     storyboard: {
       title,
       description,
+      storyModel,
       genre: genre?.id || 'custom',
       captionStyle,
       timeOfDay,
@@ -1834,6 +1854,7 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {},
     },
     historyEntry: {
       timestamp: new Date().toISOString(),
+      storyModel,
       genre: genre?.id || 'custom',
       startLocation: storyboardBeats[0]?.location || startLocation,
       locationsUsed: [...locationsUsed],

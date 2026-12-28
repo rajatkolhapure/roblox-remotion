@@ -124,6 +124,18 @@ jobs:
             mv models/voices-v1.0.bin.tmp models/voices-v1.0.bin
           fi
 
+      - name: Update Telegram progress (10% - Writing story)
+        if: github.event.inputs.use_committed_story != 'true'
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OPTIONS_JSON: ${{ github.event.inputs.options_json || '{}' }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          PCT: '10'
+          STAGE: 'Writing story with Gemini...'
+        run: node scripts/update-telegram-progress.mjs
+
       - name: Generate daily story & storyboard (Gemini API)
         if: github.event.inputs.use_committed_story != 'true'
         timeout-minutes: 10
@@ -139,6 +151,18 @@ jobs:
           TIME_OF_DAY: ${{ github.event.inputs.time_of_day }}
           OPTIONS_JSON: ${{ github.event.inputs.options_json }}
         run: node scripts/generate-daily-story.mjs
+
+      - name: Update Telegram progress (20% - Story ready, generating voiceover)
+        if: github.event.inputs.use_committed_story != 'true'
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OPTIONS_JSON: ${{ github.event.inputs.options_json || '{}' }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          PCT: '20'
+          STAGE: 'Generating Kokoro voiceover...'
+        run: node scripts/update-telegram-progress.mjs
 
       - name: Generate Kokoro voiceover
         if: github.event.inputs.use_committed_story != 'true'
@@ -175,6 +199,17 @@ jobs:
             }
             console.log(`Storyboard OK: "${sb.title}" (${sb.beats.length} beats, twist=${sb.twistType || "n/a"}, thumbBeat=${sb.thumbnailBeatIndex ?? "auto"})`);
           '
+
+      - name: Update Telegram progress (25% - Bundling 3D scene)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OPTIONS_JSON: ${{ github.event.inputs.options_json || '{}' }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          PCT: '25'
+          STAGE: 'Bundling Remotion 3D project...'
+        run: node scripts/update-telegram-progress.mjs
 
       - name: Bundle Remotion project once (REMOTION_FAST_RENDER=1)
         timeout-minutes: 5
@@ -273,6 +308,20 @@ jobs:
           path: out/chunk-${{ matrix.chunk.index }}.mp4
           retention-days: 1
 
+      - name: Update Telegram progress (render chunk milestone)
+        if: success()
+        continue-on-error: true
+        env:
+          MODE: 'chunk'
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OPTIONS_JSON: ${{ github.event.inputs.options_json || '{}' }}
+        run: node scripts/update-telegram-progress.mjs
+
   merge-and-publish:
     needs: [prepare, render-chunk]
     if: always() && (needs.render-chunk.result == 'success' || (github.event_name == 'workflow_dispatch' && contains(github.event.inputs.options_json, 'reuse_run_id') && (fromJson(github.event.inputs.options_json).reuse_run_id || '') != ''))
@@ -351,6 +400,17 @@ jobs:
           if [ -f "artifacts/render-bundle-${TARGET_RUN_ID}/src/data/dynamic-storyboard.json" ]; then
             cp "artifacts/render-bundle-${TARGET_RUN_ID}/src/data/dynamic-storyboard.json" src/data/dynamic-storyboard.json
           fi
+
+      - name: Update Telegram progress (92% - Publishing / sending preview)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OPTIONS_JSON: ${{ github.event.inputs.options_json || '{}' }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          PCT: '92'
+          STAGE: 'Extracting thumbnail & publishing...'
+        run: node scripts/update-telegram-progress.mjs
 
       - name: Extract hero-prop thumbnail JPEG (thumbnailBeatIndex)
         run: |
@@ -467,6 +527,27 @@ jobs:
             fi
           fi
 
+      - name: Update Telegram progress (100% / final status)
+        if: always()
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OPTIONS_JSON: ${{ github.event.inputs.options_json || '{}' }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          JOB_STATUS: ${{ job.status }}
+          SKIP_UPLOAD: ${{ github.event.inputs.skip_upload }}
+        run: |
+          if [ "$JOB_STATUS" = "success" ]; then
+            if [ "$SKIP_UPLOAD" = "true" ]; then
+              PCT=100 STATUS=done STAGE="Preview ready (upload skipped)" DETAIL="Sent preview video to Telegram" node scripts/update-telegram-progress.mjs
+            else
+              PCT=100 STATUS=done STAGE="Done! Published reel" node scripts/update-telegram-progress.mjs
+            fi
+          else
+            PCT=95 STATUS=failed STAGE="Failed during merge-and-publish" node scripts/update-telegram-progress.mjs
+          fi
+
       - name: Notify n8n webhook (completion)
         if: always()
         env:
@@ -489,11 +570,13 @@ jobs:
           node -e '
             const fs = require("fs");
             let title = "";
+            let storyModel = "";
             let durationSeconds = null;
             let chatId = "";
             try {
               const story = JSON.parse(fs.readFileSync("stories/dynamic-story.json", "utf8"));
               title = story.title || "";
+              storyModel = story.storyModel || "";
             } catch {}
             try {
               const cues = JSON.parse(fs.readFileSync("src/data/dynamic-cues.json", "utf8"));
@@ -513,6 +596,7 @@ jobs:
               run_id: process.env.RUN_ID,
               run_url: process.env.RUN_URL,
               title,
+              story_model: storyModel,
               duration_seconds: durationSeconds,
               skip_upload: process.env.SKIP_UPLOAD === "true",
               chat_id: chatId,
@@ -545,6 +629,21 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Update Telegram progress (early failure)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OPTIONS_JSON: ${{ github.event.inputs.options_json || '{}' }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          PREPARE_RESULT: ${{ needs.prepare.result }}
+        run: |
+          if [ "$PREPARE_RESULT" = "failure" ]; then
+            PCT=15 STATUS=failed STAGE="Failed during story/TTS/bundle (prepare)" node scripts/update-telegram-progress.mjs
+          else
+            PCT=50 STATUS=failed STAGE="Failed during video chunk rendering" node scripts/update-telegram-progress.mjs
+          fi
+
       - name: Notify n8n webhook (early failure)
         env:
           N8N_WEBHOOK_URL: ${{ secrets.N8N_WEBHOOK_URL }}

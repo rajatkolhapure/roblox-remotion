@@ -276,6 +276,19 @@
     },
     {
       "parameters": {
+        "jsCode": "const chosen = $('Load Chosen Option').first().json;\nconst sentMsg = $input.first().json;\nconst progressMsgId = sentMsg?.result?.message_id ?? sentMsg?.message_id ?? '';\n\nlet optionsObj = {};\ntry {\n  optionsObj = JSON.parse(chosen.inputs?.options_json || '{}');\n} catch {\n  optionsObj = {};\n}\nif (progressMsgId !== '') {\n  optionsObj.progress_message_id = String(progressMsgId);\n}\nif (chosen.title) {\n  optionsObj.title = String(chosen.title);\n}\n\nreturn [\n  {\n    json: {\n      ...chosen,\n      inputs: {\n        ...chosen.inputs,\n        options_json: JSON.stringify(optionsObj),\n      },\n    },\n  },\n];"
+      },
+      "id": "99999999-0000-1111-2222-333333330009",
+      "name": "Attach Progress Message ID",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        10,
+        -140
+      ]
+    },
+    {
+      "parameters": {
         "method": "POST",
         "url": "https://api.github.com/repos/rajatkolhapure/roblox-remotion/actions/workflows/daily-reels.yml/dispatches",
         "sendHeaders": true,
@@ -318,7 +331,7 @@
     {
       "parameters": {
         "chatId": "={{ $('Load Chosen Option').first().json.chat_id }}",
-        "text": "={{ (() => { const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); const pretty = (s, fb = 'Auto') => { const v = String(s ?? '').trim(); return v ? v.replace(/_/g, ' ').replace(/\\b\\w/g, (c) => c.toUpperCase()) : fb; }; const p = $('Load Chosen Option').first().json; const i = p.inputs; const o = p.options_parsed || {}; return '🎬 <b>Reel Queued: ' + esc(p.title) + '</b>\\n\\n<blockquote>' + esc(i.custom_topic) + '</blockquote>\\n\\n• <b>Genre:</b> ' + esc(pretty(i.genre)) + '\\n• <b>Scene:</b> ' + esc(i.start_location || 'Auto') + '\\n• <b>Tone:</b> ' + esc(pretty(i.story_tone)) + ' • <b>Length:</b> ' + esc(pretty(i.duration_preset)) + '\\n• <b>Voice:</b> ' + esc(pretty(i.voice_style)) + '\\n• <b>Captions:</b> ' + esc(pretty(i.caption_style)) + ' • <b>Lighting:</b> ' + esc(pretty(i.time_of_day)) + '\\n• <b>Cast &amp; Camera:</b> ' + esc(o.character_count || 3) + ' chars • ' + esc(pretty(o.camera_style)) + ' • ' + esc(pretty(o.ending_style)); })() }}",
+        "text": "={{ (() => { const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); const pretty = (s, fb = 'Auto') => { const v = String(s ?? '').trim(); return v ? v.replace(/_/g, ' ').replace(/\\b\\w/g, (c) => c.toUpperCase()) : fb; }; const p = $('Load Chosen Option').first().json; const i = p.inputs; const o = p.options_parsed || {}; return '⏳ <b>' + esc(p.title) + '</b>\\n<code>[░░░░░░░░░░] 5%</code>\\n\\n• <b>Stage:</b> Queued on GitHub Actions...\\n• <b>Genre:</b> ' + esc(pretty(i.genre)) + '\\n• <b>Scene:</b> ' + esc(i.start_location || 'Auto') + '\\n• <b>Tone:</b> ' + esc(pretty(i.story_tone)) + ' • <b>Length:</b> ' + esc(pretty(i.duration_preset)) + '\\n• <b>Cast &amp; Camera:</b> ' + esc(o.character_count || 3) + ' chars • ' + esc(pretty(o.camera_style)) + ' • ' + esc(pretty(o.ending_style)); })() }}",
         "additionalFields": {
           "appendAttribution": false,
           "parse_mode": "HTML",
@@ -383,7 +396,7 @@
     },
     {
       "parameters": {
-        "jsCode": "const raw = $input.first().json || {};\nconst body = (raw.body && typeof raw.body === 'object') ? raw.body : raw;\nconst esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\nconst status = body.status === 'success' ? 'success' : 'failure';\nconst stage = body.stage || 'merge-and-publish';\nconst title = body.title || 'Untitled Reel';\nconst duration = Number.isFinite(Number(body.duration_seconds))\n  ? `${Number(body.duration_seconds).toFixed(1)}s`\n  : 'n/a';\nconst runUrl = body.run_url || '';\nconst skipUpload = Boolean(body.skip_upload === true);\nconst tgPreviewStatus = body.telegram_preview_status || 'skipped';\nconst ytStatus = body.youtube_status || 'skipped';\nconst ytUrl = body.youtube_url || '';\nconst igStatus = body.instagram_status || 'skipped';\nconst chatId = body.chat_id || '';\n\nif (!chatId) {\n  return [];\n}\n\nlet text;\nif (status === 'success') {\n  const lines = skipUpload\n    ? [\n        `🎬 <b>Preview Ready (Upload Skipped): ${esc(title)}</b>`,\n        '',\n        `• <b>Length:</b> ${esc(duration)}`,\n        `• <b>Telegram Preview:</b> ${esc(tgPreviewStatus)}`,\n      ]\n    : [\n        `✅ <b>Reel Finished: ${esc(title)}</b>`,\n        '',\n        `• <b>Length:</b> ${esc(duration)}`,\n        `• <b>YouTube:</b> ${esc(ytStatus)}${ytUrl ? ` — ${esc(ytUrl)}` : ''}`,\n        `• <b>Instagram:</b> ${esc(igStatus)}`,\n      ];\n  if (runUrl) {\n    lines.push(`• <b>Run:</b> <a href=\"${esc(runUrl)}\">GitHub Actions Logs</a>`);\n  }\n  text = lines.join('\\n');\n} else {\n  const lines = [\n    `❌ <b>Reel Failed (${esc(stage)})</b>`,\n    '',\n    `• <b>Title:</b> ${esc(title)}`,\n    `• <b>YouTube:</b> ${esc(ytStatus)} • <b>Instagram:</b> ${esc(igStatus)}`,\n  ];\n  if (runUrl) {\n    lines.push(`• <b>Logs:</b> <a href=\"${esc(runUrl)}\">Open GitHub Run</a>`);\n  }\n  text = lines.join('\\n');\n}\n\nreturn [{ json: { chat_id: chatId, text, status } }];"
+        "jsCode": "const raw = $input.first().json || {};\nconst body = (raw.body && typeof raw.body === 'object') ? raw.body : raw;\nconst esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\nconst status = body.status === 'success' ? 'success' : 'failure';\nconst stage = body.stage || 'merge-and-publish';\nconst title = body.title || 'Untitled Reel';\nconst storyModel = body.story_model || '';\nconst duration = Number.isFinite(Number(body.duration_seconds))\n  ? `${Number(body.duration_seconds).toFixed(1)}s`\n  : 'n/a';\nconst runUrl = body.run_url || '';\nconst skipUpload = Boolean(body.skip_upload === true);\nconst tgPreviewStatus = body.telegram_preview_status || 'skipped';\nconst ytStatus = body.youtube_status || 'skipped';\nconst ytUrl = body.youtube_url || '';\nconst igStatus = body.instagram_status || 'skipped';\nconst chatId = body.chat_id || '';\n\nif (!chatId) {\n  return [];\n}\n\nlet text;\nif (status === 'success') {\n  const lines = skipUpload\n    ? [\n        `🎬 <b>Preview Ready (Upload Skipped): ${esc(title)}</b>`,\n        '',\n        ...(storyModel ? [`• <b>Story Model:</b> <code>${esc(storyModel)}</code>`] : []),\n        `• <b>Length:</b> ${esc(duration)}`,\n        `• <b>Telegram Preview:</b> ${esc(tgPreviewStatus)}`,\n      ]\n    : [\n        `✅ <b>Reel Finished: ${esc(title)}</b>`,\n        '',\n        ...(storyModel ? [`• <b>Story Model:</b> <code>${esc(storyModel)}</code>`] : []),\n        `• <b>Length:</b> ${esc(duration)}`,\n        `• <b>YouTube:</b> ${esc(ytStatus)}${ytUrl ? ` — ${esc(ytUrl)}` : ''}`,\n        `• <b>Instagram:</b> ${esc(igStatus)}`,\n      ];\n  if (runUrl) {\n    lines.push(`• <b>Run:</b> <a href=\"${esc(runUrl)}\">GitHub Actions Logs</a>`);\n  }\n  text = lines.join('\\n');\n} else {\n  const lines = [\n    `❌ <b>Reel Failed (${esc(stage)})</b>`,\n    '',\n    `• <b>Title:</b> ${esc(title)}`,\n    ...(storyModel ? [`• <b>Story Model:</b> <code>${esc(storyModel)}</code>`] : []),\n    `• <b>YouTube:</b> ${esc(ytStatus)} • <b>Instagram:</b> ${esc(igStatus)}`,\n  ];\n  if (runUrl) {\n    lines.push(`• <b>Logs:</b> <a href=\"${esc(runUrl)}\">Open GitHub Run</a>`);\n  }\n  text = lines.join('\\n');\n}\n\nreturn [{ json: { chat_id: chatId, text, status } }];"
       },
       "id": "77777777-8888-4999-8000-111111110007",
       "name": "Format Status Message",
@@ -505,7 +518,7 @@
       "main": [
         [
           {
-            "node": "Trigger GitHub Workflow",
+            "node": "Reply Reel Queued",
             "type": "main",
             "index": 0
           }
@@ -519,11 +532,22 @@
         ]
       ]
     },
-    "Trigger GitHub Workflow": {
+    "Reply Reel Queued": {
       "main": [
         [
           {
-            "node": "Reply Reel Queued",
+            "node": "Attach Progress Message ID",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Attach Progress Message ID": {
+      "main": [
+        [
+          {
+            "node": "Trigger GitHub Workflow",
             "type": "main",
             "index": 0
           }

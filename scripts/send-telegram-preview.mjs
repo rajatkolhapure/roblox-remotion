@@ -72,11 +72,13 @@ async function main() {
   const runId = process.env.RUN_ID?.trim() || '';
   const startLoc = storyboard?.beats?.[0]?.location || '';
   const twistType = storyboard?.twistType || '';
+  const storyModel = storyboard?.storyModel || '';
 
   const captionLines = [
     `<b>Preview Ready (Upload Skipped)</b>`,
     `<b>${escapeHtml(title)}</b>`,
   ];
+  if (storyModel) captionLines.push(`Story Model: <code>${escapeHtml(storyModel)}</code>`);
   if (durationSec !== undefined) captionLines.push(`Length: ${durationSec}s`);
   if (startLoc) captionLines.push(`Start: ${escapeHtml(startLoc)}`);
   if (twistType) captionLines.push(`Twist: ${escapeHtml(twistType)}`);
