@@ -457,7 +457,7 @@ const FramedPainting: React.FC<{
       <RBox args={[1.6, 0.14, 0.2]} radius={0.05} position={[0, height / 2 + 0.48, 0.42]}>
         <NoiseMaterial kind="metal" color="#c9a24b" metalness={0.8} roughness={0.28} />
       </RBox>
-      <mesh position={[0, height / 2 + 0.42, 0.46]}>
+      <mesh position={[0, height / 2 + 0.41, 0.44]} rotation={[0, 0, Math.PI / 2]}>
         <cylinderGeometry args={[0.04, 0.04, 1.32, 8]} />
         <meshStandardMaterial
           color="#fef3c7"
@@ -488,7 +488,7 @@ const PottedPalm: React.FC<{
         <cylinderGeometry args={[0.78, 0.48, 1.0, 14]} />
         <NoiseMaterial kind="stucco" color="#e8e0cf" roughness={0.58} />
       </mesh>
-      <mesh position={[0, 1.44, 0]} castShadow>
+      <mesh position={[0, 1.44, 0]} rotation={[Math.PI / 2, 0, 0]} castShadow>
         <torusGeometry args={[0.74, 0.09, 8, 18]} />
         <NoiseMaterial kind="metal" color="#c9a24b" metalness={0.72} roughness={0.32} />
       </mesh>
@@ -742,6 +742,25 @@ export interface GrandMuseumHallProps {
  * Speaking arena X: -4.2..+4.2, Z: -1.5..+2.8 stays wide open with clear camera corridor from Z=+5..+10.
  * Zero sharp <boxGeometry>, zero Unicode emojis, CI swangle-safe light budget.
  */
+function makeArchSpandrelGeo(side: -1 | 1, archR = 4.44): THREE.ExtrudeGeometry {
+  const shape = new THREE.Shape();
+  const outerX = side * 4.6;
+  const topY = 4.55;
+  const steps = 18;
+  shape.moveTo(outerX, topY);
+  shape.lineTo(0, topY);
+  for (let i = 0; i <= steps; i++) {
+    const t = i / steps;
+    const ang = side === 1 ? Math.PI / 2 - t * (Math.PI / 2) : Math.PI / 2 + t * (Math.PI / 2);
+    shape.lineTo(Math.cos(ang) * archR, Math.sin(ang) * archR);
+  }
+  shape.lineTo(outerX, 0);
+  shape.closePath();
+  const geo = new THREE.ExtrudeGeometry(shape, {depth: 0.58, bevelEnabled: false});
+  geo.translate(0, 0, -0.29);
+  return geo;
+}
+
 export const GrandMuseumHall: React.FC<GrandMuseumHallProps> = ({mood = 'day'}) => {
   const isNight = mood === 'night';
   const isStormy = mood === 'stormy';
@@ -764,6 +783,8 @@ export const GrandMuseumHall: React.FC<GrandMuseumHallProps> = ({mood = 'day'}) 
   );
   const priceCardTex = useMemo(() => makePriceCardTexture(), []);
   const monitorTex = useMemo(() => makeSecurityMonitorTexture(), []);
+  const archSpandrelLeft = useMemo(() => makeArchSpandrelGeo(-1), []);
+  const archSpandrelRight = useMemo(() => makeArchSpandrelGeo(1), []);
 
   useEffect(() => {
     return () => {
@@ -774,8 +795,19 @@ export const GrandMuseumHall: React.FC<GrandMuseumHallProps> = ({mood = 'day'}) 
       securitySignTex.dispose();
       priceCardTex.dispose();
       monitorTex.dispose();
+      archSpandrelLeft.dispose();
+      archSpandrelRight.dispose();
     };
-  }, [floorTex, bannerTex, giftSignTex, securitySignTex, priceCardTex, monitorTex]);
+  }, [
+    floorTex,
+    bannerTex,
+    giftSignTex,
+    securitySignTex,
+    priceCardTex,
+    monitorTex,
+    archSpandrelLeft,
+    archSpandrelRight,
+  ]);
 
   const ceilingY = 13.4;
   const wallTint = isNight
@@ -889,17 +921,17 @@ export const GrandMuseumHall: React.FC<GrandMuseumHallProps> = ({mood = 'day'}) 
       <RBox args={[9.0, 2.25, 0.65]} radius={0.07} position={[0, 1.125, -15.92]}>
         <NoiseMaterial kind="stucco" color="#ded4c0" repeat={[3, 1]} roughness={0.55} />
       </RBox>
-      {/* Center spandrel header above grand arch (y = 10.6..13.4) */}
-      <RBox args={[9.2, 2.8, 0.65]} radius={0.07} position={[0, 12.0, -15.92]}>
+      {/* Center spandrel header above grand arch (y = 10.75..13.4) */}
+      <RBox args={[9.2, 2.65, 0.65]} radius={0.07} position={[0, 12.075, -15.92]}>
         <NoiseMaterial kind="stucco" color={wallTint} repeat={[3, 1]} roughness={0.78} />
       </RBox>
-      {/* Upper corner spandrel fills beside the semicircular arch */}
-      <RBox args={[2.1, 2.4, 0.58]} radius={0.06} position={[-3.75, 9.5, -15.92]}>
+      {/* Curved upper corner spandrel fills strictly outside the gold arch ring (r=4.44) */}
+      <mesh position={[0, 6.45, -15.92]} geometry={archSpandrelLeft} receiveShadow>
         <NoiseMaterial kind="stucco" color={wallTint} roughness={0.78} />
-      </RBox>
-      <RBox args={[2.1, 2.4, 0.58]} radius={0.06} position={[3.75, 9.5, -15.92]}>
+      </mesh>
+      <mesh position={[0, 6.45, -15.92]} geometry={archSpandrelRight} receiveShadow>
         <NoiseMaterial kind="stucco" color={wallTint} roughness={0.78} />
-      </RBox>
+      </mesh>
       <ArchedWindowMullions
         position={[0, 0, -15.72]}
         width={8.4}
@@ -1130,45 +1162,52 @@ export const GrandMuseumHall: React.FC<GrandMuseumHallProps> = ({mood = 'day'}) 
 
       {/* === LEFT WING: COZY WOOD MUSEUM GIFT SHOP (x ~ -10.2..-14.2, z ~ -5.4..+1.0) === */}
       <group position={[-12.2, 0, -2.2]} rotation={[0, Math.PI / 2, 0]} name="MuseumGiftShop">
-        {/* Tall rounded walnut souvenir shelf unit */}
-        <RBox args={[6.4, 5.1, 1.05]} radius={0.09} position={[0, 2.55, -1.5]}>
-          <NoiseMaterial kind="wood" color="#5c3a23" repeat={[3, 2]} roughness={0.62} />
+        {/* Tall rounded walnut back wall panel recessed cleanly BEHIND the shelves */}
+        <RBox args={[6.4, 5.1, 0.42]} radius={0.08} position={[0, 2.55, -1.86]}>
+          <NoiseMaterial kind="wood" color="#4f311d" repeat={[3, 2]} roughness={0.62} />
         </RBox>
-        <RBox args={[6.75, 0.34, 1.32]} radius={0.07} position={[0, 5.2, -1.45]}>
+        {/* Side walnut bookcase frame cheeks */}
+        <RBox args={[0.24, 5.1, 1.08]} radius={0.05} position={[-3.08, 2.55, -1.2]}>
+          <NoiseMaterial kind="wood" color="#5c3a23" repeat={[1, 2]} roughness={0.62} />
+        </RBox>
+        <RBox args={[0.24, 5.1, 1.08]} radius={0.05} position={[3.08, 2.55, -1.2]}>
+          <NoiseMaterial kind="wood" color="#5c3a23" repeat={[1, 2]} roughness={0.62} />
+        </RBox>
+        <RBox args={[6.75, 0.34, 1.38]} radius={0.07} position={[0, 5.2, -1.28]}>
           <NoiseMaterial kind="wood" color="#472b19" roughness={0.58} />
         </RBox>
         {/* Clean "GIFT SHOP" header plaque */}
-        <mesh position={[0, 5.9, -1.25]}>
+        <mesh position={[0, 5.9, -1.42]}>
           <planeGeometry args={[3.8, 0.92]} />
           <meshStandardMaterial map={giftSignTex} roughness={0.42} />
         </mesh>
-        <RBox args={[4.1, 1.15, 0.2]} radius={0.06} position={[0, 5.9, -1.38]}>
+        <RBox args={[4.1, 1.15, 0.2]} radius={0.06} position={[0, 5.9, -1.55]}>
           <NoiseMaterial kind="metal" color="#b8923a" metalness={0.75} roughness={0.32} />
         </RBox>
 
-        {/* Three oak souvenir display shelves */}
+        {/* Three oak souvenir display shelves (flush against recessed back panel z=-1.65) */}
         {[1.55, 2.85, 4.05].map((sy, si) => (
           <group key={si}>
-            <RBox args={[6.0, 0.14, 1.18]} radius={0.04} position={[0, sy, -1.28]}>
+            <RBox args={[6.0, 0.14, 1.02]} radius={0.04} position={[0, sy, -1.16]}>
               <NoiseMaterial kind="wood" color="#8a5a36" repeat={[3, 1]} roughness={0.56} />
             </RBox>
-            {/* Rounded plush souvenirs & miniature museum boxes (leave one empty gap on middle shelf!) */}
+            {/* Rounded plush souvenirs & miniature museum crowns sitting fully in OPEN AIR */}
             {[-2.1, -1.05, 0.0, 1.05, 2.1].map((px, pi) => {
               if (si === 1 && pi === 2) return null; // Missing toy crown spot!
               if (si === 1 && (pi === 1 || pi === 3)) {
                 // Mini yellow toy crowns on shelf rack
                 return (
-                  <group key={pi} position={[px, sy + 0.25, -1.18]}>
+                  <group key={pi} position={[px, sy + 0.19, -1.04]}>
                     <mesh castShadow>
-                      <cylinderGeometry args={[0.24, 0.2, 0.22, 10]} />
+                      <cylinderGeometry args={[0.25, 0.21, 0.24, 12]} />
                       <meshStandardMaterial color="#facc15" roughness={0.28} metalness={0.12} />
                     </mesh>
                     {[0, 1.25, 2.5, 3.75, 5.0].map((a, ai) => (
                       <mesh
                         key={ai}
-                        position={[Math.cos(a) * 0.2, 0.2, Math.sin(a) * 0.2]}
+                        position={[Math.cos(a) * 0.21, 0.22, Math.sin(a) * 0.21]}
                       >
-                        <coneGeometry args={[0.065, 0.22, 6]} />
+                        <coneGeometry args={[0.068, 0.22, 6]} />
                         <meshStandardMaterial color="#fde047" roughness={0.28} metalness={0.1} />
                       </mesh>
                     ))}
@@ -1180,7 +1219,7 @@ export const GrandMuseumHall: React.FC<GrandMuseumHallProps> = ({mood = 'day'}) 
                   key={pi}
                   args={[0.64, 0.56, 0.56]}
                   radius={0.12}
-                  position={[px, sy + 0.36, -1.2]}
+                  position={[px, sy + 0.35, -1.06]}
                 >
                   <NoiseMaterial
                     kind="fabric"
@@ -1193,8 +1232,8 @@ export const GrandMuseumHall: React.FC<GrandMuseumHallProps> = ({mood = 'day'}) 
           </group>
         ))}
 
-        {/* Grounded yellow "$12 TOY CROWN" sticker stand sitting squarely inside the empty middle shelf spot */}
-        <group position={[0.0, 3.24, -1.02]}>
+        {/* Grounded yellow "$12 TOY CROWN" sticker stand sitting clearly in the open middle shelf spot */}
+        <group position={[0.0, 3.24, -0.94]}>
           <RBox args={[0.92, 0.64, 0.08]} radius={0.025}>
             <NoiseMaterial kind="wood" color="#472b19" roughness={0.58} />
           </RBox>

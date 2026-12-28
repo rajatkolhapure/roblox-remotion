@@ -87,7 +87,11 @@ function makePriceTagTexture(price = '$12'): THREE.CanvasTexture {
   return tex;
 }
 
-function makeReceiptTexture(label = 'MUSEUM SHOP', inkSmear = false): THREE.CanvasTexture {
+function makeReceiptTexture(
+  label = 'MUSEUM SHOP',
+  inkSmear = false,
+  receiptMode: 'shop' | 'blake' = 'shop',
+): THREE.CanvasTexture {
   const canvas = document.createElement('canvas');
   canvas.width = 256;
   canvas.height = 384;
@@ -104,19 +108,33 @@ function makeReceiptTexture(label = 'MUSEUM SHOP', inkSmear = false): THREE.Canv
   ctx.fillStyle = '#4b5563';
   ctx.font = '600 16px monospace';
   ctx.fillText('----------------', 128, 76);
-  ctx.textAlign = 'left';
-  ctx.fillText('1x TOY CROWN', 24, 118);
-  ctx.textAlign = 'right';
-  ctx.fillText('$12.00', 232, 118);
-  ctx.textAlign = 'left';
-  ctx.fillText('TAX', 24, 152);
-  ctx.textAlign = 'right';
-  ctx.fillText('$0.00', 232, 152);
-  ctx.textAlign = 'center';
-  ctx.fillText('----------------', 128, 184);
-  ctx.fillStyle = '#b91c1c';
-  ctx.font = '900 28px monospace';
-  ctx.fillText('TOTAL $12.00', 128, 224);
+  if (receiptMode === 'blake') {
+    ctx.fillStyle = '#111827';
+    ctx.font = '800 22px monospace';
+    ctx.textAlign = 'left';
+    ctx.fillText('NAME: BLAKE', 24, 120);
+    ctx.font = '700 17px monospace';
+    ctx.fillText('BAG CHECK #07', 24, 158);
+    ctx.fillText('1x DUFFEL BAG', 24, 192);
+    ctx.fillStyle = '#1e3a8a';
+    ctx.font = '900 22px monospace';
+    ctx.textAlign = 'center';
+    ctx.fillText('VIP FIELD TRIP', 128, 234);
+  } else {
+    ctx.textAlign = 'left';
+    ctx.fillText('1x TOY CROWN', 24, 118);
+    ctx.textAlign = 'right';
+    ctx.fillText('$12.00', 232, 118);
+    ctx.textAlign = 'left';
+    ctx.fillText('TAX', 24, 152);
+    ctx.textAlign = 'right';
+    ctx.fillText('$0.00', 232, 152);
+    ctx.textAlign = 'center';
+    ctx.fillText('----------------', 128, 184);
+    ctx.fillStyle = '#b91c1c';
+    ctx.font = '900 28px monospace';
+    ctx.fillText('TOTAL $12.00', 128, 224);
+  }
   ctx.fillStyle = '#1f2937';
   // Clean printed barcode stripes
   for (let i = 0; i < 24; i++) {
@@ -124,6 +142,7 @@ function makeReceiptTexture(label = 'MUSEUM SHOP', inkSmear = false): THREE.Canv
     ctx.fillRect(34 + i * 8, 270, bw, 68);
   }
   ctx.font = '700 15px monospace';
+  ctx.textAlign = 'center';
   ctx.fillText('RECEIPT #0412', 128, 358);
   if (inkSmear) {
     ctx.fillStyle = 'rgba(29, 78, 216, 0.72)';
@@ -406,9 +425,12 @@ export const MuseumCrownCase: React.FC<MuseumCrownCaseProps> = ({
             <circleGeometry args={[0.16, 12]} />
             <meshStandardMaterial color="#2563eb" roughness={0.08} metalness={0.12} />
           </mesh>
-          {/* Ink drip streaking visibly down front brass pedestal lip */}
-          <mesh position={[0.36, 2.38, 1.13]} scale={[1, 2.3, 0.45]}>
-            <sphereGeometry args={[0.09, 10, 8]} />
+          {/* Continuous ink spill flowing over top brass lip & flat streak down front face */}
+          <RBox args={[0.14, 0.025, 0.36]} radius={0.01} position={[0.36, 2.52, 0.96]} castShadow={false}>
+            <meshStandardMaterial color="#1d4ed8" roughness={0.08} metalness={0.14} />
+          </RBox>
+          <mesh position={[0.36, 2.39, 1.128]} scale={[0.85, 1.9, 0.2]}>
+            <sphereGeometry args={[0.075, 10, 8]} />
             <meshStandardMaterial color="#1d4ed8" roughness={0.08} metalness={0.14} />
           </mesh>
           <PoppedInkTag position={[-0.45, 2.61, 0.86]} rotation={[0, 0.55, 0]} />
@@ -429,10 +451,18 @@ export const MuseumCrownCase: React.FC<MuseumCrownCaseProps> = ({
         </RBox>
       </group>
 
-      {/* Glass display hood (pivots back/open 30 degrees when 'empty'!) */}
+      {/* Rear brass hinge knuckles attaching glass hood physically to pedestal */}
+      {[-0.56, 0.56].map((hx, i) => (
+        <mesh key={i} position={[hx, 2.61, -0.88]} rotation={[0, 0, Math.PI / 2]}>
+          <cylinderGeometry args={[0.065, 0.065, 0.34, 10]} />
+          <NoiseMaterial kind="metal" color="#d4af37" metalness={0.88} roughness={0.22} />
+        </mesh>
+      ))}
+
+      {/* Glass display hood (hinged slightly open -0.24 rad when 'empty' so posts stay visibly anchored!) */}
       <group
         position={[0, 2.6, -0.88]}
-        rotation={[isEmpty ? -0.52 : 0, 0, 0]}
+        rotation={[isEmpty ? -0.24 : 0, 0, 0]}
       >
         <group position={[0, 0, 0.88]}>
           {/* 4 corner gold frame posts */}
@@ -457,6 +487,19 @@ export const MuseumCrownCase: React.FC<MuseumCrownCaseProps> = ({
             <NoiseMaterial kind="metal" color="#d4af37" metalness={0.86} roughness={0.24} />
           </RBox>
           <RBox args={[0.1, 0.1, 1.82]} radius={0.025} position={[0.86, 1.98, 0]} castShadow={false}>
+            <NoiseMaterial kind="metal" color="#d4af37" metalness={0.86} roughness={0.24} />
+          </RBox>
+          {/* Bottom gold perimeter rim so tilted-open glass box reads solid (not dangling stilts) */}
+          <RBox args={[1.82, 0.09, 0.1]} radius={0.025} position={[0, 0.045, 0.86]} castShadow={false}>
+            <NoiseMaterial kind="metal" color="#d4af37" metalness={0.86} roughness={0.24} />
+          </RBox>
+          <RBox args={[1.82, 0.09, 0.1]} radius={0.025} position={[0, 0.045, -0.86]} castShadow={false}>
+            <NoiseMaterial kind="metal" color="#d4af37" metalness={0.86} roughness={0.24} />
+          </RBox>
+          <RBox args={[0.1, 0.09, 1.82]} radius={0.025} position={[-0.86, 0.045, 0]} castShadow={false}>
+            <NoiseMaterial kind="metal" color="#d4af37" metalness={0.86} roughness={0.24} />
+          </RBox>
+          <RBox args={[0.1, 0.09, 1.82]} radius={0.025} position={[0.86, 0.045, 0]} castShadow={false}>
             <NoiseMaterial kind="metal" color="#d4af37" metalness={0.86} roughness={0.24} />
           </RBox>
           {/* Clear glass panes */}
@@ -505,9 +548,9 @@ export const FakePlasticCrown: React.FC<FakePlasticCrownProps> = ({
   const tagTex = useMemo(() => makePriceTagTexture(label), [label]);
   const stringGeo = useMemo(() => {
     const curve = new THREE.CatmullRomCurve3([
-      new THREE.Vector3(0.32, 0.16, 0.12),
-      new THREE.Vector3(0.55, 0.09, 0.25),
-      new THREE.Vector3(0.76, 0.045, 0.3),
+      new THREE.Vector3(0.32, 0.22, 0.16),
+      new THREE.Vector3(0.49, 0.16, 0.29),
+      new THREE.Vector3(0.65, 0.21, 0.4),
     ]);
     return new THREE.TubeGeometry(curve, 12, 0.014, 6, false);
   }, []);
@@ -521,26 +564,35 @@ export const FakePlasticCrown: React.FC<FakePlasticCrownProps> = ({
   return (
     <group position={position} rotation={rotation} scale={scale} name="FakePlasticCrown">
       {/* Grounded tilted cheap plastic crown */}
-      <group position={[0, 0.34, 0]} rotation={[0.32, 0.4, 0.56]}>
+      <group position={[0, 0.32, 0]} rotation={[0.24, 0.35, 0.34]}>
         <mesh castShadow>
-          <cylinderGeometry args={[0.42, 0.36, 0.26, 16, 1, true]} />
+          <cylinderGeometry args={[0.41, 0.36, 0.28, 18, 1, true]} />
           <meshStandardMaterial color="#fde047" roughness={0.28} metalness={0.04} side={THREE.DoubleSide} />
         </mesh>
-        <mesh position={[0, -0.12, 0]} rotation={[Math.PI / 2, 0, 0]}>
-          <torusGeometry args={[0.36, 0.03, 8, 18]} />
+        <mesh position={[0, -0.14, 0]} rotation={[Math.PI / 2, 0, 0]}>
+          <torusGeometry args={[0.36, 0.032, 8, 18]} />
+          <meshStandardMaterial color="#facc15" roughness={0.3} metalness={0.05} />
+        </mesh>
+        <mesh position={[0, 0.14, 0]} rotation={[Math.PI / 2, 0, 0]}>
+          <torusGeometry args={[0.41, 0.024, 8, 18]} />
           <meshStandardMaterial color="#facc15" roughness={0.3} metalness={0.05} />
         </mesh>
         {[0, 1, 2, 3, 4, 5].map((i) => {
           const ang = (i / 6) * Math.PI * 2;
           return (
             <group key={i} rotation={[0, ang, 0]}>
-              <mesh position={[0.4, 0.25, 0]} castShadow>
-                <coneGeometry args={[0.12, 0.26, 4]} />
+              {/* Seated neatly upright along upper band rim */}
+              <mesh position={[0.4, 0.26, 0]} castShadow>
+                <coneGeometry args={[0.105, 0.26, 6]} />
                 <meshStandardMaterial color="#fde047" roughness={0.28} metalness={0.04} />
               </mesh>
+              <mesh position={[0.4, 0.39, 0]}>
+                <sphereGeometry args={[0.042, 8, 8]} />
+                <meshStandardMaterial color="#fef08a" roughness={0.28} metalness={0.05} />
+              </mesh>
               {/* Painted fake plastic bead */}
-              <mesh position={[0.42, 0.0, 0]}>
-                <sphereGeometry args={[0.065, 8, 8]} />
+              <mesh position={[0.4, 0.0, 0]}>
+                <sphereGeometry args={[0.06, 8, 8]} />
                 <meshStandardMaterial
                   color={i % 2 === 0 ? '#ef4444' : '#22c55e'}
                   roughness={0.34}
@@ -551,11 +603,11 @@ export const FakePlasticCrown: React.FC<FakePlasticCrownProps> = ({
           );
         })}
       </group>
-      {/* Thin twine string leading to "$12" sticker tag */}
+      {/* Thin twine string ending at the LEFT edge of the tag (never overlaps "$12"!) */}
       <mesh geometry={stringGeo}>
         <meshStandardMaterial color="#f1f5f9" roughness={0.8} />
       </mesh>
-      <group position={[0.98, 0.044, 0.32]} rotation={[-Math.PI / 2, 0, -0.25]}>
+      <group position={[0.98, 0.18, 0.38]} rotation={[-0.7, 0, -0.15]}>
         <RBox args={[0.68, 0.44, 0.035]} radius={0.012} castShadow={false}>
           <meshStandardMaterial color="#ffffff" roughness={0.65} />
         </RBox>
@@ -604,7 +656,7 @@ export const InkStainedDuffel: React.FC<InkStainedDuffelProps> = ({
   scale = 1,
   label = 'MUSEUM SHOP',
 }) => {
-  const receiptTex = useMemo(() => makeReceiptTexture(label, true), [label]);
+  const receiptTex = useMemo(() => makeReceiptTexture(label, true, 'blake'), [label]);
   const handleGeo = useMemo(() => {
     const curve = new THREE.CatmullRomCurve3([
       new THREE.Vector3(-0.36, 0.72, 0.36),
@@ -710,40 +762,79 @@ export interface BlueInkSplashProps {
   scale?: number;
 }
 
+function makeInkPuddleGeo(): THREE.ExtrudeGeometry {
+  const shape = new THREE.Shape();
+  const pts = [
+    new THREE.Vector2(0.0, 0.78),
+    new THREE.Vector2(0.42, 0.68),
+    new THREE.Vector2(0.76, 0.34),
+    new THREE.Vector2(0.72, -0.18),
+    new THREE.Vector2(0.44, -0.58),
+    new THREE.Vector2(-0.08, -0.72),
+    new THREE.Vector2(-0.56, -0.5),
+    new THREE.Vector2(-0.82, -0.06),
+    new THREE.Vector2(-0.62, 0.44),
+    new THREE.Vector2(-0.28, 0.68),
+  ];
+  shape.moveTo(pts[0].x, pts[0].y);
+  shape.splineThru([...pts.slice(1), pts[0]]);
+  const geo = new THREE.ExtrudeGeometry(shape, {
+    depth: 0.014,
+    bevelEnabled: true,
+    bevelThickness: 0.005,
+    bevelSize: 0.025,
+    bevelSegments: 2,
+    curveSegments: 24,
+  });
+  return geo;
+}
+
 /**
- * Grounded glossy royal-blue security ink puddle, scattered droplets, and popped security tag.
+ * Grounded glossy royal-blue security ink puddle, non-overlapping droplets, and popped security tag.
  */
 export const BlueInkSplash: React.FC<BlueInkSplashProps> = ({
   position = [0, 0, 0],
   rotation = [0, 0, 0],
   scale = 1,
-}) => (
-  <group position={position} rotation={rotation} scale={scale} name="BlueInkSplash">
-    {/* Irregular glossy royal-blue ink lobes */}
-    {([
-      [0, 0.032, 0, 0.72, 1.0, 0.85],
-      [0.45, 0.033, 0.18, 0.42, 1.0, 0.45],
-      [-0.42, 0.033, -0.22, 0.44, 1.0, 0.38],
-      [0.12, 0.034, -0.46, 0.32, 1.0, 0.36],
-      [-0.68, 0.035, 0.28, 0.18, 1.0, 0.18],
-      [0.78, 0.035, -0.14, 0.15, 1.0, 0.15],
-      [-0.18, 0.036, 0.74, 0.16, 1.0, 0.14],
-      [0.62, 0.036, 0.56, 0.11, 1.0, 0.12],
-    ] as Array<[number, number, number, number, number, number]>).map(([dx, dy, dz, sx, sy, sz], i) => (
-      <mesh key={i} position={[dx, dy, dz]} scale={[sx, sy, sz]} rotation={[-Math.PI / 2, 0, i * 0.7]}>
-        <circleGeometry args={[1.0, 18]} />
+}) => {
+  const puddleGeo = useMemo(() => makeInkPuddleGeo(), []);
+  useEffect(() => () => puddleGeo.dispose(), [puddleGeo]);
+
+  return (
+    <group position={position} rotation={rotation} scale={scale} name="BlueInkSplash">
+      {/* Single smooth organic beveled puddle (zero z-fighting or sharp polygon spikes) */}
+      <mesh geometry={puddleGeo} position={[0, 0.028, 0]} rotation={[-Math.PI / 2, 0, 0]}>
         <meshStandardMaterial
-          color={i % 2 === 0 ? '#1d4ed8' : '#2563eb'}
+          color="#1d4ed8"
           emissive="#1e3a8a"
           emissiveIntensity={0.22}
-          roughness={0.08}
+          roughness={0.09}
           metalness={0.14}
         />
       </mesh>
-    ))}
-    <PoppedInkTag position={[0.72, 0.015, 0.42]} rotation={[0, -0.48, 0]} />
-  </group>
-);
+      {/* 5 clean non-overlapping scattered rounded droplets */}
+      {([
+        [-0.96, 0.46, 0.14],
+        [1.02, -0.22, 0.12],
+        [-0.22, 0.98, 0.13],
+        [0.48, 0.88, 0.095],
+        [-0.86, -0.58, 0.1],
+      ] as Array<[number, number, number]>).map(([dx, dz, r], i) => (
+        <mesh key={i} position={[dx, 0.032, dz]}>
+          <cylinderGeometry args={[r, r * 1.06, 0.016, 14]} />
+          <meshStandardMaterial
+            color="#2563eb"
+            emissive="#1e3a8a"
+            emissiveIntensity={0.2}
+            roughness={0.09}
+            metalness={0.14}
+          />
+        </mesh>
+      ))}
+      <PoppedInkTag position={[0.78, 0.018, 0.56]} rotation={[0, -0.48, 0]} />
+    </group>
+  );
+};
 
 export interface MuseumStatueProps {
   position?: [number, number, number];
@@ -776,66 +867,99 @@ export const MuseumStatue: React.FC<MuseumStatueProps> = ({
 
     {/* Sculpted white marble armored knight figure */}
     <group position={[0, 2.3, 0]}>
-      {/* Boots/greaves */}
+      {/* Boots/greaves + grounded base sabatons */}
       <mesh position={[-0.3, 0.72, 0]} castShadow>
-        <cylinderGeometry args={[0.21, 0.24, 1.44, 12]} />
+        <cylinderGeometry args={[0.21, 0.24, 1.44, 14]} />
         <NoiseMaterial kind="stucco" color="#f3f1ec" roughness={0.42} />
       </mesh>
       <mesh position={[0.3, 0.72, 0]} castShadow>
-        <cylinderGeometry args={[0.21, 0.24, 1.44, 12]} />
+        <cylinderGeometry args={[0.21, 0.24, 1.44, 14]} />
         <NoiseMaterial kind="stucco" color="#f3f1ec" roughness={0.42} />
       </mesh>
-      {/* Draped waist tabard */}
-      <RBox args={[0.92, 0.65, 0.56]} radius={0.14} position={[0, 1.56, 0]}>
+      <RBox args={[0.42, 0.18, 0.62]} radius={0.08} position={[-0.3, 0.09, 0.1]}>
+        <NoiseMaterial kind="stucco" color="#e8e4db" roughness={0.44} />
+      </RBox>
+      <RBox args={[0.42, 0.18, 0.62]} radius={0.08} position={[0.3, 0.09, 0.1]}>
+        <NoiseMaterial kind="stucco" color="#e8e4db" roughness={0.44} />
+      </RBox>
+      {/* Draped waist tabard & gold belt */}
+      <RBox args={[0.96, 0.68, 0.58]} radius={0.14} position={[0, 1.56, 0]}>
         <NoiseMaterial kind="stucco" color="#ebe8e0" roughness={0.44} />
       </RBox>
+      <RBox args={[1.08, 0.16, 0.66]} radius={0.05} position={[0, 1.88, 0]}>
+        <NoiseMaterial kind="metal" color="#c9a24b" metalness={0.78} roughness={0.3} />
+      </RBox>
       {/* Chest armor cuirass */}
-      <RBox args={[1.18, 1.18, 0.68]} radius={0.2} position={[0, 2.32, 0]}>
+      <RBox args={[1.18, 1.12, 0.68]} radius={0.2} position={[0, 2.38, 0]}>
         <NoiseMaterial kind="stucco" color="#f5f3ee" roughness={0.4} />
       </RBox>
       {/* Sculpted shoulder pauldrons */}
-      {[-0.74, 0.74].map((sx, i) => (
-        <mesh key={i} position={[sx, 2.75, 0]} castShadow>
-          <sphereGeometry args={[0.34, 14, 12]} />
+      {[-0.72, 0.72].map((sx, i) => (
+        <mesh key={i} position={[sx, 2.74, 0]} castShadow>
+          <sphereGeometry args={[0.33, 14, 12]} />
           <NoiseMaterial kind="stucco" color="#f0ede6" roughness={0.42} />
         </mesh>
       ))}
-      {/* Sculpted arms */}
-      <mesh position={[-0.76, 2.15, 0.14]} rotation={[0.24, 0, 0.12]} castShadow>
-        <cylinderGeometry args={[0.17, 0.15, 1.05, 10]} />
+      {/* Sculpted arms angled FORWARD to grip shield (left) and sword hilt (right) */}
+      <mesh position={[-0.74, 2.22, 0.15]} rotation={[-0.26, 0, 0.08]} castShadow>
+        <cylinderGeometry args={[0.17, 0.15, 1.08, 12]} />
         <NoiseMaterial kind="stucco" color="#f3f1ec" roughness={0.42} />
       </mesh>
-      <mesh position={[0.76, 2.15, 0.14]} rotation={[0.24, 0, -0.12]} castShadow>
-        <cylinderGeometry args={[0.17, 0.15, 1.05, 10]} />
+      <mesh position={[0.74, 2.22, 0.15]} rotation={[-0.26, 0, -0.08]} castShadow>
+        <cylinderGeometry args={[0.17, 0.15, 1.08, 12]} />
         <NoiseMaterial kind="stucco" color="#f3f1ec" roughness={0.42} />
       </mesh>
-      {/* Crested knight helm */}
-      <mesh position={[0, 3.28, 0]} castShadow>
+      {/* Sculpted marble gauntlets/fists */}
+      <mesh position={[-0.78, 1.72, 0.3]} castShadow>
+        <sphereGeometry args={[0.18, 12, 10]} />
+        <NoiseMaterial kind="stucco" color="#ebe8e0" roughness={0.42} />
+      </mesh>
+      <mesh position={[0.78, 1.72, 0.3]} castShadow>
+        <sphereGeometry args={[0.18, 12, 10]} />
+        <NoiseMaterial kind="stucco" color="#ebe8e0" roughness={0.42} />
+      </mesh>
+      {/* Crested knight helm + subtle visor slit */}
+      <mesh position={[0, 3.3, 0]} castShadow>
         <sphereGeometry args={[0.42, 16, 14]} />
         <NoiseMaterial kind="stucco" color="#f5f3ee" roughness={0.38} />
       </mesh>
-      <RBox args={[0.14, 0.42, 0.66]} radius={0.06} position={[0, 3.68, -0.04]}>
+      <RBox args={[0.52, 0.09, 0.12]} radius={0.03} position={[0, 3.28, 0.38]}>
+        <NoiseMaterial kind="stucco" color="#6c706b" roughness={0.62} />
+      </RBox>
+      <RBox args={[0.14, 0.42, 0.66]} radius={0.06} position={[0, 3.7, -0.04]}>
         <NoiseMaterial kind="metal" color="#c9a24b" metalness={0.8} roughness={0.28} />
       </RBox>
-      {/* Heraldic marble shield with gold crest */}
-      <group position={[-0.64, 1.85, 0.44]} rotation={[0, 0.25, 0]}>
-        <RBox args={[0.76, 1.05, 0.14]} radius={0.09}>
+      {/* Heraldic marble shield gripped squarely on left forearm */}
+      <group position={[-0.78, 1.76, 0.48]} rotation={[0, 0.22, 0]}>
+        <RBox args={[0.78, 1.08, 0.14]} radius={0.09}>
           <NoiseMaterial kind="stucco" color="#e8e4db" roughness={0.42} />
         </RBox>
         <mesh position={[0, 0.04, 0.09]}>
-          <octahedronGeometry args={[0.18, 0]} />
+          <octahedronGeometry args={[0.19, 0]} />
           <NoiseMaterial kind="metal" color="#c9a24b" metalness={0.85} roughness={0.24} />
         </mesh>
       </group>
-      {/* Ceremonial upright sword */}
-      <group position={[0.78, 1.65, 0.28]}>
-        <mesh position={[0, 0.42, 0]} castShadow>
-          <cylinderGeometry args={[0.055, 0.032, 2.35, 8]} />
-          <NoiseMaterial kind="metal" color="#d4af37" metalness={0.84} roughness={0.26} />
+      {/* Ceremonial sword anchored directly INSIDE the sculpted right fist at [0.78, 1.72, 0.3] */}
+      <group position={[0.78, 1.72, 0.3]}>
+        {/* Pommel beneath fist */}
+        <mesh position={[0, -0.26, 0]}>
+          <sphereGeometry args={[0.09, 10, 8]} />
+          <NoiseMaterial kind="metal" color="#b8923a" metalness={0.86} roughness={0.24} />
         </mesh>
-        <RBox args={[0.48, 0.1, 0.12]} radius={0.04} position={[0, -0.68, 0]}>
-          <NoiseMaterial kind="metal" color="#b8923a" metalness={0.84} roughness={0.28} />
+        {/* Hilt passing straight through fist */}
+        <mesh position={[0, -0.02, 0]} castShadow>
+          <cylinderGeometry args={[0.055, 0.05, 0.44, 10]} />
+          <NoiseMaterial kind="metal" color="#9e7b2f" metalness={0.84} roughness={0.28} />
+        </mesh>
+        {/* Crossguard right above fist */}
+        <RBox args={[0.52, 0.1, 0.12]} radius={0.04} position={[0, 0.22, 0]}>
+          <NoiseMaterial kind="metal" color="#c9a24b" metalness={0.86} roughness={0.24} />
         </RBox>
+        {/* Upright tapered steel/gold ceremonial blade */}
+        <mesh position={[0, 1.28, 0]} castShadow>
+          <cylinderGeometry args={[0.025, 0.075, 2.04, 8]} />
+          <NoiseMaterial kind="metal" color="#d4af37" metalness={0.88} roughness={0.22} />
+        </mesh>
       </group>
     </group>
   </group>
@@ -1006,7 +1130,11 @@ export const EvidenceReceipt: React.FC<EvidenceReceiptProps> = ({
   label = 'MUSEUM SHOP',
 }) => {
   const showInk = /blake|ink/i.test(label);
-  const receiptTex = useMemo(() => makeReceiptTexture(label, showInk), [label, showInk]);
+  const receiptMode = /blake/i.test(label) ? 'blake' : 'shop';
+  const receiptTex = useMemo(
+    () => makeReceiptTexture(label, showInk, receiptMode),
+    [label, showInk, receiptMode],
+  );
   const stickerTex = useMemo(() => makePriceTagTexture('$12'), []);
   useEffect(() => {
     return () => {
@@ -1027,8 +1155,8 @@ export const EvidenceReceipt: React.FC<EvidenceReceiptProps> = ({
           <meshStandardMaterial map={receiptTex} roughness={0.72} />
         </mesh>
       </group>
-      {/* Yellow-and-red "$12" sticker card */}
-      <group position={[0.42, 0.044, 0.14]} rotation={[-Math.PI / 2, 0, -0.26]}>
+      {/* Yellow-and-red "$12" sticker card nudged right so it never overlaps receipt text */}
+      <group position={[0.58, 0.044, 0.14]} rotation={[-Math.PI / 2, 0, -0.22]}>
         <RBox args={[0.56, 0.36, 0.024]} radius={0.01} castShadow={false}>
           <meshStandardMaterial color="#fef08a" roughness={0.62} />
         </RBox>
