@@ -1321,8 +1321,8 @@ Return ONLY valid JSON matching this structure (no markdown fences):
       ];
 
   const thinkingLevelForModel = (model) => {
-    if (model === 'gemini-helium' || model === 'gemini-4-hydrogen') return 'high';
-    // Give Flash and Flash-Lite models medium thinking for deeper, non-shallow stories
+    // Medium thinking gives strong storytelling quality without hitting timeouts on 18-22 beat JSON
+    if (model === 'gemini-helium' || model === 'gemini-4-hydrogen') return 'medium';
     return 'medium';
   };
 
@@ -1348,7 +1348,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
         const res = await fetch(url, {
           method: 'POST',
           headers: {'Content-Type': 'application/json'},
-          signal: AbortSignal.timeout(150000),
+          signal: AbortSignal.timeout(180000),
           body: JSON.stringify({
             contents: [{parts: [{text: prompt}]}],
             generationConfig,
