@@ -301,7 +301,233 @@ const HOOK_PATTERNS = [
   'secret_rule_broken',
   'calm_comeback_tease',
   'countdown_deadline',
+  'direct_dialogue_cold_open',
+  'funny_mistake_reveal',
 ];
+
+const OPENING_CLIP_PATTERNS = [
+  {
+    id: 'low_angle_push_in',
+    label: 'Low-angle dramatic push-in',
+    defaultCam: 'centerMedium',
+    startOffset: [0.0, -0.75, 0.8],
+    endOffset: [0.25, -0.55, -0.65],
+    fovStartDelta: 2,
+    fovEndDelta: -5,
+    lookAtYDelta: 0.25,
+  },
+  {
+    id: 'high_wide_drop',
+    label: 'High wide crane-down into the scene',
+    defaultCam: 'establishingWide',
+    startOffset: [0.0, 1.35, 0.6],
+    endOffset: [0.2, 0.15, -0.55],
+    fovStartDelta: 6,
+    fovEndDelta: -2,
+    lookAtYDelta: -0.1,
+  },
+  {
+    id: 'side_truck_left',
+    label: 'Smooth sideways glide from left to right',
+    defaultCam: 'establishingWide',
+    startOffset: [-2.1, -0.15, -0.2],
+    endOffset: [1.5, -0.15, -0.4],
+    fovStartDelta: 1,
+    fovEndDelta: -2,
+    lookAtYDelta: 0.0,
+  },
+  {
+    id: 'side_truck_right',
+    label: 'Smooth sideways glide from right to left',
+    defaultCam: 'establishingWide',
+    startOffset: [2.1, -0.15, -0.2],
+    endOffset: [-1.5, -0.15, -0.4],
+    fovStartDelta: 1,
+    fovEndDelta: -2,
+    lookAtYDelta: 0.0,
+  },
+  {
+    id: 'whip_focus_pull',
+    label: 'Quick zoom-in punch on the action',
+    defaultCam: 'centerMedium',
+    startOffset: [-0.9, 0.15, 1.2],
+    endOffset: [0.1, -0.05, -0.9],
+    fovStartDelta: 9,
+    fovEndDelta: -7,
+    lookAtYDelta: 0.1,
+  },
+  {
+    id: 'diagonal_orbit_left',
+    label: 'Diagonal arc sweeping left around the cast',
+    defaultCam: 'leftMedium',
+    startOffset: [-1.7, 0.35, 0.55],
+    endOffset: [0.95, 0.0, -0.35],
+    fovStartDelta: 3,
+    fovEndDelta: -3,
+    lookAtYDelta: 0.05,
+  },
+  {
+    id: 'diagonal_orbit_right',
+    label: 'Diagonal arc sweeping right around the cast',
+    defaultCam: 'rightMedium',
+    startOffset: [1.7, 0.35, 0.55],
+    endOffset: [-0.95, 0.0, -0.35],
+    fovStartDelta: 3,
+    fovEndDelta: -3,
+    lookAtYDelta: 0.05,
+  },
+  {
+    id: 'slow_pull_back_reveal',
+    label: 'Close start that pulls back to show the room',
+    defaultCam: 'centerMedium',
+    startOffset: [0.35, -0.2, -1.25],
+    endOffset: [-0.45, 0.75, 1.35],
+    fovStartDelta: -6,
+    fovEndDelta: 7,
+    lookAtYDelta: 0.1,
+  },
+  {
+    id: 'over_shoulder_angle',
+    label: 'Off-angle peek beside one character',
+    defaultCam: 'rightMedium',
+    startOffset: [1.35, -0.1, 0.7],
+    endOffset: [0.45, 0.0, -0.45],
+    fovStartDelta: -1,
+    fovEndDelta: -4,
+    lookAtYDelta: 0.05,
+  },
+  {
+    id: 'establishing_drift_in',
+    label: 'Calm wide drift straight into the moment',
+    defaultCam: 'establishingWide',
+    startOffset: [-0.4, 0.25, 0.85],
+    endOffset: [0.4, -0.1, -0.7],
+    fovStartDelta: 4,
+    fovEndDelta: -3,
+    lookAtYDelta: 0.0,
+  },
+];
+
+const OPENING_SFX_POOL = ['pop', 'thud', 'chime', 'tick', 'warn_beep', 'soft_drop', 'boom', 'gavel'];
+
+const OPENING_HOOK_EXAMPLES = {
+  accused_in_public: '"Hey! Why is my missing watch in your bag?"',
+  impossible_bet: '"Bet you ten bucks you can not catch that drop."',
+  caught_holding_evidence: '"Maya caught Leo holding the bright red marker."',
+  locked_in_or_out: '"The gym door clicked shut right behind us."',
+  stolen_prize_missing: '"The gold trophy was gone before lunch even started."',
+  secret_rule_broken: '"Rule one: never press the big blue button."',
+  calm_comeback_tease: '"Sure, blame me. Let us check the phone video."',
+  countdown_deadline: '"Five minutes left, and the cake was still raw."',
+  direct_dialogue_cold_open: '"Stop! That is not your bike, dude."',
+  funny_mistake_reveal: '"He grabbed the salt bag instead of the sugar."',
+};
+
+const OPENING_BLOCKING_PRESETS = [
+  {mcSlot: 'left', mcPose: 'point', mcFace: 'smug', rivalSlot: 'right', rivalPose: 'shocked', rivalFace: 'woah', allySlot: 'back', allyPose: 'idle', allyFace: 'ohMy'},
+  {mcSlot: 'center', mcPose: 'idle', mcFace: 'calmSmile', rivalSlot: 'left', rivalPose: 'angry', rivalFace: 'angry', allySlot: 'right', allyPose: 'think', allyFace: 'confused'},
+  {mcSlot: 'right', mcPose: 'talk', mcFace: 'bigSmile', rivalSlot: 'left', rivalPose: 'crossedArms', rivalFace: 'hmph', allySlot: 'back', allyPose: 'wave', allyFace: 'happy'},
+  {mcSlot: 'left', mcPose: 'think', mcFace: 'neutral', rivalSlot: 'center', rivalPose: 'point', rivalFace: 'smug', allySlot: 'right', allyPose: 'shocked', allyFace: 'shocked'},
+  {mcSlot: 'center', mcPose: 'wave', mcFace: 'yeah', rivalSlot: 'right', rivalPose: 'scared', rivalFace: 'scared', allySlot: 'left', allyPose: 'laugh', allyFace: 'laugh'},
+  {mcSlot: 'right', mcPose: 'crossedArms', mcFace: 'smug', rivalSlot: 'left', rivalPose: 'talk', rivalFace: 'angry', allySlot: 'back', allyPose: 'nod', allyFace: 'closedSmile'},
+];
+
+const SIMPLE_STORY_PROP_BANLIST = new Set([
+  'molten_anvil_core',
+  'prismatic_singularity_core',
+  'plasma_breaker_core',
+  'chrono_verdict_core',
+]);
+
+function applyOpeningClipPattern(cam, patternId) {
+  if (!cam || !cam.start || !cam.end) return cam;
+  const pattern = OPENING_CLIP_PATTERNS.find((p) => p.id === patternId);
+  if (!pattern) return cam;
+  const addVec = (base, delta) => [
+    Number((base[0] + delta[0]).toFixed(2)),
+    Number(Math.max(1.1, base[1] + delta[1]).toFixed(2)),
+    Number((base[2] + delta[2]).toFixed(2)),
+  ];
+  const clampFov = (v) => Math.max(38, Math.min(68, Number(v.toFixed(1))));
+  return {
+    start: {
+      pos: addVec(cam.start.pos, pattern.startOffset),
+      lookAt: [
+        cam.start.lookAt[0],
+        Number((cam.start.lookAt[1] + pattern.lookAtYDelta).toFixed(2)),
+        cam.start.lookAt[2],
+      ],
+      fov: clampFov(cam.start.fov + pattern.fovStartDelta),
+    },
+    end: {
+      pos: addVec(cam.end.pos, pattern.endOffset),
+      lookAt: [
+        cam.end.lookAt[0],
+        Number((cam.end.lookAt[1] + pattern.lookAtYDelta * 0.4).toFixed(2)),
+        cam.end.lookAt[2],
+      ],
+      fov: clampFov(cam.end.fov + pattern.fovEndDelta),
+    },
+  };
+}
+
+function selectOpeningSignature(history, options = {}) {
+  const recent = history.slice(-6);
+  const last = history[history.length - 1] || {};
+  const recentPatterns = new Set(recent.slice(-4).map((h) => h.openingClipPattern).filter(Boolean));
+  const recentHooks = new Set(recent.map((h) => h.hookPattern).filter(Boolean));
+  const recentSpeakers = new Set(recent.slice(-2).map((h) => h.openingSpeaker).filter(Boolean));
+  const recentSfx = new Set(recent.slice(-3).map((h) => h.openingSfx).filter(Boolean));
+
+  const patternPool = OPENING_CLIP_PATTERNS.filter(
+    (p) => p.id !== last.openingClipPattern && !recentPatterns.has(p.id),
+  );
+  const openingClipPattern = pickRandom(
+    patternPool.length > 0
+      ? patternPool
+      : OPENING_CLIP_PATTERNS.filter((p) => p.id !== last.openingClipPattern),
+  );
+
+  const hookPool = HOOK_PATTERNS.filter(
+    (h) => h !== last.hookPattern && !recentHooks.has(h),
+  );
+  const targetHook = pickRandom(
+    hookPool.length > 0 ? hookPool : HOOK_PATTERNS.filter((h) => h !== last.hookPattern),
+  );
+
+  const speakerCandidates = options.characterCount >= 3
+    ? ['narrator', 'mc', 'rival', 'ally']
+    : ['narrator', 'mc', 'rival'];
+  const speakerPool = speakerCandidates.filter(
+    (s) => s !== last.openingSpeaker && !recentSpeakers.has(s),
+  );
+  const openingSpeaker = pickRandom(
+    speakerPool.length > 0
+      ? speakerPool
+      : speakerCandidates.filter((s) => s !== last.openingSpeaker),
+  );
+
+  const sfxPool = OPENING_SFX_POOL.filter(
+    (s) => s !== last.openingSfx && !recentSfx.has(s),
+  );
+  const openingSfx = pickRandom(
+    sfxPool.length > 0 ? sfxPool : OPENING_SFX_POOL.filter((s) => s !== last.openingSfx),
+  );
+
+  const blocking = pickRandom(OPENING_BLOCKING_PRESETS);
+
+  return {
+    openingClipPattern,
+    targetHook,
+    openingSpeaker,
+    openingSfx,
+    blocking,
+    startCamera:
+      options.cameraStyle === 'wide'
+        ? 'establishingWide'
+        : openingClipPattern.defaultCam,
+  };
+}
 
 function wordSet(str) {
   return new Set(
@@ -411,6 +637,7 @@ const VALID_SFX = [
 const BANNED_FORMULA_PATTERNS = [
   {name: 'bought_but_forgot', regex: /\bbought\b[\s\S]{0,60}\bforgot\b/i},
   {name: 'locked_but_forgot', regex: /\blocked\b[\s\S]{0,60}\bforgot\b/i},
+  {name: 'not_knowing_owned', regex: /\bnot knowing\b[\s\S]{0,40}\b(owned|bought|ran|built)\b/i},
   {name: 'billionaire_takeover', regex: /\bbillionaire\b[\s\S]{0,60}\b(bought|vault|safe|framed|cafeteria|diner|bakery)\b/i},
   {name: 'forgot_the_vault_or_safe', regex: /\bforgot\b[\s\S]{0,35}\b(vault|safe|core|key|breaker)\b/i},
   {name: 'framed_me_for', regex: /\bframed me for\b/i},
@@ -454,79 +681,79 @@ function findOverusedTitleFormula(title, history) {
 const GENRE_CATALOG = [
   {
     id: 'teen_outsmart',
-    label: 'Clever Teen Reversals & Everyday Setups',
+    label: 'Clever Teen Tricks & Easy Comebacks',
     preferredLocations: ['SchoolHallway', 'SchoolClassroom', 'SchoolExterior', 'DanielBedroom', 'BakeryInterior', 'MansionInterior'],
     themes: [
-      'a neighbor accuses the MC of scratching their new bike, until the MC checks the morning delivery photo timestamps',
-      'a strict principal bans phones, so the MC submits a completely harmless paper petition that gets the whole school laughing',
-      'a fake friend leaks a cropped group-chat screenshot, until the MC calmly plays the full unedited voice note in front of everyone',
-      'someone keeps stealing the MC’s homemade lunch every Tuesday, so the MC swaps in a harmless sour-candy decoy and waits quietly',
+      'a neighbor blames the main kid for scratching a new bike, until a delivery photo shows who really hit it',
+      'someone steals the main kid’s lunch every Tuesday, so they put in a super sour candy sandwich and wait',
+      'a fake friend posts half of a text message to make the main kid look bad, so they play the full voice note',
+      'a strict teacher says no phones in class, so everyone writes funny paper notes until the teacher laughs',
     ],
   },
   {
     id: 'workplace_drama',
-    label: 'First Jobs, Small Businesses & Honest Karma',
+    label: 'First Jobs, Shops & Fair Karma',
     preferredLocations: ['VIPLounge', 'BakeryInterior', 'MansionInterior', 'SchoolExterior'],
     themes: [
-      'a smug coworker takes credit for the MC’s window display idea, until the owner asks them to explain the tiny sketch hidden behind it',
-      'a new shift lead blames the MC for a shorted tip jar, until the closing receipt proves the shift lead rang up a refund twice',
-      'a picky customer tries to dodge paying for a custom birthday cake, until the baker shows the signed approval photo',
-      'a rival employee swaps the ingredient labels before a morning rush, so the MC calmly tastes one batch and turns it into a bestseller',
+      'a lazy worker takes credit for the main kid’s cake, until the boss asks what goes inside it',
+      'a mean shift leader blames the main kid for missing cash, until the store receipt shows the real mistake',
+      'a picky customer tries not to pay for a birthday cake, until the baker shows the order photo',
+      'a rival swaps sugar and salt at the bakery, and the main kid turns it into hot salty pretzels everyone loves',
     ],
   },
   {
     id: 'mystery_thriller',
-    label: 'Late-Night Mysteries & Quiet Clues',
+    label: 'Simple Night Mysteries & Fun Clues',
     preferredLocations: ['SecretSleepBunker', 'SchoolBasement', 'ShadowForest', 'MansionInterior'],
     themes: [
-      'the lights keep flickering inside the old school gym after practice, and the MC notices fresh muddy footprints leading to a forgotten trophy closet',
-      'a lost wallet shows up in the MC’s locker with a weird scribbled note, and the MC traces the handwriting to a quiet prankster',
-      'someone secretly leaves a warm coffee and a folded origami crane on the library desk every Friday night, and the MC finally stays late to thank them',
-      'a mysterious camping lantern moves across the woods after sunset, and the MC discovers it’s a neighbor’s runaway dog carrying a glow collar',
+      'the gym lights blink after school, and muddy shoe prints lead straight to a kid hiding a lost puppy',
+      'a lost wallet shows up in the main kid’s locker with a weird note, and they follow the pen color to find who dropped it',
+      'someone leaves a warm cookie on the desk every Friday, and the main kid stays late to say thanks',
+      'a glowing light moves in the woods at night, and it turns out to be a neighbor’s runaway dog',
     ],
   },
   {
     id: 'luxury_flex',
-    label: 'Humility, Quiet Talent & Wholesome Reversals',
+    label: 'Mean Kids Getting Humbled & Nice Surprises',
     preferredLocations: ['MansionNeighborhood', 'MansionInterior', 'VIPLounge', 'BakeryInterior'],
     themes: [
-      'a snobby party host laughs at the MC’s scuffed sneakers, until the guest of honor walks straight over and asks to borrow the MC’s sketchbook',
-      'an influencer pretends they baked the charity gala cupcakes, until a little kid asks why they don’t know the secret cinnamon ingredient',
-      'a flashy new student brags about winning a regional art prize, not realizing the MC quietly donated the second-place brush set they borrowed',
-      'a rude VIP cuts in front of an old man at the coffee counter, so the MC pays for the old man’s order and gets the best surprise of the week',
+      'a rich kid makes fun of the main kid’s old shoes, until the party star asks to buy the main kid’s drawing',
+      'a loud kid brags they baked all the cupcakes, until a little kid asks where the strawberry jam came from',
+      'a rude guy cuts in front of an old man in line for coffee, so the main kid pays for the old man’s whole order',
+      'a bully laughs at a cheap bike, until the main kid wins the race easily without even trying hard',
     ],
   },
   {
     id: 'school_drama',
-    label: 'High School Rivalries & Classroom Payoffs',
+    label: 'School Fights, Tests & Funny Payoffs',
     preferredLocations: ['SchoolHallway', 'SchoolClassroom', 'SchoolExterior', 'BakeryInterior'],
     themes: [
-      'a jealous classmate accidentally wipes the group slideshow five minutes before class, and the MC calmly pulls up the handwritten backup notes',
-      'the loud captain bets the MC can’t hit a single free throw in front of the bleachers, so the MC shoots one quiet granny shot and nails it',
-      'a rumor spreads across the hallway before homeroom, and the MC disarms it with one calm question that makes everyone rethink it',
-      'two rivals get paired on a science poster and keep sabotaging each other, until a shared mistake forces them to actually work together',
+      'a classmate deletes the group project by mistake, and the main kid saves the day with a paper copy in their bag',
+      'the loud team captain bets the main kid cannot make one free throw, so they shoot a silly underhand shot and swish it',
+      'a fake rumor goes around the hallway before class, and the main kid stops it with one calm question',
+      'two kids who hate each other have to share one science poster, and end up becoming best friends',
     ],
   },
   {
     id: 'action_heist',
-    label: 'Clever Recoveries, Lost Items & Tick-Tock Deadlines',
+    label: 'Lost Items, Games & Beat-the-Clock Stories',
     preferredLocations: ['GrandMuseumHall', 'ArcadeHall', 'RobloxTown', 'SecretSleepBunker'],
     themes: [
-      'the MC has ten minutes before the school bus leaves to track down a missing championship medal hidden somewhere in the courtyard',
-      'a sneaky arcade regular tries to jam the prize chute so nobody wins the last plushie, until the MC spots the loose coin wedge and fixes it',
-      'someone accidentally swaps two identical black backpacks at the museum coat check, and the MC races the closing bell to trade them back',
-      'the class hamster escapes during picture day, and the MC has to coax it back into its carrier before the principal notices',
+      'the main kid has ten minutes before the bus leaves to find a missing trophy hidden in the yard',
+      'an arcade cheater blocks the prize hole so no one can win, until the main kid spots the coin stuck inside',
+      'two black backpacks get mixed up at the coat rack, and the main kid has to swap them back before closing',
+      'the class hamster gets out on picture day, and the main kid catches it with one tiny peanut',
     ],
   },
   {
     id: 'comedy_chaos',
-    label: 'Absurd Chaos, Pranks & Unhinged Karma',
+    label: 'Silly Pranks, Bets & Funny Karma',
     preferredLocations: ['BakeryInterior', 'RobloxTown', 'DanielBedroom', 'SchoolClassroom'],
     themes: [
-      'a petty neighbor calls a town meeting over a cardboard lemonade stand, until their own runaway lawn sprinkler ruins their speech',
-      'a clout-chasing prankster tries to scare the MC with a squeaky rubber spider, not realizing the MC keeps calm and trades it for a real plastic gecko',
-      'a bakery rival swaps sugar for salt in a practice batch, so the MC turns the mistake into famous salted pretzels before the judges arrive',
-      'a loud friend bets they can stay silent for an entire lunch period for five bucks, and loses in eleven seconds over a dropped spoon',
+      'a grumpy neighbor yells at a lemonade stand, until their own yard sprinkler sprays them in the face',
+      'a prankster tries to scare the main kid with a rubber spider, and the main kid calmly asks to trade for snacks',
+      'a loud friend bets five bucks they can stay quiet all lunch, and loses in ten seconds over a dropped spoon',
+      'a kid tries to act cool on a skateboard in front of their crush and slides straight into a pile of leaves',
     ],
   },
 ];
@@ -960,6 +1187,10 @@ function selectGenreAndStart(history) {
   const forceLocation = process.env.FORCE_LOCATION?.trim();
   const recentGenres = new Set(history.slice(-5).map((h) => h.genre));
   const recentStarts = new Set(history.slice(-16).map((h) => h.startLocation));
+  const lastBaseStart = String(history[history.length - 1]?.startLocation || '').split('_')[0];
+  const recentBaseStarts = new Set(
+    history.slice(-3).map((h) => String(h.startLocation || '').split('_')[0]).filter(Boolean),
+  );
   const recentLocs = new Set(history.slice(-8).flatMap((h) => h.locationsUsed || []));
 
   const genrePool =
@@ -980,18 +1211,30 @@ function selectGenreAndStart(history) {
     const preferredVariants = realisticLocations.filter((id) =>
       genre.preferredLocations.some((base) => id === base || id.startsWith(`${base}_`)),
     );
-    const freshPreferred = preferredVariants.filter(
-      (id) => !recentStarts.has(id) && !recentLocs.has(id),
+    const notLastBase = (id) => id.split('_')[0] !== lastBaseStart;
+    const notRecentBase = (id) => !recentBaseStarts.has(id.split('_')[0]);
+    const freshPreferredBase = preferredVariants.filter(
+      (id) => !recentStarts.has(id) && !recentLocs.has(id) && notRecentBase(id),
     );
-    const freshAll = realisticLocations.filter((id) => !recentStarts.has(id) && !recentLocs.has(id));
+    const freshPreferred = preferredVariants.filter(
+      (id) => !recentStarts.has(id) && !recentLocs.has(id) && notLastBase(id),
+    );
+    const freshAll = realisticLocations.filter(
+      (id) => !recentStarts.has(id) && !recentLocs.has(id) && notRecentBase(id),
+    );
+    const diffBasePreferred = preferredVariants.filter(notLastBase);
     const pool =
-      freshPreferred.length > 0
-        ? freshPreferred
-        : preferredVariants.length > 0
-          ? preferredVariants
+      freshPreferredBase.length > 0
+        ? freshPreferredBase
+        : freshPreferred.length > 0
+          ? freshPreferred
           : freshAll.length > 0
             ? freshAll
-            : realisticLocations;
+            : diffBasePreferred.length > 0
+              ? diffBasePreferred
+              : preferredVariants.length > 0
+                ? preferredVariants
+                : realisticLocations;
     startLocation = pickRandom(pool);
   }
   if (!LOCATION_PRESETS[startLocation]) {
@@ -1144,23 +1387,26 @@ async function callGemini(apiKey, topicHint, genre, startLocation, history, opti
     endingStyle,
     chosenPresets = [],
   } = options;
-  const startCamera =
-    cameraStyle === 'wide'
-      ? 'establishingWide'
-      : pickRandom(['centerMedium', 'leftMedium', 'rightMedium', 'establishingWide']);
+  const openingSig = selectOpeningSignature(history, {characterCount, cameraStyle});
+  const {
+    openingClipPattern,
+    targetHook,
+    openingSpeaker,
+    openingSfx,
+    blocking: openBlock,
+    startCamera,
+  } = openingSig;
+  const hookExample = OPENING_HOOK_EXAMPLES[targetHook] || '"Wait a second — why is that door already open?"';
   const recentProps = new Set(history.slice(-10).flatMap((h) => h.propsUsed || []));
   const recentNames = new Set(history.slice(-15).flatMap((h) => h.characterNames || []));
   const recentTwists = new Set(history.slice(-6).map((h) => h.twistType).filter(Boolean));
-  const recentHooks = new Set(history.slice(-6).map((h) => h.hookPattern).filter(Boolean));
   const overusedTerms = getRecentOverusedTerms(history);
 
   const twistPool = TWIST_TYPES.filter((t) => !recentTwists.has(t));
   const targetTwist = pickRandom(twistPool.length > 0 ? twistPool : TWIST_TYPES);
-  const hookPool = HOOK_PATTERNS.filter((h) => !recentHooks.has(h));
-  const targetHook = pickRandom(hookPool.length > 0 ? hookPool : HOOK_PATTERNS);
 
   const freshHeroPropLines = Object.entries(HERO_PROP_DESCRIPTIONS)
-    .filter(([id]) => id === 'procedural_prop' || !recentProps.has(id))
+    .filter(([id]) => id === 'procedural_prop' || (!SIMPLE_STORY_PROP_BANLIST.has(id) && !recentProps.has(id)))
     .map(([id, desc]) => `  - ${id}: ${desc}`)
     .join('\n');
 
@@ -1221,9 +1467,15 @@ Overused title words to AVOID reusing: ${overusedTerms.join(', ') || '(none)'}
 BANNED OVERUSED TITLE/PLOT FORMULAS (do NOT write any variation of these!):
 - "[Rich guy/Billionaire] bought my [place] but forgot [vault/safe/key]"
 - "[Boss/Rival] locked [place/object] but forgot my [secret item]"
+- "[Name] did X, not knowing [MC] owned Y"
 - "framed me for [crime/stealing]" (unless the specific twist is genuinely fresh)
 Target twist type for THIS story: "${targetTwist}"
 Target opening hook style for THIS story: "${targetHook}"
+REQUIRED UNIQUE OPENING FOR THIS VIDEO (must be different from the previous reel!):
+- First speaker on beat 1: "${openingSpeaker}"
+- First camera motion style: "${openingClipPattern.id}" (${openingClipPattern.label})
+- First sound effect: "${openingSfx}"
+- Example vibe ONLY (invent your own fresh line!): ${hookExample}
 
 FRESH HERO SETPIECES (pick 2-4 that genuinely fit the plot — do NOT reuse recently used props!):
 ${freshHeroPropLines}
@@ -1235,29 +1487,31 @@ Also include top-level JSON fields:
 - "thumbnailBeatIndex": integer index (NOT 0 unless beat 0 is a huge prop reveal) pointing to the single most visually dramatic hero-prop / reveal beat for the YouTube/Instagram cover!
 - "thumbnailReason": short phrase explaining why that beat pops as a thumbnail
 
-STORYTELLING CRAFT (this is what separates a viral, soothing, memorable story from a shallow one):
-- Voice: Write like a warm, observant, clever teenager telling a true-sounding story to a friend on a quiet evening. Natural spoken rhythm, plain 5th-7th grade English, zero shouting or robotic bullet-list sentences.
-- Real human details: Anchor the story in 1-2 small relatable details early (a faded sticker, a chipped mug, a folded receipt, a quiet habit, a specific time on the clock) so the world feels lived-in and real.
-- Earned payoff (NO cheap deus-ex-machina): Plant a subtle, fair clue inside Beats 2-5. Later, the twist MUST pay off that exact clue so the viewer smiles and thinks "oh, that makes total sense!"
-- Grounded characters: Give the rival a believable human motive (pride, jealousy, trying to cover a mistake, wanting to impress someone) instead of cartoon evil yelling. Keep the MC calm, kind, clever, and confident—never panicked, never bragging in a cringey way.
-- Pacing & emotion: Vary sentence length naturally—mix crisp spoken dialogue lines with smooth, reflective narrator beats. End with a warm, funny, or quietly satisfying final line that lingers after the video loops.
-- Anti-shallow check: Every beat must either (a) move the plot forward, (b) reveal a character detail/clue, or (c) sharpen the tension/emotion. Zero filler beats like "Then things got even crazier."
+EASY, CLEAR STORYTELLING (MOST IMPORTANT!):
+- Write in SUPER SIMPLE, everyday English — like a 10-year-old or normal teenager telling a funny, clear story to a friend at lunch.
+- Short sentences! Keep almost every beat under 15 words so ANY viewer understands it right away on the first listen.
+- One clear problem -> one simple clue -> one fun twist -> one satisfying ending. No confusing side plots, no tricky math, no complicated business words!
+- Use plain words everyone knows: phone, bag, key, money, shoe, bike, door, receipt, cake, dog, camera, note, boss, friend, lie, watch, box, paper.
+- Plant one easy clue near the start, then use that exact clue at the end so the viewer goes "Ohhh, smart!"
+- Keep characters believable and fun: the rival just wants to win, show off, or hide a silly mistake. The main character stays calm, smart, and friendly.
+- End with one short, funny, or feel-good final line.
 
 STRICT RULES:
-1. Beat 1 ("hook_1") MUST be < 12 words, dropping straight into action/conflict or a cheeky PG-13 Instagram-safe hook. Start Beat 1 in "${startLocation}" with cameraPreset "${startCamera}". NO slow "In this town..." setups.
+1. Beat 1 ("hook_1") MUST be < 11 words, dropping straight into the moment. Use speaker "${openingSpeaker}", sfx "${openingSfx}", location "${startLocation}", and cameraPreset "${startCamera}". NEVER start with "In this town..." or "[Name] did X, not knowing Y...".
 2. ANTI-CLUNK NARRATIVE & SPEAKER IDENTITY:
    - NEVER open Beat 1 with an orphan pronoun ("she/he/they/it") without naming or showing who/what it refers to!
-   - Introduce every recurring character by name + visible trait on their first appearance (e.g. "Pierre in the crimson blazer", "blindfolded Kael").
+   - Introduce every recurring character by name + visible trait on their first appearance (e.g. "Pierre in the red jacket", "Kael with the blue tie").
    - GENDER / NAME CONSISTENCY: Match each character's pronouns ("she/her" vs "he/him") strictly to their name/preset gender across EVERY beat. Never call a male rival "she" or vice versa!
 3. Main Character ("mc") MUST be confident, happy, clever, and expressive (smug, bigSmile, yeah, calmSmile, closedSmile, laugh). Give MC "bevelStyle": "crisp" (distinct silhouette from rounded side/background characters).
    - ALWAYS alternate speakers cleanly between "mc" and "rival" (or "ally") so viewers know who is talking, and include at least 3-4 "establishingWide" 2-shots so BOTH characters are clearly seen together!
    - Keep "wearingShades": false unless the story explicitly needs sunglasses so eyes stay expressive and readable.
-4. SIMPLE, EVERYDAY REAL-WORLD ENGLISH ONLY (ZERO SCI-FI JARGON):
-   - Write like a normal teenager talking out loud (5th-7th grade reading level, short clear sentences).
-   - BANNED WORDS (never use these or similar sci-fi/futuristic words): cyborg, robot, android, drone, hologram, laser, sci-fi, futuristic, neon, cyber, spaceship, microchip, teleport, portal, time machine, alien, mech, mecha, exosuit, bionic, forcefield, force field, energy core, chrono, quantum, plasma, vortex, conduit, gimbal, polarity, velocity, calibrate, calibrated, alloy, syndicate, arrestor, damping, chassis, electromagnetic, cybernetic, nanotech, fusion, reactor, override, protocol, credits, enforcer droid.
-   - Use everyday words anyone instantly understands: phone, key, door, car, train, locker, money, cash, camera, receipt, boss, teacher, friend, lie, button, switch, secret, wire, brake.
-   - BAD: "I calibrated the plasma core to invert engine polarity into a quantum vortex."
-   - GOOD: "I grabbed my spare key, unlocked the back door, and turned off the power."
+4. SIMPLE, EVERYDAY REAL-WORLD ENGLISH ONLY (ZERO SCI-FI OR FANCY JARGON):
+   - Write at a 4th-6th grade reading level. Every word must be instantly clear when read out loud fast.
+   - BANNED WORDS (never use these): cyborg, robot, android, drone, hologram, laser, sci-fi, futuristic, neon, cyber, spaceship, microchip, teleport, portal, time machine, alien, mech, mecha, exosuit, bionic, forcefield, force field, energy core, chrono, quantum, plasma, vortex, conduit, gimbal, polarity, velocity, calibrate, calibrated, alloy, syndicate, arrestor, damping, chassis, electromagnetic, cybernetic, nanotech, fusion, reactor, override, protocol, credits, enforcer droid, tribunal, leverage, conspiracy, forgery, embezzle, extort, jurisdiction, mortgage, auditor, compliance, manifest, subpoena, gala, prestigious, meticulous, unbeknownst, catastrophic, bureaucratic, simultaneously, elaborate.
+   - BAD: "I calibrated the plasma core to invert engine polarity."
+   - BAD: "He used elaborate leverage to sabotage my reputation at the gala."
+   - GOOD: "I grabbed my spare key, unlocked the back door, and turned off the lights."
+   - GOOD: "He lied to the boss about the cake, so I showed the receipt."
 5. CHARACTER DESIGN:
    - Define ${charIdsDesc}.
    - Every character MUST have "archetype" (${VALID_ARCHETYPES.join(', ')}), varied "outfit" (${VALID_OUTFITS.join(', ')}), "hair" (${VALID_HAIRS.join(', ')}), optional "hatPath" (${VALID_HATS.slice(0, 14).join(', ')}), and "heightScale" (0.92 to 1.08).
@@ -1296,15 +1550,15 @@ Return ONLY valid JSON matching this structure (no markdown fences):
     {
       "id": "hook_1",
       "scene": "hook",
-      "speaker": "narrator",
-      "text": "Vex locked the VIP door, not knowing Kael owned the building.",
-      "sfx": "boom",
+      "speaker": "${openingSpeaker}",
+      "text": ${JSON.stringify(hookExample.replace(/^"|"$/g, ''))},
+      "sfx": "${openingSfx}",
       "location": "${startLocation}",
       "mood": "${timeOfDay === 'auto' ? 'day' : timeOfDay === 'morning' ? 'day' : timeOfDay}",
       "cameraPreset": "${startCamera}",
-      "mcSlot": "center", "mcPose": "crossedArms", "mcFace": "smug",
-      "rivalSlot": "right", "rivalPose": "angry", "rivalFace": "angry",
-      "allySlot": "left", "allyPose": "shocked", "allyFace": "ohMy"
+      "mcSlot": "${openBlock.mcSlot}", "mcPose": "${openBlock.mcPose}", "mcFace": "${openBlock.mcFace}",
+      "rivalSlot": "${openBlock.rivalSlot}", "rivalPose": "${openBlock.rivalPose}", "rivalFace": "${openBlock.rivalFace}",
+      "allySlot": "${openBlock.allySlot}", "allyPose": "${openBlock.allyPose}", "allyFace": "${openBlock.allyFace}"
     }
   ]
 }`;
@@ -1411,14 +1665,14 @@ Return ONLY valid JSON matching this structure (no markdown fences):
         }
 
         const parsed = parseGeminiJson(rawText);
-        const bannedJargonRe = /\b(cyborg\w*|robot\w*|android\w*|drone\w*|hologram\w*|laser\w*|sci-?fi|futuristic|cyber\w*|spaceship\w*|microchip\w*|teleport\w*|portal\w*|time machine|alien\w*|mech|mecha|exosuit\w*|bionic\w*|force\s?field\w*|energy core|chrono\w*|quantum|plasma|vortex|conduit|gimbal|polarity|velocity|calibrat\w*|alloy|syndicate|arrestor|damping|chassis|electromagnetic|nanotech|fusion|reactor|override|protocol|enforcer droid\w*|inverse arc|credits)\b/gi;
+        const bannedJargonRe = /\b(cyborg\w*|robot\w*|android\w*|drone\w*|hologram\w*|laser\w*|sci-?fi|futuristic|cyber\w*|spaceship\w*|microchip\w*|teleport\w*|portal\w*|time machine|alien\w*|mech|mecha|exosuit\w*|bionic\w*|force\s?field\w*|energy core|chrono\w*|quantum|plasma|vortex|conduit|gimbal|polarity|velocity|calibrat\w*|alloy|syndicate|arrestor|damping|chassis|electromagnetic|nanotech|fusion|reactor|override|protocol|enforcer droid\w*|inverse arc|credits|tribunal|leverage|conspiracy|forgery|embezzl\w*|extort\w*|jurisdiction|mortgage|auditor|compliance|subpoena|gala|prestigious|meticulous|unbeknownst|catastrophic|bureaucratic|simultaneously)\b/gi;
         const allText = [parsed?.title || '', ...(Array.isArray(parsed?.beats) ? parsed.beats.map((b) => b?.text || '') : [])].join(' ');
         const jargonHits = [...new Set((allText.match(bannedJargonRe) || []).map((w) => w.toLowerCase()))];
         if (jargonHits.length > 0 && attempt < maxAttemptsPerModel - 1) {
-          throw new Error(`Rejected sci-fi jargon (${jargonHits.join(', ')}) — regenerating in plain everyday English`);
+          throw new Error(`Rejected complex/sci-fi words (${jargonHits.join(', ')}) — regenerating in simple everyday English`);
         }
         if (jargonHits.length > 0) {
-          console.warn(`Warning: final attempt still contained jargon words: ${jargonHits.join(', ')}`);
+          console.warn(`Warning: final attempt still contained jargon/complex words: ${jargonHits.join(', ')}`);
         }
 
         // Originality / anti-repetition gate (title similarity, premise similarity, AND title formula)
@@ -1445,6 +1699,9 @@ Return ONLY valid JSON matching this structure (no markdown fences):
         return buildFilesFromGenerated(parsed, genre, startLocation, options, {
           targetTwist,
           targetHook,
+          openingClipPattern: openingClipPattern.id,
+          openingSpeaker,
+          openingSfx,
           storyModel: model,
         });
       } catch (err) {
@@ -1660,6 +1917,11 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {},
   const locationsUsed = new Set();
   const hasAlly = characterCount >= 3;
   const hasExtra = characterCount >= 4;
+  let openingCameraPresetUsed = 'establishingWide';
+  let openingSpeakerUsed = 'narrator';
+  let openingSfxUsed = 'pop';
+  const openingClipPattern =
+    meta?.openingClipPattern || pickRandom(OPENING_CLIP_PATTERNS).id;
 
   boundedBeats.forEach((b, idx) => {
     const id = `beat_${idx + 1}`;
@@ -1707,14 +1969,21 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {},
     const speakerSlot = speaker !== 'narrator' ? slotBySpeaker[speaker] : null;
     const lockedCamKey = speakerSlot ? slotToCam[speakerSlot] || 'establishingWide' : requestedCam;
     const camKey = preset.cameras[lockedCamKey] ? lockedCamKey : requestedCam;
-    const cam = preset.cameras[camKey];
+    let cam = preset.cameras[camKey];
+    const beatSfx = pick(b.sfx, VALID_SFX, 'pop');
+    if (idx === 0) {
+      openingCameraPresetUsed = camKey;
+      openingSpeakerUsed = speaker;
+      openingSfxUsed = beatSfx;
+      cam = applyOpeningClipPattern(cam, openingClipPattern);
+    }
 
     ttsBeats.push({
       id,
       scene: String(b.scene || (idx === 0 ? 'hook' : 'escalation')),
       speaker,
       text: b._sanitizedText,
-      sfx: pick(b.sfx, VALID_SFX, 'pop'),
+      sfx: beatSfx,
       pitchBoost,
     });
 
@@ -1842,6 +2111,9 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {},
       thumbnailReason,
       twistType,
       hookPattern,
+      openingClipPattern,
+      openingSpeaker: openingSpeakerUsed,
+      openingSfx: openingSfxUsed,
       premiseSummary,
       sceneProps: topSceneProps,
       characters,
@@ -1859,8 +2131,11 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {},
       archetypesUsed,
       twistType,
       hookPattern,
+      openingClipPattern,
+      openingSpeaker: openingSpeakerUsed,
+      openingSfx: openingSfxUsed,
       timeOfDay,
-      cameraOpening: storyboardBeats[0]?.cameraPreset || 'establishingWide',
+      cameraOpening: openingCameraPresetUsed,
       thumbnailBeatIndex,
       premiseSummary,
       title,
