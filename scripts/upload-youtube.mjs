@@ -196,6 +196,38 @@ async function main() {
     throw new Error(`YouTube upload succeeded but response did not include video id: ${JSON.stringify(result)}`);
   }
   console.log(`Uploaded YouTube Short: https://youtube.com/shorts/${result.id} (${privacyStatus})`);
+
+  // Step 3 (best-effort): Upload hero-prop custom thumbnail if extracted by CI
+  const thumbPath = process.env.THUMBNAIL_PATH
+    ? path.resolve(ROOT, process.env.THUMBNAIL_PATH)
+    : path.join(ROOT, 'out', 'thumbnail.jpg');
+  try {
+    const thumbBytes = await fs.readFile(thumbPath);
+    if (thumbBytes.length > 0 && thumbBytes.length < 2 * 1024 * 1024) {
+      const thumbRes = await fetch(
+        `https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${encodeURIComponent(result.id)}&uploadType=media`,
+        {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${accessToken}`,
+            'Content-Type': 'image/jpeg',
+            'Content-Length': String(thumbBytes.length),
+          },
+          body: thumbBytes,
+          signal: AbortSignal.timeout(30_000),
+        },
+      );
+      if (thumbRes.ok) {
+        console.log(`Uploaded custom YouTube thumbnail from ${thumbPath}`);
+      } else {
+        console.warn(`YouTube custom thumbnail skipped (${thumbRes.status}): ${await thumbRes.text()}`);
+      }
+    }
+  } catch (err) {
+    if (err?.code !== 'ENOENT') {
+      console.warn(`YouTube custom thumbnail upload skipped: ${err?.message || err}`);
+    }
+  }
 }
 
 main().catch((err) => {

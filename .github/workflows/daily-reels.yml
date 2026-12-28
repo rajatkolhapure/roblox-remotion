@@ -164,6 +164,18 @@ jobs:
           done
           ls -lh stories/dynamic-story.json src/data/dynamic-storyboard.json src/data/dynamic-cues.json public/audio/dynamic-story.wav
 
+      - name: Validate storyboard JSON structure before bundling
+        run: |
+          node -e '
+            const fs = require("fs");
+            const sb = JSON.parse(fs.readFileSync("src/data/dynamic-storyboard.json", "utf8"));
+            if (!Array.isArray(sb.beats) || sb.beats.length === 0) {
+              console.error("Storyboard has no beats!");
+              process.exit(1);
+            }
+            console.log(`Storyboard OK: "${sb.title}" (${sb.beats.length} beats, twist=${sb.twistType || "n/a"}, thumbBeat=${sb.thumbnailBeatIndex ?? "auto"})`);
+          '
+
       - name: Bundle Remotion project once (REMOTION_FAST_RENDER=1)
         timeout-minutes: 5
         env:
@@ -330,8 +342,7 @@ jobs:
           path: out/dynamic-story.mp4
           retention-days: 7
 
-      - name: Restore story metadata for upload scripts
-        if: github.event.inputs.skip_upload != 'true'
+      - name: Restore story metadata for upload & Telegram preview scripts
         run: |
           mkdir -p stories src/data
           TARGET_RUN_ID="${{ steps.parse-options.outputs.target_run_id }}"
@@ -340,6 +351,49 @@ jobs:
           if [ -f "artifacts/render-bundle-${TARGET_RUN_ID}/src/data/dynamic-storyboard.json" ]; then
             cp "artifacts/render-bundle-${TARGET_RUN_ID}/src/data/dynamic-storyboard.json" src/data/dynamic-storyboard.json
           fi
+
+      - name: Extract hero-prop thumbnail JPEG (thumbnailBeatIndex)
+        run: |
+          THUMB_SEC=$(node -e '
+            const fs = require("fs");
+            try {
+              const sb = JSON.parse(fs.readFileSync("src/data/dynamic-storyboard.json", "utf8"));
+              const cues = JSON.parse(fs.readFileSync("src/data/dynamic-cues.json", "utf8"));
+              const timings = Array.isArray(cues.beatTimings) ? cues.beatTimings : [];
+              const idx = Number.isInteger(Number(sb.thumbnailBeatIndex)) ? Number(sb.thumbnailBeatIndex) : Math.max(1, Math.floor(timings.length * 0.45));
+              const t = timings[idx];
+              const startSec = t ? Number(t.startSeconds ?? t.startSec ?? (t.startFrame / 30)) : 4.0;
+              process.stdout.write(String(Math.max(0.5, (Number.isFinite(startSec) ? startSec : 4.0) + 0.4).toFixed(2)));
+            } catch {
+              process.stdout.write("4.00");
+            }
+          ')
+          echo "Extracting thumbnail at ${THUMB_SEC}s..."
+          ffmpeg -y -ss "${THUMB_SEC}" -i out/dynamic-story.mp4 -frames:v 1 -q:v 2 out/thumbnail.jpg || true
+          ls -lh out/thumbnail.jpg || true
+
+      - name: Send preview video to Telegram (when skip_upload is true)
+        id: telegram-preview
+        if: github.event.inputs.skip_upload == 'true'
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OPTIONS_JSON: ${{ github.event.inputs.options_json || '{}' }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          VIDEO_FOR_TG="out/dynamic-story.mp4"
+          SIZE_BYTES=$(stat -c%s "$VIDEO_FOR_TG" 2>/dev/null || echo 0)
+          if [ "$SIZE_BYTES" -gt 50331648 ]; then
+            echo "Video exceeds 48 MB (${SIZE_BYTES} bytes); compressing preview for Telegram..."
+            ffmpeg -y -i "$VIDEO_FOR_TG" -vf "scale=720:1280:flags=bicubic" \
+              -c:v libx264 -preset veryfast -crf 28 -c:a aac -b:a 128k \
+              out/telegram-preview.mp4
+            VIDEO_FOR_TG="out/telegram-preview.mp4"
+          fi
+          VIDEO_PATH="$VIDEO_FOR_TG" node scripts/send-telegram-preview.mjs
 
       - name: Upload to YouTube Shorts
         id: youtube-upload
@@ -426,6 +480,7 @@ jobs:
           YOUTUBE_STATUS: ${{ steps.youtube-upload.outcome || 'skipped' }}
           YOUTUBE_URL: ${{ steps.youtube-upload.outputs.youtube_url || '' }}
           INSTAGRAM_STATUS: ${{ steps.instagram-upload.outcome || 'skipped' }}
+          TELEGRAM_PREVIEW_STATUS: ${{ steps.telegram-preview.outcome || 'skipped' }}
         run: |
           if [ -z "$N8N_WEBHOOK_URL" ]; then
             echo "N8N_WEBHOOK_URL secret not set — skipping n8n callback."
@@ -464,6 +519,7 @@ jobs:
               youtube_status: process.env.YOUTUBE_STATUS,
               youtube_url: process.env.YOUTUBE_URL,
               instagram_status: process.env.INSTAGRAM_STATUS,
+              telegram_preview_status: process.env.TELEGRAM_PREVIEW_STATUS,
             };
             const headers = { "Content-Type": "application/json" };
             if (process.env.N8N_WEBHOOK_SECRET) {

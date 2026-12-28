@@ -205,6 +205,51 @@ const VALID_CAPTION_STYLES = ['classic_pop', 'bold_yellow', 'crimson_punch', 'mi
 const VALID_TIME_OF_DAY = ['auto', 'day', 'sunset', 'night', 'morning'];
 const VALID_VOICE_STYLES = ['am_adam_helium'];
 
+const HERO_PROP_DESCRIPTIONS = {
+  gold_sports_car: 'luxury gold sports car (blame/dent/rich rival stories)',
+  gate_camera_pole: 'security gate camera pole (CCTV/caught-on-tape twists)',
+  replay_screen_board: 'large replay screen (video proof reveal)',
+  giant_claw_machine: 'giant prize claw machine (arcade/rigged-game stories)',
+  cheat_button_desk: 'hidden cheat button desk (secret rigging reveal)',
+  red_cheat_wire: 'red cheat wire running across floor (sabotage clue)',
+  prize_ticket_pile: 'huge pile of prize tickets (jackpot/payoff prop)',
+  prize_bike_stand: 'shiny prize bike on a display stand (arcade/school prize)',
+  crown_display_case: 'glass museum crown display case (intact crown)',
+  crown_case_empty: 'empty broken museum crown display case (theft scene)',
+  crown_case_restored: 'restored museum crown display case (ending payoff)',
+  fake_plastic_crown: 'cheap fake plastic crown (swap/forgery twist)',
+  real_gold_crown: 'real gleaming gold crown (true valuable object)',
+  ink_stained_duffel: 'duffel bag stained with blue ink (caught-red-handed clue)',
+  blue_ink_splash: 'blue ink splash puddle on the floor (tamper/trap clue)',
+  museum_statue: 'tall marble museum statue (museum backdrop prop)',
+  velvet_rope_barrier: 'gold stanchion velvet rope barrier (VIP/museum line)',
+  brass_museum_key: 'ornate brass master key (access/locked-room twist)',
+  open_backpack: 'unzipped backpack with visible evidence inside (school/heist clue)',
+  evidence_receipt: 'printed receipt paper proof (gotcha/paper-trail reveal)',
+  trail_campfire: 'warm glowing campfire with logs (woods/camp stories)',
+  iron_trail_safe: 'heavy locked iron safe (hidden-stash/secret twist)',
+  prank_speaker_rig: 'hidden prank speaker rig (fake-ghost/prank reveal)',
+  titan_vault_safe: 'giant bank vault safe (heist/money stories)',
+  grand_jukebox_vault: 'retro jukebox vault (diner/music secret)',
+  titan_pantry_vault: 'giant locked pantry vault (bakery/cafeteria secret)',
+  titanium_laser_cage: 'glowing laser security cage (trapped/high-stakes room)',
+  skyline_beacon_tower: 'tall rooftop beacon tower (rooftop/city climax)',
+  grand_vault_oven: 'huge commercial oven (bakery/kitchen twist)',
+  haystack_mountain: 'massive golden haystack (needle-in-haystack/impossible bet)',
+  lava_cracks: 'glowing cracked ground (dramatic stakes/floor danger)',
+  lore_chalkboard: 'chalkboard with rules written on it (school/rule reveal)',
+  giant_spoon: 'oversized shiny spoon (absurd/funny challenge prop)',
+  glowing_needle: 'bright glowing needle (hidden-object payoff)',
+  pitchfork: 'farm pitchfork (haystack/challenge prop)',
+  simple_piano: 'upright piano (talent/school-stage/quiet moment)',
+  shop_stall: 'colorful street shop stall (market/town deal)',
+  molten_anvil_core: 'glowing forged anvil core (high-stakes craft/power)',
+  prismatic_singularity_core: 'shimmering crystal core (mystery artifact)',
+  plasma_breaker_core: 'glowing energy core prop (rare dramatic prop)',
+  chrono_verdict_core: 'ornate golden clockwork relic (rare dramatic prop)',
+  procedural_prop: 'custom JSON-built object from rounded parts (use for any unique story item not listed above!)',
+};
+
 const VALID_MODULAR_PROPS = [
   'street_lamp',
   'trophy_pedestal',
@@ -236,15 +281,82 @@ const VALID_MODULAR_PROPS = [
   'camera',
   'gift_box',
   'basketball',
-  'haystack_mountain',
-  'lava_cracks',
-  'lore_chalkboard',
-  'giant_spoon',
-  'glowing_needle',
-  'pitchfork',
-  'simple_piano',
-  'shop_stall',
+  ...Object.keys(HERO_PROP_DESCRIPTIONS),
 ];
+
+const TWIST_TYPES = [
+  'hidden_camera_replay',
+  'swapped_object',
+  'receipt_paper_trail',
+  'fake_prank_backfire',
+  'borrowed_secret',
+  'witness_reveal',
+  'timer_bluff',
+  'silent_trade',
+  'rule_loophole',
+  'wrong_blame_flip',
+  'planted_clue_trap',
+  'secret_owner_reveal',
+];
+
+const HOOK_PATTERNS = [
+  'accused_in_public',
+  'impossible_bet',
+  'caught_holding_evidence',
+  'locked_in_or_out',
+  'stolen_prize_missing',
+  'secret_rule_broken',
+  'calm_comeback_tease',
+  'countdown_deadline',
+];
+
+function wordSet(str) {
+  return new Set(
+    String(str || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9\s]/g, ' ')
+      .split(/\s+/)
+      .filter((w) => w.length > 2 && !['the', 'and', 'for', 'with', 'that', 'this', 'his', 'her', 'but', 'not', 'was', 'were', 'from', 'into', 'out', 'she', 'they', 'them', 'you', 'your', 'our'].includes(w)),
+  );
+}
+
+function jaccardSimilarity(a, b) {
+  const sa = wordSet(a);
+  const sb = wordSet(b);
+  if (sa.size === 0 || sb.size === 0) return 0;
+  let inter = 0;
+  for (const w of sa) {
+    if (sb.has(w)) inter++;
+  }
+  return inter / (sa.size + sb.size - inter);
+}
+
+function sanitizeProceduralParts(rawParts) {
+  if (!Array.isArray(rawParts)) return [];
+  const validShapes = new Set(['box', 'cylinder', 'sphere', 'cone', 'torus', 'label']);
+  return rawParts
+    .filter((pt) => pt && typeof pt === 'object' && validShapes.has(pt.shape))
+    .slice(0, 16)
+    .map((pt) => ({
+      shape: pt.shape,
+      pos: Array.isArray(pt.pos) && pt.pos.length === 3
+        ? [clampNum(pt.pos[0], -4, 4, 0), clampNum(pt.pos[1], -2, 6, 0.5), clampNum(pt.pos[2], -4, 4, 0)]
+        : [0, 0.5, 0],
+      ...(Array.isArray(pt.rot) && pt.rot.length === 3
+        ? {rot: [clampNum(pt.rot[0], -6.28, 6.28, 0), clampNum(pt.rot[1], -6.28, 6.28, 0), clampNum(pt.rot[2], -6.28, 6.28, 0)]}
+        : {}),
+      size: Array.isArray(pt.size) && pt.size.length === 3
+        ? [clampNum(pt.size[0], 0.04, 4.0, 0.8), clampNum(pt.size[1], 0.04, 4.0, 0.8), clampNum(pt.size[2], 0.04, 4.0, 0.8)]
+        : [0.8, 0.8, 0.8],
+      color: resolvePropColor(pt.color, '#94a3b8'),
+      ...(Number.isFinite(Number(pt.roughness)) ? {roughness: clampNum(pt.roughness, 0.08, 1.0, 0.65)} : {}),
+      ...(Number.isFinite(Number(pt.metalness)) ? {metalness: clampNum(pt.metalness, 0.0, 1.0, 0.08)} : {}),
+      ...(typeof pt.emissive === 'string' && pt.emissive.trim() ? {emissive: resolvePropColor(pt.emissive, '#38bdf8')} : {}),
+      ...(Number.isFinite(Number(pt.emissiveIntensity)) ? {emissiveIntensity: clampNum(pt.emissiveIntensity, 0, 2.2, 0.7)} : {}),
+      ...(typeof pt.text === 'string' && pt.text.trim() ? {text: sanitizeText(pt.text, '').slice(0, 28)} : {}),
+      ...(typeof pt.textColor === 'string' && pt.textColor.trim() ? {textColor: resolvePropColor(pt.textColor, '#ffffff')} : {}),
+    }));
+}
 
 const VALID_FACES = [
   'happy',
@@ -492,6 +604,8 @@ function sanitizeSceneProps(rawProps) {
         px = px < 0 ? -4.5 : 4.5;
         pz = -5.2;
       }
+      const cleanParts = p.type === 'procedural_prop' ? sanitizeProceduralParts(p.parts) : [];
+      const idleAnim = ['none', 'spin', 'bob', 'pulse'].includes(p.idleAnim) ? p.idleAnim : 'none';
       return {
         type: p.type,
         position: [px, py, pz],
@@ -502,6 +616,7 @@ function sanitizeSceneProps(rawProps) {
         ...(typeof p.showNeedle === 'boolean' ? {showNeedle: p.showNeedle} : {}),
         ...(Number.isFinite(Number(p.strawCount)) ? {strawCount: Math.round(clampNum(p.strawCount, 120, 1400, 600))} : {}),
         ...(Array.isArray(p.activeBeats) ? {activeBeats: p.activeBeats.filter((n) => Number.isInteger(Number(n))).map(Number)} : {}),
+        ...(p.type === 'procedural_prop' && cleanParts.length > 0 ? {idleAnim, parts: cleanParts} : {}),
       };
     });
 }
@@ -800,7 +915,7 @@ async function loadHistory() {
 }
 
 async function saveHistory(history, entry) {
-  const next = [...history, entry].slice(-20);
+  const next = [...history, entry].slice(-50);
   await fs.writeFile(HISTORY_PATH, JSON.stringify(next, null, 2), 'utf8');
 }
 
@@ -980,9 +1095,27 @@ async function callGemini(apiKey, topicHint, genre, startLocation, history, opti
     cameraStyle === 'wide'
       ? 'establishingWide'
       : pickRandom(['centerMedium', 'leftMedium', 'rightMedium', 'establishingWide']);
+  const recentProps = new Set(history.slice(-10).flatMap((h) => h.propsUsed || []));
+  const recentNames = new Set(history.slice(-15).flatMap((h) => h.characterNames || []));
+  const recentTwists = new Set(history.slice(-6).map((h) => h.twistType).filter(Boolean));
+  const recentHooks = new Set(history.slice(-6).map((h) => h.hookPattern).filter(Boolean));
+
+  const twistPool = TWIST_TYPES.filter((t) => !recentTwists.has(t));
+  const targetTwist = pickRandom(twistPool.length > 0 ? twistPool : TWIST_TYPES);
+  const hookPool = HOOK_PATTERNS.filter((h) => !recentHooks.has(h));
+  const targetHook = pickRandom(hookPool.length > 0 ? hookPool : HOOK_PATTERNS);
+
+  const freshHeroPropLines = Object.entries(HERO_PROP_DESCRIPTIONS)
+    .filter(([id]) => id === 'procedural_prop' || !recentProps.has(id))
+    .map(([id, desc]) => `  - ${id}: ${desc}`)
+    .join('\n');
+
   const recentSummary = history
-    .slice(-5)
-    .map((h) => `- "${h.title}" (genre: ${h.genre}, start: ${h.startLocation}, presets: ${(h.presetsUsed || []).join('/')})`)
+    .slice(-12)
+    .map(
+      (h) =>
+        `- "${h.title}" (genre: ${h.genre}, start: ${h.startLocation}, twist: ${h.twistType || '?'}, props: ${(h.propsUsed || []).join('/') || 'none'}, names: ${(h.characterNames || []).join('/') || 'n/a'})`,
+    )
     .join('\n');
 
   const charIdsDesc =
@@ -1026,8 +1159,26 @@ Story premise: ${topicHint}
 ARCHETYPES ALLOWED: ${VALID_ARCHETYPES.join(', ')}. Use "human" for normal characters and non-human archetypes/monsters ("demon", "robot", "shadow_entity", "beast", "cinder_worm", "calamity_titan") whenever the story calls for them!
 ${castPresetHint}
 
-DO NOT REPEAT THESE RECENT VIDEOS (make the plot, characters, locations, and visual vibe completely different):
+DO NOT REPEAT THESE RECENT VIDEOS (plot, props, names, twist, locations, and visual vibe MUST be completely different):
 ${recentSummary || '(none yet)'}
+Banned recent character names: ${[...recentNames].join(', ') || '(none)'}
+Target twist type for THIS story: "${targetTwist}"
+Target opening hook style for THIS story: "${targetHook}"
+
+FRESH HERO SETPIECES (pick 2-4 that genuinely fit the plot — do NOT reuse recently used props!):
+${freshHeroPropLines}
+
+Also include top-level JSON fields:
+- "premiseSummary": 1 short sentence summarizing the unique plot & payoff
+- "twistType": "${targetTwist}"
+- "hookPattern": "${targetHook}"
+- "thumbnailBeatIndex": integer index (NOT 0 unless beat 0 is a huge prop reveal) pointing to the single most visually dramatic hero-prop / reveal beat for the YouTube/Instagram cover!
+- "thumbnailReason": short phrase explaining why that beat pops as a thumbnail
+
+Storytelling craft (make it rich, smooth, and soothing to listen to):
+- Write like a warm, clever teenager telling a great real-life story out loud in simple 5th-7th grade English.
+- Give each scene breathing room with natural spoken rhythm (avoid choppy robotic lists or shouting).
+- End with a genuinely clever, satisfying payoff that rewards the viewer for watching to the end.
 
 STRICT RULES:
 1. Beat 1 ("hook_1") MUST be < 12 words, dropping straight into action/conflict or a cheeky PG-13 Instagram-safe hook. Start Beat 1 in "${startLocation}" with cameraPreset "${startCamera}". NO slow "In this town..." setups.
@@ -1050,7 +1201,7 @@ STRICT RULES:
    - Optional MC hero fields: "bevelStyle" ("crisp" for MC, "rounded" for side/background), "heroUniform" (${VALID_HERO_UNIFORMS.join(', ')}), "eyeColorPower" ("#RRGGBB" glowing iris color).
 6. LITERAL SHOW-WHAT-YOU-SAY (3D Props, Monsters & VFX — NO floating numbers/cards/badges):
    - Every central concrete noun in the title/premise (e.g., haystack, needle, worm, lava, fireball, lightning, crown, sword, piano, spoon, chalkboard, shop) MUST appear explicitly in "sceneProps", "monsters", or "vfx" on the beats that mention it!
-   - Callable "sceneProps" (${VALID_MODULAR_PROPS.join(', ')}): include 2 to 5 grounded props at top level or per beat. Customize "color" (named colors or "#RRGGBB") and "size" ("tiny"|"small"|"normal"|"big"|"huge"|"giant" or numeric "scale" 0.4–2.5).
+   - Callable "sceneProps" (${VALID_MODULAR_PROPS.join(', ')}): include 2 to 5 grounded props at top level or per beat. Customize "color" (named colors or "#RRGGBB") and "size" ("tiny"|"small"|"normal"|"big"|"huge"|"giant" or numeric "scale" 0.4–2.5). For ANY unique item not in the list, use type "procedural_prop" with "idleAnim" ("none"|"spin"|"bob"|"pulse") and "parts": up to 16 rounded shapes [{ "shape": "box"|"cylinder"|"sphere"|"cone"|"torus"|"label", "pos": [x,y,z], "size": [sx,sy,sz], "color": "#RRGGBB", "text": "optional label text", "emissive": "optional #RRGGBB" }].
    - Optional per-beat "monsters" (${VALID_MONSTER_TYPES.join(', ')}): e.g. [{"type": "cinder_worm", "position": [0, 0, -9.5], "scale": 1.1}].
    - Optional per-beat "vfx" (${VALID_VFX_TYPES.join(', ')}): e.g. [{"type": "fireball", "position": [0, 2.8, -5.5], "scale": 1.0}, {"type": "lightning", "start": [0, 18, -6], "end": [0, 0, -6]}].
    - Keep props outside the center walking corridor (e.g. [-4.6, 0, -5.0], [4.6, 0, -5.0], [-3.2, 0, -6.8], [3.2, 0, -6.8]) and flush on the floor (y = 0).
@@ -1098,10 +1249,10 @@ Return ONLY valid JSON matching this structure (no markdown fences):
   const modelsToTry = process.env.GEMINI_MODEL?.trim()
     ? [process.env.GEMINI_MODEL.trim()]
     : [
+        'gemini-3.8-flash',
+        'gemini-3.6-flash',
         'gemini-3.5-flash-lite',
         'gemini-3.1-flash-lite',
-        'gemini-3.6-flash',
-        'gemini-3.8-flash',
       ];
 
   const maxAttemptsPerModel = 2;
@@ -1177,7 +1328,24 @@ Return ONLY valid JSON matching this structure (no markdown fences):
         if (jargonHits.length > 0) {
           console.warn(`Warning: final attempt still contained jargon words: ${jargonHits.join(', ')}`);
         }
-        return buildFilesFromGenerated(parsed, genre, startLocation, options);
+
+        // Originality / anti-repetition gate (retry once if too similar to recent history)
+        const candTitle = String(parsed?.title || '');
+        const candPremise = String(parsed?.premiseSummary || '');
+        const recentForSim = history.slice(-20);
+        const dupTitle = recentForSim.find((h) => jaccardSimilarity(candTitle, h.title) >= 0.55);
+        const dupPremise = candPremise
+          ? recentForSim.find((h) => h.premiseSummary && jaccardSimilarity(candPremise, h.premiseSummary) >= 0.5)
+          : null;
+        if ((dupTitle || dupPremise) && attempt < maxAttemptsPerModel - 1) {
+          const dupRef = dupTitle ? `title "${dupTitle.title}"` : `premise "${dupPremise.title}"`;
+          throw new Error(`Rejected repetitive story too similar to recent ${dupRef} — regenerating a fresh concept`);
+        }
+
+        return buildFilesFromGenerated(parsed, genre, startLocation, options, {
+          targetTwist,
+          targetHook,
+        });
       } catch (err) {
         lastErr = `Gemini request/validation error for ${model}: ${err?.message || err}`;
         console.warn(lastErr);
@@ -1281,7 +1449,7 @@ function sanitizeCharacterDef(raw, fallbackId, fallbackName, defaultShades = fal
   };
 }
 
-export function buildFilesFromGenerated(gen, genre, startLocation, options = {}) {
+export function buildFilesFromGenerated(gen, genre, startLocation, options = {}, meta = {}) {
   if (!gen || typeof gen !== 'object' || Array.isArray(gen)) {
     throw new Error('Generated story payload is not a JSON object');
   }
@@ -1528,7 +1696,23 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {})
 
   const bgSeedBase = Math.floor(10000 + Math.random() * 89000);
   const presetsUsed = characters.map((c) => c.presetId).filter(Boolean);
+  const characterNames = characters.map((c) => c.name).filter(Boolean);
   const archetypesUsed = [...new Set(characters.map((c) => c.archetype || 'human'))];
+  const propsUsed = [
+    ...new Set([
+      ...topSceneProps.map((p) => p.type),
+      ...storyboardBeats.flatMap((b) => (Array.isArray(b.sceneProps) ? b.sceneProps.map((p) => p.type) : [])),
+    ]),
+  ].filter((t) => t !== 'procedural_prop');
+  const maxBeatIdx = Math.max(0, storyboardBeats.length - 1);
+  const rawThumbIdx = Number(gen?.thumbnailBeatIndex);
+  const thumbnailBeatIndex = Number.isInteger(rawThumbIdx)
+    ? Math.max(0, Math.min(maxBeatIdx, rawThumbIdx))
+    : Math.min(maxBeatIdx, Math.max(1, Math.floor(maxBeatIdx * 0.45)));
+  const thumbnailReason = sanitizeText(gen?.thumbnailReason, 'Peak reveal frame').slice(0, 100);
+  const twistType = sanitizeText(gen?.twistType, meta?.targetTwist || 'swapped_object').slice(0, 48);
+  const hookPattern = sanitizeText(gen?.hookPattern, meta?.targetHook || 'accused_in_public').slice(0, 48);
+  const premiseSummary = sanitizeText(gen?.premiseSummary, '').slice(0, 220);
 
   return {
     ttsScript: {
@@ -1550,6 +1734,11 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {})
       storyTone,
       cameraStyle,
       bgSeedBase,
+      thumbnailBeatIndex,
+      thumbnailReason,
+      twistType,
+      hookPattern,
+      premiseSummary,
       sceneProps: topSceneProps,
       characters,
       beats: storyboardBeats,
@@ -1560,7 +1749,15 @@ export function buildFilesFromGenerated(gen, genre, startLocation, options = {})
       startLocation: storyboardBeats[0]?.location || startLocation,
       locationsUsed: [...locationsUsed],
       presetsUsed,
+      characterNames,
+      propsUsed,
       archetypesUsed,
+      twistType,
+      hookPattern,
+      timeOfDay,
+      cameraOpening: storyboardBeats[0]?.cameraPreset || 'establishingWide',
+      thumbnailBeatIndex,
+      premiseSummary,
       title,
     },
   };

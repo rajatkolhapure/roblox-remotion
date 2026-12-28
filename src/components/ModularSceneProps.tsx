@@ -53,6 +53,10 @@ import {
   OpenBackpack,
   EvidenceReceipt,
 } from './MuseumCrownSetpieces';
+import {
+  ProceduralStoryProp,
+  type ProceduralPropPart,
+} from './ProceduralStoryProp';
 
 export type HeroModularPropType =
   | 'haystack_mountain'
@@ -119,7 +123,8 @@ export type ModularPropType =
   | 'cafe_table'
   | 'bulletin_board'
   | 'locker_bank'
-  | 'trash_bin';
+  | 'trash_bin'
+  | 'procedural_prop';
 
 export interface ModularPropSpec {
   type: ModularPropType;
@@ -133,6 +138,8 @@ export interface ModularPropSpec {
   lines?: string[];
   showNeedle?: boolean;
   strawCount?: number;
+  idleAnim?: 'none' | 'spin' | 'bob' | 'pulse';
+  parts?: ProceduralPropPart[];
 }
 
 export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
@@ -202,6 +209,7 @@ export const VALID_MODULAR_PROPS: ModularPropType[] = [
   'bulletin_board',
   'locker_bank',
   'trash_bin',
+  'procedural_prop',
 ];
 
 const SingleModularProp: React.FC<{spec: ModularPropSpec; idx: number}> = ({spec, idx}) => {
@@ -1142,6 +1150,18 @@ export const ModularSceneProps: React.FC<ModularScenePropsComponentProps> = ({
           return null;
         }
         const key = `${spec.type}-${idx}`;
+        if (spec.type === 'procedural_prop') {
+          return (
+            <ProceduralStoryProp
+              key={key}
+              position={spec.position}
+              rotation={spec.rotation}
+              scale={spec.scale}
+              idleAnim={spec.idleAnim}
+              parts={spec.parts}
+            />
+          );
+        }
         if (isHeroModularProp(spec.type)) {
           return renderHeroModularProp(spec, key, currentBeatIndex);
         }

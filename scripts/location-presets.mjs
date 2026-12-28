@@ -987,6 +987,80 @@ const BASE_LOCATION_PRESETS = {
       },
     },
   },
+
+  ArcadeHall: {
+    id: 'ArcadeHall',
+    label: 'Bright Prize Arcade Hall (Interior)',
+    isInterior: true,
+    boundsKey: 'ArcadeHall',
+    slots: {
+      center: {pos: [0, 0, 0.8], rotY: 0.05},
+      left: {pos: [-3.2, 0, -0.6], rotY: 0.45},
+      right: {pos: [3.2, 0, -0.6], rotY: -0.45},
+      back: {pos: [0, 0, -4.4], rotY: 0.0},
+    },
+    bgSlots: [
+      {pos: [-6.4, 0, -3.6], rotY: 0.35, pose: 'talk', face: 'happy'},
+      {pos: [6.4, 0, -3.6], rotY: -0.35, pose: 'crossedArms', face: 'neutral'},
+      {pos: [-5.8, 0, 3.8], rotY: 0.5, pose: 'idle', face: 'closedSmile'},
+      {pos: [5.8, 0, 3.8], rotY: -0.5, pose: 'wave', face: 'happy'},
+    ],
+    cameras: {
+      establishingWide: {
+        start: {pos: [1.4, 4.2, 9.8], lookAt: [0, 2.2, -2.5], fov: 56},
+        end: {pos: [-1.4, 4.0, 9.0], lookAt: [0, 2.2, -2.5], fov: 54},
+      },
+      centerMedium: {
+        start: {pos: [1.8, 3.1, 7.6], lookAt: [0, 2.1, 0.8], fov: 50},
+        end: {pos: [-1.5, 3.0, 7.0], lookAt: [0, 2.1, 0.8], fov: 49},
+      },
+      leftMedium: {
+        start: {pos: [-0.2, 3.0, 6.2], lookAt: [-3.2, 2.1, -0.6], fov: 49},
+        end: {pos: [-1.2, 2.9, 5.6], lookAt: [-3.2, 2.1, -0.6], fov: 48},
+      },
+      rightMedium: {
+        start: {pos: [0.2, 3.0, 6.2], lookAt: [3.2, 2.1, -0.6], fov: 49},
+        end: {pos: [1.2, 2.9, 5.6], lookAt: [3.2, 2.1, -0.6], fov: 48},
+      },
+    },
+  },
+
+  GrandMuseumHall: {
+    id: 'GrandMuseumHall',
+    label: 'Grand City Museum Hall (Interior)',
+    isInterior: true,
+    boundsKey: 'GrandMuseumHall',
+    slots: {
+      center: {pos: [0, 0, 0.4], rotY: 0.05},
+      left: {pos: [-3.6, 0, -0.8], rotY: 0.42},
+      right: {pos: [3.6, 0, -0.8], rotY: -0.42},
+      back: {pos: [0, 0, -5.2], rotY: 0.0},
+    },
+    bgSlots: [
+      {pos: [-7.2, 0, -4.4], rotY: 0.3, pose: 'crossedArms', face: 'neutral'},
+      {pos: [7.2, 0, -4.4], rotY: -0.3, pose: 'talk', face: 'hmph'},
+      {pos: [-6.4, 0, 3.4], rotY: 0.45, pose: 'idle', face: 'closedSmile'},
+      {pos: [6.4, 0, 3.4], rotY: -0.45, pose: 'idle', face: 'happy'},
+    ],
+    cameras: {
+      establishingWide: {
+        start: {pos: [1.8, 4.8, 10.4], lookAt: [0, 2.4, -3.2], fov: 56},
+        end: {pos: [-1.8, 4.5, 9.6], lookAt: [0, 2.4, -3.2], fov: 54},
+      },
+      centerMedium: {
+        start: {pos: [2.0, 3.3, 8.2], lookAt: [0, 2.1, 0.4], fov: 50},
+        end: {pos: [-1.6, 3.2, 7.6], lookAt: [0, 2.1, 0.4], fov: 49},
+      },
+      leftMedium: {
+        start: {pos: [-0.2, 3.1, 6.6], lookAt: [-3.6, 2.1, -0.8], fov: 49},
+        end: {pos: [-1.3, 3.0, 6.0], lookAt: [-3.6, 2.1, -0.8], fov: 48},
+      },
+      rightMedium: {
+        start: {pos: [0.2, 3.1, 6.6], lookAt: [3.6, 2.1, -0.8], fov: 49},
+        end: {pos: [1.3, 3.0, 6.0], lookAt: [3.6, 2.1, -0.8], fov: 48},
+      },
+    },
+  },
 };
 
 export const BASE_LOCATION_IDS = [
@@ -1010,6 +1084,8 @@ export const BASE_LOCATION_IDS = [
   'PrincipalsOffice',
   'CourtroomInterior',
   'RetroDiner',
+  'ArcadeHall',
+  'GrandMuseumHall',
 ];
 
 const REALISTIC_MOOD_PACKS = [

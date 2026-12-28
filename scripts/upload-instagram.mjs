@@ -65,8 +65,25 @@ async function main() {
   const graphBase = accessToken.startsWith('IG') ? GRAPH_IG_BASE : GRAPH_FB_BASE;
   console.log(`Using Instagram Graph endpoint: ${graphBase}`);
 
-  // Step 1: Create Reels media container (pick a varied mid-action cover frame instead of frame 0)
-  const thumbOffsetMs = Math.floor(Math.random() * 15000) + 3000;
+  // Step 1: Create Reels media container (prefer storyboard.thumbnailBeatIndex cover frame)
+  let thumbOffsetMs = Math.floor(Math.random() * 15000) + 3000;
+  try {
+    const cuesPath = process.env.CUES_PATH
+      ? path.resolve(ROOT, process.env.CUES_PATH)
+      : path.join(ROOT, 'src', 'data', 'dynamic-cues.json');
+    const cues = JSON.parse(await fs.readFile(cuesPath, 'utf8'));
+    const timings = Array.isArray(cues?.beatTimings) ? cues.beatTimings : [];
+    const idx = Number(storyboard?.thumbnailBeatIndex);
+    if (Number.isInteger(idx) && timings[idx]) {
+      const startSec = Number(timings[idx].startSeconds ?? timings[idx].startSec ?? (timings[idx].startFrame / 30));
+      if (Number.isFinite(startSec) && startSec >= 0) {
+        thumbOffsetMs = Math.max(500, Math.round(startSec * 1000 + 400));
+        console.log(`Using storyboard thumbnailBeatIndex=${idx} cover offset: ${thumbOffsetMs}ms`);
+      }
+    }
+  } catch (err) {
+    console.warn(`Could not resolve thumbnailBeatIndex offset, using fallback: ${err?.message || err}`);
+  }
   const createRes = await fetch(`${graphBase}/${encodeURIComponent(igUserId)}/media`, {
     method: 'POST',
     headers: {'Content-Type': 'application/json'},
