@@ -1301,6 +1301,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
   const modelsToTry = process.env.GEMINI_MODEL?.trim()
     ? [process.env.GEMINI_MODEL.trim()]
     : [
+        'gemini-4-hydrogen',
         'gemini-3.8-flash',
         'gemini-3.6-flash',
         'gemini-3.5-flash-lite',
@@ -1308,6 +1309,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
       ];
 
   const thinkingLevelForModel = (model) => {
+    if (model === 'gemini-4-hydrogen') return 'low';
     if (model === 'gemini-3.8-flash') return 'low'; // minimal is unsupported on 3.8
     if (model === 'gemini-3.6-flash') return 'low';
     // Lite models default to 'minimal' thinking which causes shallow stories; bump to 'medium'
