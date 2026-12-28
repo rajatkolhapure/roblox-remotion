@@ -139,9 +139,9 @@ const VALID_DURATION_PRESETS = {
     maxBeatsPrompt: 22,
     minWordsPrompt: 245,
     maxWordsPrompt: 295,
-    minBeatsHard: 16,
+    minBeatsHard: 13,
     maxBeatsHard: 24,
-    minWordsHard: 215,
+    minWordsHard: 185,
     maxWordsHard: 325,
   },
   extended_75s: {
