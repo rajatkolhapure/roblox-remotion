@@ -1,0 +1,14 @@
+# Normalize line endings: store text files with LF in the repo and check
+# them out with LF on every OS (Windows, macOS and ubuntu-latest CI).
+* text=auto eol=lf
+
+# Binary assets: never touch line endings or show text diffs.
+*.png binary
+*.ico binary
+*.glb binary
+*.rbxm binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary
+*.gz binary
+*.pyc binary
