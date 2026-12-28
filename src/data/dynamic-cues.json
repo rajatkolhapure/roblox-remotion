@@ -1,8 +1,8 @@
 {
   "fps": 30,
   "sampleRate": 24000,
-  "durationInSeconds": 123.857,
-  "durationInFrames": 3716,
+  "durationInSeconds": 127.758,
+  "durationInFrames": 3833,
   "voiceStyle": "am_adam_helium",
   "voice": "am_adam",
   "baseSpeed": 0.94,
@@ -11,1877 +11,1913 @@
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "sam",
-      "text": "The arcade boss laughed when I tried his rigged claw machine.",
+      "speaker": "noah",
+      "text": "Blake yelled I stole the museum crown and called the guard.",
       "startFrame": 6,
-      "endFrame": 84,
+      "endFrame": 82,
       "startSec": 0.2,
-      "endSec": 2.794
+      "endSec": 2.741
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "rocco",
-      "text": "Step right up, Sam! Five bucks for one tiny try!",
-      "startFrame": 89,
-      "endFrame": 172,
-      "startSec": 2.954,
-      "endSec": 5.735
+      "speaker": "blake",
+      "text": "Check Noah's backpack right now! That crown just vanished!",
+      "startFrame": 87,
+      "endFrame": 160,
+      "startSec": 2.901,
+      "endSec": 5.317
     },
     {
       "id": "beat_3",
       "scene": "setup",
-      "speaker": "sam",
-      "text": "Inside the tall glass case sat one shiny gold prize box.",
-      "startFrame": 177,
-      "endFrame": 270,
-      "startSec": 5.895,
-      "endSec": 8.989
+      "speaker": "noah",
+      "text": "Rich kid Blake smirked in his dark suit and bright red tie.",
+      "startFrame": 164,
+      "endFrame": 246,
+      "startSec": 5.477,
+      "endSec": 8.201
     },
     {
       "id": "beat_4",
       "scene": "setup",
-      "speaker": "sam",
-      "text": "The glowing sign on top promised five hundred dollars to the winner.",
-      "startFrame": 274,
-      "endFrame": 358,
-      "startSec": 9.149,
-      "endSec": 11.935
+      "speaker": "noah",
+      "text": "Guard Miller rushed over in his blue uniform and guard cap.",
+      "startFrame": 251,
+      "endFrame": 336,
+      "startSec": 8.361,
+      "endSec": 11.195
     },
     {
       "id": "beat_5",
       "scene": "setup",
-      "speaker": "tyler",
-      "text": "Save your cash! I just wasted forty bucks on that scam!",
-      "startFrame": 363,
+      "speaker": "miller",
+      "text": "FREEZE! Nobody leaves this hall until that gold crown turns up!",
+      "startFrame": 341,
       "endFrame": 435,
-      "startSec": 12.095,
-      "endSec": 14.513
+      "startSec": 11.355,
+      "endSec": 14.484
     },
     {
       "id": "beat_6",
       "scene": "setup",
-      "speaker": "sam",
-      "text": "Tyler kicked the trash bin and tossed his empty cup down.",
-      "startFrame": 440,
-      "endFrame": 518,
-      "startSec": 14.673,
-      "endSec": 17.257
+      "speaker": "noah",
+      "text": "Ten minutes ago, that gold diamond crown shone inside this glass case.",
+      "startFrame": 439,
+      "endFrame": 540,
+      "startSec": 14.644,
+      "endSec": 18.001
     },
     {
       "id": "beat_7",
       "scene": "setup",
-      "speaker": "rocco",
-      "text": "Bad luck, Tyler! You just have slow hands, little man.",
-      "startFrame": 522,
-      "endFrame": 604,
-      "startSec": 17.417,
-      "endSec": 20.137
+      "speaker": "noah",
+      "text": "Now the glass lid hung open above an empty velvet cushion.",
+      "startFrame": 545,
+      "endFrame": 627,
+      "startSec": 18.161,
+      "endSec": 20.907
     },
     {
       "id": "beat_8",
       "scene": "setup",
-      "speaker": "maya",
-      "text": "Hold on, Sam. Nobody has won that gold box all year.",
-      "startFrame": 609,
-      "endFrame": 688,
-      "startSec": 20.297,
-      "endSec": 22.949
+      "speaker": "zoe",
+      "text": "Wait! Noah never even crossed the red velvet rope, Guard Miller!",
+      "startFrame": 632,
+      "endFrame": 711,
+      "startSec": 21.067,
+      "endSec": 23.712
     },
     {
       "id": "beat_9",
       "scene": "setup",
-      "speaker": "sam",
-      "text": "I crossed my arms and smiled at Rocco behind his prize desk.",
-      "startFrame": 693,
-      "endFrame": 782,
-      "startSec": 23.109,
-      "endSec": 26.069
+      "speaker": "noah",
+      "text": "My smart friend Zoe stepped up in her teal scarf and glasses.",
+      "startFrame": 716,
+      "endFrame": 801,
+      "startSec": 23.872,
+      "endSec": 26.715
     },
     {
       "id": "beat_10",
       "scene": "stakes",
-      "speaker": "rocco",
-      "text": "Grab it in one try, and every kid plays free all month!",
-      "startFrame": 787,
-      "endFrame": 874,
-      "startSec": 26.229,
-      "endSec": 29.149
+      "speaker": "blake",
+      "text": "Quiet, Zoe! If Noah took it, he owes fifty thousand bucks!",
+      "startFrame": 806,
+      "endFrame": 889,
+      "startSec": 26.875,
+      "endSec": 29.621
     },
     {
       "id": "beat_11",
       "scene": "stakes",
-      "speaker": "rocco",
-      "text": "Miss it, and you sweep this whole arcade floor all summer!",
-      "startFrame": 879,
-      "endFrame": 959,
-      "startSec": 29.309,
-      "endSec": 31.979
+      "speaker": "noah",
+      "text": "Arrest and expulsion? In my navy coat and sky-blue scarf, I smiled.",
+      "startFrame": 893,
+      "endFrame": 1002,
+      "startSec": 29.781,
+      "endSec": 33.385
     },
     {
       "id": "beat_12",
-      "scene": "stakes",
-      "speaker": "maya",
-      "text": "Please do not take that bet! Rocco is playing dirty!",
-      "startFrame": 964,
-      "endFrame": 1035,
-      "startSec": 32.139,
-      "endSec": 34.487
+      "scene": "discovery",
+      "speaker": "noah",
+      "text": "Clue one: the lock hung bent, pried open without the brass key.",
+      "startFrame": 1006,
+      "endFrame": 1092,
+      "startSec": 33.545,
+      "endSec": 36.398
     },
     {
       "id": "beat_13",
-      "scene": "stakes",
-      "speaker": "sam",
-      "text": "Deal, Rocco. Watch me take that gold box on try one.",
-      "startFrame": 1039,
-      "endFrame": 1123,
-      "startSec": 34.647,
-      "endSec": 37.441
+      "scene": "discovery",
+      "speaker": "noah",
+      "text": "Clue two: wet blue ink smeared right across that velvet cushion.",
+      "startFrame": 1097,
+      "endFrame": 1180,
+      "startSec": 36.558,
+      "endSec": 39.329
     },
     {
       "id": "beat_14",
-      "scene": "stakes",
-      "speaker": "tyler",
-      "text": "Oh man, I cannot wait to watch you sweep my popcorn.",
-      "startFrame": 1128,
-      "endFrame": 1196,
-      "startSec": 37.601,
-      "endSec": 39.865
+      "scene": "discovery",
+      "speaker": "noah",
+      "text": "Clue three: one twelve-dollar toy crown vanished from the gift shop shelf.",
+      "startFrame": 1185,
+      "endFrame": 1283,
+      "startSec": 39.489,
+      "endSec": 42.769
     },
     {
       "id": "beat_15",
-      "scene": "discovery",
-      "speaker": "sam",
-      "text": "Kids crowded around the bright arcade floor to watch the bet.",
-      "startFrame": 1201,
-      "endFrame": 1283,
-      "startSec": 40.025,
-      "endSec": 42.766
+      "scene": "twist_1",
+      "speaker": "blake",
+      "text": "Stop stalling! Guard Miller, dump his backpack on the floor!",
+      "startFrame": 1288,
+      "endFrame": 1365,
+      "startSec": 42.929,
+      "endSec": 45.487
     },
     {
       "id": "beat_16",
-      "scene": "discovery",
-      "speaker": "sam",
-      "text": "I stayed super calm and stared straight at the metal claw.",
-      "startFrame": 1288,
-      "endFrame": 1361,
-      "startSec": 42.926,
-      "endSec": 45.355
+      "scene": "twist_1",
+      "speaker": "noah",
+      "text": "Sunlight turned gold as Miller opened my navy backpack down low.",
+      "startFrame": 1369,
+      "endFrame": 1466,
+      "startSec": 45.648,
+      "endSec": 48.859
     },
     {
       "id": "beat_17",
-      "scene": "discovery",
-      "speaker": "sam",
-      "text": "Last turn, the claw grabbed tight, then dropped near the top.",
-      "startFrame": 1365,
-      "endFrame": 1445,
-      "startSec": 45.515,
-      "endSec": 48.18
+      "scene": "twist_1",
+      "speaker": "miller",
+      "text": "Wait a second! There IS a shiny gold crown in here!",
+      "startFrame": 1471,
+      "endFrame": 1549,
+      "startSec": 49.019,
+      "endSec": 51.623
     },
     {
       "id": "beat_18",
-      "scene": "discovery",
-      "speaker": "sam",
-      "text": "So I looked down past the glass, right along the carpet.",
-      "startFrame": 1450,
-      "endFrame": 1526,
-      "startSec": 48.34,
-      "endSec": 50.86
+      "scene": "twist_1",
+      "speaker": "blake",
+      "text": "HAHA! Caught him! That is the museum crown! Arrest him now!",
+      "startFrame": 1554,
+      "endFrame": 1625,
+      "startSec": 51.783,
+      "endSec": 54.179
     },
     {
       "id": "beat_19",
-      "scene": "discovery",
-      "speaker": "sam",
-      "text": "One thick red wire snaked straight out the bottom side panel.",
-      "startFrame": 1531,
-      "endFrame": 1613,
-      "startSec": 51.02,
-      "endSec": 53.751
+      "scene": "twist_1",
+      "speaker": "zoe",
+      "text": "Wait, Noah! Why was a shiny crown inside your backpack?",
+      "startFrame": 1630,
+      "endFrame": 1696,
+      "startSec": 54.339,
+      "endSec": 56.545
     },
     {
       "id": "beat_20",
-      "scene": "discovery",
-      "speaker": "maya",
-      "text": "Wait a second! That red wire runs right under Rocco's desk!",
-      "startFrame": 1617,
-      "endFrame": 1697,
-      "startSec": 53.911,
-      "endSec": 56.557
+      "scene": "twist_1",
+      "speaker": "noah",
+      "text": "I kept my arms crossed and told Miller to drop it.",
+      "startFrame": 1701,
+      "endFrame": 1771,
+      "startSec": 56.705,
+      "endSec": 59.049
     },
     {
       "id": "beat_21",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "Right next to Rocco's black shoe sat a glowing red foot button.",
-      "startFrame": 1701,
-      "endFrame": 1791,
-      "startSec": 56.717,
-      "endSec": 59.688
+      "scene": "twist_1",
+      "speaker": "noah",
+      "text": "BOING! Instead of heavy gold, it bounced like hollow plastic!",
+      "startFrame": 1776,
+      "endFrame": 1857,
+      "startSec": 59.209,
+      "endSec": 61.892
     },
     {
       "id": "beat_22",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "Every time a kid got close, Rocco tapped it real quiet.",
-      "startFrame": 1795,
-      "endFrame": 1879,
-      "startSec": 59.848,
-      "endSec": 62.633
+      "scene": "twist_1",
+      "speaker": "noah",
+      "text": "A bright red twelve-dollar price tag dangled right off its rim.",
+      "startFrame": 1862,
+      "endFrame": 1951,
+      "startSec": 62.052,
+      "endSec": 65.018
     },
     {
       "id": "beat_23",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "That sneaky button made the claw open up and drop the prize.",
-      "startFrame": 1884,
-      "endFrame": 1962,
-      "startSec": 62.793,
-      "endSec": 65.416
+      "scene": "twist_1",
+      "speaker": "blake",
+      "text": "He hid the real one! Lock the doors and check Zoe!",
+      "startFrame": 1955,
+      "endFrame": 2025,
+      "startSec": 65.178,
+      "endSec": 67.511
     },
     {
       "id": "beat_24",
-      "scene": "plan",
-      "speaker": "rocco",
-      "text": "Are you playing, Sam, or just staring at my shiny shoes?",
-      "startFrame": 1967,
-      "endFrame": 2051,
-      "startSec": 65.576,
-      "endSec": 68.372
+      "scene": "twist_1",
+      "speaker": "miller",
+      "text": "Fair enough! Every door stays locked until we check all bags!",
+      "startFrame": 2030,
+      "endFrame": 2118,
+      "startSec": 67.671,
+      "endSec": 70.609
     },
     {
       "id": "beat_25",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "I whispered to Maya to slip behind the tall green plant.",
-      "startFrame": 2056,
-      "endFrame": 2130,
-      "startSec": 68.532,
-      "endSec": 70.99
+      "scene": "twist_1",
+      "speaker": "noah",
+      "text": "Blake thought he trapped us. He just locked himself inside.",
+      "startFrame": 2123,
+      "endFrame": 2202,
+      "startSec": 70.769,
+      "endSec": 73.392
     },
     {
       "id": "beat_26",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "I held up one shiny coin so every eye stayed on me.",
-      "startFrame": 2135,
-      "endFrame": 2212,
-      "startSec": 71.15,
-      "endSec": 73.748
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "Closing bells echoed, and Miller flipped the hall lamps down dim.",
+      "startFrame": 2207,
+      "endFrame": 2297,
+      "startSec": 73.552,
+      "endSec": 76.572
     },
     {
       "id": "beat_27",
-      "scene": "plan",
-      "speaker": "tyler",
-      "text": "Wait a minute, why is Rocco sweating so hard right now?",
-      "startFrame": 2217,
-      "endFrame": 2291,
-      "startSec": 73.908,
-      "endSec": 76.361
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "I picked up the broken ink tag beside that blue ink puddle.",
+      "startFrame": 2302,
+      "endFrame": 2384,
+      "startSec": 76.732,
+      "endSec": 79.466
     },
     {
       "id": "beat_28",
-      "scene": "plan",
-      "speaker": "maya",
-      "text": "Got it! That red plug popped right out with one gentle tug!",
-      "startFrame": 2296,
-      "endFrame": 2366,
-      "startSec": 76.521,
-      "endSec": 78.867
+      "scene": "twist_2",
+      "speaker": "miller",
+      "text": "Only my brass key unlocks it. Pry it, blue ink bursts!",
+      "startFrame": 2389,
+      "endFrame": 2479,
+      "startSec": 79.626,
+      "endSec": 82.625
     },
     {
       "id": "beat_29",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "Maya stepped back with her phone aimed straight at Rocco's shoe.",
-      "startFrame": 2371,
-      "endFrame": 2444,
-      "startSec": 79.027,
-      "endSec": 81.469
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "And that bright blue stain stays on your hands all week.",
+      "startFrame": 2484,
+      "endFrame": 2551,
+      "startSec": 82.785,
+      "endSec": 85.029
     },
     {
       "id": "beat_30",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "I slid my coin in and steered the joystick right over it.",
-      "startFrame": 2449,
-      "endFrame": 2521,
-      "startSec": 81.629,
-      "endSec": 84.038
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "My blue eyes locked on Blake. Take your hands out now!",
+      "startFrame": 2556,
+      "endFrame": 2632,
+      "startSec": 85.189,
+      "endSec": 87.721
     },
     {
       "id": "beat_31",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "The metal claw drifted slowly right above the shiny gold box.",
-      "startFrame": 2526,
-      "endFrame": 2617,
-      "startSec": 84.198,
-      "endSec": 87.243
+      "scene": "twist_2",
+      "speaker": "blake",
+      "text": "No way! My hands are clean! Keep away from me!",
+      "startFrame": 2636,
+      "endFrame": 2696,
+      "startSec": 87.881,
+      "endSec": 89.854
     },
     {
       "id": "beat_32",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "I tapped the drop button once and kept my face cool.",
-      "startFrame": 2622,
-      "endFrame": 2693,
-      "startSec": 87.403,
-      "endSec": 89.772
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "Blake backed up hard and slammed into the tall marble statue!",
+      "startFrame": 2700,
+      "endFrame": 2784,
+      "startSec": 90.014,
+      "endSec": 92.789
     },
     {
       "id": "beat_33",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "CLANK! All three hooks locked around the gold box real tight!",
-      "startFrame": 2698,
-      "endFrame": 2780,
-      "startSec": 89.932,
-      "endSec": 92.68
+      "scene": "twist_2",
+      "speaker": "zoe",
+      "text": "WHOA! Look at Blake's white cuff! It is soaked bright blue!",
+      "startFrame": 2788,
+      "endFrame": 2858,
+      "startSec": 92.949,
+      "endSec": 95.277
     },
     {
       "id": "beat_34",
-      "scene": "showdown",
-      "speaker": "tyler",
-      "text": "NO WAY! It actually lifted that heavy box halfway up!",
-      "startFrame": 2785,
-      "endFrame": 2857,
-      "startSec": 92.84,
-      "endSec": 95.244
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "Blue ink also leaked straight out of Blake's dark leather duffel bag.",
+      "startFrame": 2863,
+      "endFrame": 2949,
+      "startSec": 95.437,
+      "endSec": 98.303
     },
     {
       "id": "beat_35",
-      "scene": "showdown",
-      "speaker": "rocco",
-      "text": "Not on my watch, kid! Bye bye, gold box!",
-      "startFrame": 2862,
-      "endFrame": 2935,
-      "startSec": 95.404,
-      "endSec": 97.837
+      "scene": "payoff",
+      "speaker": "noah",
+      "text": "Miller unzipped the duffel bag. The real diamond crown shone inside.",
+      "startFrame": 2954,
+      "endFrame": 3060,
+      "startSec": 98.463,
+      "endSec": 102.003
     },
     {
       "id": "beat_36",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "Rocco slammed his shoe down hard on his hidden red button.",
-      "startFrame": 2940,
-      "endFrame": 3016,
-      "startSec": 97.997,
-      "endSec": 100.523
+      "scene": "payoff",
+      "speaker": "noah",
+      "text": "Wet blue ink soaked a white receipt with Blake's name inside.",
+      "startFrame": 3065,
+      "endFrame": 3148,
+      "startSec": 102.163,
+      "endSec": 104.938
     },
     {
       "id": "beat_37",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "Nothing happened! The claw kept sliding smoothly toward the drop hole!",
-      "startFrame": 3020,
-      "endFrame": 3114,
-      "startSec": 100.683,
-      "endSec": 103.794
+      "scene": "payoff",
+      "speaker": "blake",
+      "text": "WAIT! My dad has money! You cannot cuff me for this!",
+      "startFrame": 3153,
+      "endFrame": 3221,
+      "startSec": 105.098,
+      "endSec": 107.351
     },
     {
       "id": "beat_38",
-      "scene": "showdown",
-      "speaker": "rocco",
-      "text": "WAIT! WHY IS MY DROP BUTTON NOT WORKING?!",
-      "startFrame": 3119,
-      "endFrame": 3179,
-      "startSec": 103.954,
-      "endSec": 105.966
+      "scene": "payoff",
+      "speaker": "miller",
+      "text": "Save it, Blake. Your dad cannot buy you out of cuffs.",
+      "startFrame": 3225,
+      "endFrame": 3301,
+      "startSec": 107.511,
+      "endSec": 110.026
     },
     {
       "id": "beat_39",
       "scene": "finale",
-      "speaker": "sam",
-      "text": "The whole arcade went dead quiet and stared straight at Rocco.",
-      "startFrame": 3184,
-      "endFrame": 3264,
-      "startSec": 106.126,
-      "endSec": 108.795
+      "speaker": "noah",
+      "text": "Next morning, bright sunlight filled the museum for our whole class.",
+      "startFrame": 3306,
+      "endFrame": 3392,
+      "startSec": 110.186,
+      "endSec": 113.056
     },
     {
       "id": "beat_40",
       "scene": "finale",
-      "speaker": "sam",
-      "text": "PLOP! The gold box dropped right into the front prize tray!",
-      "startFrame": 3269,
-      "endFrame": 3347,
-      "startSec": 108.955,
-      "endSec": 111.557
+      "speaker": "noah",
+      "text": "Miller locked the real gold crown safely inside the glass case.",
+      "startFrame": 3396,
+      "endFrame": 3483,
+      "startSec": 113.216,
+      "endSec": 116.101
     },
     {
       "id": "beat_41",
       "scene": "finale",
-      "speaker": "maya",
-      "text": "Got it all on video, Rocco! You slammed that cheat button!",
-      "startFrame": 3352,
-      "endFrame": 3425,
-      "startSec": 111.717,
-      "endSec": 114.166
+      "speaker": "zoe",
+      "text": "Wait, Noah! Why did you have that twelve-dollar toy crown?",
+      "startFrame": 3488,
+      "endFrame": 3555,
+      "startSec": 116.261,
+      "endSec": 118.509
     },
     {
       "id": "beat_42",
       "scene": "finale",
-      "speaker": "sam",
-      "text": "I lifted up the loose red wire and gave him a grin.",
-      "startFrame": 3430,
-      "endFrame": 3504,
-      "startSec": 114.326,
-      "endSec": 116.786
+      "speaker": "noah",
+      "text": "Because I saw Blake sneak past that velvet rope before closing.",
+      "startFrame": 3560,
+      "endFrame": 3645,
+      "startSec": 118.669,
+      "endSec": 121.5
     },
     {
       "id": "beat_43",
       "scene": "finale",
-      "speaker": "sam",
-      "text": "I handed Tyler his forty dollars right back from the box.",
-      "startFrame": 3508,
-      "endFrame": 3588,
-      "startSec": 116.946,
-      "endSec": 119.602
+      "speaker": "noah",
+      "text": "So I bought that gift shop decoy and hid it in my bag.",
+      "startFrame": 3650,
+      "endFrame": 3724,
+      "startSec": 121.66,
+      "endSec": 124.123
     },
     {
       "id": "beat_44",
       "scene": "finale",
-      "speaker": "sam",
-      "text": "Now turn on those free games, Rocco. All summer belongs to us.",
-      "startFrame": 3593,
-      "endFrame": 3685,
-      "startSec": 119.762,
-      "endSec": 122.847
+      "speaker": "noah",
+      "text": "I just knew Blake would beg Miller to check my bag first.",
+      "startFrame": 3729,
+      "endFrame": 3802,
+      "startSec": 124.283,
+      "endSec": 126.748
     }
   ],
   "captions": [
     {
-      "text": "The arcade boss",
+      "text": "Blake yelled",
       "startFrame": 6,
-      "endFrame": 26,
+      "endFrame": 23,
       "highlight": false
     },
     {
-      "text": "laughed when",
-      "startFrame": 26,
-      "endFrame": 43,
+      "text": "I stole",
+      "startFrame": 23,
+      "endFrame": 32,
       "highlight": false
     },
     {
-      "text": "I tried",
-      "startFrame": 43,
-      "endFrame": 52,
+      "text": "the museum crown",
+      "startFrame": 32,
+      "endFrame": 54,
       "highlight": false
     },
     {
-      "text": "his rigged claw",
-      "startFrame": 52,
-      "endFrame": 72,
+      "text": "and called the",
+      "startFrame": 54,
+      "endFrame": 73,
       "highlight": false
     },
     {
-      "text": "machine.",
-      "startFrame": 72,
-      "endFrame": 84,
+      "text": "guard.",
+      "startFrame": 73,
+      "endFrame": 82,
       "highlight": false
     },
     {
-      "text": "Step right",
-      "startFrame": 89,
-      "endFrame": 108,
+      "text": "Check Noah's",
+      "startFrame": 87,
+      "endFrame": 103,
       "highlight": false
     },
     {
-      "text": "up, Sam!",
-      "startFrame": 108,
-      "endFrame": 123,
+      "text": "backpack right",
+      "startFrame": 103,
+      "endFrame": 122,
       "highlight": false
     },
     {
-      "text": "Five bucks",
-      "startFrame": 123,
-      "endFrame": 142,
+      "text": "now! That",
+      "startFrame": 122,
+      "endFrame": 133,
       "highlight": false
     },
     {
-      "text": "for one tiny",
-      "startFrame": 142,
-      "endFrame": 163,
+      "text": "crown just",
+      "startFrame": 133,
+      "endFrame": 146,
       "highlight": false
     },
     {
-      "text": "try!",
-      "startFrame": 163,
-      "endFrame": 172,
+      "text": "vanished!",
+      "startFrame": 146,
+      "endFrame": 160,
       "highlight": false
     },
     {
-      "text": "Inside the",
-      "startFrame": 177,
-      "endFrame": 195,
+      "text": "Rich kid",
+      "startFrame": 164,
+      "endFrame": 176,
       "highlight": false
     },
     {
-      "text": "tall glass",
-      "startFrame": 195,
-      "endFrame": 213,
+      "text": "Blake smirked",
+      "startFrame": 176,
+      "endFrame": 197,
       "highlight": false
     },
     {
-      "text": "case sat",
-      "startFrame": 213,
-      "endFrame": 227,
+      "text": "in his dark",
+      "startFrame": 197,
+      "endFrame": 212,
       "highlight": false
     },
     {
-      "text": "one shiny",
-      "startFrame": 227,
-      "endFrame": 243,
+      "text": "suit and",
+      "startFrame": 212,
+      "endFrame": 224,
       "highlight": false
     },
     {
-      "text": "gold prize",
-      "startFrame": 243,
-      "endFrame": 262,
+      "text": "bright red",
+      "startFrame": 224,
+      "endFrame": 239,
       "highlight": false
     },
     {
-      "text": "box.",
-      "startFrame": 262,
+      "text": "tie.",
+      "startFrame": 239,
+      "endFrame": 246,
+      "highlight": false
+    },
+    {
+      "text": "Guard Miller",
+      "startFrame": 251,
       "endFrame": 270,
       "highlight": false
     },
     {
-      "text": "The glowing sign",
-      "startFrame": 274,
-      "endFrame": 295,
+      "text": "rushed over",
+      "startFrame": 270,
+      "endFrame": 287,
       "highlight": false
     },
     {
-      "text": "on top promised",
-      "startFrame": 295,
-      "endFrame": 314,
+      "text": "in his blue",
+      "startFrame": 287,
+      "endFrame": 303,
       "highlight": false
     },
     {
-      "text": "five hundred",
-      "startFrame": 314,
-      "endFrame": 330,
+      "text": "uniform and",
+      "startFrame": 303,
+      "endFrame": 320,
       "highlight": false
     },
     {
-      "text": "dollars to",
-      "startFrame": 330,
-      "endFrame": 343,
+      "text": "guard cap.",
+      "startFrame": 320,
+      "endFrame": 336,
       "highlight": false
     },
     {
-      "text": "the winner.",
-      "startFrame": 343,
-      "endFrame": 358,
+      "text": "FREEZE!",
+      "startFrame": 341,
+      "endFrame": 353,
+      "highlight": true
+    },
+    {
+      "text": "Nobody leaves",
+      "startFrame": 353,
+      "endFrame": 374,
       "highlight": false
     },
     {
-      "text": "Save your",
-      "startFrame": 363,
-      "endFrame": 376,
+      "text": "this hall",
+      "startFrame": 374,
+      "endFrame": 388,
       "highlight": false
     },
     {
-      "text": "cash! I",
-      "startFrame": 376,
-      "endFrame": 385,
+      "text": "until that",
+      "startFrame": 388,
+      "endFrame": 404,
       "highlight": false
     },
     {
-      "text": "just wasted",
-      "startFrame": 385,
-      "endFrame": 402,
+      "text": "gold crown",
+      "startFrame": 404,
+      "endFrame": 420,
       "highlight": false
     },
     {
-      "text": "forty bucks",
-      "startFrame": 402,
-      "endFrame": 418,
-      "highlight": false
-    },
-    {
-      "text": "on that scam!",
-      "startFrame": 418,
+      "text": "turns up!",
+      "startFrame": 420,
       "endFrame": 435,
       "highlight": false
     },
     {
-      "text": "Tyler kicked",
-      "startFrame": 440,
-      "endFrame": 458,
+      "text": "Ten minutes",
+      "startFrame": 439,
+      "endFrame": 456,
       "highlight": false
     },
     {
-      "text": "the trash bin",
-      "startFrame": 458,
-      "endFrame": 476,
+      "text": "ago, that",
+      "startFrame": 456,
+      "endFrame": 470,
       "highlight": false
     },
     {
-      "text": "and tossed his",
-      "startFrame": 476,
-      "endFrame": 496,
+      "text": "gold diamond",
+      "startFrame": 470,
+      "endFrame": 489,
       "highlight": false
     },
     {
-      "text": "empty cup",
-      "startFrame": 496,
-      "endFrame": 509,
+      "text": "crown shone",
+      "startFrame": 489,
+      "endFrame": 506,
       "highlight": false
     },
     {
-      "text": "down.",
-      "startFrame": 509,
-      "endFrame": 518,
+      "text": "inside this",
+      "startFrame": 506,
+      "endFrame": 523,
       "highlight": false
     },
     {
-      "text": "Bad luck,",
-      "startFrame": 522,
-      "endFrame": 537,
+      "text": "glass case.",
+      "startFrame": 523,
+      "endFrame": 540,
       "highlight": false
     },
     {
-      "text": "Tyler! You",
-      "startFrame": 537,
-      "endFrame": 553,
+      "text": "Now the",
+      "startFrame": 545,
+      "endFrame": 555,
       "highlight": false
     },
     {
-      "text": "just have",
-      "startFrame": 553,
-      "endFrame": 568,
+      "text": "glass lid",
+      "startFrame": 555,
+      "endFrame": 569,
       "highlight": false
     },
     {
-      "text": "slow hands,",
-      "startFrame": 568,
-      "endFrame": 586,
+      "text": "hung open",
+      "startFrame": 569,
+      "endFrame": 583,
       "highlight": false
     },
     {
-      "text": "little man.",
-      "startFrame": 586,
-      "endFrame": 604,
+      "text": "above an",
+      "startFrame": 583,
+      "endFrame": 595,
       "highlight": false
     },
     {
-      "text": "Hold on,",
-      "startFrame": 609,
-      "endFrame": 622,
+      "text": "empty velvet",
+      "startFrame": 595,
+      "endFrame": 613,
       "highlight": false
     },
     {
-      "text": "Sam. Nobody",
-      "startFrame": 622,
-      "endFrame": 641,
+      "text": "cushion.",
+      "startFrame": 613,
+      "endFrame": 627,
       "highlight": false
     },
     {
-      "text": "has won",
-      "startFrame": 641,
-      "endFrame": 652,
+      "text": "Wait! Noah",
+      "startFrame": 632,
+      "endFrame": 645,
       "highlight": false
     },
     {
-      "text": "that gold",
-      "startFrame": 652,
-      "endFrame": 668,
+      "text": "never even",
+      "startFrame": 645,
+      "endFrame": 658,
       "highlight": false
     },
     {
-      "text": "box all",
-      "startFrame": 668,
-      "endFrame": 679,
+      "text": "crossed the",
+      "startFrame": 658,
+      "endFrame": 673,
       "highlight": false
     },
     {
-      "text": "year.",
-      "startFrame": 679,
-      "endFrame": 688,
+      "text": "red velvet",
+      "startFrame": 673,
+      "endFrame": 686,
       "highlight": false
     },
     {
-      "text": "I crossed",
-      "startFrame": 693,
-      "endFrame": 708,
+      "text": "rope, Guard",
+      "startFrame": 686,
+      "endFrame": 701,
       "highlight": false
     },
     {
-      "text": "my arms and",
-      "startFrame": 708,
-      "endFrame": 724,
+      "text": "Miller!",
+      "startFrame": 701,
+      "endFrame": 711,
       "highlight": false
     },
     {
-      "text": "smiled at",
-      "startFrame": 724,
-      "endFrame": 739,
+      "text": "My smart friend",
+      "startFrame": 716,
+      "endFrame": 738,
       "highlight": false
     },
     {
-      "text": "Rocco behind",
-      "startFrame": 739,
-      "endFrame": 759,
+      "text": "Zoe stepped",
+      "startFrame": 738,
+      "endFrame": 755,
       "highlight": false
     },
     {
-      "text": "his prize desk.",
-      "startFrame": 759,
-      "endFrame": 782,
+      "text": "up in",
+      "startFrame": 755,
+      "endFrame": 762,
       "highlight": false
     },
     {
-      "text": "Grab it",
-      "startFrame": 787,
-      "endFrame": 799,
+      "text": "her teal scarf",
+      "startFrame": 762,
+      "endFrame": 783,
       "highlight": false
     },
     {
-      "text": "in one try,",
-      "startFrame": 799,
-      "endFrame": 817,
+      "text": "and glasses.",
+      "startFrame": 783,
+      "endFrame": 801,
       "highlight": false
     },
     {
-      "text": "and every kid",
-      "startFrame": 817,
-      "endFrame": 839,
+      "text": "Quiet, Zoe!",
+      "startFrame": 806,
+      "endFrame": 823,
       "highlight": false
     },
     {
-      "text": "plays free",
-      "startFrame": 839,
-      "endFrame": 857,
+      "text": "If Noah",
+      "startFrame": 823,
+      "endFrame": 834,
       "highlight": false
     },
     {
-      "text": "all month!",
-      "startFrame": 857,
-      "endFrame": 874,
+      "text": "took it,",
+      "startFrame": 834,
+      "endFrame": 846,
       "highlight": false
     },
     {
-      "text": "Miss it,",
-      "startFrame": 879,
-      "endFrame": 891,
+      "text": "he owes",
+      "startFrame": 846,
+      "endFrame": 856,
       "highlight": false
     },
     {
-      "text": "and you sweep",
-      "startFrame": 891,
-      "endFrame": 909,
+      "text": "fifty thousand",
+      "startFrame": 856,
+      "endFrame": 878,
       "highlight": false
     },
     {
-      "text": "this whole",
-      "startFrame": 909,
-      "endFrame": 924,
+      "text": "bucks!",
+      "startFrame": 878,
+      "endFrame": 889,
       "highlight": false
     },
     {
-      "text": "arcade floor",
-      "startFrame": 924,
-      "endFrame": 943,
+      "text": "Arrest and",
+      "startFrame": 893,
+      "endFrame": 911,
       "highlight": false
     },
     {
-      "text": "all summer!",
-      "startFrame": 943,
-      "endFrame": 959,
+      "text": "expulsion? In",
+      "startFrame": 911,
+      "endFrame": 934,
       "highlight": false
     },
     {
-      "text": "Please do",
-      "startFrame": 964,
-      "endFrame": 977,
+      "text": "my navy coat",
+      "startFrame": 934,
+      "endFrame": 953,
       "highlight": false
     },
     {
-      "text": "not take that",
-      "startFrame": 977,
-      "endFrame": 995,
+      "text": "and sky-blue",
+      "startFrame": 953,
+      "endFrame": 975,
       "highlight": false
     },
     {
-      "text": "bet! Rocco",
-      "startFrame": 995,
-      "endFrame": 1010,
+      "text": "scarf, I",
+      "startFrame": 975,
+      "endFrame": 988,
       "highlight": false
     },
     {
-      "text": "is playing dirty!",
-      "startFrame": 1010,
-      "endFrame": 1035,
+      "text": "smiled.",
+      "startFrame": 988,
+      "endFrame": 1002,
       "highlight": false
     },
     {
-      "text": "Deal, Rocco.",
-      "startFrame": 1039,
-      "endFrame": 1061,
+      "text": "Clue one:",
+      "startFrame": 1006,
+      "endFrame": 1020,
       "highlight": false
     },
     {
-      "text": "Watch me",
-      "startFrame": 1061,
-      "endFrame": 1075,
+      "text": "the lock hung",
+      "startFrame": 1020,
+      "endFrame": 1038,
       "highlight": false
     },
     {
-      "text": "take that",
-      "startFrame": 1075,
-      "endFrame": 1091,
+      "text": "bent, pried",
+      "startFrame": 1038,
+      "endFrame": 1054,
       "highlight": false
     },
     {
-      "text": "gold box",
-      "startFrame": 1091,
-      "endFrame": 1105,
+      "text": "open without",
+      "startFrame": 1054,
+      "endFrame": 1072,
       "highlight": false
     },
     {
-      "text": "on try one.",
-      "startFrame": 1105,
-      "endFrame": 1123,
+      "text": "the brass key.",
+      "startFrame": 1072,
+      "endFrame": 1092,
       "highlight": false
     },
     {
-      "text": "Oh man,",
-      "startFrame": 1128,
-      "endFrame": 1138,
+      "text": "Clue two:",
+      "startFrame": 1097,
+      "endFrame": 1109,
       "highlight": false
     },
     {
-      "text": "I cannot",
-      "startFrame": 1138,
-      "endFrame": 1149,
+      "text": "wet blue",
+      "startFrame": 1109,
+      "endFrame": 1120,
       "highlight": false
     },
     {
-      "text": "wait to",
-      "startFrame": 1149,
-      "endFrame": 1159,
+      "text": "ink smeared",
+      "startFrame": 1120,
+      "endFrame": 1135,
       "highlight": false
     },
     {
-      "text": "watch you",
-      "startFrame": 1159,
-      "endFrame": 1172,
+      "text": "right across",
+      "startFrame": 1135,
+      "endFrame": 1152,
       "highlight": false
     },
     {
-      "text": "sweep my",
-      "startFrame": 1172,
-      "endFrame": 1183,
+      "text": "that velvet",
+      "startFrame": 1152,
+      "endFrame": 1168,
       "highlight": false
     },
     {
-      "text": "popcorn.",
-      "startFrame": 1183,
-      "endFrame": 1196,
+      "text": "cushion.",
+      "startFrame": 1168,
+      "endFrame": 1180,
       "highlight": false
     },
     {
-      "text": "Kids crowded",
-      "startFrame": 1201,
-      "endFrame": 1218,
+      "text": "Clue three:",
+      "startFrame": 1185,
+      "endFrame": 1200,
       "highlight": false
     },
     {
-      "text": "around the",
-      "startFrame": 1218,
-      "endFrame": 1233,
+      "text": "one",
+      "startFrame": 1200,
+      "endFrame": 1205,
       "highlight": false
     },
     {
-      "text": "bright arcade",
-      "startFrame": 1233,
-      "endFrame": 1252,
+      "text": "twelve-dollar",
+      "startFrame": 1205,
+      "endFrame": 1225,
       "highlight": false
     },
     {
-      "text": "floor to",
-      "startFrame": 1252,
-      "endFrame": 1264,
+      "text": "toy crown",
+      "startFrame": 1225,
+      "endFrame": 1238,
       "highlight": false
     },
     {
-      "text": "watch the",
-      "startFrame": 1264,
-      "endFrame": 1277,
+      "text": "vanished from",
+      "startFrame": 1238,
+      "endFrame": 1257,
       "highlight": false
     },
     {
-      "text": "bet.",
-      "startFrame": 1277,
+      "text": "the gift shop",
+      "startFrame": 1257,
+      "endFrame": 1274,
+      "highlight": false
+    },
+    {
+      "text": "shelf.",
+      "startFrame": 1274,
       "endFrame": 1283,
       "highlight": false
     },
     {
-      "text": "I stayed",
+      "text": "Stop stalling!",
       "startFrame": 1288,
-      "endFrame": 1298,
+      "endFrame": 1307,
       "highlight": false
     },
     {
-      "text": "super calm",
-      "startFrame": 1298,
-      "endFrame": 1312,
+      "text": "Guard Miller,",
+      "startFrame": 1307,
+      "endFrame": 1325,
       "highlight": false
     },
     {
-      "text": "and stared",
-      "startFrame": 1312,
-      "endFrame": 1326,
+      "text": "dump his",
+      "startFrame": 1325,
+      "endFrame": 1336,
       "highlight": false
     },
     {
-      "text": "straight at",
-      "startFrame": 1326,
-      "endFrame": 1341,
+      "text": "backpack on",
+      "startFrame": 1336,
+      "endFrame": 1351,
       "highlight": false
     },
     {
-      "text": "the metal claw.",
-      "startFrame": 1341,
-      "endFrame": 1361,
+      "text": "the floor!",
+      "startFrame": 1351,
+      "endFrame": 1365,
       "highlight": false
     },
     {
-      "text": "Last turn,",
-      "startFrame": 1365,
-      "endFrame": 1380,
+      "text": "Sunlight turned",
+      "startFrame": 1369,
+      "endFrame": 1394,
       "highlight": false
     },
     {
-      "text": "the claw grabbed",
-      "startFrame": 1380,
-      "endFrame": 1402,
+      "text": "gold as",
+      "startFrame": 1394,
+      "endFrame": 1405,
       "highlight": false
     },
     {
-      "text": "tight, then",
-      "startFrame": 1402,
-      "endFrame": 1417,
+      "text": "Miller opened",
+      "startFrame": 1405,
+      "endFrame": 1427,
       "highlight": false
     },
     {
-      "text": "dropped near",
-      "startFrame": 1417,
-      "endFrame": 1434,
+      "text": "my navy backpack",
+      "startFrame": 1427,
+      "endFrame": 1452,
       "highlight": false
     },
     {
-      "text": "the top.",
-      "startFrame": 1434,
-      "endFrame": 1445,
+      "text": "down low.",
+      "startFrame": 1452,
+      "endFrame": 1466,
       "highlight": false
     },
     {
-      "text": "So I",
-      "startFrame": 1450,
-      "endFrame": 1455,
+      "text": "Wait a",
+      "startFrame": 1471,
+      "endFrame": 1480,
       "highlight": false
     },
     {
-      "text": "looked down",
-      "startFrame": 1455,
-      "endFrame": 1472,
+      "text": "second! There",
+      "startFrame": 1480,
+      "endFrame": 1503,
       "highlight": false
     },
     {
-      "text": "past the",
-      "startFrame": 1472,
-      "endFrame": 1483,
-      "highlight": false
+      "text": "IS",
+      "startFrame": 1503,
+      "endFrame": 1507,
+      "highlight": true
     },
     {
-      "text": "glass, right",
-      "startFrame": 1483,
-      "endFrame": 1501,
-      "highlight": false
-    },
-    {
-      "text": "along the",
-      "startFrame": 1501,
-      "endFrame": 1514,
-      "highlight": false
-    },
-    {
-      "text": "carpet.",
-      "startFrame": 1514,
+      "text": "a shiny gold",
+      "startFrame": 1507,
       "endFrame": 1526,
       "highlight": false
     },
     {
-      "text": "One thick",
-      "startFrame": 1531,
-      "endFrame": 1543,
+      "text": "crown in",
+      "startFrame": 1526,
+      "endFrame": 1539,
       "highlight": false
     },
     {
-      "text": "red wire",
-      "startFrame": 1543,
-      "endFrame": 1555,
+      "text": "here!",
+      "startFrame": 1539,
+      "endFrame": 1549,
       "highlight": false
     },
     {
-      "text": "snaked straight",
-      "startFrame": 1555,
-      "endFrame": 1577,
+      "text": "HAHA!",
+      "startFrame": 1554,
+      "endFrame": 1561,
+      "highlight": true
+    },
+    {
+      "text": "Caught him!",
+      "startFrame": 1561,
+      "endFrame": 1576,
       "highlight": false
     },
     {
-      "text": "out the",
-      "startFrame": 1577,
-      "endFrame": 1587,
+      "text": "That is",
+      "startFrame": 1576,
+      "endFrame": 1584,
       "highlight": false
     },
     {
-      "text": "bottom side",
-      "startFrame": 1587,
-      "endFrame": 1603,
+      "text": "the museum crown!",
+      "startFrame": 1584,
+      "endFrame": 1606,
       "highlight": false
     },
     {
-      "text": "panel.",
-      "startFrame": 1603,
-      "endFrame": 1613,
+      "text": "Arrest him",
+      "startFrame": 1606,
+      "endFrame": 1619,
       "highlight": false
     },
     {
-      "text": "Wait a",
-      "startFrame": 1617,
+      "text": "now!",
+      "startFrame": 1619,
       "endFrame": 1625,
       "highlight": false
     },
     {
-      "text": "second! That",
-      "startFrame": 1625,
-      "endFrame": 1643,
+      "text": "Wait, Noah!",
+      "startFrame": 1630,
+      "endFrame": 1645,
       "highlight": false
     },
     {
-      "text": "red wire",
-      "startFrame": 1643,
-      "endFrame": 1655,
+      "text": "Why was",
+      "startFrame": 1645,
+      "endFrame": 1653,
       "highlight": false
     },
     {
-      "text": "runs right",
-      "startFrame": 1655,
+      "text": "a shiny crown",
+      "startFrame": 1653,
       "endFrame": 1669,
       "highlight": false
     },
     {
-      "text": "under Rocco's",
+      "text": "inside your",
       "startFrame": 1669,
-      "endFrame": 1689,
+      "endFrame": 1683,
       "highlight": false
     },
     {
-      "text": "desk!",
-      "startFrame": 1689,
-      "endFrame": 1697,
+      "text": "backpack?",
+      "startFrame": 1683,
+      "endFrame": 1696,
       "highlight": false
     },
     {
-      "text": "Right next",
+      "text": "I kept",
       "startFrame": 1701,
-      "endFrame": 1717,
+      "endFrame": 1710,
       "highlight": false
     },
     {
-      "text": "to Rocco's black",
-      "startFrame": 1717,
-      "endFrame": 1741,
+      "text": "my arms crossed",
+      "startFrame": 1710,
+      "endFrame": 1733,
       "highlight": false
     },
     {
-      "text": "shoe sat",
-      "startFrame": 1741,
-      "endFrame": 1753,
+      "text": "and told Miller",
+      "startFrame": 1733,
+      "endFrame": 1756,
       "highlight": false
     },
     {
-      "text": "a glowing red",
-      "startFrame": 1753,
-      "endFrame": 1772,
+      "text": "to drop it.",
+      "startFrame": 1756,
+      "endFrame": 1771,
       "highlight": false
     },
     {
-      "text": "foot button.",
-      "startFrame": 1772,
-      "endFrame": 1791,
+      "text": "BOING!",
+      "startFrame": 1776,
+      "endFrame": 1786,
+      "highlight": true
+    },
+    {
+      "text": "Instead of",
+      "startFrame": 1786,
+      "endFrame": 1799,
       "highlight": false
     },
     {
-      "text": "Every time",
-      "startFrame": 1795,
-      "endFrame": 1812,
+      "text": "heavy gold,",
+      "startFrame": 1799,
+      "endFrame": 1815,
       "highlight": false
     },
     {
-      "text": "a kid got",
-      "startFrame": 1812,
-      "endFrame": 1825,
+      "text": "it bounced",
+      "startFrame": 1815,
+      "endFrame": 1829,
       "highlight": false
     },
     {
-      "text": "close, Rocco",
-      "startFrame": 1825,
-      "endFrame": 1846,
+      "text": "like hollow",
+      "startFrame": 1829,
+      "endFrame": 1844,
       "highlight": false
     },
     {
-      "text": "tapped it",
-      "startFrame": 1846,
-      "endFrame": 1860,
+      "text": "plastic!",
+      "startFrame": 1844,
+      "endFrame": 1857,
       "highlight": false
     },
     {
-      "text": "real quiet.",
-      "startFrame": 1860,
-      "endFrame": 1879,
+      "text": "A bright red",
+      "startFrame": 1862,
+      "endFrame": 1878,
       "highlight": false
     },
     {
-      "text": "That sneaky",
-      "startFrame": 1884,
+      "text": "twelve-dollar",
+      "startFrame": 1878,
       "endFrame": 1900,
       "highlight": false
     },
     {
-      "text": "button made",
+      "text": "price tag",
       "startFrame": 1900,
-      "endFrame": 1916,
+      "endFrame": 1914,
       "highlight": false
     },
     {
-      "text": "the claw open",
-      "startFrame": 1916,
+      "text": "dangled right",
+      "startFrame": 1914,
       "endFrame": 1934,
       "highlight": false
     },
     {
-      "text": "up and",
+      "text": "off its",
       "startFrame": 1934,
-      "endFrame": 1942,
+      "endFrame": 1944,
       "highlight": false
     },
     {
-      "text": "drop the",
-      "startFrame": 1942,
-      "endFrame": 1953,
+      "text": "rim.",
+      "startFrame": 1944,
+      "endFrame": 1951,
       "highlight": false
     },
     {
-      "text": "prize.",
-      "startFrame": 1953,
-      "endFrame": 1962,
+      "text": "He hid",
+      "startFrame": 1955,
+      "endFrame": 1964,
       "highlight": false
     },
     {
-      "text": "Are you playing,",
-      "startFrame": 1967,
-      "endFrame": 1993,
+      "text": "the real one!",
+      "startFrame": 1964,
+      "endFrame": 1983,
       "highlight": false
     },
     {
-      "text": "Sam, or",
-      "startFrame": 1993,
-      "endFrame": 2004,
+      "text": "Lock the",
+      "startFrame": 1983,
+      "endFrame": 1996,
       "highlight": false
     },
     {
-      "text": "just staring",
-      "startFrame": 2004,
-      "endFrame": 2024,
+      "text": "doors and",
+      "startFrame": 1996,
+      "endFrame": 2010,
       "highlight": false
     },
     {
-      "text": "at my shiny",
-      "startFrame": 2024,
-      "endFrame": 2040,
+      "text": "check Zoe!",
+      "startFrame": 2010,
+      "endFrame": 2025,
       "highlight": false
     },
     {
-      "text": "shoes?",
-      "startFrame": 2040,
-      "endFrame": 2051,
+      "text": "Fair enough!",
+      "startFrame": 2030,
+      "endFrame": 2049,
       "highlight": false
     },
     {
-      "text": "I whispered",
-      "startFrame": 2056,
-      "endFrame": 2072,
+      "text": "Every door",
+      "startFrame": 2049,
+      "endFrame": 2065,
       "highlight": false
     },
     {
-      "text": "to Maya to",
-      "startFrame": 2072,
-      "endFrame": 2085,
+      "text": "stays locked",
+      "startFrame": 2065,
+      "endFrame": 2084,
       "highlight": false
     },
     {
-      "text": "slip behind",
-      "startFrame": 2085,
-      "endFrame": 2101,
+      "text": "until we",
+      "startFrame": 2084,
+      "endFrame": 2096,
       "highlight": false
     },
     {
-      "text": "the tall green",
-      "startFrame": 2101,
-      "endFrame": 2120,
+      "text": "check all",
+      "startFrame": 2096,
+      "endFrame": 2110,
       "highlight": false
     },
     {
-      "text": "plant.",
-      "startFrame": 2120,
-      "endFrame": 2130,
+      "text": "bags!",
+      "startFrame": 2110,
+      "endFrame": 2118,
       "highlight": false
     },
     {
-      "text": "I held",
-      "startFrame": 2135,
-      "endFrame": 2144,
+      "text": "Blake thought",
+      "startFrame": 2123,
+      "endFrame": 2142,
       "highlight": false
     },
     {
-      "text": "up one",
-      "startFrame": 2144,
-      "endFrame": 2154,
+      "text": "he trapped",
+      "startFrame": 2142,
+      "endFrame": 2156,
       "highlight": false
     },
     {
-      "text": "shiny coin",
-      "startFrame": 2154,
-      "endFrame": 2172,
+      "text": "us. He",
+      "startFrame": 2156,
+      "endFrame": 2164,
       "highlight": false
     },
     {
-      "text": "so every",
-      "startFrame": 2172,
-      "endFrame": 2185,
+      "text": "just locked",
+      "startFrame": 2164,
+      "endFrame": 2180,
       "highlight": false
     },
     {
-      "text": "eye stayed",
-      "startFrame": 2185,
-      "endFrame": 2203,
+      "text": "himself inside.",
+      "startFrame": 2180,
+      "endFrame": 2202,
       "highlight": false
     },
     {
-      "text": "on me.",
-      "startFrame": 2203,
-      "endFrame": 2212,
+      "text": "Closing bells",
+      "startFrame": 2207,
+      "endFrame": 2226,
       "highlight": false
     },
     {
-      "text": "Wait a",
-      "startFrame": 2217,
-      "endFrame": 2225,
+      "text": "echoed, and",
+      "startFrame": 2226,
+      "endFrame": 2243,
       "highlight": false
     },
     {
-      "text": "minute, why",
-      "startFrame": 2225,
-      "endFrame": 2242,
+      "text": "Miller flipped",
+      "startFrame": 2243,
+      "endFrame": 2264,
       "highlight": false
     },
     {
-      "text": "is Rocco sweating",
-      "startFrame": 2242,
-      "endFrame": 2266,
+      "text": "the hall lamps",
+      "startFrame": 2264,
+      "endFrame": 2284,
       "highlight": false
     },
     {
-      "text": "so hard",
-      "startFrame": 2266,
-      "endFrame": 2276,
+      "text": "down dim.",
+      "startFrame": 2284,
+      "endFrame": 2297,
       "highlight": false
     },
     {
-      "text": "right now?",
-      "startFrame": 2276,
-      "endFrame": 2291,
-      "highlight": false
-    },
-    {
-      "text": "Got it!",
-      "startFrame": 2296,
-      "endFrame": 2304,
-      "highlight": false
-    },
-    {
-      "text": "That red",
-      "startFrame": 2304,
-      "endFrame": 2315,
-      "highlight": false
-    },
-    {
-      "text": "plug popped",
-      "startFrame": 2315,
-      "endFrame": 2329,
-      "highlight": false
-    },
-    {
-      "text": "right out",
-      "startFrame": 2329,
-      "endFrame": 2341,
-      "highlight": false
-    },
-    {
-      "text": "with one",
-      "startFrame": 2341,
-      "endFrame": 2351,
-      "highlight": false
-    },
-    {
-      "text": "gentle tug!",
-      "startFrame": 2351,
-      "endFrame": 2366,
-      "highlight": false
-    },
-    {
-      "text": "Maya stepped",
-      "startFrame": 2371,
-      "endFrame": 2386,
-      "highlight": false
-    },
-    {
-      "text": "back with",
-      "startFrame": 2386,
-      "endFrame": 2397,
-      "highlight": false
-    },
-    {
-      "text": "her phone aimed",
-      "startFrame": 2397,
-      "endFrame": 2414,
-      "highlight": false
-    },
-    {
-      "text": "straight at",
-      "startFrame": 2414,
-      "endFrame": 2428,
-      "highlight": false
-    },
-    {
-      "text": "Rocco's shoe.",
-      "startFrame": 2428,
-      "endFrame": 2444,
-      "highlight": false
-    },
-    {
-      "text": "I slid",
-      "startFrame": 2449,
-      "endFrame": 2457,
-      "highlight": false
-    },
-    {
-      "text": "my coin in",
-      "startFrame": 2457,
-      "endFrame": 2469,
-      "highlight": false
-    },
-    {
-      "text": "and steered the",
-      "startFrame": 2469,
-      "endFrame": 2490,
-      "highlight": false
-    },
-    {
-      "text": "joystick right",
-      "startFrame": 2490,
-      "endFrame": 2510,
-      "highlight": false
-    },
-    {
-      "text": "over it.",
-      "startFrame": 2510,
-      "endFrame": 2521,
-      "highlight": false
-    },
-    {
-      "text": "The metal claw",
-      "startFrame": 2526,
-      "endFrame": 2547,
-      "highlight": false
-    },
-    {
-      "text": "drifted slowly",
-      "startFrame": 2547,
-      "endFrame": 2571,
-      "highlight": false
-    },
-    {
-      "text": "right above",
-      "startFrame": 2571,
-      "endFrame": 2589,
-      "highlight": false
-    },
-    {
-      "text": "the shiny gold",
-      "startFrame": 2589,
-      "endFrame": 2610,
-      "highlight": false
-    },
-    {
-      "text": "box.",
-      "startFrame": 2610,
-      "endFrame": 2617,
-      "highlight": false
-    },
-    {
-      "text": "I tapped",
-      "startFrame": 2622,
-      "endFrame": 2634,
-      "highlight": false
-    },
-    {
-      "text": "the drop button",
-      "startFrame": 2634,
-      "endFrame": 2656,
-      "highlight": false
-    },
-    {
-      "text": "once and",
-      "startFrame": 2656,
-      "endFrame": 2668,
-      "highlight": false
-    },
-    {
-      "text": "kept my",
-      "startFrame": 2668,
-      "endFrame": 2678,
-      "highlight": false
-    },
-    {
-      "text": "face cool.",
-      "startFrame": 2678,
-      "endFrame": 2693,
-      "highlight": false
-    },
-    {
-      "text": "CLANK!",
-      "startFrame": 2698,
-      "endFrame": 2708,
-      "highlight": true
-    },
-    {
-      "text": "All three",
-      "startFrame": 2708,
-      "endFrame": 2721,
-      "highlight": false
-    },
-    {
-      "text": "hooks locked",
-      "startFrame": 2721,
-      "endFrame": 2738,
-      "highlight": false
-    },
-    {
-      "text": "around the",
-      "startFrame": 2738,
-      "endFrame": 2753,
-      "highlight": false
-    },
-    {
-      "text": "gold box",
-      "startFrame": 2753,
-      "endFrame": 2764,
-      "highlight": false
-    },
-    {
-      "text": "real tight!",
-      "startFrame": 2764,
-      "endFrame": 2780,
-      "highlight": false
-    },
-    {
-      "text": "NO",
-      "startFrame": 2785,
-      "endFrame": 2788,
-      "highlight": true
-    },
-    {
-      "text": "WAY!",
-      "startFrame": 2788,
-      "endFrame": 2795,
-      "highlight": true
-    },
-    {
-      "text": "It actually",
-      "startFrame": 2795,
-      "endFrame": 2811,
-      "highlight": false
-    },
-    {
-      "text": "lifted that",
-      "startFrame": 2811,
-      "endFrame": 2828,
-      "highlight": false
-    },
-    {
-      "text": "heavy box",
-      "startFrame": 2828,
-      "endFrame": 2841,
-      "highlight": false
-    },
-    {
-      "text": "halfway up!",
-      "startFrame": 2841,
-      "endFrame": 2857,
-      "highlight": false
-    },
-    {
-      "text": "Not on my",
-      "startFrame": 2862,
-      "endFrame": 2878,
-      "highlight": false
-    },
-    {
-      "text": "watch, kid!",
-      "startFrame": 2878,
-      "endFrame": 2901,
-      "highlight": false
-    },
-    {
-      "text": "Bye bye,",
-      "startFrame": 2901,
-      "endFrame": 2917,
-      "highlight": false
-    },
-    {
-      "text": "gold box!",
-      "startFrame": 2917,
-      "endFrame": 2935,
-      "highlight": false
-    },
-    {
-      "text": "Rocco slammed",
-      "startFrame": 2940,
-      "endFrame": 2959,
-      "highlight": false
-    },
-    {
-      "text": "his shoe down",
-      "startFrame": 2959,
-      "endFrame": 2976,
-      "highlight": false
-    },
-    {
-      "text": "hard on",
-      "startFrame": 2976,
-      "endFrame": 2986,
-      "highlight": false
-    },
-    {
-      "text": "his hidden red",
-      "startFrame": 2986,
-      "endFrame": 3005,
-      "highlight": false
-    },
-    {
-      "text": "button.",
-      "startFrame": 3005,
-      "endFrame": 3016,
-      "highlight": false
-    },
-    {
-      "text": "Nothing",
-      "startFrame": 3020,
-      "endFrame": 3031,
-      "highlight": false
-    },
-    {
-      "text": "happened! The",
-      "startFrame": 3031,
-      "endFrame": 3050,
-      "highlight": false
-    },
-    {
-      "text": "claw kept",
-      "startFrame": 3050,
-      "endFrame": 3062,
-      "highlight": false
-    },
-    {
-      "text": "sliding",
-      "startFrame": 3062,
-      "endFrame": 3073,
-      "highlight": false
-    },
-    {
-      "text": "smoothly toward",
-      "startFrame": 3073,
-      "endFrame": 3095,
-      "highlight": false
-    },
-    {
-      "text": "the drop hole!",
-      "startFrame": 3095,
-      "endFrame": 3114,
-      "highlight": false
-    },
-    {
-      "text": "WAIT!",
-      "startFrame": 3119,
-      "endFrame": 3127,
-      "highlight": true
-    },
-    {
-      "text": "WHY",
-      "startFrame": 3127,
-      "endFrame": 3133,
-      "highlight": true
-    },
-    {
-      "text": "IS",
-      "startFrame": 3133,
-      "endFrame": 3136,
-      "highlight": true
-    },
-    {
-      "text": "MY",
-      "startFrame": 3136,
-      "endFrame": 3140,
-      "highlight": true
-    },
-    {
-      "text": "DROP",
-      "startFrame": 3140,
-      "endFrame": 3147,
-      "highlight": true
-    },
-    {
-      "text": "BUTTON",
-      "startFrame": 3147,
-      "endFrame": 3158,
-      "highlight": true
-    },
-    {
-      "text": "NOT",
-      "startFrame": 3158,
-      "endFrame": 3163,
-      "highlight": true
-    },
-    {
-      "text": "WORKING?!",
-      "startFrame": 3163,
-      "endFrame": 3179,
-      "highlight": true
-    },
-    {
-      "text": "The whole arcade",
-      "startFrame": 3184,
-      "endFrame": 3205,
-      "highlight": false
-    },
-    {
-      "text": "went dead",
-      "startFrame": 3205,
-      "endFrame": 3218,
-      "highlight": false
-    },
-    {
-      "text": "quiet and",
-      "startFrame": 3218,
-      "endFrame": 3230,
-      "highlight": false
-    },
-    {
-      "text": "stared straight",
-      "startFrame": 3230,
-      "endFrame": 3252,
-      "highlight": false
-    },
-    {
-      "text": "at Rocco.",
-      "startFrame": 3252,
-      "endFrame": 3264,
-      "highlight": false
-    },
-    {
-      "text": "PLOP!",
-      "startFrame": 3269,
-      "endFrame": 3277,
-      "highlight": true
-    },
-    {
-      "text": "The gold box",
-      "startFrame": 3277,
-      "endFrame": 3293,
-      "highlight": false
-    },
-    {
-      "text": "dropped right",
-      "startFrame": 3293,
-      "endFrame": 3312,
-      "highlight": false
-    },
-    {
-      "text": "into the",
-      "startFrame": 3312,
-      "endFrame": 3323,
-      "highlight": false
-    },
-    {
-      "text": "front prize",
-      "startFrame": 3323,
-      "endFrame": 3339,
-      "highlight": false
-    },
-    {
-      "text": "tray!",
-      "startFrame": 3339,
-      "endFrame": 3347,
-      "highlight": false
-    },
-    {
-      "text": "Got it",
-      "startFrame": 3352,
-      "endFrame": 3359,
-      "highlight": false
-    },
-    {
-      "text": "all on",
-      "startFrame": 3359,
-      "endFrame": 3367,
-      "highlight": false
-    },
-    {
-      "text": "video, Rocco!",
-      "startFrame": 3367,
-      "endFrame": 3385,
-      "highlight": false
-    },
-    {
-      "text": "You slammed",
-      "startFrame": 3385,
-      "endFrame": 3401,
-      "highlight": false
-    },
-    {
-      "text": "that cheat",
-      "startFrame": 3401,
-      "endFrame": 3414,
-      "highlight": false
-    },
-    {
-      "text": "button!",
-      "startFrame": 3414,
-      "endFrame": 3425,
-      "highlight": false
-    },
-    {
-      "text": "I lifted",
-      "startFrame": 3430,
-      "endFrame": 3443,
+      "text": "I picked",
+      "startFrame": 2302,
+      "endFrame": 2314,
       "highlight": false
     },
     {
       "text": "up the",
-      "startFrame": 3443,
+      "startFrame": 2314,
+      "endFrame": 2322,
+      "highlight": false
+    },
+    {
+      "text": "broken ink",
+      "startFrame": 2322,
+      "endFrame": 2338,
+      "highlight": false
+    },
+    {
+      "text": "tag beside",
+      "startFrame": 2338,
+      "endFrame": 2353,
+      "highlight": false
+    },
+    {
+      "text": "that blue",
+      "startFrame": 2353,
+      "endFrame": 2367,
+      "highlight": false
+    },
+    {
+      "text": "ink puddle.",
+      "startFrame": 2367,
+      "endFrame": 2384,
+      "highlight": false
+    },
+    {
+      "text": "Only my",
+      "startFrame": 2389,
+      "endFrame": 2401,
+      "highlight": false
+    },
+    {
+      "text": "brass key",
+      "startFrame": 2401,
+      "endFrame": 2417,
+      "highlight": false
+    },
+    {
+      "text": "unlocks it.",
+      "startFrame": 2417,
+      "endFrame": 2438,
+      "highlight": false
+    },
+    {
+      "text": "Pry it,",
+      "startFrame": 2438,
+      "endFrame": 2450,
+      "highlight": false
+    },
+    {
+      "text": "blue ink",
+      "startFrame": 2450,
+      "endFrame": 2464,
+      "highlight": false
+    },
+    {
+      "text": "bursts!",
+      "startFrame": 2464,
+      "endFrame": 2479,
+      "highlight": false
+    },
+    {
+      "text": "And that bright",
+      "startFrame": 2484,
+      "endFrame": 2503,
+      "highlight": false
+    },
+    {
+      "text": "blue stain",
+      "startFrame": 2503,
+      "endFrame": 2516,
+      "highlight": false
+    },
+    {
+      "text": "stays on",
+      "startFrame": 2516,
+      "endFrame": 2526,
+      "highlight": false
+    },
+    {
+      "text": "your hands",
+      "startFrame": 2526,
+      "endFrame": 2539,
+      "highlight": false
+    },
+    {
+      "text": "all week.",
+      "startFrame": 2539,
+      "endFrame": 2551,
+      "highlight": false
+    },
+    {
+      "text": "My blue eyes",
+      "startFrame": 2556,
+      "endFrame": 2573,
+      "highlight": false
+    },
+    {
+      "text": "locked on",
+      "startFrame": 2573,
+      "endFrame": 2587,
+      "highlight": false
+    },
+    {
+      "text": "Blake. Take",
+      "startFrame": 2587,
+      "endFrame": 2604,
+      "highlight": false
+    },
+    {
+      "text": "your hands",
+      "startFrame": 2604,
+      "endFrame": 2620,
+      "highlight": false
+    },
+    {
+      "text": "out now!",
+      "startFrame": 2620,
+      "endFrame": 2632,
+      "highlight": false
+    },
+    {
+      "text": "No way!",
+      "startFrame": 2636,
+      "endFrame": 2646,
+      "highlight": false
+    },
+    {
+      "text": "My hands are",
+      "startFrame": 2646,
+      "endFrame": 2662,
+      "highlight": false
+    },
+    {
+      "text": "clean! Keep",
+      "startFrame": 2662,
+      "endFrame": 2678,
+      "highlight": false
+    },
+    {
+      "text": "away from",
+      "startFrame": 2678,
+      "endFrame": 2691,
+      "highlight": false
+    },
+    {
+      "text": "me!",
+      "startFrame": 2691,
+      "endFrame": 2696,
+      "highlight": false
+    },
+    {
+      "text": "Blake backed",
+      "startFrame": 2700,
+      "endFrame": 2718,
+      "highlight": false
+    },
+    {
+      "text": "up hard",
+      "startFrame": 2718,
+      "endFrame": 2728,
+      "highlight": false
+    },
+    {
+      "text": "and slammed into",
+      "startFrame": 2728,
+      "endFrame": 2751,
+      "highlight": false
+    },
+    {
+      "text": "the tall marble",
+      "startFrame": 2751,
+      "endFrame": 2772,
+      "highlight": false
+    },
+    {
+      "text": "statue!",
+      "startFrame": 2772,
+      "endFrame": 2784,
+      "highlight": false
+    },
+    {
+      "text": "WHOA!",
+      "startFrame": 2788,
+      "endFrame": 2796,
+      "highlight": true
+    },
+    {
+      "text": "Look at",
+      "startFrame": 2796,
+      "endFrame": 2804,
+      "highlight": false
+    },
+    {
+      "text": "Blake's white",
+      "startFrame": 2804,
+      "endFrame": 2821,
+      "highlight": false
+    },
+    {
+      "text": "cuff! It",
+      "startFrame": 2821,
+      "endFrame": 2831,
+      "highlight": false
+    },
+    {
+      "text": "is soaked bright",
+      "startFrame": 2831,
+      "endFrame": 2851,
+      "highlight": false
+    },
+    {
+      "text": "blue!",
+      "startFrame": 2851,
+      "endFrame": 2858,
+      "highlight": false
+    },
+    {
+      "text": "Blue ink",
+      "startFrame": 2863,
+      "endFrame": 2873,
+      "highlight": false
+    },
+    {
+      "text": "also leaked",
+      "startFrame": 2873,
+      "endFrame": 2888,
+      "highlight": false
+    },
+    {
+      "text": "straight out",
+      "startFrame": 2888,
+      "endFrame": 2905,
+      "highlight": false
+    },
+    {
+      "text": "of Blake's dark",
+      "startFrame": 2905,
+      "endFrame": 2924,
+      "highlight": false
+    },
+    {
+      "text": "leather duffel",
+      "startFrame": 2924,
+      "endFrame": 2943,
+      "highlight": false
+    },
+    {
+      "text": "bag.",
+      "startFrame": 2943,
+      "endFrame": 2949,
+      "highlight": false
+    },
+    {
+      "text": "Miller unzipped",
+      "startFrame": 2954,
+      "endFrame": 2980,
+      "highlight": false
+    },
+    {
+      "text": "the duffel bag.",
+      "startFrame": 2980,
+      "endFrame": 3003,
+      "highlight": false
+    },
+    {
+      "text": "The real diamond",
+      "startFrame": 3003,
+      "endFrame": 3029,
+      "highlight": false
+    },
+    {
+      "text": "crown shone",
+      "startFrame": 3029,
+      "endFrame": 3047,
+      "highlight": false
+    },
+    {
+      "text": "inside.",
+      "startFrame": 3047,
+      "endFrame": 3060,
+      "highlight": false
+    },
+    {
+      "text": "Wet blue",
+      "startFrame": 3065,
+      "endFrame": 3076,
+      "highlight": false
+    },
+    {
+      "text": "ink soaked",
+      "startFrame": 3076,
+      "endFrame": 3091,
+      "highlight": false
+    },
+    {
+      "text": "a white receipt",
+      "startFrame": 3091,
+      "endFrame": 3112,
+      "highlight": false
+    },
+    {
+      "text": "with Blake's",
+      "startFrame": 3112,
+      "endFrame": 3130,
+      "highlight": false
+    },
+    {
+      "text": "name inside.",
+      "startFrame": 3130,
+      "endFrame": 3148,
+      "highlight": false
+    },
+    {
+      "text": "WAIT!",
+      "startFrame": 3153,
+      "endFrame": 3161,
+      "highlight": true
+    },
+    {
+      "text": "My dad has",
+      "startFrame": 3161,
+      "endFrame": 3174,
+      "highlight": false
+    },
+    {
+      "text": "money! You",
+      "startFrame": 3174,
+      "endFrame": 3188,
+      "highlight": false
+    },
+    {
+      "text": "cannot cuff",
+      "startFrame": 3188,
+      "endFrame": 3204,
+      "highlight": false
+    },
+    {
+      "text": "me for",
+      "startFrame": 3204,
+      "endFrame": 3212,
+      "highlight": false
+    },
+    {
+      "text": "this!",
+      "startFrame": 3212,
+      "endFrame": 3221,
+      "highlight": false
+    },
+    {
+      "text": "Save it,",
+      "startFrame": 3225,
+      "endFrame": 3238,
+      "highlight": false
+    },
+    {
+      "text": "Blake. Your",
+      "startFrame": 3238,
+      "endFrame": 3255,
+      "highlight": false
+    },
+    {
+      "text": "dad cannot",
+      "startFrame": 3255,
+      "endFrame": 3271,
+      "highlight": false
+    },
+    {
+      "text": "buy you",
+      "startFrame": 3271,
+      "endFrame": 3281,
+      "highlight": false
+    },
+    {
+      "text": "out of",
+      "startFrame": 3281,
+      "endFrame": 3290,
+      "highlight": false
+    },
+    {
+      "text": "cuffs.",
+      "startFrame": 3290,
+      "endFrame": 3301,
+      "highlight": false
+    },
+    {
+      "text": "Next morning,",
+      "startFrame": 3306,
+      "endFrame": 3323,
+      "highlight": false
+    },
+    {
+      "text": "bright sunlight",
+      "startFrame": 3323,
+      "endFrame": 3344,
+      "highlight": false
+    },
+    {
+      "text": "filled the",
+      "startFrame": 3344,
+      "endFrame": 3358,
+      "highlight": false
+    },
+    {
+      "text": "museum for",
+      "startFrame": 3358,
+      "endFrame": 3371,
+      "highlight": false
+    },
+    {
+      "text": "our whole",
+      "startFrame": 3371,
+      "endFrame": 3383,
+      "highlight": false
+    },
+    {
+      "text": "class.",
+      "startFrame": 3383,
+      "endFrame": 3392,
+      "highlight": false
+    },
+    {
+      "text": "Miller locked",
+      "startFrame": 3396,
+      "endFrame": 3416,
+      "highlight": false
+    },
+    {
+      "text": "the real gold",
+      "startFrame": 3416,
+      "endFrame": 3434,
+      "highlight": false
+    },
+    {
+      "text": "crown safely",
+      "startFrame": 3434,
       "endFrame": 3452,
       "highlight": false
     },
     {
-      "text": "loose red",
+      "text": "inside the",
       "startFrame": 3452,
       "endFrame": 3467,
       "highlight": false
     },
     {
-      "text": "wire and",
+      "text": "glass case.",
       "startFrame": 3467,
-      "endFrame": 3480,
+      "endFrame": 3483,
       "highlight": false
     },
     {
-      "text": "gave him",
-      "startFrame": 3480,
-      "endFrame": 3493,
+      "text": "Wait, Noah!",
+      "startFrame": 3488,
+      "endFrame": 3502,
       "highlight": false
     },
     {
-      "text": "a grin.",
-      "startFrame": 3493,
-      "endFrame": 3504,
+      "text": "Why did",
+      "startFrame": 3502,
+      "endFrame": 3510,
       "highlight": false
     },
     {
-      "text": "I handed",
-      "startFrame": 3508,
-      "endFrame": 3520,
+      "text": "you have",
+      "startFrame": 3510,
+      "endFrame": 3519,
       "highlight": false
     },
     {
-      "text": "Tyler his",
-      "startFrame": 3520,
-      "endFrame": 3534,
+      "text": "that",
+      "startFrame": 3519,
+      "endFrame": 3525,
       "highlight": false
     },
     {
-      "text": "forty dollars",
-      "startFrame": 3534,
-      "endFrame": 3554,
+      "text": "twelve-dollar",
+      "startFrame": 3525,
+      "endFrame": 3543,
       "highlight": false
     },
     {
-      "text": "right back",
-      "startFrame": 3554,
-      "endFrame": 3569,
+      "text": "toy crown?",
+      "startFrame": 3543,
+      "endFrame": 3555,
       "highlight": false
     },
     {
-      "text": "from the",
-      "startFrame": 3569,
-      "endFrame": 3581,
+      "text": "Because I",
+      "startFrame": 3560,
+      "endFrame": 3573,
       "highlight": false
     },
     {
-      "text": "box.",
-      "startFrame": 3581,
-      "endFrame": 3588,
+      "text": "saw Blake",
+      "startFrame": 3573,
+      "endFrame": 3586,
       "highlight": false
     },
     {
-      "text": "Now turn",
-      "startFrame": 3593,
-      "endFrame": 3606,
+      "text": "sneak past",
+      "startFrame": 3586,
+      "endFrame": 3600,
       "highlight": false
     },
     {
-      "text": "on those free",
-      "startFrame": 3606,
-      "endFrame": 3626,
+      "text": "that velvet",
+      "startFrame": 3600,
+      "endFrame": 3616,
       "highlight": false
     },
     {
-      "text": "games, Rocco.",
-      "startFrame": 3626,
-      "endFrame": 3647,
+      "text": "rope before",
+      "startFrame": 3616,
+      "endFrame": 3632,
       "highlight": false
     },
     {
-      "text": "All summer",
-      "startFrame": 3647,
-      "endFrame": 3664,
+      "text": "closing.",
+      "startFrame": 3632,
+      "endFrame": 3645,
       "highlight": false
     },
     {
-      "text": "belongs to",
-      "startFrame": 3664,
-      "endFrame": 3680,
+      "text": "So I",
+      "startFrame": 3650,
+      "endFrame": 3655,
       "highlight": false
     },
     {
-      "text": "us.",
-      "startFrame": 3680,
-      "endFrame": 3685,
+      "text": "bought that",
+      "startFrame": 3655,
+      "endFrame": 3673,
+      "highlight": false
+    },
+    {
+      "text": "gift shop",
+      "startFrame": 3673,
+      "endFrame": 3687,
+      "highlight": false
+    },
+    {
+      "text": "decoy and",
+      "startFrame": 3687,
+      "endFrame": 3701,
+      "highlight": false
+    },
+    {
+      "text": "hid it",
+      "startFrame": 3701,
+      "endFrame": 3710,
+      "highlight": false
+    },
+    {
+      "text": "in my bag.",
+      "startFrame": 3710,
+      "endFrame": 3724,
+      "highlight": false
+    },
+    {
+      "text": "I just",
+      "startFrame": 3729,
+      "endFrame": 3737,
+      "highlight": false
+    },
+    {
+      "text": "knew Blake",
+      "startFrame": 3737,
+      "endFrame": 3751,
+      "highlight": false
+    },
+    {
+      "text": "would beg",
+      "startFrame": 3751,
+      "endFrame": 3764,
+      "highlight": false
+    },
+    {
+      "text": "Miller to",
+      "startFrame": 3764,
+      "endFrame": 3777,
+      "highlight": false
+    },
+    {
+      "text": "check my",
+      "startFrame": 3777,
+      "endFrame": 3788,
+      "highlight": false
+    },
+    {
+      "text": "bag first.",
+      "startFrame": 3788,
+      "endFrame": 3802,
       "highlight": false
     }
   ]
