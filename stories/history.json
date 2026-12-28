@@ -371,5 +371,43 @@
       "human"
     ],
     "title": "Blake Framed Me For The Crown Until Blue Ink Ruined Him"
+  },
+  {
+    "timestamp": "2026-12-28T19:28:33.721Z",
+    "storyModel": "gemini-4-hydrogen",
+    "genre": "comedy_chaos",
+    "startLocation": "DanielBedroom_EveningRush",
+    "locationsUsed": [
+      "DanielBedroom_EveningRush",
+      "SchoolHallway_EveningRush",
+      "SchoolClassroom_EveningRush"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "Paramedic_Rosa",
+      "SWAT_Commander_Kane"
+    ],
+    "characterNames": [
+      "Owen",
+      "Rosa",
+      "Kane"
+    ],
+    "propsUsed": [
+      "open_backpack",
+      "camera",
+      "locker_bank",
+      "trash_bin",
+      "lore_chalkboard"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "timer_bluff",
+    "hookPattern": "calm_comeback_tease",
+    "timeOfDay": "auto",
+    "cameraOpening": "establishingWide",
+    "thumbnailBeatIndex": 15,
+    "premiseSummary": "Clout-chasing Rosa tries to film a squeaky rubber spider prank on Owen, who calmly trades it for a lifelike plastic gecko and bluffs Rosa with a kitchen timer.",
+    "title": "Rosa's Rubber Spider Prank Backfired With A Plastic Gecko"
   }
 ]
