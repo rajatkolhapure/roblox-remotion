@@ -41,6 +41,18 @@ import {
   PrizeTicketPile,
   PrizeBikeStand,
 } from './ArcadeClawSetpieces';
+import {
+  MuseumCrownCase,
+  FakePlasticCrown,
+  RealGoldCrown,
+  InkStainedDuffel,
+  BlueInkSplash,
+  MuseumStatue,
+  VelvetRopeBarrier,
+  BrassMuseumKey,
+  OpenBackpack,
+  EvidenceReceipt,
+} from './MuseumCrownSetpieces';
 
 export type HeroModularPropType =
   | 'haystack_mountain'
@@ -71,7 +83,19 @@ export type HeroModularPropType =
   | 'cheat_button_desk'
   | 'red_cheat_wire'
   | 'prize_ticket_pile'
-  | 'prize_bike_stand';
+  | 'prize_bike_stand'
+  | 'crown_display_case'
+  | 'crown_case_empty'
+  | 'crown_case_restored'
+  | 'fake_plastic_crown'
+  | 'real_gold_crown'
+  | 'ink_stained_duffel'
+  | 'blue_ink_splash'
+  | 'museum_statue'
+  | 'velvet_rope_barrier'
+  | 'brass_museum_key'
+  | 'open_backpack'
+  | 'evidence_receipt';
 
 export type ModularPropType =
   | StoryPropType
@@ -141,6 +165,18 @@ export const HERO_MODULAR_PROPS: HeroModularPropType[] = [
   'red_cheat_wire',
   'prize_ticket_pile',
   'prize_bike_stand',
+  'crown_display_case',
+  'crown_case_empty',
+  'crown_case_restored',
+  'fake_plastic_crown',
+  'real_gold_crown',
+  'ink_stained_duffel',
+  'blue_ink_splash',
+  'museum_statue',
+  'velvet_rope_barrier',
+  'brass_museum_key',
+  'open_backpack',
+  'evidence_receipt',
 ];
 
 export const VALID_MODULAR_PROPS: ModularPropType[] = [
@@ -958,6 +994,125 @@ const renderHeroModularProp = (
           position={spec.position}
           rotation={rot}
           scale={sc}
+        />
+      );
+    case 'crown_display_case':
+      return (
+        <MuseumCrownCase
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          variant="intact"
+          label={spec.label}
+        />
+      );
+    case 'crown_case_empty':
+      return (
+        <MuseumCrownCase
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          variant="empty"
+          label={spec.label}
+        />
+      );
+    case 'crown_case_restored':
+      return (
+        <MuseumCrownCase
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          variant="restored"
+          label={spec.label}
+        />
+      );
+    case 'fake_plastic_crown':
+      return (
+        <FakePlasticCrown
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          label={spec.label}
+        />
+      );
+    case 'real_gold_crown':
+      return (
+        <RealGoldCrown
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          label={spec.label}
+        />
+      );
+    case 'ink_stained_duffel':
+      return (
+        <InkStainedDuffel
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          label={spec.label}
+        />
+      );
+    case 'blue_ink_splash':
+      return (
+        <BlueInkSplash
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+        />
+      );
+    case 'museum_statue':
+      return (
+        <MuseumStatue
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+        />
+      );
+    case 'velvet_rope_barrier':
+      return (
+        <VelvetRopeBarrier
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+        />
+      );
+    case 'brass_museum_key':
+      return (
+        <BrassMuseumKey
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+        />
+      );
+    case 'open_backpack':
+      return (
+        <OpenBackpack
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          color={spec.color}
+        />
+      );
+    case 'evidence_receipt':
+      return (
+        <EvidenceReceipt
+          key={key}
+          position={spec.position}
+          rotation={rot}
+          scale={sc}
+          label={spec.label}
         />
       );
     default:

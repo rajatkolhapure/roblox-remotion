@@ -22,6 +22,7 @@ import {
   CyberNeonArena,
   RetroDiner,
   ArcadeHall,
+  GrandMuseumHall,
   MansionNeighborhood,
   MayorsVault,
   RobloxTown,
@@ -35,6 +36,7 @@ import {
   SCENE_VARIANTS,
   resolveSceneVariant,
   type BaseLocationId,
+  type MuseumMood,
   type SceneMood,
   type TownMood,
 } from '../locations';
@@ -117,6 +119,24 @@ function toTownMood(mood: string): TownMood {
     case 'alert':
     case 'stormy':
       return 'alert';
+    default:
+      return 'day';
+  }
+}
+
+function toMuseumMood(mood: string): MuseumMood {
+  switch (mood) {
+    case 'morning':
+      return 'morning';
+    case 'golden_hour':
+      return 'golden_hour';
+    case 'sunset':
+      return 'sunset';
+    case 'night':
+      return 'night';
+    case 'stormy':
+    case 'alert':
+      return 'stormy';
     default:
       return 'day';
   }
@@ -440,6 +460,12 @@ const BG_SLOTS_BY_LOCATION: Record<
     {pos: [-8.2, 0.02, 2.8], rotY: 1.05, pose: 'wave', face: 'bigSmile'},
     {pos: [8.0, 0.02, 2.4], rotY: -1.05, pose: 'crossedArms', face: 'neutral'},
   ],
+  GrandMuseumHall: [
+    {pos: [-7.8, 0.02, -8.2], rotY: 0.45, pose: 'talk', face: 'calmSmile'},
+    {pos: [7.8, 0.02, -8.2], rotY: -0.45, pose: 'crossedArms', face: 'neutral'},
+    {pos: [-8.8, 0.02, 3.0], rotY: 1.05, pose: 'idle', face: 'happy'},
+    {pos: [8.8, 0.02, 3.0], rotY: -1.05, pose: 'think', face: 'closedSmile'},
+  ],
 };
 
 const SEED_BASE =
@@ -472,6 +498,7 @@ const INTERIOR_BOUNDS_KEYS: Partial<Record<BaseLocationId, RoomCameraId>> = {
   CourtroomInterior: 'CourtroomInterior',
   RetroDiner: 'RetroDiner',
   ArcadeHall: 'ArcadeHall',
+  GrandMuseumHall: 'GrandMuseumHall',
 };
 
 export const DynamicStoryShort: React.FC = () => {
@@ -615,6 +642,7 @@ export const DynamicStoryShort: React.FC = () => {
         {location === 'CyberNeonArena' && <CyberNeonArena mood={skyMode === 'sunset' ? 'sunset' : skyMode === 'day' ? 'day' : 'night'} />}
         {location === 'RetroDiner' && <RetroDiner night={skyMode === 'night'} hideDefaultJukebox={true} />}
         {location === 'ArcadeHall' && <ArcadeHall mood={skyMode === 'night' ? 'night' : skyMode === 'sunset' ? 'sunset' : 'day'} />}
+        {location === 'GrandMuseumHall' && <GrandMuseumHall mood={toMuseumMood(mood)} />}
 
         {/* === AI MODULAR SCENE PROPS === */}
         <ModularSceneProps props={mergedProps} currentBeatIndex={safeBeatIdx} />

@@ -350,5 +350,26 @@
       "human"
     ],
     "title": "The Arcade Boss Rigged The Giant Claw Machine Until I Won"
+  },
+  {
+    "timestamp": "2026-12-27T18:35:00.000Z",
+    "genre": "museum_heist_mystery",
+    "startLocation": "GrandMuseumHall_Day",
+    "locationsUsed": [
+      "GrandMuseumHall_Day",
+      "GrandMuseumHall_GoldenHour",
+      "GrandMuseumHall_Night",
+      "GrandMuseumHall_Morning"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "WallStreet_Broker_Blake",
+      "Library_Bookworm_Iris",
+      "Officer_Miller"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "title": "Blake Framed Me For The Crown Until Blue Ink Ruined Him"
   }
 ]

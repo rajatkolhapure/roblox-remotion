@@ -60,7 +60,8 @@ export type RoomCameraId =
   | 'PrincipalsOffice'
   | 'CourtroomInterior'
   | 'RetroDiner'
-  | 'ArcadeHall';
+  | 'ArcadeHall'
+  | 'GrandMuseumHall';
 
 /**
  * Verified interior camera bounds derived directly from the wall, floor, and ceiling
@@ -264,6 +265,15 @@ export const ROOM_CAMERA_BOUNDS: Record<RoomCameraId, CameraBounds> = {
     maxY: 8.2,
     minZ: -9.8,
     maxZ: 11.4,
+  },
+  // GrandMuseumHall: walls at x=+-15.6 (wings x=+-10.2..+-14.2), back wall z=-15.6, open front z=+12.0, ceiling y=13.4 (pendant globes y>=10.55)
+  GrandMuseumHall: {
+    minX: -11.8,
+    maxX: 11.8,
+    minY: 0.9,
+    maxY: 10.0,
+    minZ: -12.6,
+    maxZ: 10.9,
   },
 };
 

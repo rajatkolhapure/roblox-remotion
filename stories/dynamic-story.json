@@ -1,330 +1,330 @@
 {
-  "title": "The Arcade Boss Rigged The Giant Claw Machine Until I Won",
-  "genre": "arcade_outsmart",
+  "title": "Blake Framed Me For The Crown Until Blue Ink Ruined Him",
+  "genre": "museum_heist_mystery",
   "durationPreset": "epic_120s",
   "beats": [
     {
       "id": "beat_1",
       "scene": "hook",
-      "speaker": "sam",
-      "text": "The arcade boss laughed when I tried his rigged claw machine.",
+      "speaker": "noah",
+      "text": "Blake yelled I stole the museum crown and called the guard.",
       "sfx": "boom"
     },
     {
       "id": "beat_2",
       "scene": "hook",
-      "speaker": "rocco",
-      "text": "Step right up, Sam! Five bucks for one tiny try!",
-      "sfx": "pop",
-      "pitchBoost": 0.92
+      "speaker": "blake",
+      "text": "Check Noah's backpack right now! That crown just vanished!",
+      "sfx": "siren_short",
+      "pitchBoost": 1.06
     },
     {
       "id": "beat_3",
       "scene": "setup",
-      "speaker": "sam",
-      "text": "Inside the tall glass case sat one shiny gold prize box.",
-      "sfx": "chime"
+      "speaker": "noah",
+      "text": "Rich kid Blake smirked in his dark suit and bright red tie.",
+      "sfx": "tick"
     },
     {
       "id": "beat_4",
       "scene": "setup",
-      "speaker": "sam",
-      "text": "The glowing sign on top promised five hundred dollars to the winner.",
-      "sfx": "pop"
+      "speaker": "noah",
+      "text": "Guard Miller rushed over in his blue uniform and guard cap.",
+      "sfx": "thud"
     },
     {
       "id": "beat_5",
       "scene": "setup",
-      "speaker": "tyler",
-      "text": "Save your cash! I just wasted forty bucks on that scam!",
-      "sfx": "warn_beep",
-      "pitchBoost": 1.06
+      "speaker": "miller",
+      "text": "FREEZE! Nobody leaves this hall until that gold crown turns up!",
+      "sfx": "gavel",
+      "pitchBoost": 0.92
     },
     {
       "id": "beat_6",
       "scene": "setup",
-      "speaker": "sam",
-      "text": "Tyler kicked the trash bin and tossed his empty cup down.",
-      "sfx": "thud"
+      "speaker": "noah",
+      "text": "Ten minutes ago, that gold diamond crown shone inside this glass case.",
+      "sfx": "chime"
     },
     {
       "id": "beat_7",
       "scene": "setup",
-      "speaker": "rocco",
-      "text": "Bad luck, Tyler! You just have slow hands, little man.",
-      "sfx": "pop",
-      "pitchBoost": 0.92
+      "speaker": "noah",
+      "text": "Now the glass lid hung open above an empty velvet cushion.",
+      "sfx": "soft_drop"
     },
     {
       "id": "beat_8",
       "scene": "setup",
-      "speaker": "maya",
-      "text": "Hold on, Sam. Nobody has won that gold box all year.",
-      "sfx": "soft_drop",
+      "speaker": "zoe",
+      "text": "Wait! Noah never even crossed the red velvet rope, Guard Miller!",
+      "sfx": "warn_beep",
       "pitchBoost": 1.1
     },
     {
       "id": "beat_9",
       "scene": "setup",
-      "speaker": "sam",
-      "text": "I crossed my arms and smiled at Rocco behind his prize desk.",
-      "sfx": "chime"
+      "speaker": "noah",
+      "text": "My smart friend Zoe stepped up in her teal scarf and glasses.",
+      "sfx": "tick"
     },
     {
       "id": "beat_10",
       "scene": "stakes",
-      "speaker": "rocco",
-      "text": "Grab it in one try, and every kid plays free all month!",
+      "speaker": "blake",
+      "text": "Quiet, Zoe! If Noah took it, he owes fifty thousand bucks!",
       "sfx": "boom",
-      "pitchBoost": 0.92
+      "pitchBoost": 1.06
     },
     {
       "id": "beat_11",
       "scene": "stakes",
-      "speaker": "rocco",
-      "text": "Miss it, and you sweep this whole arcade floor all summer!",
-      "sfx": "alarm",
-      "pitchBoost": 0.92
+      "speaker": "noah",
+      "text": "Arrest and expulsion? In my navy coat and sky-blue scarf, I smiled.",
+      "sfx": "pop"
     },
     {
       "id": "beat_12",
-      "scene": "stakes",
-      "speaker": "maya",
-      "text": "Please do not take that bet! Rocco is playing dirty!",
+      "scene": "discovery",
+      "speaker": "noah",
+      "text": "Clue one: the lock hung bent, pried open without the brass key.",
+      "sfx": "scan"
+    },
+    {
+      "id": "beat_13",
+      "scene": "discovery",
+      "speaker": "noah",
+      "text": "Clue two: wet blue ink smeared right across that velvet cushion.",
+      "sfx": "chime"
+    },
+    {
+      "id": "beat_14",
+      "scene": "discovery",
+      "speaker": "noah",
+      "text": "Clue three: one twelve-dollar toy crown vanished from the gift shop shelf.",
+      "sfx": "pop"
+    },
+    {
+      "id": "beat_15",
+      "scene": "twist_1",
+      "speaker": "blake",
+      "text": "Stop stalling! Guard Miller, dump his backpack on the floor!",
+      "sfx": "alarm",
+      "pitchBoost": 1.06
+    },
+    {
+      "id": "beat_16",
+      "scene": "twist_1",
+      "speaker": "noah",
+      "text": "Sunlight turned gold as Miller opened my navy backpack down low.",
+      "sfx": "tick"
+    },
+    {
+      "id": "beat_17",
+      "scene": "twist_1",
+      "speaker": "miller",
+      "text": "Wait a second! There IS a shiny gold crown in here!",
+      "sfx": "thud",
+      "pitchBoost": 0.92
+    },
+    {
+      "id": "beat_18",
+      "scene": "twist_1",
+      "speaker": "blake",
+      "text": "HAHA! Caught him! That is the museum crown! Arrest him now!",
+      "sfx": "boom",
+      "pitchBoost": 1.06
+    },
+    {
+      "id": "beat_19",
+      "scene": "twist_1",
+      "speaker": "zoe",
+      "text": "Wait, Noah! Why was a shiny crown inside your backpack?",
       "sfx": "warn_beep",
       "pitchBoost": 1.1
     },
     {
-      "id": "beat_13",
-      "scene": "stakes",
-      "speaker": "sam",
-      "text": "Deal, Rocco. Watch me take that gold box on try one.",
-      "sfx": "pop"
-    },
-    {
-      "id": "beat_14",
-      "scene": "stakes",
-      "speaker": "tyler",
-      "text": "Oh man, I cannot wait to watch you sweep my popcorn.",
-      "sfx": "pop",
-      "pitchBoost": 1.06
-    },
-    {
-      "id": "beat_15",
-      "scene": "discovery",
-      "speaker": "sam",
-      "text": "Kids crowded around the bright arcade floor to watch the bet.",
-      "sfx": "tick"
-    },
-    {
-      "id": "beat_16",
-      "scene": "discovery",
-      "speaker": "sam",
-      "text": "I stayed super calm and stared straight at the metal claw.",
-      "sfx": "scan"
-    },
-    {
-      "id": "beat_17",
-      "scene": "discovery",
-      "speaker": "sam",
-      "text": "Last turn, the claw grabbed tight, then dropped near the top.",
-      "sfx": "tick"
-    },
-    {
-      "id": "beat_18",
-      "scene": "discovery",
-      "speaker": "sam",
-      "text": "So I looked down past the glass, right along the carpet.",
-      "sfx": "scan"
-    },
-    {
-      "id": "beat_19",
-      "scene": "discovery",
-      "speaker": "sam",
-      "text": "One thick red wire snaked straight out the bottom side panel.",
-      "sfx": "chime"
-    },
-    {
       "id": "beat_20",
-      "scene": "discovery",
-      "speaker": "maya",
-      "text": "Wait a second! That red wire runs right under Rocco's desk!",
-      "sfx": "pop",
-      "pitchBoost": 1.1
+      "scene": "twist_1",
+      "speaker": "noah",
+      "text": "I kept my arms crossed and told Miller to drop it.",
+      "sfx": "pop"
     },
     {
       "id": "beat_21",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "Right next to Rocco's black shoe sat a glowing red foot button.",
-      "sfx": "warn_beep"
+      "scene": "twist_1",
+      "speaker": "noah",
+      "text": "BOING! Instead of heavy gold, it bounced like hollow plastic!",
+      "sfx": "thud"
     },
     {
       "id": "beat_22",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "Every time a kid got close, Rocco tapped it real quiet.",
-      "sfx": "tick"
+      "scene": "twist_1",
+      "speaker": "noah",
+      "text": "A bright red twelve-dollar price tag dangled right off its rim.",
+      "sfx": "chime"
     },
     {
       "id": "beat_23",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "That sneaky button made the claw open up and drop the prize.",
-      "sfx": "pop"
+      "scene": "twist_1",
+      "speaker": "blake",
+      "text": "He hid the real one! Lock the doors and check Zoe!",
+      "sfx": "alarm",
+      "pitchBoost": 1.06
     },
     {
       "id": "beat_24",
-      "scene": "plan",
-      "speaker": "rocco",
-      "text": "Are you playing, Sam, or just staring at my shiny shoes?",
-      "sfx": "boom",
+      "scene": "twist_1",
+      "speaker": "miller",
+      "text": "Fair enough! Every door stays locked until we check all bags!",
+      "sfx": "gavel",
       "pitchBoost": 0.92
     },
     {
       "id": "beat_25",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "I whispered to Maya to slip behind the tall green plant.",
-      "sfx": "chime"
-    },
-    {
-      "id": "beat_26",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "I held up one shiny coin so every eye stayed on me.",
+      "scene": "twist_1",
+      "speaker": "noah",
+      "text": "Blake thought he trapped us. He just locked himself inside.",
       "sfx": "pop"
     },
     {
+      "id": "beat_26",
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "Closing bells echoed, and Miller flipped the hall lamps down dim.",
+      "sfx": "tick"
+    },
+    {
       "id": "beat_27",
-      "scene": "plan",
-      "speaker": "tyler",
-      "text": "Wait a minute, why is Rocco sweating so hard right now?",
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "I picked up the broken ink tag beside that blue ink puddle.",
+      "sfx": "scan"
+    },
+    {
+      "id": "beat_28",
+      "scene": "twist_2",
+      "speaker": "miller",
+      "text": "Only my brass key unlocks it. Pry it, blue ink bursts!",
+      "sfx": "chime",
+      "pitchBoost": 0.92
+    },
+    {
+      "id": "beat_29",
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "And that bright blue stain stays on your hands all week.",
+      "sfx": "pop"
+    },
+    {
+      "id": "beat_30",
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "My blue eyes locked on Blake. Take your hands out now!",
+      "sfx": "warn_beep"
+    },
+    {
+      "id": "beat_31",
+      "scene": "twist_2",
+      "speaker": "blake",
+      "text": "No way! My hands are clean! Keep away from me!",
       "sfx": "tick",
       "pitchBoost": 1.06
     },
     {
-      "id": "beat_28",
-      "scene": "plan",
-      "speaker": "maya",
-      "text": "Got it! That red plug popped right out with one gentle tug!",
-      "sfx": "pop",
-      "pitchBoost": 1.1
-    },
-    {
-      "id": "beat_29",
-      "scene": "plan",
-      "speaker": "sam",
-      "text": "Maya stepped back with her phone aimed straight at Rocco's shoe.",
-      "sfx": "scan"
-    },
-    {
-      "id": "beat_30",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "I slid my coin in and steered the joystick right over it.",
-      "sfx": "chime"
-    },
-    {
-      "id": "beat_31",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "The metal claw drifted slowly right above the shiny gold box.",
-      "sfx": "tick"
-    },
-    {
       "id": "beat_32",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "I tapped the drop button once and kept my face cool.",
-      "sfx": "pop"
-    },
-    {
-      "id": "beat_33",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "CLANK! All three hooks locked around the gold box real tight!",
-      "sfx": "boom"
-    },
-    {
-      "id": "beat_34",
-      "scene": "showdown",
-      "speaker": "tyler",
-      "text": "NO WAY! It actually lifted that heavy box halfway up!",
-      "sfx": "chime",
-      "pitchBoost": 1.06
-    },
-    {
-      "id": "beat_35",
-      "scene": "showdown",
-      "speaker": "rocco",
-      "text": "Not on my watch, kid! Bye bye, gold box!",
-      "sfx": "alarm",
-      "pitchBoost": 0.92
-    },
-    {
-      "id": "beat_36",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "Rocco slammed his shoe down hard on his hidden red button.",
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "Blake backed up hard and slammed into the tall marble statue!",
       "sfx": "thud"
     },
     {
-      "id": "beat_37",
-      "scene": "showdown",
-      "speaker": "sam",
-      "text": "Nothing happened! The claw kept sliding smoothly toward the drop hole!",
+      "id": "beat_33",
+      "scene": "twist_2",
+      "speaker": "zoe",
+      "text": "WHOA! Look at Blake's white cuff! It is soaked bright blue!",
+      "sfx": "siren_short",
+      "pitchBoost": 1.1
+    },
+    {
+      "id": "beat_34",
+      "scene": "twist_2",
+      "speaker": "noah",
+      "text": "Blue ink also leaked straight out of Blake's dark leather duffel bag.",
       "sfx": "boom"
     },
     {
+      "id": "beat_35",
+      "scene": "payoff",
+      "speaker": "noah",
+      "text": "Miller unzipped the duffel bag. The real diamond crown shone inside.",
+      "sfx": "siren_full"
+    },
+    {
+      "id": "beat_36",
+      "scene": "payoff",
+      "speaker": "noah",
+      "text": "Wet blue ink soaked a white receipt with Blake's name inside.",
+      "sfx": "pop"
+    },
+    {
+      "id": "beat_37",
+      "scene": "payoff",
+      "speaker": "blake",
+      "text": "WAIT! My dad has money! You cannot cuff me for this!",
+      "sfx": "warn_beep",
+      "pitchBoost": 1.06
+    },
+    {
       "id": "beat_38",
-      "scene": "showdown",
-      "speaker": "rocco",
-      "text": "WAIT! WHY IS MY DROP BUTTON NOT WORKING?!",
-      "sfx": "siren_short",
+      "scene": "payoff",
+      "speaker": "miller",
+      "text": "Save it, Blake. Your dad cannot buy you out of cuffs.",
+      "sfx": "cuffs",
       "pitchBoost": 0.92
     },
     {
       "id": "beat_39",
       "scene": "finale",
-      "speaker": "sam",
-      "text": "The whole arcade went dead quiet and stared straight at Rocco.",
-      "sfx": "soft_drop"
+      "speaker": "noah",
+      "text": "Next morning, bright sunlight filled the museum for our whole class.",
+      "sfx": "chime"
     },
     {
       "id": "beat_40",
       "scene": "finale",
-      "speaker": "sam",
-      "text": "PLOP! The gold box dropped right into the front prize tray!",
-      "sfx": "finale_swell"
+      "speaker": "noah",
+      "text": "Miller locked the real gold crown safely inside the glass case.",
+      "sfx": "pop"
     },
     {
       "id": "beat_41",
       "scene": "finale",
-      "speaker": "maya",
-      "text": "Got it all on video, Rocco! You slammed that cheat button!",
-      "sfx": "pop",
+      "speaker": "zoe",
+      "text": "Wait, Noah! Why did you have that twelve-dollar toy crown?",
+      "sfx": "chime",
       "pitchBoost": 1.1
     },
     {
       "id": "beat_42",
       "scene": "finale",
-      "speaker": "sam",
-      "text": "I lifted up the loose red wire and gave him a grin.",
-      "sfx": "chime"
+      "speaker": "noah",
+      "text": "Because I saw Blake sneak past that velvet rope before closing.",
+      "sfx": "tick"
     },
     {
       "id": "beat_43",
       "scene": "finale",
-      "speaker": "sam",
-      "text": "I handed Tyler his forty dollars right back from the box.",
+      "speaker": "noah",
+      "text": "So I bought that gift shop decoy and hid it in my bag.",
       "sfx": "pop"
     },
     {
       "id": "beat_44",
       "scene": "finale",
-      "speaker": "sam",
-      "text": "Now turn on those free games, Rocco. All summer belongs to us.",
+      "speaker": "noah",
+      "text": "I just knew Blake would beg Miller to check my bag first.",
       "sfx": "finale_swell"
     }
   ]

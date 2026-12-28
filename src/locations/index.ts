@@ -34,6 +34,7 @@ export {PrincipalsOffice, type PrincipalsOfficeProps} from './PrincipalsOffice';
 export {CourtroomInterior, type CourtroomInteriorProps} from './CourtroomInterior';
 export {RetroDiner, type RetroDinerProps} from './RetroDiner';
 export {ArcadeHall, type ArcadeHallProps} from './ArcadeHall';
+export {GrandMuseumHall, type GrandMuseumHallProps, type MuseumMood} from './GrandMuseumHall';
 export {
   SCENE_VARIANTS,
   SCENE_VARIANT_IDS,
