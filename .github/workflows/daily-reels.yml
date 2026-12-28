@@ -4,57 +4,27 @@ on:
   workflow_dispatch:
     inputs:
       custom_topic:
-        description: 'Optional custom story topic (leave blank for random)'
+        description: 'Optional story idea (leave blank for automatic)'
         type: string
         required: false
         default: ''
       genre:
-        description: 'Optional genre override (auto, teen_outsmart, workplace_drama, mystery_thriller, luxury_flex, school_drama, action_heist, comedy_chaos)'
+        description: 'Optional genre (leave blank for automatic)'
         type: string
         required: false
         default: ''
-      start_location:
-        description: 'Optional starting 3D location ID (any of 126 realistic scene IDs or 14 base locations; leave blank for auto)'
-        type: string
-        required: false
-        default: ''
-      story_tone:
-        description: 'Story tone override (auto, funny_savage, dramatic_twist, wholesome_karma, creepy_mystery, chaotic_school)'
-        type: string
-        required: false
-        default: 'auto'
-      duration_preset:
-        description: 'Target video duration preset (auto, standard_60s, extended_75s, max_88s — minimum 60s)'
-        type: string
-        required: false
-        default: 'auto'
-      voice_style:
-        description: 'Kokoro TTS voice style (always uses OG am_adam_helium)'
-        type: string
-        required: false
-        default: 'am_adam_helium'
-      caption_style:
-        description: 'On-screen caption style (classic_pop, bold_yellow, crimson_punch, minimal_clean)'
-        type: string
-        required: false
-        default: 'classic_pop'
-      time_of_day:
-        description: 'Lighting and skybox time of day (auto, day, sunset, night, morning)'
-        type: string
-        required: false
-        default: 'auto'
       skip_upload:
-        description: 'Skip YouTube & Instagram uploads (benchmark/test mode)'
+        description: 'Test mode: skip YouTube/Instagram and send preview to Telegram'
         type: boolean
         required: false
         default: false
       use_committed_story:
-        description: 'Skip Gemini story gen & Kokoro TTS; render/upload the story, storyboard, audio, and custom 3D code committed on the checked-out ref'
+        description: 'Render the already-committed story instead of generating a new one'
         type: boolean
         required: false
         default: false
       options_json:
-        description: 'Optional JSON for character_count, camera_style, ending_style, reuse_run_id'
+        description: 'Internal JSON (n8n chat_id, progress_message_id, etc.)'
         type: string
         required: false
         default: '{}'
@@ -143,12 +113,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CUSTOM_TOPIC: ${{ github.event.inputs.custom_topic }}
           FORCE_GENRE: ${{ github.event.inputs.genre }}
-          FORCE_LOCATION: ${{ github.event.inputs.start_location }}
-          STORY_TONE: ${{ github.event.inputs.story_tone }}
-          DURATION_PRESET: ${{ github.event.inputs.duration_preset }}
-          VOICE_STYLE: ${{ github.event.inputs.voice_style }}
-          CAPTION_STYLE: ${{ github.event.inputs.caption_style }}
-          TIME_OF_DAY: ${{ github.event.inputs.time_of_day }}
+          STORY_TONE: 'auto'
+          DURATION_PRESET: 'standard_60s'
+          VOICE_STYLE: 'am_adam_helium'
+          CAPTION_STYLE: 'classic_pop'
+          TIME_OF_DAY: 'auto'
           OPTIONS_JSON: ${{ github.event.inputs.options_json }}
         run: node scripts/generate-daily-story.mjs
 
@@ -168,14 +137,15 @@ jobs:
         if: github.event.inputs.use_committed_story != 'true'
         timeout-minutes: 5
         env:
-          VOICE_STYLE: ${{ github.event.inputs.voice_style || 'am_adam_helium' }}
+          VOICE_STYLE: 'am_adam_helium'
         run: |
           mkdir -p public/audio
           python scripts/generate-kokoro-tts.py \
             --script stories/dynamic-story.json \
             --out-wav public/audio/dynamic-story.wav \
             --out-json src/data/dynamic-cues.json \
-            --voice-style "$VOICE_STYLE"
+            --voice-style "$VOICE_STYLE" \
+            --no-bgm
 
       - name: Verify committed story, storyboard, cues, and audio
         if: github.event.inputs.use_committed_story == 'true'

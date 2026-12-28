@@ -314,7 +314,7 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({\n  \"ref\": \"main\",\n  \"inputs\": {\n    \"custom_topic\": $json.inputs.custom_topic,\n    \"genre\": $json.inputs.genre,\n    \"start_location\": $json.inputs.start_location,\n    \"story_tone\": $json.inputs.story_tone,\n    \"duration_preset\": $json.inputs.duration_preset,\n    \"voice_style\": $json.inputs.voice_style,\n    \"caption_style\": $json.inputs.caption_style,\n    \"time_of_day\": $json.inputs.time_of_day,\n    \"skip_upload\": $json.inputs.skip_upload,\n    \"options_json\": $json.inputs.options_json\n  }\n}) }}",
+        "jsonBody": "={{ JSON.stringify({\n  \"ref\": \"main\",\n  \"inputs\": {\n    \"custom_topic\": $json.inputs.custom_topic,\n    \"genre\": $json.inputs.genre,\n    \"skip_upload\": $json.inputs.skip_upload,\n    \"options_json\": $json.inputs.options_json\n  }\n}) }}",
         "options": {
           "timeout": 15000
         }

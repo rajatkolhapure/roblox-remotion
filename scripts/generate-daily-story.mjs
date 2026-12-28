@@ -96,15 +96,8 @@ const VALID_HATS = [
   'assets/accessories/hats/Hat_1396351_02.glb',
 ];
 
-const VALID_ARCHETYPES = [
-  'human',
-  'demon',
-  'robot',
-  'shadow_entity',
-  'beast',
-  'cinder_worm',
-  'calamity_titan',
-];
+const VALID_ARCHETYPES = ['human'];
+const BANNED_LOCATIONS = new Set(['CyberNeonArena', 'SCPContainmentLab']);
 
 const HERO_MC_PRESET_IDS = [
   'Hero_Blindfold_Academy',
@@ -141,39 +134,39 @@ const VALID_STORY_TONES = [
 const VALID_DURATION_PRESETS = {
   standard_60s: {
     id: 'standard_60s',
-    label: '60-72 seconds (minimum 60s)',
-    minBeatsPrompt: 16,
-    maxBeatsPrompt: 19,
-    minWordsPrompt: 240,
-    maxWordsPrompt: 290,
-    minBeatsHard: 11,
-    maxBeatsHard: 22,
-    minWordsHard: 115,
-    maxWordsHard: 320,
+    label: '60-80 seconds (strictly 1 min to 1 min 20 sec)',
+    minBeatsPrompt: 18,
+    maxBeatsPrompt: 22,
+    minWordsPrompt: 245,
+    maxWordsPrompt: 295,
+    minBeatsHard: 16,
+    maxBeatsHard: 24,
+    minWordsHard: 215,
+    maxWordsHard: 325,
   },
   extended_75s: {
     id: 'extended_75s',
-    label: '72-84 seconds',
-    minBeatsPrompt: 18,
-    maxBeatsPrompt: 21,
-    minWordsPrompt: 285,
-    maxWordsPrompt: 335,
-    minBeatsHard: 12,
-    maxBeatsHard: 24,
-    minWordsHard: 130,
-    maxWordsHard: 360,
+    label: '65-80 seconds',
+    minBeatsPrompt: 19,
+    maxBeatsPrompt: 23,
+    minWordsPrompt: 260,
+    maxWordsPrompt: 310,
+    minBeatsHard: 16,
+    maxBeatsHard: 25,
+    minWordsHard: 225,
+    maxWordsHard: 340,
   },
   max_88s: {
     id: 'max_88s',
-    label: '80-88 seconds',
+    label: '75-85 seconds',
     minBeatsPrompt: 20,
-    maxBeatsPrompt: 23,
-    minWordsPrompt: 320,
-    maxWordsPrompt: 370,
-    minBeatsHard: 14,
-    maxBeatsHard: 25,
-    minWordsHard: 150,
-    maxWordsHard: 390,
+    maxBeatsPrompt: 24,
+    minWordsPrompt: 280,
+    maxWordsPrompt: 340,
+    minBeatsHard: 17,
+    maxBeatsHard: 26,
+    minWordsHard: 240,
+    maxWordsHard: 365,
   },
   cinematic_90s: {
     id: 'cinematic_90s',
@@ -975,21 +968,22 @@ function selectGenreAndStart(history) {
       : GENRE_CATALOG.filter((g) => !recentGenres.has(g.id));
   const genre = pickRandom(genrePool.length > 0 ? genrePool : GENRE_CATALOG);
 
+  const realisticLocations = LOCATION_IDS.filter((id) => !BANNED_LOCATIONS.has(id.split('_')[0]));
   let startLocation;
-  if (forceLocation && LOCATION_IDS.includes(forceLocation)) {
+  if (forceLocation && realisticLocations.includes(forceLocation)) {
     startLocation = forceLocation;
-  } else if (forceLocation && BASE_LOCATION_IDS.includes(forceLocation)) {
-    const matchingVariants = LOCATION_IDS.filter((id) => id.startsWith(`${forceLocation}_`));
+  } else if (forceLocation && BASE_LOCATION_IDS.includes(forceLocation) && !BANNED_LOCATIONS.has(forceLocation)) {
+    const matchingVariants = realisticLocations.filter((id) => id.startsWith(`${forceLocation}_`));
     const freshVariants = matchingVariants.filter((id) => !recentStarts.has(id));
     startLocation = pickRandom(freshVariants.length > 0 ? freshVariants : matchingVariants);
   } else {
-    const preferredVariants = LOCATION_IDS.filter((id) =>
+    const preferredVariants = realisticLocations.filter((id) =>
       genre.preferredLocations.some((base) => id === base || id.startsWith(`${base}_`)),
     );
     const freshPreferred = preferredVariants.filter(
       (id) => !recentStarts.has(id) && !recentLocs.has(id),
     );
-    const freshAll = LOCATION_IDS.filter((id) => !recentStarts.has(id) && !recentLocs.has(id));
+    const freshAll = realisticLocations.filter((id) => !recentStarts.has(id) && !recentLocs.has(id));
     const pool =
       freshPreferred.length > 0
         ? freshPreferred
@@ -997,11 +991,11 @@ function selectGenreAndStart(history) {
           ? preferredVariants
           : freshAll.length > 0
             ? freshAll
-            : LOCATION_IDS;
+            : realisticLocations;
     startLocation = pickRandom(pool);
   }
   if (!LOCATION_PRESETS[startLocation]) {
-    startLocation = pickRandom(LOCATION_IDS);
+    startLocation = pickRandom(realisticLocations);
   }
 
   return {genre, startLocation};
@@ -1197,12 +1191,13 @@ async function callGemini(apiKey, topicHint, genre, startLocation, history, opti
         .join('\n')
     : '';
 
-  const preferredVariants = LOCATION_IDS.filter(
+  const realisticLocIds = LOCATION_IDS.filter((id) => !BANNED_LOCATIONS.has(id.split('_')[0]));
+  const preferredVariants = realisticLocIds.filter(
     (id) =>
       id === startLocation ||
       genre.preferredLocations.some((base) => id.startsWith(`${base}_`)),
   );
-  const extraVariants = LOCATION_IDS.filter((id) => !preferredVariants.includes(id)).slice(0, 15);
+  const extraVariants = realisticLocIds.filter((id) => !preferredVariants.includes(id)).slice(0, 15);
   const availableLocations = [...new Set([startLocation, ...preferredVariants.slice(0, 20), ...extraVariants])];
 
   const moodRule =
@@ -1216,7 +1211,7 @@ Story tone: ${storyTone}
 Ending style: ${endingStyle}
 Camera style: ${cameraStyle}
 Story premise: ${topicHint}
-ARCHETYPES ALLOWED: ${VALID_ARCHETYPES.join(', ')}. Use "human" for normal characters and non-human archetypes/monsters ("demon", "robot", "shadow_entity", "beast", "cinder_worm", "calamity_titan") whenever the story calls for them!
+ARCHETYPES ALLOWED: "human" ONLY. STRICTLY GROUNDED REAL-WORLD HUMAN STORIES — NEVER cyborgs, robots, androids, drones, holograms, lasers, aliens, sci-fi arenas, or futuristic gadgets!
 ${castPresetHint}
 
 DO NOT REPEAT THESE RECENT VIDEOS (plot, props, names, twist, locations, title pattern, and visual vibe MUST be completely different):
@@ -1259,7 +1254,7 @@ STRICT RULES:
    - Keep "wearingShades": false unless the story explicitly needs sunglasses so eyes stay expressive and readable.
 4. SIMPLE, EVERYDAY REAL-WORLD ENGLISH ONLY (ZERO SCI-FI JARGON):
    - Write like a normal teenager talking out loud (5th-7th grade reading level, short clear sentences).
-   - BANNED WORDS (never use these or similar sci-fi technobabble): chrono, quantum, plasma, vortex, conduit, gimbal, polarity, velocity, calibrate, calibrated, alloy, syndicate, arrestor, damping, chassis, electromagnetic, cybernetic, nanotech, fusion, reactor, override, protocol, credits, enforcer droid.
+   - BANNED WORDS (never use these or similar sci-fi/futuristic words): cyborg, robot, android, drone, hologram, laser, sci-fi, futuristic, neon, cyber, spaceship, microchip, teleport, portal, time machine, alien, mech, mecha, exosuit, bionic, forcefield, force field, energy core, chrono, quantum, plasma, vortex, conduit, gimbal, polarity, velocity, calibrate, calibrated, alloy, syndicate, arrestor, damping, chassis, electromagnetic, cybernetic, nanotech, fusion, reactor, override, protocol, credits, enforcer droid.
    - Use everyday words anyone instantly understands: phone, key, door, car, train, locker, money, cash, camera, receipt, boss, teacher, friend, lie, button, switch, secret, wire, brake.
    - BAD: "I calibrated the plasma core to invert engine polarity into a quantum vortex."
    - GOOD: "I grabbed my spare key, unlocked the back door, and turned off the power."
@@ -1416,7 +1411,7 @@ Return ONLY valid JSON matching this structure (no markdown fences):
         }
 
         const parsed = parseGeminiJson(rawText);
-        const bannedJargonRe = /\b(chrono\w*|quantum|plasma|vortex|conduit|gimbal|polarity|velocity|calibrat\w*|alloy|syndicate|arrestor|damping|chassis|electromagnetic|cybernetic|nanotech|fusion|reactor|override|protocol|enforcer droid\w*|inverse arc|credits)\b/gi;
+        const bannedJargonRe = /\b(cyborg\w*|robot\w*|android\w*|drone\w*|hologram\w*|laser\w*|sci-?fi|futuristic|cyber\w*|spaceship\w*|microchip\w*|teleport\w*|portal\w*|time machine|alien\w*|mech|mecha|exosuit\w*|bionic\w*|force\s?field\w*|energy core|chrono\w*|quantum|plasma|vortex|conduit|gimbal|polarity|velocity|calibrat\w*|alloy|syndicate|arrestor|damping|chassis|electromagnetic|nanotech|fusion|reactor|override|protocol|enforcer droid\w*|inverse arc|credits)\b/gi;
         const allText = [parsed?.title || '', ...(Array.isArray(parsed?.beats) ? parsed.beats.map((b) => b?.text || '') : [])].join(' ');
         const jargonHits = [...new Set((allText.match(bannedJargonRe) || []).map((w) => w.toLowerCase()))];
         if (jargonHits.length > 0 && attempt < maxAttemptsPerModel - 1) {
