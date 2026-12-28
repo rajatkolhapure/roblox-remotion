@@ -333,24 +333,47 @@ export const GiantClawMachine: React.FC<{
         <cylinderGeometry args={[0.045, 0.045, cableLen, 8]} />
         <meshStandardMaterial color="#e2e8f0" metalness={0.85} roughness={0.2} />
       </mesh>
-      {/* 3-prong mechanical claw assembly */}
+      {/* 3-prong mechanical claw assembly (seamlessly joined pivot arms) */}
       <group position={[clawX, clawHeadY, clawZ]}>
+        {/* Upper bell hub */}
         <mesh>
-          <cylinderGeometry args={[0.2, 0.28, 0.28, 10]} />
+          <cylinderGeometry args={[0.18, 0.3, 0.28, 12]} />
           <meshStandardMaterial color="#94a3b8" metalness={0.8} roughness={0.22} />
         </mesh>
-        {[0, (Math.PI * 2) / 3, (Math.PI * 4) / 3].map((ang, i) => (
-          <group key={i} rotation={[0, ang, 0]}>
-            <mesh position={[prongSpread * 0.65, -0.25, 0]} rotation={[0, 0, -prongSpread]}>
-              <cylinderGeometry args={[0.045, 0.035, 0.55, 8]} />
-              <meshStandardMaterial color="#e2e8f0" metalness={0.85} roughness={0.2} />
-            </mesh>
-            <mesh position={[prongSpread * 0.92, -0.58, 0]} rotation={[0, 0, prongSpread * 0.9]}>
-              <cylinderGeometry args={[0.035, 0.02, 0.36, 8]} />
-              <meshStandardMaterial color="#cbd5e1" metalness={0.85} roughness={0.2} />
-            </mesh>
-          </group>
-        ))}
+        {/* Center collar */}
+        <mesh position={[0, -0.14, 0]}>
+          <sphereGeometry args={[0.18, 12, 10]} />
+          <meshStandardMaterial color="#475569" metalness={0.8} roughness={0.28} />
+        </mesh>
+        {[0, (Math.PI * 2) / 3, (Math.PI * 4) / 3].map((ang, i) => {
+          // Higher prongSpread = wider open; lower = gripping the gold box tightly
+          const shoulderTilt = 0.32 + prongSpread * 0.72;
+          const elbowBend = -(0.68 + prongSpread * 0.35);
+          return (
+            <group key={i} rotation={[0, ang, 0]}>
+              {/* Shoulder pivot right inside the hub rim */}
+              <group position={[0.16, -0.1, 0]} rotation={[0, 0, shoulderTilt]}>
+                {/* Upper arm */}
+                <mesh position={[0, -0.26, 0]}>
+                  <cylinderGeometry args={[0.045, 0.04, 0.56, 8]} />
+                  <meshStandardMaterial color="#e2e8f0" metalness={0.85} roughness={0.2} />
+                </mesh>
+                {/* Elbow joint rivet */}
+                <mesh position={[0, -0.52, 0]}>
+                  <sphereGeometry args={[0.055, 8, 8]} />
+                  <meshStandardMaterial color="#64748b" metalness={0.85} roughness={0.25} />
+                </mesh>
+                {/* Lower curved jaw pivoting from the elbow */}
+                <group position={[0, -0.52, 0]} rotation={[0, 0, elbowBend]}>
+                  <mesh position={[0, -0.22, 0]}>
+                    <cylinderGeometry args={[0.038, 0.02, 0.46, 8]} />
+                    <meshStandardMaterial color="#cbd5e1" metalness={0.85} roughness={0.2} />
+                  </mesh>
+                </group>
+              </group>
+            </group>
+          );
+        })}
       </group>
 
       {/* === SHINY GOLD PRIZE BOX ($500) === */}

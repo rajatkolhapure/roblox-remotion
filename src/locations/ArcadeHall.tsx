@@ -349,8 +349,7 @@ export const ArcadeHall: React.FC<ArcadeHallProps> = ({mood = 'day'}) => {
         </RBox>
       ))}
       {([
-        [-5.2, -5.0, '#fef08a'],
-        [-2.2, -4.4, '#fef08a'],
+        [-6.0, -4.0, '#fef08a'],
         [4.6, -4.4, '#bae6fd'],
         [-5.2, 2.5, '#fed7aa'],
         [5.2, 2.5, '#bae6fd'],
