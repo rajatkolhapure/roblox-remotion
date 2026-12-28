@@ -1,111 +1,139 @@
-# Roblox Remotion — Конвейер 3D Roblox Shorts (`9:16`)
+# Roblox Remotion Studio
 
-Готовый конструктор для сборки и рендера вертикальных **3D Roblox Shorts (`1080×1920`, `30 fps`, `45–60 сек`)** в **Remotion + Three.js** с озвучкой **Kokoro TTS (`am_adam` — гелиевый ускоренный голос)**, панорамными облачными скайбоксами (день / ночь / закат) и шумовыми PBR-материалами.
+A modular **9:16 (`1080×1920 @ 30fps`) 3D Roblox Storytelling Shorts Factory** built with **Remotion**, **Three.js (`@react-three/fiber` / `@remotion/three`)**, React 19, TypeScript, and local **Kokoro TTS (`am_adam` helium voice)** — complete with automated **GitHub Actions** cloud rendering, preview-still QA gates, and YouTube / Instagram publishing pipelines.
 
----
-
-## Быстрый старт (как собрать новый ролик из промпта)
-
-В проекте записан локальный скилл [`.agents/skills/roblox-short-factory/SKILL.md`](.agents/skills/roblox-short-factory/SKILL.md) и правила [`AGENTS.md`](AGENTS.md). Просто напиши идею/закон для нового ролика, например:
-> *"Сделай Short: In this town, каждому при рождении выдают 100 шагов в день — если шаги кончатся, ты замерзаешь до рассвета. Добавь локацию ночной спальни и школьного коридора."*
-
-Агент сам:
-1. Напишет сценарий в `stories/<slug>.json` (16–20 фраз, 45–60 сек).
-2. Озвучит его голосом **`am_adam` (гелиевый + ускоренный)** через `scripts/generate-kokoro-tts.py` → `public/soundtrack.wav` + `public/kokoro-cues.json`.
-3. Соберёт персонажей как конструктор через `<RobloxSeedCharacter />` (тело + причёска + эмоция + поза).
-4. Использует `RobloxTown` или создаст новую 3D-локацию в `src/locations/` с `<RobloxSkybox />` и `<NoiseMaterial />`.
-5. Проверит ключевые кадры (`remotion still`) и отрендерит финальный `.mp4`.
+Built and maintained by **[Rajat Kolhapure](https://github.com/rajatkolhapure)**.
 
 ---
 
-## Команды
+## Highlights
+
+- **39+ Reusable 3D Locations (`src/locations/` + `src/scene/RobloxTown.tsx`)**
+  - Realistic school, home, neighborhood, and city interiors (`SchoolExterior`, `SchoolHallway`, `SchoolClassroom`, `SchoolBasement`, `CafeteriaInterior`, `PrincipalsOffice`, `DanielBedroom`, `MansionNeighborhood`, `MansionInterior`, `RetroDiner`, `SubwayTrainCar`, `CourtroomInterior`, `MayorsVault`, `VIPLounge`, `BakeryInterior`, `RooftopSunset`, `ArcadeHall`, `GrandMuseumHall`, `RobloxTown`).
+  - Newly added Expansion Wave locations (`SchoolGymnasium`, `NeonArcade`, `GrandLibrary`, `PenthouseRooftop`, `CursedAuctionHall`, `HospitalWard`, `PoliceStation`, `ShoppingMall`, `PrisonCellBlock`, `SunsetBeachBoardwalk`, `MovieTheater`).
+  - Stylized / fantasy locations (`CelestialSanctuary`, `CrystalAbyss`, `CyberNeonArena`, `SCPContainmentLab`, `SecretAuraFarm`, `ShadowForest`, `SinTowerStreet`, `InvertedAbyssBasement`).
+  - **207 scene variants** (`23` base locations × `9` mood packs in [`src/locations/sceneVariants.ts`](src/locations/sceneVariants.ts)).
+- **Rigged R6 Seed Characters & Custom Non-Human Rigs**
+  - [`RobloxSeedCharacter.tsx`](src/components/RobloxSeedCharacter.tsx): UV-baked R6 outfits, 6+ normalized hairstyles, 111+ transparent facial emotion PNGs, 30 hats, rounded `RoundedBoxGeometry` silhouettes, matte woven-cloth PBR materials, raised 3D seam lines, layered outfit trim, and smooth pose/expression blending.
+  - [`HeroOutfitTextures.tsx`](src/components/HeroOutfitTextures.tsx) & [`HeroCharacterAccessories.tsx`](src/components/HeroCharacterAccessories.tsx): Crisp hero MC uniforms, glowing iris rings, blindfolds, scarves, cuffs, and emblems.
+  - [`CustomCharacterRig.tsx`](src/components/CustomCharacterRig.tsx): Distinct procedural rigs for `angel`, `demon`, `robot`, `cyborg`, `shadow_entity`, `beast`, `scp_anomaly`, and `superhero` archetypes.
+- **Environment-First Camera System & Wall-Occlusion Guardrails**
+  - [`src/camera/shotSystem.ts`](src/camera/shotSystem.ts) provides `smootherstep` camera motion, active-speaker framing, tracking shots, and `ROOM_CAMERA_BOUNDS` / `clampCameraShot` so interior cameras never clip behind walls.
+- **Cinematic Lighting, PBR Materials & Post-Processing**
+  - [`RobloxSkybox.tsx`](src/components/RobloxSkybox.tsx) with 360° painted cloud skyboxes (`day` / `sunset` / `night`), `ACESFilmicToneMapping`, and `PMREMGenerator` IBL reflections.
+  - [`CinematicPostProcessing.tsx`](src/components/CinematicPostProcessing.tsx) with SSAO crevice darkening, auto-focused Depth of Field, emissive Bloom, and subtle Vignette.
+  - Deterministic frame-driven VFX ([`StoryVFX.tsx`](src/components/StoryVFX.tsx)) and multi-part creatures ([`CalamityMonsters.tsx`](src/components/CalamityMonsters.tsx)).
+- **35+ Modular Props & Story Setpieces (`src/components/`)**
+  - Procedural story props, giant claw machines, museum crown setpieces, auction setpieces, vaults, laser cages, smartboards, sports car evidence props, and hero objects.
+- **Kokoro TTS Audio Pipeline (`scripts/generate-kokoro-tts.py`)**
+  - Local `kokoro-v1.0.onnx` synthesis with `am_adam` helium voice (`base_speed=1.02`, `pitch_factor=1.35`), word-level subtitle cues (`kokoro-cues.json`), background music mixing, and SFX triggers.
+- **Cloud Automation & Multi-Platform Publishing**
+  - [`daily-reels.yml`](.github/workflows/daily-reels.yml): Manual/automated cloud generation, chunked parallel MP4 rendering, and publishing.
+  - [`generate-assets.yml`](.github/workflows/generate-assets.yml): Offloads Kokoro TTS, TypeScript checks, and preview still rendering to GitHub Actions.
+  - [`upload-youtube-artifact.yml`](.github/workflows/upload-youtube-artifact.yml): Publishes rendered artifacts to YouTube.
+  - Story generator & location validation scripts (`scripts/generate-daily-story.mjs`, `scripts/location-presets.mjs`, `scripts/validate-location-rules.mjs`).
+
+---
+
+## Quick Start
 
 ```powershell
-# 1. Сгенерировать озвучку (am_adam, гелиевый pitch_factor=1.35, base_speed=1.02) + SFX + субтитры
+# 1. Install dependencies
+npm.cmd install
+
+# 2. Generate voiceover (am_adam helium), SFX, and word-level cues
 python scripts/generate-kokoro-tts.py --script stories/smile-law.json
 
-# 2. Открыть интерактивное превью в Remotion Studio
+# 3. Open interactive Remotion Studio preview
 npm.cmd run dev
 
-# 3. Проверить TypeScript
+# 4. Run TypeScript typecheck
 npm.cmd run typecheck
 
-# 4. Отрендерить контрольный кадр PNG
+# 5. Render a preview still PNG
 npx.cmd remotion still src/index.ts SmileLawShort out/preview.png --frame=90 --gl=angle
 
-# 5. Отрендерить финальное видео 9:16 @ 30fps
+# 6. Render a final 9:16 @ 30fps MP4
 npx.cmd remotion render src/index.ts SmileLawShort out/in-this-town-smile-law.mp4 --gl=angle --concurrency=4
 ```
 
----
+### Validate Location Rules
 
-## Озвучка (Kokoro TTS — `am_adam` Helium)
-
-| Параметр | Значение по умолчанию | Описание |
-| :--- | :--- | :--- |
-| `voice` | `am_adam` | Локальная модель `models/kokoro-v1.0.onnx` |
-| `--base-speed` | `1.02` | Базовая скорость речи до ресемплинга |
-| `--pitch-factor` | `1.35` | Подъём тона (`+5.2` полутона, гелиевый «бурундук» без потери чёткости) + ускорение |
-
-Подстроить высоту/скорость можно флагами:
 ```powershell
-python scripts/generate-kokoro-tts.py --script stories/smile-law.json --pitch-factor 1.38 --base-speed 1.04
+node scripts/validate-location-rules.mjs
 ```
 
 ---
 
-## Что нового (GitHub Actions, ИИ-модели, 18 локаций и счётчики)
+## Kokoro TTS Configuration
 
-- **Анти-повтор и ротация жанров в GitHub Actions**: [`scripts/generate-daily-story.mjs`](scripts/generate-daily-story.mjs) ведёт историю в [`stories/history.json`](stories/history.json) и чередует 6 жанров (`scp_containment`, `celestial_war`, `cyber_sci_fi`, `abyss_fantasy`, `superhero_clash`, `teen_outsmart`), чтобы подряд идущие ролики не повторяли жанр, стартовую локацию и актёров. В [`.github/workflows/daily-reels.yml`](.github/workflows/daily-reels.yml) добавлены ручные параметры запуска (`genre`, `start_location`, `force_nonhuman`) и авто-коммит `stories/history.json` (`[skip ci]`), который также не даёт GitHub отключать `cron` за неактивность.
-- **ИИ-конструктор персонажей и скруглённые руки-сквирклы**:
-  - В [`RobloxSeedCharacter.tsx`](src/components/RobloxSeedCharacter.tsx) добавлены мягкие руки-сквирклы (`RoundedBoxGeometry`), вариации роста людей (`heightScale`), поддержка 26 шляп (`hatPath`) и уникальных сидов массовки (`bgSeedBase`) для каждого ролика.
-  - В [`CustomCharacterRig.tsx`](src/components/CustomCharacterRig.tsx) добавлены архетипы `scp_anomaly` и `cyborg` (в дополнение к `angel`, `demon`, `robot`, `shadow_entity`, `beast`, `superhero`), а Gemini может задавать собственный `customAnatomy` (крылья, нимб, рога, когти, несколько глаз, щупальца, плащ, кольцо ауры, ошейник сдерживания и пропорции).
-- **18 3D-локаций, модульные пропы и числа над головой**:
-  - В [`DynamicStoryShort.tsx`](src/scenes/DynamicStoryShort.tsx) и [`scripts/location-presets.mjs`](scripts/location-presets.mjs) подключены все **18 локаций**, включая 3 новые: `SCPContainmentLab`, `CyberNeonArena` и `ShadowForest`.
-  - Добавлены [`ModularSceneProps.tsx`](src/components/ModularSceneProps.tsx) (порталы, капсулы сдерживания, монолиты, лазерные сетки, алтари) и [`FloatingHeadNumber.tsx`](src/components/FloatingHeadNumber.tsx) (парящие 3D-числа/счётчики над головой персонажа, например оставшаяся ложь).
+| Flag | Default | Description |
+| :--- | :--- | :--- |
+| `voice` | `am_adam` | Local ONNX model (`models/kokoro-v1.0.onnx`) |
+| `--base-speed` | `1.02` | Base speech rate before pitch resampling |
+| `--pitch-factor` | `1.35` | Helium pitch shift (+5.2 semitones) while keeping clarity |
+
+```powershell
+python scripts/generate-kokoro-tts.py --script stories/smile-law.json --pitch-factor 1.35 --base-speed 1.02
+```
 
 ---
 
-## Структура проекта
+## Repository Structure
 
 ```text
 roblox-remotion/
-├── .agents/skills/roblox-short-factory/SKILL.md   # Локальный скилл-конвейер проекта
-├── .github/workflows/daily-reels.yml              # Авто-генерация, рендер и публикация Shorts/Reels
-├── AGENTS.md                                      # Инструкция для ИИ-агентов в корне проекта
+├── .github/workflows/
+│   ├── daily-reels.yml                  # Cloud story gen, parallel MP4 render & upload
+│   ├── generate-assets.yml              # Offloaded Kokoro TTS, typecheck & preview stills
+│   └── upload-youtube-artifact.yml      # YouTube upload workflow
+├── docs/
+│   ├── guides/                          # Locations catalog, authoring guide, render guide
+│   ├── audits/                          # Technical audits & fix plans
+│   └── stories/                         # Viral blueprints & hook bank
 ├── scripts/
-│   ├── generate-daily-story.mjs                   # ИИ-генератор сценариев, моделей, пропов и истории
-│   ├── location-presets.mjs                       # Пресеты камер и слотов для 18 3D-локаций
-│   └── generate-kokoro-tts.py                     # Генератор озвучки (am_adam helium), BGM, SFX и таймингов
-├── stories/
-│   ├── history.json                               # История выпусков для защиты от повторов
-│   └── smile-law.json                             # Пример сценария-чертежа для конструктора
+│   ├── generate-daily-story.mjs         # Automated story/storyboard generator
+│   ├── generate-kokoro-tts.py           # Local Kokoro TTS + BGM/SFX + word cues
+│   ├── location-presets.mjs             # Camera & actor slot presets
+│   ├── validate-location-rules.mjs      # Location geometry/bounds validator
+│   ├── upload-youtube.mjs               # YouTube Shorts uploader
+│   ├── upload-instagram.mjs             # Instagram Reels uploader
+│   ├── colab_gpu_bench.py               # Colab GPU benchmark helper
+│   └── colab_remote_render.py           # Colab remote render helper
+├── stories/                             # Story JSON scripts & anti-repeat history
 ├── public/
-│   ├── soundtrack.wav / kokoro-cues.json          # Сгенерированная дорожка и пословные субтитры
+│   ├── soundtrack.wav / kokoro-cues.json
 │   └── assets/
-│       ├── catalog-index.json                     # Полный машиночитаемый индекс всех ассетов
-│       ├── outfits/                               # 20 ригнутых R6-тел с UV-одеждой (без лиц и волос)
-│       ├── hairstyles/                            # 6 нормализованных +Z причёсок (.glb)
-│       ├── faces/emotions/                        # 111 чистых прозрачных PNG-эмоций
-│       ├── accessories/hats/                      # 30 отдельных шляп (.glb)
-│       ├── skyboxes/                              # 360° облачные скайбоксы: day / night / sunset
-│       └── characters/                            # 13 готовых R6/R15 моделей (.glb + .rbxm)
+│       ├── catalog-index.json           # Machine-readable asset catalog
+│       ├── outfits/                     # 20 UV-baked rigged R6 outfits
+│       ├── hairstyles/                  # Normalized +Z hairstyles (.glb)
+│       ├── faces/emotions/              # Transparent PNG facial expressions
+│       ├── accessories/hats/            # Separate hat meshes (.glb)
+│       ├── skyboxes/                    # 360° day / night / sunset cloud skyboxes
+│       └── characters/                  # Reference R6/R15 models (.glb + .rbxm)
 └── src/
-    ├── assets/catalog.ts                          # Типизированный TS-каталог + createCharacterFromSeed()
-    ├── animation/poses.ts                         # 8 процедурных поз (idle, walk, run, talk, wave, shocked, point, sit)
-    ├── materials/robloxMaterials.tsx              # Процедурные шумовые PBR-текстуры + bump (NoiseMaterial)
-    ├── components/
-    │   ├── RobloxSeedCharacter.tsx                # Сборка персонажа (тело + волосы + лицо + шляпа + руки-сквирклы)
-    │   ├── CustomCharacterRig.tsx                 # Процедурные риги (Angel, SCP, Demon, Robot, Cyborg, Beast)
-    │   ├── ModularSceneProps.tsx                  # Модульные 3D-пропы (порталы, капсулы, лазеры, монолиты)
-    │   ├── FloatingHeadNumber.tsx                 # Парящие 3D-числа/счётчики над головой персонажа
-    │   ├── RobloxSkybox.tsx                       # 360° скайбокс с облаками + освещение (day/night/sunset/alert)
-    │   ├── RuleProps.tsx                          # 3D-бейджи, сканер, таблички и сюжетные пропы
-    │   └── ShortsHUD.tsx                          # Чистые 9:16 пословные субтитры
-    ├── scene/RobloxTown.tsx                       # 3D-город (Мэрия, Больница, Полиция, Школа, дома, деревья, фонари)
-    ├── locations/                                 # 17+ кастомных 3D-локаций (вкл. SCPContainmentLab, CyberNeonArena, ShadowForest)
-    └── scenes/
-        ├── DynamicStoryShort.tsx                  # Динамическая сцена для GitHub Actions (18 локаций + ИИ-модели)
-        ├── SmileLawShort.tsx                      # Готовый 59-сек Short "The Smile Law"
-        └── RobloxShowcase.tsx                     # Демо-сцена с переключением дня/ночи и сидов
+    ├── Root.tsx                         # Registered Remotion compositions (24 scenes)
+    ├── assets/catalog.ts                # Typed asset catalog + createCharacterFromSeed()
+    ├── animation/poses.ts               # Procedural poses, walk paths & blendPose()
+    ├── camera/shotSystem.ts             # Smootherstep camera moves & interior bounds
+    ├── materials/robloxMaterials.tsx    # Procedural noise PBR textures & bump maps
+    ├── components/                      # 35+ modular characters, VFX, props & HUD
+    ├── scene/RobloxTown.tsx             # Full suburban 3D town exterior
+    ├── locations/                       # 39 reusable 3D interior & exterior locations
+    └── scenes/                          # 24 story Shorts, DynamicStoryShort & showcases
 ```
+
+---
+
+## Documentation
+
+- [Locations Catalog](docs/guides/locations-catalog.md) — Complete directory of 3D locations, mood variants, and camera bounds.
+- [New Location Authoring Guide](docs/guides/new-location-authoring.md) — Standards for building new rounded, skybox-lit locations.
+- [Cloud Render Guide](docs/guides/github-student-render-guide.md) — Remote/cloud rendering workflow notes.
+- [Asset Catalog README](public/assets/README.md) — Details on rigged outfits, hairstyles, faces, and hats.
+
+---
+
+## License
+
+Code in this repository is licensed under the [MIT License](LICENSE). Third-party assets exported from Roblox Studio remain subject to their respective creators' and platform terms.

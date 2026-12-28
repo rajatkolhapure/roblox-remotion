@@ -1,11 +1,35 @@
 {
   "name": "roblox-remotion",
   "version": "0.1.0",
+  "description": "Modular 9:16 3D Roblox Storytelling Shorts Factory powered by Remotion, Three.js, Kokoro TTS, and automated GitHub Actions rendering.",
+  "author": "Rajat Kolhapure",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rajatkolhapure/roblox-remotion.git"
+  },
+  "homepage": "https://github.com/rajatkolhapure/roblox-remotion#readme",
+  "bugs": {
+    "url": "https://github.com/rajatkolhapure/roblox-remotion/issues"
+  },
+  "keywords": [
+    "remotion",
+    "threejs",
+    "react-three-fiber",
+    "roblox",
+    "youtube-shorts",
+    "instagram-reels",
+    "kokoro-tts",
+    "3d-animation",
+    "github-actions",
+    "typescript"
+  ],
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "remotion studio",
     "typecheck": "tsc --noEmit",
+    "validate:locations": "node scripts/validate-location-rules.mjs",
     "tts": "python scripts/generate-kokoro-tts.py",
     "still": "remotion still SmileLawShort out/preview.png --frame=90 --gl=angle",
     "render": "remotion render SmileLawShort out/in-this-town-smile-law.mp4 --gl=angle"
