@@ -448,5 +448,44 @@
     "thumbnailBeatIndex": 14,
     "premiseSummary": "Kael hides a super sour yellow candy sandwich in her Tuesday lunch bag to catch the thief, flipping the blame off Zed onto her own sneaky friend Maverick.",
     "title": "My Sour Candy Sandwich Caught The Real Lunch Thief"
+  },
+  {
+    "timestamp": "2026-12-29T13:26:12.738Z",
+    "storyModel": "gemini-helium",
+    "genre": "action_heist",
+    "startLocation": "RobloxTown_GoldenHour",
+    "locationsUsed": [
+      "RobloxTown_GoldenHour",
+      "SchoolExterior_Day",
+      "SchoolHallway_Day",
+      "SchoolExterior_GoldenHour"
+    ],
+    "presetsUsed": [
+      "Hero_Blindfold_Academy",
+      "Casino_Boss_Rocco",
+      "Tech_Founder_Elena"
+    ],
+    "characterNames": [
+      "Ezra",
+      "Rocco",
+      "Elena"
+    ],
+    "propsUsed": [
+      "party_arch",
+      "megaphone"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "planted_clue_trap",
+    "hookPattern": "funny_mistake_reveal",
+    "openingClipPattern": "side_truck_right",
+    "openingSpeaker": "ally",
+    "openingSfx": "gavel",
+    "timeOfDay": "auto",
+    "cameraOpening": "centerMedium",
+    "thumbnailBeatIndex": 17,
+    "premiseSummary": "After Rocco accidentally lets Pip the class hamster escape on picture day and blames Ezra, Ezra lures Pip back with one tiny peanut and Pip drags out Rocco's dropped gold name pin.",
+    "title": "The Class Hamster Escaped So I Used One Tiny Peanut"
   }
 ]
