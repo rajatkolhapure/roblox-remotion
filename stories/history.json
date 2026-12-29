@@ -409,5 +409,44 @@
     "thumbnailBeatIndex": 15,
     "premiseSummary": "Clout-chasing Rosa tries to film a squeaky rubber spider prank on Owen, who calmly trades it for a lifelike plastic gecko and bluffs Rosa with a kitchen timer.",
     "title": "Rosa's Rubber Spider Prank Backfired With A Plastic Gecko"
+  },
+  {
+    "timestamp": "2026-12-29T06:23:08.913Z",
+    "storyModel": "gemini-helium",
+    "genre": "teen_outsmart",
+    "startLocation": "BakeryInterior_GoldenHour",
+    "locationsUsed": [
+      "BakeryInterior_GoldenHour",
+      "SchoolHallway_Day",
+      "SchoolClassroom_Day",
+      "SchoolExterior_Day"
+    ],
+    "presetsUsed": [
+      "Hero_Blindfold_Academy",
+      "Neon_Streamer_Zed",
+      "Charter_Pilot_Maverick"
+    ],
+    "characterNames": [
+      "Kael",
+      "Zed",
+      "Maverick"
+    ],
+    "propsUsed": [
+      "cafe_table",
+      "evidence_receipt"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "wrong_blame_flip",
+    "hookPattern": "direct_dialogue_cold_open",
+    "openingClipPattern": "establishing_drift_in",
+    "openingSpeaker": "rival",
+    "openingSfx": "soft_drop",
+    "timeOfDay": "auto",
+    "cameraOpening": "rightMedium",
+    "thumbnailBeatIndex": 14,
+    "premiseSummary": "Kael hides a super sour yellow candy sandwich in her Tuesday lunch bag to catch the thief, flipping the blame off Zed onto her own sneaky friend Maverick.",
+    "title": "My Sour Candy Sandwich Caught The Real Lunch Thief"
   }
 ]
