@@ -1,0 +1,52 @@
+{
+  "jobs": [
+    {
+      "file": "donut_knight_and_hero.wav",
+      "speakers": {
+        "Knight": "Fenrir",
+        "Hero": "Algenib"
+      },
+      "turns": [
+        {
+          "speaker": "Knight",
+          "text": "MY DONUT.",
+          "style": "booming, armored, deep, arrogant, loud furious shouting"
+        },
+        {
+          "speaker": "Knight",
+          "text": "STEP BACK!",
+          "style": "booming, armored, deep, roaring furious command"
+        },
+        {
+          "speaker": "Hero",
+          "text": "Excuse me.",
+          "style": "ultra-deep, gravelly, sleepy, calm, bored, flat and polite"
+        },
+        {
+          "speaker": "Hero",
+          "text": "Nice try.",
+          "style": "ultra-deep, gravelly, calm, bored, flat, effortlessly unbothered"
+        }
+      ]
+    },
+    {
+      "file": "donut_rivals.wav",
+      "speakers": {
+        "RivalA": "Puck",
+        "RivalB": "Orus"
+      },
+      "turns": [
+        {
+          "speaker": "RivalA",
+          "text": "MINE FIRST!",
+          "style": "loud, rowdy, greedy, arrogant shouting"
+        },
+        {
+          "speaker": "RivalB",
+          "text": "NO, MINE!",
+          "style": "loud, rowdy, greedy, competitive shouting"
+        }
+      ]
+    }
+  ]
+}

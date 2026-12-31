@@ -1,0 +1,169 @@
+name: Aura Reel (CPU Chunked Render)
+
+on:
+  workflow_dispatch:
+    inputs:
+      film:
+        description: Film JS file inside aura-demo/engine/
+        default: film_donut.js
+        type: string
+      sound:
+        description: Sound config JSON inside aura-demo/engine/
+        default: sound.donut.json
+        type: string
+      length:
+        description: Film length in seconds
+        default: '30.0'
+        type: string
+      chunks:
+        description: Number of parallel CPU chunks
+        default: '20'
+        type: string
+      scale:
+        description: Render scale (0.5 = 540x960 upscaled to 1080x1920)
+        default: '0.5'
+        type: string
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      chunks: ${{ steps.compute.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Compute time chunks
+        id: compute
+        env:
+          LEN: ${{ inputs.length }}
+          NCHUNKS: ${{ inputs.chunks }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const len = Number(process.env.LEN || 30);
+            const n = Math.max(1, Number(process.env.NCHUNKS || 20));
+            const step = len / n;
+            const list = [];
+            for (let i = 0; i < n; i++) {
+              const start = Number((i * step).toFixed(4));
+              const end = Number((i === n - 1 ? len : (i + 1) * step).toFixed(4));
+              list.push({ index: String(i).padStart(2, "0"), start, end });
+            }
+            console.log("Chunks:", JSON.stringify(list));
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, "chunks=" + JSON.stringify(list) + "\n");
+          '
+
+      - name: Cache baked 3D shapes
+        id: bake-cache
+        uses: actions/cache@v4
+        with:
+          path: aura-demo/engine/bake
+          key: aura-bake-${{ hashFiles('aura-demo/engine/parts*.mjs', 'aura-demo/engine/sdf.mjs', 'aura-demo/engine/bake.mjs') }}
+
+      - name: Bake shapes (only on cache miss)
+        if: steps.bake-cache.outputs.cache-hit != 'true'
+        run: |
+          cd aura-demo/engine
+          npm install --no-audit --no-fund
+          node bake.mjs
+
+  render-chunk:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJson(needs.prepare.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Restore baked 3D shapes
+        uses: actions/cache@v4
+        with:
+          path: aura-demo/engine/bake
+          key: aura-bake-${{ hashFiles('aura-demo/engine/parts*.mjs', 'aura-demo/engine/sdf.mjs', 'aura-demo/engine/bake.mjs') }}
+
+      - name: Install Chromium deps + engine packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            ffmpeg libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 libcups2 \
+            libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 \
+            libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libegl1 libgles2 \
+            libasound2t64 || sudo apt-get install -y -qq libasound2
+          cd aura-demo/engine
+          node setup.mjs
+
+      - name: Render chunk ${{ matrix.chunk.index }} (${{ matrix.chunk.start }}s–${{ matrix.chunk.end }}s)
+        env:
+          CPU: '1'
+          FAST: '1'
+          GPU: '1'
+          S: ${{ inputs.scale }}
+          Q: '0.5'
+          M: ./${{ inputs.film }}
+          LEN: ${{ inputs.length }}
+        run: |
+          cd aura-demo/engine
+          mkdir -p out
+          node render.mjs video out/chunk_${{ matrix.chunk.index }}.mp4 1 ${{ matrix.chunk.start }} ${{ matrix.chunk.end }}
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aura-chunk-${{ matrix.chunk.index }}
+          path: aura-demo/engine/out/chunk_${{ matrix.chunk.index }}.mp4
+          retention-days: 1
+
+  stitch:
+    needs: render-chunk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Download all rendered chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: aura-chunk-*
+          merge-multiple: true
+          path: chunks
+
+      - name: Concatenate, upscale to 1080x1920, and mix audio
+        run: |
+          ls -1 chunks/chunk_*.mp4 | sort | sed "s/^/file '/; s/$/'/" > list.txt
+          cat list.txt
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -c copy raw_small.mp4
+          ffmpeg -v error -y -i raw_small.mp4 -vf "scale=1080:1920:flags=lanczos" -c:v libx264 -preset fast -crf 18 -pix_fmt yuv420p raw_1080.mp4
+          cd aura-demo/engine
+          mkdir -p out
+          if [ -f "${{ inputs.sound }}" ]; then
+            node sound.mjs "${{ inputs.sound }}" out/aura_sound.wav
+            ffmpeg -v error -y -i ../../raw_1080.mp4 -i out/aura_sound.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest -movflags +faststart ../../aura_reel_cpu.mp4
+            ffmpeg -v error -y -i ../../raw_1080.mp4 -i out/aura_sound_no-song.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest -movflags +faststart ../../aura_reel_cpu_no-song.mp4
+          else
+            cp ../../raw_1080.mp4 ../../aura_reel_cpu.mp4
+          fi
+          ls -lh ../../aura_reel_cpu*.mp4
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aura-reel-cpu-${{ github.run_id }}
+          path: |
+            aura_reel_cpu.mp4
+            aura_reel_cpu_no-song.mp4
+          retention-days: 7

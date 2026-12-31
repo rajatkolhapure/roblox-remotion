@@ -1,0 +1,29 @@
+{
+  "jobs": [
+    {
+      "file": "king_and_nox.wav",
+      "speakers": {
+        "King": "Fenrir",
+        "Nox": "Algenib"
+      },
+      "turns": [
+        {
+          "speaker": "King",
+          "text": "MOVE OUT! MY TURN!",
+          "style": "booming, arrogant, loud, furious shouting"
+        },
+        {
+          "speaker": "Nox",
+          "text": "Back of the line... Sit down.",
+          "style": "ultra-deep, gravelly, sleepy, calm, effortlessly intimidating, slow and flat"
+        }
+      ]
+    },
+    {
+      "file": "girl_warning.wav",
+      "voice": "Leda",
+      "style": "young, soft, nervous, polite quiet warning",
+      "text": "Sir... please don't. He's not awake yet."
+    }
+  ]
+}

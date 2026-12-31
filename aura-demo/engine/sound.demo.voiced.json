@@ -1,0 +1,33 @@
+{
+ "length": 11.6,
+ "voices": [
+  {"file": "../voices/narrator_hook_v3.wav", "at": 0.05, "room": "none", "gain": 1.05},
+  {"file": "../voices/test_king_and_nox.wav", "from": 0.0, "to": 0.88, "at": 2.28, "room": "hall", "gain": 1.05},
+  {"file": "../voices/test_king_and_nox.wav", "from": 1.08, "to": 2.02, "at": 3.22, "room": "hall", "gain": 1.08},
+  {"file": "../voices/test_girl.wav", "from": 2.18, "to": 3.22, "at": 4.55, "room": "small", "gain": 1.0},
+  {"file": "../voices/test_king_and_nox.wav", "from": 4.70, "to": 6.10, "at": 6.80, "room": "small", "gain": 1.18}
+ ],
+ "fx": [
+  {"do":"wind","at":0,"len":6.6,"gain":0.10},
+  {"do":"birds","at":0,"len":2.0,"gain":0.06},
+  {"do":"riser","at":5.4,"len":1.28,"gain":0.35},
+  {"do":"cloth","at":6.35,"gain":0.14},
+  {"do":"hit","at":6.7,"gain":0.85},
+  {"do":"boom","at":6.7,"gain":0.95},
+  {"do":"ring","at":6.7,"gain":0.28,"echo":0.22},
+  {"do":"whoosh","at":6.72,"len":0.95,"gain":0.38},
+  {"do":"step","at":8.30,"gain":0.52},
+  {"do":"whoosh","at":8.31,"len":0.6,"gain":0.42},
+  {"do":"wind","at":8.0,"len":3.6,"gain":0.14},
+  {"do":"heart","at":9.15,"gain":0.55,"dry":true},
+  {"do":"heart","at":9.85,"gain":0.65,"dry":true},
+  {"do":"riser","at":9.70,"len":1.05,"gain":0.38,"dry":true},
+  {"do":"hit","at":10.77,"gain":0.85},
+  {"do":"boom","at":10.77,"gain":1.0},
+  {"do":"crash","at":10.77,"gain":0.45},
+  {"do":"rumble","at":10.77,"len":0.83,"gain":0.35},
+  {"do":"ring","at":10.77,"len":0.83,"gain":0.22}
+ ],
+ "slow": [[8.85,10.70]],
+ "music": {"hits":[6.7,10.77]}
+}

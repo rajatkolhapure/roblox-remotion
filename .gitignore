@@ -4,3 +4,7 @@ out/
 models/
 *.log
 .env.local
+aura-demo/engine/bake/
+aura-demo/engine/chrome/
+aura-demo/engine/out/
+aura-demo/*.mp4
