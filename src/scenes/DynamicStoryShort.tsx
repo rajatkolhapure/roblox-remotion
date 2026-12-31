@@ -314,10 +314,10 @@ const BG_SLOTS_BY_LOCATION: Record<
     {pos: [5.2, 0.18, -6.2], rotY: -0.3, pose: 'wave', face: 'happy'},
   ],
   SchoolExterior: [
-    {pos: [-6.5, 0.02, -1.5], rotY: 0.5, pose: 'talk', face: 'happy'},
-    {pos: [6.5, 0.02, -1.2], rotY: -0.5, pose: 'crossedArms', face: 'hmph'},
-    {pos: [-4.5, 0.02, -5.0], rotY: 0.2, pose: 'idle', face: 'neutral'},
-    {pos: [4.8, 0.02, -5.0], rotY: -0.2, pose: 'wave', face: 'closedSmile'},
+    {pos: [-7.2, 0.02, -0.5], rotY: 0.5, pose: 'talk', face: 'happy'},
+    {pos: [7.2, 0.02, -0.5], rotY: -0.5, pose: 'crossedArms', face: 'hmph'},
+    {pos: [-6.4, 0.02, -3.2], rotY: 0.25, pose: 'idle', face: 'neutral'},
+    {pos: [6.4, 0.02, -3.2], rotY: -0.25, pose: 'wave', face: 'closedSmile'},
   ],
   SchoolHallway: [
     {pos: [-2.8, 0, -10.5], rotY: 0.4, pose: 'talk', face: 'neutral'},
@@ -337,10 +337,10 @@ const BG_SLOTS_BY_LOCATION: Record<
     {pos: [4.2, 0, 1.8], rotY: -2.2, pose: 'shocked', face: 'ohMy'},
   ],
   MansionInterior: [
-    {pos: [-6.5, 0, -4.5], rotY: 0.6, pose: 'crossedArms', face: 'neutral'},
-    {pos: [6.5, 0, -4.5], rotY: -0.6, pose: 'idle', face: 'hmph'},
-    {pos: [-6.8, 0, 2.0], rotY: 1.1, pose: 'talk', face: 'happy'},
-    {pos: [6.8, 0, 2.0], rotY: -1.1, pose: 'wave', face: 'closedSmile'},
+    {pos: [-6.4, 0, -4.2], rotY: 0.55, pose: 'crossedArms', face: 'neutral'},
+    {pos: [6.4, 0, -4.2], rotY: -0.55, pose: 'idle', face: 'hmph'},
+    {pos: [-5.8, 0, -1.2], rotY: 0.65, pose: 'talk', face: 'happy'},
+    {pos: [5.8, 0, -1.2], rotY: -0.65, pose: 'wave', face: 'closedSmile'},
   ],
   VIPLounge: [
     {pos: [-6.5, 0, -3.5], rotY: 0.6, pose: 'wave', face: 'happy'},

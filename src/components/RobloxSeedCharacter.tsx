@@ -2122,7 +2122,12 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
       faceMount.add(lidGroup);
     }
     const isBlindfolded = Boolean(heroAccessory?.blindfold);
-    const effectiveGlowColor = isBlindfolded
+    // Avoid overlapping glowing 3D eyes on top of 2D human facial expression PNGs
+    // (causes visible "double eyes" when eye heights/tilts/closed lids differ).
+    // Only render 3D glowing eyes/visors on non-human archetypes (robot, demon, shadow_entity, beast, etc.).
+    const hasLoadedHumanFace =
+      archetype === 'human' && loadedFace.url === faceUrl && Boolean(loadedFace.tex);
+    const effectiveGlowColor = isBlindfolded || hasLoadedHumanFace
       ? undefined
       : (emissiveEyes ??
         (archetype === 'robot'
@@ -2138,7 +2143,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
                   : archetype === 'superhero'
                     ? '#38bdf8'
                     : undefined));
-    if (eyeColorPower && !isBlindfolded && archetype !== 'robot') {
+    if (eyeColorPower && !isBlindfolded && !hasLoadedHumanFace && archetype !== 'robot') {
       const irisOverlay = createGlowingEyeIrisGroup({
         color: eyeColorPower,
         intensity: 2.2,

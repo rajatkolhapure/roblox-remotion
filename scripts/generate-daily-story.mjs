@@ -1502,7 +1502,7 @@ STRICT RULES:
 1. Beat 1 ("hook_1") MUST be < 11 words, dropping straight into the moment. Use speaker "${openingSpeaker}", sfx "${openingSfx}", location "${startLocation}", and cameraPreset "${startCamera}". NEVER start with "In this town..." or "[Name] did X, not knowing Y...".
 2. ANTI-CLUNK NARRATIVE & SPEAKER IDENTITY:
    - NEVER open Beat 1 with an orphan pronoun ("she/he/they/it") without naming or showing who/what it refers to!
-   - Introduce every recurring character by name + visible trait on their first appearance (e.g. "Pierre in the red jacket", "Kael with the blue tie").
+   - Use characters' natural first names ONLY (e.g., "Kevin", "Sora", "Tessa"). NEVER describe characters by their clothes, tie, jacket, cardigan, or hair color in dialogue or narration (e.g. NEVER write "Kevin with the red tie" or "Sora in the beige cardigan" — viewers can already see them on screen!).
    - GENDER / NAME CONSISTENCY: Match each character's pronouns ("she/her" vs "he/him") strictly to their name/preset gender across EVERY beat. Never call a male rival "she" or vice versa!
 3. Main Character ("mc") MUST be confident, happy, clever, and expressive (smug, bigSmile, yeah, calmSmile, closedSmile, laugh). Give MC "bevelStyle": "crisp" (distinct silhouette from rounded side/background characters).
    - ALWAYS alternate speakers cleanly between "mc" and "rival" (or "ally") so viewers know who is talking, and include at least 3-4 "establishingWide" 2-shots so BOTH characters are clearly seen together!
@@ -1517,7 +1517,7 @@ STRICT RULES:
 5. CHARACTER DESIGN:
    - Define ${charIdsDesc}.
    - Every character MUST have "archetype" (${VALID_ARCHETYPES.join(', ')}), varied "outfit" (${VALID_OUTFITS.join(', ')}), "hair" (${VALID_HAIRS.join(', ')}), optional "hatPath" (${VALID_HATS.slice(0, 14).join(', ')}), and "heightScale" (0.92 to 1.08).
-   - Optional MC hero fields: "bevelStyle" ("crisp" for MC, "rounded" for side/background), "heroUniform" (${VALID_HERO_UNIFORMS.join(', ')}), "eyeColorPower" ("#RRGGBB" glowing iris color).
+   - Optional MC hero fields: "bevelStyle" ("crisp" for MC, "rounded" for side/background), "heroUniform" (${VALID_HERO_UNIFORMS.join(', ')}). Do NOT set "eyeColorPower" on normal human characters (it overlaps their facial expression eyes).
 6. LITERAL SHOW-WHAT-YOU-SAY (3D Props, Monsters & VFX — NO floating numbers/cards/badges):
    - Every central concrete noun in the title/premise (e.g., haystack, needle, worm, lava, fireball, lightning, crown, sword, piano, spoon, chalkboard, shop) MUST appear explicitly in "sceneProps", "monsters", or "vfx" on the beats that mention it!
    - Callable "sceneProps" (${VALID_MODULAR_PROPS.join(', ')}): include 2 to 5 grounded props at top level or per beat. Customize "color" (named colors or "#RRGGBB") and "size" ("tiny"|"small"|"normal"|"big"|"huge"|"giant" or numeric "scale" 0.4–2.5). For ANY unique item not in the list, use type "procedural_prop" with "idleAnim" ("none"|"spin"|"bob"|"pulse") and "parts": up to 16 rounded shapes [{ "shape": "box"|"cylinder"|"sphere"|"cone"|"torus"|"label", "pos": [x,y,z], "size": [sx,sy,sz], "color": "#RRGGBB", "text": "optional label text", "emissive": "optional #RRGGBB" }].
@@ -1770,7 +1770,9 @@ function sanitizeCharacterDef(raw, fallbackId, fallbackName, defaultShades = fal
     VALID_HERO_UNIFORMS,
     undefined,
   );
+  // Only keep glowing eyeColorPower on non-human archetypes so human face PNGs never get double eyes
   const eyeColorPower =
+    archetype !== 'human' &&
     typeof (raw?.eyeColorPower || presetConfig?.eyeColorPower) === 'string'
       ? sanitizeHex(raw?.eyeColorPower || presetConfig?.eyeColorPower, '') || undefined
       : undefined;

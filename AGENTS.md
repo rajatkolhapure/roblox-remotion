@@ -49,7 +49,7 @@ This repository is a modular **9:16 (`1080x1920 @ 30fps`, `30–60s`) 3D Roblox 
 3. **Multi-Part Calamity Monsters & StoryVFX** (`CalamityMonsters.tsx`, `StoryVFX.tsx`): Use beat-level `monsters` (`CinderWorm`, `CalamityTitan`) and `vfx` (`FireballVFX`, `LightningBoltVFX`, `RainStreaksVFX`, `AuraRibbonVFX`, `MagicSigilVFX`, `FloatingEmbersVFX`) driven deterministically by `useCurrentFrame()`.
 4. **Pacing & Post-Processing**: Support **90–120s** stories (`cinematic_90s`, `epic_120s`) with **1.8–2.6s** cuts, active-speaker/noun-matched framing, and `<CinematicPostProcessing focusTarget={activeCam.lookAt} enabled={!IS_FAST_RENDER} />` enabled for local and remote-agent renders.
 5. **Anti-Clunk Narrative & Speaker-Identity Checklist**:
-   - No orphan Beat 1 pronouns (`he/she/they/it`); introduce recurring characters by name + visible trait on first appearance.
+   - No orphan Beat 1 pronouns (`he/she/they/it`); use characters' natural first names only — NEVER describe outfits/clothes ("Kevin with the red tie") in narration or dialogue.
    - Strict gender/name pronoun consistency across all beats.
    - Literal object visibility for every central concrete noun in the title/premise.
    - Distinct character silhouettes (`bevelStyle="crisp"` MC vs rounded side/background cast).

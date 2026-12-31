@@ -276,7 +276,7 @@ Before running a final MP4 render, render key stills (explicitly including **~9s
 
 - **STORY, NARRATIVE CLARITY & CHARACTER CHECK**:
   - [ ] **Direct 0-second hook**: Beat 1 opens immediately in conflict/action or `< 12`-word hook for ages 13–18 (PG-13 `'naughty-lite'` Instagram-safe; NO slow `"In this town..."` setup)?
-  - [ ] **No orphan pronouns**: Beat 1 NEVER opens with an unanchored `"he/she/they/it"` — every recurring character is introduced by name + visible trait on first appearance?
+  - [ ] **No orphan pronouns & natural names**: Beat 1 NEVER opens with an unanchored `"he/she/they/it"`, and characters are called by their natural first names only (NEVER `"Kevin with the red tie"` or `"Sora in the beige cardigan"`).
   - [ ] **Consistent gender/names**: Pronouns (`he/him` vs `she/her`) match each character preset's name/gender across every beat?
   - [ ] **Literal object visibility**: Every central concrete noun in the title/premise (`haystack`, `needle`, `worm`, `lava`, `fireball`, `lightning`, `crown`, `sword`, `piano`, `spoon`, etc.) is explicitly visible in `sceneProps`/`monsters`/`vfx` on the beats that mention it?
   - [ ] **Distinct character silhouettes**: MC uses crisp micro-bevel (`bevelStyle="crisp"`, `Hero_*` preset, `heroUniform` / `eyeColorPower` / blindfold or scarf) so MC reads clearly apart from rounded side/background characters?
