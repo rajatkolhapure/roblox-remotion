@@ -525,5 +525,47 @@
     "thumbnailBeatIndex": 14,
     "premiseSummary": "Tessa finds a lost wallet with a creepy green-ink note in her locker, tracks down Kevin the hall monitor, and discovers her friend Sora secretly borrowed Kevin's pen to hide her brother's wallet.",
     "title": "I Followed A Green Ink Clue In My Locker"
+  },
+  {
+    "timestamp": "2026-12-31T19:38:09.467Z",
+    "storyModel": "gemini-3.6-flash",
+    "genre": "luxury_flex",
+    "startLocation": "RobloxTown_WeekendHangout",
+    "locationsUsed": [
+      "RobloxTown_WeekendHangout",
+      "RobloxTown_Day",
+      "RobloxTown_GoldenHour"
+    ],
+    "presetsUsed": [
+      "Hero_Blindfold_Academy",
+      "Airline_Captain_Ace",
+      "Band_Drummer_Luka",
+      "BMX_Rider_Toby"
+    ],
+    "characterNames": [
+      "Leo",
+      "Ace",
+      "Luka",
+      "Toby"
+    ],
+    "propsUsed": [
+      "prize_bike_stand",
+      "replay_screen_board",
+      "bicycle",
+      "trophy_cup"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "witness_reveal",
+    "hookPattern": "countdown_deadline",
+    "openingClipPattern": "high_wide_drop",
+    "openingSpeaker": "rival",
+    "openingSfx": "warn_beep",
+    "timeOfDay": "auto",
+    "cameraOpening": "rightMedium",
+    "thumbnailBeatIndex": 14,
+    "premiseSummary": "A pompous racer mocks Leo's cheap vintage bicycle, only for the camera replay to reveal Leo coasted to victory while casually holding a world record.",
+    "title": "Rich Bully Laughed At My Rusty Bike Until The Replay Screen Screen Hit"
   }
 ]
