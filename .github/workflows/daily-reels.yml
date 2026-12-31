@@ -28,6 +28,37 @@ on:
         type: string
         required: false
         default: '{}'
+      # Legacy optional inputs accepted for backwards compatibility with older n8n workflows
+      start_location:
+        description: 'Legacy (ignored) - auto-selected from story'
+        type: string
+        required: false
+        default: ''
+      story_tone:
+        description: 'Legacy (ignored) - defaults to auto'
+        type: string
+        required: false
+        default: 'auto'
+      duration_preset:
+        description: 'Legacy (ignored) - enforced to standard_60s'
+        type: string
+        required: false
+        default: 'standard_60s'
+      voice_style:
+        description: 'Legacy (ignored) - enforced to am_adam_helium'
+        type: string
+        required: false
+        default: 'am_adam_helium'
+      caption_style:
+        description: 'Legacy (ignored) - defaults to classic_pop'
+        type: string
+        required: false
+        default: 'classic_pop'
+      time_of_day:
+        description: 'Legacy (ignored) - defaults to auto'
+        type: string
+        required: false
+        default: 'auto'
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
