@@ -225,7 +225,13 @@ jobs:
             const fs = require("fs");
             const cues = JSON.parse(fs.readFileSync("src/data/dynamic-cues.json", "utf8"));
             const raw = Number(cues.durationInFrames);
-            const total = (Number.isFinite(raw) && raw > 0 ? raw : 540) + 15;
+            let holdEnd = 3;
+            try {
+              const src = fs.readFileSync("src/scenes/DynamicStoryShort.tsx", "utf8");
+              const m = src.match(/HOLD_END_FRAMES\s*=\s*(\d+)/);
+              if (m) holdEnd = Number(m[1]);
+            } catch {}
+            const total = (Number.isFinite(raw) && raw > 0 ? raw : 540) + holdEnd;
             const targetFramesPerChunk = 68;
             const numChunks = Math.min(36, Math.max(16, Math.ceil(total / targetFramesPerChunk)));
             const step = Math.ceil(total / numChunks);
