@@ -1,16 +1,16 @@
 # Master Locations Catalog
 
-> Unified reference for all **37** reusable 3D locations in `roblox-remotion`:
-> - **27 existing** locations (26 exported in `src/locations/index.ts` + `RobloxTown` in `src/scene/RobloxTown.tsx`)
+> This catalog covers **40** reusable 3D locations in `roblox-remotion`.
+> - **29 locations exported** from `src/locations/index.ts`, including `RobloxTown` from `src/scene/RobloxTown.tsx`
 > - **1 unexported interior** (`CursedAuctionHall.tsx` — on disk, pending registration)
-> - **10 new Wave 1/Wave 2 locations** (`4` landed on disk and awaiting registration, `6` pending in Wave 2)
+> - **10 expansion locations** (4 in Wave 1 and 6 in Wave 2), all on disk and awaiting registration
 >
-> **Mood Variants**: `src/locations/sceneVariants.ts` generates **180** `SCENE_VARIANTS` (`20` base realistic locations × `9` mood packs: `Morning`, `Day`, `GoldenHour`, `Sunset`, `EveningRush`, `Night`, `RainyStorm`, `CampusEvent`, `WeekendHangout`).
-> **Legacy Remap**: `resolveSceneVariant()` remaps `CyberNeonArena → VIPLounge`, `CelestialSanctuary → MansionInterior`, `CrystalAbyss → ShadowForest`, `SCPContainmentLab → SchoolBasement`, `SecretAuraFarm → ShadowForest`, `SinTowerStreet → RobloxTown`, `InvertedAbyssBasement → SecretSleepBunker`.
+> `src/locations/sceneVariants.ts` generates **207 mood variants** by combining **23** base locations (including `CyberNeonArena`) with **9** mood packs (`Morning`, `Day`, `GoldenHour`, `Sunset`, `EveningRush`, `Night`, `RainyStorm`, `CampusEvent`, `WeekendHangout`).
+> `resolveSceneVariant()` handles the following **legacy remaps** — `CelestialSanctuary → MansionInterior`, `CrystalAbyss → ShadowForest`, `SCPContainmentLab → SchoolBasement`, `SecretAuraFarm → ShadowForest`, `SinTowerStreet → RobloxTown`, `InvertedAbyssBasement → SecretSleepBunker`.
 
 ---
 
-## 1. Existing Realistic & Core Locations (20 in `sceneVariants.ts`)
+## 1. Existing Realistic & Core Locations (22)
 
 | Location ID | File | Type | Skybox / Lighting Mood | Key Props & Features | `ROOM_CAMERA_BOUNDS` | Best Viral Story Genres |
 |---|---|---|---|---|---|---|
@@ -34,6 +34,8 @@
 | `PrincipalsOffice` | `src/locations/PrincipalsOffice.tsx` | Interior | `<RobloxSkybox />` (windows) | Executive desk, bookshelves, trophies, rugs, framed art, wood paneling | `PrincipalsOffice` (`x: ±9.0, y: 0.9..7.4, z: -8.6..9.6`) | Framed student proves innocence, expulsion reversal, authority outsmarted |
 | `CourtroomInterior` | `src/locations/CourtroomInterior.tsx` | Interior | Interior bg (`#1f1712`) | Judge's bench, columns, jury/witness boxes, gallery benches, wood wainscoting | `CourtroomInterior` (`x: ±10.0, y: 0.9..9.0, z: -10.8..11.4`) | Mic-drop evidence reveal, wrongful accusation, dramatic verdict twist |
 | `RetroDiner` | `src/locations/RetroDiner.tsx` | Interior | `<RobloxSkybox />` (windows) | Checkered diner booths, chrome stools, long counter, retro lighting & signage | `RetroDiner` (`x: ±10.2, y: 0.9..7.4, z: -9.4..10.4`) | Late-night meetup, undercover billionaire diner owner, rude customer karma |
+| `ArcadeHall` | `src/locations/ArcadeHall.tsx` | Interior | `<RobloxSkybox />` with warm lighting | Arcade cabinets, wall signs, open center for a claw machine | `ArcadeHall` (`x: ±10.6, y: 0.9..8.2, z: -9.8..11.4`) | Claw machine challenge, arcade rivalry |
+| `GrandMuseumHall` | `src/locations/GrandMuseumHall.tsx` | Interior | `<RobloxSkybox />` with six museum moods | Arched windows, framed paintings, brass pendant lamps, central pedestal pad | `GrandMuseumHall` (`x: ±11.8, y: 0.9..10.0, z: -12.6..10.9`) | Missing exhibit, art forgery reveal |
 
 ---
 
@@ -52,7 +54,9 @@
 
 ---
 
-## 3. New Expansion Locations (10 — Wave 1 Landed, Wave 2 Pending)
+## 3. Expansion Locations (4 in Wave 1, 6 in Wave 2)
+
+All ten components are on disk. The bounds below come from the location files and still need registration in `shotSystem.ts` for interiors.
 
 | Location ID | File | Status | Type | Skybox / Lighting Mood | Key Props & Features | `ROOM_CAMERA_BOUNDS` | Best Viral Story Genres |
 |---|---|---|---|---|---|---|---|
@@ -60,20 +64,20 @@
 | `NeonArcade` | `src/locations/NeonArcade.tsx` | **On disk** (needs export/bounds wire-up) | Interior | Interior (`hypeMode` toggle) | Arcade cabinet rows, curved ceiling light fixtures (`y: 7.65`), neon signage | Comment block (`x: ±10.8, y: 0.8..7.3, z: ±10.8`) — add to `shotSystem.ts` | High-score record break, rigged claw machine expose, pro gamer incognito |
 | `GrandLibrary` | `src/locations/GrandLibrary.tsx` | **On disk** (needs export/bounds wire-up) | Interior | Interior (`mood`: `'warm' \| 'moonlight' \| 'dramatic'`) | Tall gothic arched window with light beams, tiered bookshelves, chandeliers | **Exported locally** as `GRAND_LIBRARY_CAMERA_BOUNDS` (`x: ±9.4, y: 0.8..10.6, z: -9.4..10.8`) — add to `shotSystem.ts` | Forbidden book twist, genius-student flex, secret archive door |
 | `PenthouseRooftop` | `src/locations/PenthouseRooftop.tsx` | **On disk** (needs export/bounds wire-up) | Exterior | `<RobloxSkybox />` (`sunset`/`night`/`day`) | Luxury rooftop terrace, mood lighting, skyline framing | Comment block `PENTHOUSE_ROOFTOP_BOUNDS` (`x: ±10.5`) | Billionaire flex, rooftop party betrayal, secret identity reveal |
-| `HospitalWard` | `src/locations/HospitalWard.tsx` | Pending (Wave 2) | Interior | Warm-cool hospital rim lighting | Tiled floor, curved privacy curtains, 2 rounded beds, IV drips, heart-rate monitors, visitor chairs, double doors | Pending Wave 2 | Emotional twist, faked-injury expose, billionaire secretly funds surgery |
-| `PoliceStation` | `src/locations/PoliceStation.tsx` | Pending (Wave 2) | Interior | Cool-vs-warm precinct contrast | Reception/booking desk, barred holding cell, interrogation table + pendant, corkboard evidence wall, lockers | Pending Wave 2 | Framed MC clears name, interrogation mind-game, detective twist |
-| `ShoppingMall` | `src/locations/ShoppingMall.tsx` | Pending (Wave 2) | Interior | Daylight skylight atrium + warm boutiques | Two-level atrium, glass balcony, escalators, 4 boutique storefronts, centerpiece fountain/planter, benches, kiosk | Pending Wave 2 | "Banned from store → owns the mall", gold-digger test, viral flex |
-| `PrisonCellBlock` | `src/locations/PrisonCellBlock.tsx` | Pending (Wave 2) | Interior | High barred clerestory shafts + caged lights | Two-tier barred cells, bunk beds, upper steel catwalk & stairs, bulkhead door, safety floor stripe | Pending Wave 2 | Wrongfully framed breakout, undercover warden, smart inmate outplays boss |
-| `SunsetBeachBoardwalk` | `src/locations/SunsetBeachBoardwalk.tsx` | Pending (Wave 2) | Exterior | `<RobloxSkybox />` golden-hour sunset | Sculpted sand, layered ocean + foam, wooden boardwalk pier, string lights, lifeguard tower, palm trees, umbrellas | N/A (Exterior) | Summer bet/karma, surfboard flex, sunset confession, vacation twist |
-| `MovieTheater` | `src/locations/MovieTheater.tsx` | Pending (Wave 2) | Interior | Cinema screen glow + Art-Deco sconces | Stepped tiered risers, crimson velvet seats, aisle step lights, giant screen, curtains, projection booth beam, popcorn | Pending Wave 2 | Ruined-premiere karma, secret director reveal, date-night twist |
+| `HospitalWard` | `src/locations/HospitalWard.tsx` | **On disk** (Wave 2) | Interior | Warm-cool hospital rim lighting | Tiled floor, curved privacy curtains, 2 rounded beds, IV drips, heart-rate monitors, visitor chairs, double doors | `HOSPITAL_WARD_CAMERA_BOUNDS` (`x: ±8.9, y: 0.8..7.0, z: -8.3..7.5`) | Emotional twist, faked-injury expose, billionaire secretly funds surgery |
+| `PoliceStation` | `src/locations/PoliceStation.tsx` | **On disk** (Wave 2) | Interior | Cool-vs-warm precinct contrast | Reception/booking desk, barred holding cell, interrogation table + pendant, corkboard evidence wall, lockers | `POLICE_STATION_CAMERA_BOUNDS` (`x: ±11.1, y: 0.8..8.3, z: ±10.1`) | Framed MC clears name, interrogation mind-game, detective twist |
+| `ShoppingMall` | `src/locations/ShoppingMall.tsx` | **On disk** (Wave 2) | Interior | Daylight skylight atrium + warm boutiques | Two-level atrium, glass balcony, escalators, 4 boutique storefronts, centerpiece fountain/planter, benches, kiosk | `SHOPPING_MALL_CAMERA_BOUNDS.atriumVoid` (`x: ±9.0, y: 0.9..11.2, z: -9.6..9.4`) and `groundFloorWide` (`x: ±12.0, y: 0.9..4.9, z: -10.2..14.4`) | "Banned from store → owns the mall", gold-digger test, viral flex |
+| `PrisonCellBlock` | `src/locations/PrisonCellBlock.tsx` | **On disk** (Wave 2) | Interior | High barred clerestory shafts + caged lights | Two-tier barred cells, bunk beds, upper steel catwalk & stairs, bulkhead door, safety floor stripe | `PRISON_CELL_BLOCK_CAMERA_BOUNDS` (`x: ±3.7, y: 0.9..8.1, z: -12.6..11.4`) | Wrongfully framed breakout, undercover warden, smart inmate outplays boss |
+| `SunsetBeachBoardwalk` | `src/locations/SunsetBeachBoardwalk.tsx` | **On disk** (Wave 2) | Exterior | `<RobloxSkybox />` golden-hour sunset | Sculpted sand, layered ocean + foam, wooden boardwalk pier, string lights, lifeguard tower, palm trees, umbrellas | `SUNSET_BEACH_BOARDWALK_CAMERA_BOUNDS` (`x: ±14.5, y: 0.7..16.0, z: -31.0..15.5`, exterior) | Summer bet/karma, surfboard flex, sunset confession, vacation twist |
+| `MovieTheater` | `src/locations/MovieTheater.tsx` | **On disk** (Wave 2) | Interior | Cinema screen glow + Art-Deco sconces | Stepped tiered risers, crimson velvet seats, aisle step lights, giant screen, curtains, projection booth beam, popcorn | `MOVIE_THEATER_CAMERA_BOUNDS` (`x: ±10.4, y: 1.0..9.2, z: -10.2..11.4`) | Ruined-premiere karma, secret director reveal, date-night twist |
 
 ---
 
 ## 4. Integration Checklist for Newly Landed Locations
 
-When promoting `CursedAuctionHall`, `SchoolGymnasium`, `NeonArcade`, `GrandLibrary`, `PenthouseRooftop`, and the 6 pending Wave 2 locations into active storyboard rotation:
+Follow these steps to register `CursedAuctionHall` and the ten expansion locations for storyboard rotation.
 
 1. Export each component and its `*Props` type from `src/locations/index.ts`.
-2. Add each interior key to `RoomCameraId` and `ROOM_CAMERA_BOUNDS` in `src/camera/shotSystem.ts` (use the exact inset coordinates documented above and in each file's header).
+2. Add each interior key to `RoomCameraId` and `ROOM_CAMERA_BOUNDS` in `src/camera/shotSystem.ts` (use the exact inset coordinates documented above and in the corresponding location file).
 3. Add realistic locations to `BaseLocationId` + `REALISTIC_BASE_LOCATIONS` in `src/locations/sceneVariants.ts` to auto-generate all 9 mood variants per location.
 4. Run `node scripts/validate-location-rules.mjs` and `npx.cmd tsc --noEmit`.
