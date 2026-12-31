@@ -901,6 +901,48 @@ export function composeWideCalamityShot(
 }
 
 /**
+ * Deterministic impact micro-shake + FOV punch-zoom for slams, reveals, and twist beats.
+ * Uses FOV compression for punch-zoom so the camera never clips into interior walls.
+ */
+export function applyCameraImpact(
+  shot: CameraShot,
+  localFrame: number,
+  options?: {
+    shakeStrength?: number;
+    punchFov?: number;
+    decayFrames?: number;
+    seed?: number;
+  },
+): CameraShot {
+  if (localFrame < 0) return shot;
+  const decayFrames = Math.max(1, options?.decayFrames ?? 12);
+  if (localFrame > decayFrames * 3.2) return shot;
+
+  const strength = options?.shakeStrength ?? 0;
+  const punchFov = options?.punchFov ?? 0;
+  const seed = options?.seed ?? 0;
+
+  const env = Math.exp(-localFrame / (decayFrames * 0.55));
+  // Fast 2-frame snap-in on punch-zoom, smooth release
+  const punchEnv =
+    punchFov > 0
+      ? Math.min(1, localFrame / 2.2) * Math.exp(-Math.max(0, localFrame - 2) / (decayFrames * 0.9))
+      : 0;
+
+  const sx =
+    strength > 0 ? Math.sin((localFrame + seed) * 2.15) * strength * env : 0;
+  const sy =
+    strength > 0 ? Math.cos((localFrame + seed) * 2.85 + 0.7) * strength * 0.78 * env : 0;
+  const nextFov = Math.max(26, shot.fov - punchFov * punchEnv);
+
+  return {
+    pos: [shot.pos[0] + sx, shot.pos[1] + sy, shot.pos[2]],
+    lookAt: [shot.lookAt[0] + sx * 0.35, shot.lookAt[1] + sy * 0.35, shot.lookAt[2]],
+    fov: nextFov,
+  };
+}
+
+/**
  * Drop-in Remotion ThreeCanvas camera controller that synchronously updates
  * position, lookAt, fov, and triggers `gl.render(scene, camera)` for frameloop="never".
  */
