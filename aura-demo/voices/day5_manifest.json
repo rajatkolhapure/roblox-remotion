@@ -1,0 +1,47 @@
+{
+  "jobs": [
+    {
+      "file": "day5_monster_and_hero.wav",
+      "speakers": {
+        "Monster": "Fenrir",
+        "Hero": "Algenib"
+      },
+      "turns": [
+        {
+          "speaker": "Monster",
+          "text": "BURN!",
+          "style": "colossal, booming, deep demonic roaring monster shout"
+        },
+        {
+          "speaker": "Hero",
+          "text": "Okay.",
+          "style": "ultra-deep, gravelly, sleepy, calm, bored, flat"
+        },
+        {
+          "speaker": "Hero",
+          "text": "Too loud.",
+          "style": "ultra-deep, gravelly, calm, deadpan, effortlessly unbothered"
+        }
+      ]
+    },
+    {
+      "file": "day5_crowd_and_girl.wav",
+      "speakers": {
+        "Rival": "Puck",
+        "Girl": "Leda"
+      },
+      "turns": [
+        {
+          "speaker": "Rival",
+          "text": "RUN!",
+          "style": "panicked, loud, frantic shouting"
+        },
+        {
+          "speaker": "Girl",
+          "text": "Wait... stop him!",
+          "style": "young, urgent, soft, nervous warning"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "length": 30.0,
+  "voices": [
+    { "file": "../voices/day5_narrator_hook.wav", "from": 0.00, "to": 1.94, "at": 0.05, "room": "none", "gain": 1.05 },
+    { "file": "../voices/day5_monster_and_hero.wav", "from": 0.00, "to": 1.60, "at": 4.10, "room": "giant", "gain": 1.15 },
+    { "file": "../voices/day5_crowd_and_girl.wav", "from": 0.00, "to": 0.72, "at": 7.80, "room": "hall", "gain": 1.08, "pan": -0.18 },
+    { "file": "../voices/day5_crowd_and_girl.wav", "from": 1.44, "to": 1.69, "at": 11.20, "room": "small", "gain": 1.02 },
+    { "file": "../voices/day5_crowd_and_girl.wav", "from": 1.89, "to": 2.50, "at": 11.52, "room": "small", "gain": 1.05 },
+    { "file": "../voices/day5_monster_and_hero.wav", "from": 2.34, "to": 3.04, "at": 14.80, "room": "small", "gain": 1.16 },
+    { "file": "../voices/day5_monster_and_hero.wav", "from": 3.66, "to": 4.22, "at": 27.15, "room": "small", "gain": 1.16 },
+    { "file": "../voices/day5_narrator_loop.wav", "from": 0.00, "to": 0.76, "at": 28.75, "room": "none", "gain": 1.05 }
+  ],
+  "fx": [
+    { "do": "wind", "at": 0, "len": 17.0, "gain": 0.11 },
+    { "do": "fire", "at": 3.2, "len": 16.4, "gain": 0.22 },
+    { "do": "riser", "at": 3.1, "len": 1.08, "gain": 0.34 },
+    { "do": "hit", "at": 4.2, "gain": 0.85 },
+    { "do": "boom", "at": 4.2, "gain": 0.92 },
+    { "do": "rumble", "at": 4.2, "len": 2.4, "gain": 0.30 },
+    { "do": "whoosh", "at": 7.6, "len": 1.2, "gain": 0.32 },
+    { "do": "wind", "at": 16.8, "len": 13.2, "gain": 0.15, "dry": true },
+    { "do": "heart", "at": 17.7, "gain": 0.55, "dry": true },
+    { "do": "heart", "at": 18.4, "gain": 0.62, "dry": true },
+    { "do": "heart", "at": 19.05, "gain": 0.70, "dry": true },
+    { "do": "riser", "at": 18.4, "len": 1.22, "gain": 0.38, "dry": true },
+    { "do": "ring", "at": 19.62, "len": 0.38, "gain": 0.52, "dry": true },
+    { "do": "hit", "at": 19.65, "gain": 0.92 },
+    { "do": "boom", "at": 19.65, "gain": 1.0 },
+    { "do": "whoosh", "at": 19.68, "len": 1.6, "gain": 0.45 },
+    { "do": "wind", "at": 19.8, "len": 10.2, "gain": 0.26 },
+    { "do": "rumble", "at": 19.65, "len": 4.2, "gain": 0.28 },
+    { "do": "sparkle", "at": 26.8, "len": 3.0, "gain": 0.16 },
+    { "do": "ring", "at": 27.0, "len": 2.9, "gain": 0.12 }
+  ],
+  "slow": [[17.2, 19.55]],
+  "music": { "hits": [4.2, 19.65] }
+}
