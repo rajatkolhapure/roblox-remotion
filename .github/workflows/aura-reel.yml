@@ -34,7 +34,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Compute time chunks
         id: compute
@@ -68,6 +68,7 @@ jobs:
         if: steps.bake-cache.outputs.cache-hit != 'true'
         run: |
           cd aura-demo/engine
+          mkdir -p bake
           npm install --no-audit --no-fund
           node bake.mjs
 
@@ -84,7 +85,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Restore baked 3D shapes
         uses: actions/cache@v4
@@ -131,7 +132,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Install ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
