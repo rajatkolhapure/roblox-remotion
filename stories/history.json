@@ -487,5 +487,43 @@
     "thumbnailBeatIndex": 17,
     "premiseSummary": "After Rocco accidentally lets Pip the class hamster escape on picture day and blames Ezra, Ezra lures Pip back with one tiny peanut and Pip drags out Rocco's dropped gold name pin.",
     "title": "The Class Hamster Escaped So I Used One Tiny Peanut"
+  },
+  {
+    "timestamp": "2026-12-31T12:44:09.200Z",
+    "storyModel": "gemini-helium",
+    "genre": "mystery_thriller",
+    "startLocation": "MansionInterior_Morning",
+    "locationsUsed": [
+      "MansionInterior_Morning",
+      "SchoolExterior_Sunset",
+      "SchoolBasement_Night"
+    ],
+    "presetsUsed": [
+      "Hero_GoldEye_Prodigy",
+      "Intern_Kevin",
+      "Debate_Captain_Chloe"
+    ],
+    "characterNames": [
+      "Tessa",
+      "Kevin",
+      "Sora"
+    ],
+    "propsUsed": [
+      "bulletin_board",
+      "potted_plant"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "borrowed_secret",
+    "hookPattern": "secret_rule_broken",
+    "openingClipPattern": "whip_focus_pull",
+    "openingSpeaker": "mc",
+    "openingSfx": "chime",
+    "timeOfDay": "auto",
+    "cameraOpening": "centerMedium",
+    "thumbnailBeatIndex": 14,
+    "premiseSummary": "Tessa finds a lost wallet with a creepy green-ink note in her locker, tracks down Kevin the hall monitor, and discovers her friend Sora secretly borrowed Kevin's pen to hide her brother's wallet.",
+    "title": "I Followed A Green Ink Clue In My Locker"
   }
 ]
