@@ -226,7 +226,8 @@ jobs:
             const cues = JSON.parse(fs.readFileSync("src/data/dynamic-cues.json", "utf8"));
             const raw = Number(cues.durationInFrames);
             const total = (Number.isFinite(raw) && raw > 0 ? raw : 540) + 15;
-            const numChunks = total > 2400 ? 30 : 16;
+            const targetFramesPerChunk = 68;
+            const numChunks = Math.min(36, Math.max(16, Math.ceil(total / targetFramesPerChunk)));
             const step = Math.ceil(total / numChunks);
             const chunks = [];
             for (let i = 0; i < numChunks; i++) {
@@ -255,7 +256,7 @@ jobs:
   render-chunk:
     needs: prepare
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 26
     strategy:
       fail-fast: false
       matrix:
@@ -279,6 +280,16 @@ jobs:
         with:
           name: render-bundle-${{ github.run_id }}
 
+      - name: Cache Remotion Chromium browser
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/remotion
+            node_modules/.remotion
+          key: remotion-browser-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          restore-keys: |
+            remotion-browser-${{ runner.os }}-
+
       - name: Install Chromium headless-shell dependencies
         run: |
           sudo apt-get update -qq
@@ -293,14 +304,17 @@ jobs:
           REMOTION_FAST_RENDER: '1'
         run: |
           mkdir -p out
-          npx remotion render build DynamicStoryShort "out/chunk-${{ matrix.chunk.index }}.mp4" \
-            --frames="${{ matrix.chunk.start }}-${{ matrix.chunk.end }}" \
-            --gl=swangle \
-            --chromium-flags='{"enable-unsafe-swiftshader":true}' \
-            --scale=0.5 \
-            --concurrency=2 \
-            --crf=22 \
-            --muted
+          run_render() {
+            timeout 18m npx remotion render build DynamicStoryShort "out/chunk-${{ matrix.chunk.index }}.mp4" \
+              --frames="${{ matrix.chunk.start }}-${{ matrix.chunk.end }}" \
+              --gl=swangle \
+              --chromium-flags='{"enable-unsafe-swiftshader":true}' \
+              --scale=0.5 \
+              --concurrency=2 \
+              --crf=22 \
+              --muted
+          }
+          run_render || (echo "Chunk ${{ matrix.chunk.index }} failed or timed out — retrying once..." && run_render)
 
       - name: Upload rendered chunk
         uses: actions/upload-artifact@v4
@@ -368,22 +382,50 @@ jobs:
           run-id: ${{ steps.parse-options.outputs.target_run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Concatenate chunks, upscale to 1080x1920, and mux audio
+      - name: Mix drop-synced music & master audio (-14 LUFS)
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq --no-install-recommends ffmpeg
           mkdir -p out
           TARGET_RUN_ID="${{ steps.parse-options.outputs.target_run_id }}"
+          VOICE_WAV="artifacts/render-bundle-${TARGET_RUN_ID}/public/audio/dynamic-story.wav"
+          CUES_JSON="artifacts/render-bundle-${TARGET_RUN_ID}/src/data/dynamic-cues.json"
+          if [ -f scripts/mix-reel-audio.mjs ] && node scripts/mix-reel-audio.mjs \
+            --voice "$VOICE_WAV" \
+            --cues "$CUES_JSON" \
+            --out out/mixed-audio.wav \
+            --out-nosong out/mixed-audio-nosong.wav; then
+            echo "AUDIO_INPUT=out/mixed-audio.wav" >> "$GITHUB_ENV"
+          else
+            echo "::warning::mix-reel-audio.mjs failed or missing; falling back to raw voice+SFX WAV."
+            echo "AUDIO_INPUT=$VOICE_WAV" >> "$GITHUB_ENV"
+          fi
+
+      - name: Concatenate chunks, upscale to 1080x1920, and mux audio
+        run: |
+          mkdir -p out
+          TARGET_RUN_ID="${{ steps.parse-options.outputs.target_run_id }}"
           ls -v artifacts/chunk-${TARGET_RUN_ID}-*/chunk-*.mp4 | sed "s|^|file '|;s|$|'|" > chunks.txt
           cat chunks.txt
           ffmpeg -y -threads 0 -f concat -safe 0 -i chunks.txt \
-            -i "artifacts/render-bundle-${TARGET_RUN_ID}/public/audio/dynamic-story.wav" \
+            -i "${AUDIO_INPUT}" \
             -vf "scale=1080:1920:flags=bicubic" \
             -c:v libx264 -preset veryfast -crf 21 \
             -c:a aac -b:a 192k -shortest \
             out/dynamic-story.mp4
           test -s out/dynamic-story.mp4
           ls -lh out/dynamic-story.mp4
+
+      - name: Report slowest render chunks (telemetry)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ steps.parse-options.outputs.target_run_id }}
+        run: |
+          gh api "/repos/${{ github.repository }}/actions/runs/${RUN_ID}/jobs?per_page=100" \
+            --jq '.jobs[] | select(.name | startswith("render-chunk")) | select(.started_at != null and .completed_at != null) | "\((((.completed_at | fromdateiso8601) - (.started_at | fromdateiso8601)) / 60 * 10 | round) / 10)m  \(.name)  [\(.conclusion)]"' \
+            | sort -rn | head -n 5 || true
 
       - name: Upload rendered MP4 as workflow artifact
         uses: actions/upload-artifact@v4

@@ -57,7 +57,6 @@ import {
   RainStreaksVFX,
 } from '../components/StoryVFX';
 import {CinematicPostProcessing} from '../components/CinematicPostProcessing';
-import {FloatingHeadNumber} from '../components/FloatingHeadNumber';
 import {type ArmCounterSpec, type CounterFormat} from '../components/ArmCounter';
 import {ShortsHUD, type CaptionCue, type CaptionStyle} from '../components/ShortsHUD';
 import {IS_FAST_RENDER} from '../config/renderMode';
@@ -76,13 +75,14 @@ import {POSE_IDS, type PoseKeyframeSpec, type PoseName} from '../animation/poses
 import {
   CinematicCamera,
   ROOM_CAMERA_BOUNDS,
+  applyCameraImpact,
   clampCameraShot,
   interpolateShot,
   type CameraShot,
   type RoomCameraId,
 } from '../camera/shotSystem';
 
-const HOLD_END_FRAMES = 15;
+const HOLD_END_FRAMES = 3;
 const rawDuration = Number(cuesData?.durationInFrames);
 export const DYNAMIC_STORY_DURATION =
   (Number.isFinite(rawDuration) && rawDuration > 0 ? rawDuration : 540) +
@@ -577,6 +577,29 @@ export const DynamicStoryShort: React.FC = () => {
     ...cam,
     pos: [cam.pos[0] + driftX, cam.pos[1] + driftY, cam.pos[2]],
   };
+  // Deterministic punch-zoom + impact micro-shake on dramatic cuts, reveals & impact SFX
+  const localBeatFrame = Math.max(0, frame - startFrame);
+  const beatSfx = String(
+    (beat as {sfx?: string}).sfx ?? (timing as {sfx?: string} | undefined)?.sfx ?? '',
+  ).toLowerCase();
+  const beatScene = String((beat as {scene?: string}).scene ?? timing?.scene ?? '').toLowerCase();
+  const isHeavyImpact =
+    beatSfx === 'boom' ||
+    beatSfx === 'thud' ||
+    beatSfx === 'gavel' ||
+    beatSfx === 'alarm' ||
+    beatSfx === 'alarm_mayor' ||
+    beatSfx === 'siren_full' ||
+    beatSfx === 'cuffs';
+  const isTwistReveal = beatScene === 'twist' || beatScene === 'climax';
+  if (isHeavyImpact || isTwistReveal || safeBeatIdx === 0) {
+    cam = applyCameraImpact(cam, localBeatFrame, {
+      shakeStrength: isHeavyImpact ? 0.24 : isTwistReveal ? 0.14 : 0.08,
+      punchFov: isTwistReveal ? 5.2 : isHeavyImpact ? 3.8 : 2.6,
+      decayFrames: isHeavyImpact ? 11 : 13,
+      seed: safeBeatIdx * 7 + 1,
+    });
+  }
   const variant = SCENE_VARIANTS[beat.location] ?? resolveSceneVariant(beat.location);
   const location: BaseLocationId = variant.baseLocation;
   const boundsKey = INTERIOR_BOUNDS_KEYS[location];
@@ -600,10 +623,10 @@ export const DynamicStoryShort: React.FC = () => {
 
   const cssGrade =
     mood === 'sunset'
-      ? 'contrast(1.1) saturate(1.18) sepia(0.08)'
+      ? 'contrast(1.12) saturate(1.16) sepia(0.08) brightness(0.91)'
       : mood === 'night' || isAlert
-        ? 'contrast(1.12) saturate(1.14) brightness(0.97)'
-        : 'contrast(1.09) saturate(1.14)';
+        ? 'contrast(1.14) saturate(1.14) brightness(0.88)'
+        : 'contrast(1.12) saturate(1.14) brightness(0.89)';
 
   return (
     <AbsoluteFill style={{backgroundColor: '#000000'}}>
@@ -849,33 +872,34 @@ export const DynamicStoryShort: React.FC = () => {
                 armCounter={actor.armCounter}
                 rimLight={false}
               />
-              {(actor.headNumber !== undefined ||
-                (actor.headNumberStart !== undefined && actor.headNumberEnd !== undefined)) && (
-                <FloatingHeadNumber
-                  value={actor.headNumber}
-                  label={actor.headNumberLabel}
-                  color={actor.headNumberColor ?? '#facc15'}
-                  startValue={actor.headNumberStart}
-                  endValue={actor.headNumberEnd}
-                  startFrame={startFrame}
-                  endFrame={endFrame}
-                  format={actor.headNumberFormat ?? 'raw'}
-                  position={[
-                    safePos[0],
-                    safePos[1] + 3.45 * charHeightMult,
-                    safePos[2],
-                  ]}
-                  scale={0.92}
-                />
-              )}
             </React.Fragment>
           );
         })}
 
         {/* === CINEMATIC POST-PROCESSING (SSAO + Bloom + Bokeh DoF + Vignette) === */}
-        <CinematicPostProcessing focusTarget={cam.lookAt} enabled={!IS_FAST_RENDER} />
+        <CinematicPostProcessing
+          focusTarget={cam.lookAt}
+          enabled={!IS_FAST_RENDER}
+          bloomStrength={0.14}
+          bloomThreshold={0.98}
+          bloomRadius={0.28}
+        />
       </ThreeCanvas>
       </div>
+
+      {/* Lightweight 3-frame impact flash on twist / heavy boom cuts (0ms 3D render cost) */}
+      {(beatScene === 'twist' || beatSfx === 'boom' || beatSfx === 'alarm_mayor') &&
+        localBeatFrame < 3 && (
+          <div
+            style={{
+              position: 'absolute',
+              inset: 0,
+              pointerEvents: 'none',
+              backgroundColor: '#ffffff',
+              opacity: localBeatFrame === 0 ? 0.42 : localBeatFrame === 1 ? 0.2 : 0.08,
+            }}
+          />
+        )}
 
       {/* Clearly visible cinematic radial vignette (softer when EffectComposer vignette is active) */}
       <div

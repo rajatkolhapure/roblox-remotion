@@ -50,7 +50,8 @@ preview stills, and full MP4 rendering/upload to GitHub Actions.
        -f caption_style=classic_pop \
        -f skip_upload=false
      ```
-   - Note: `epic_120s` stories > 2,400 frames automatically scale to ~30 parallel chunks (~20–25 min).
+   - Note: `daily-reels.yml` dynamically sizes chunks (~68 frames/chunk, `16–36` chunks) with a hard `timeout-minutes: 26` per chunk, Remotion Chromium caching, `scripts/mix-reel-audio.mjs` drop-sync `-14 LUFS` audio mastering (copyright-safe procedural beat by default, or any MP3 placed in `public/music/`), and a slowest-chunk telemetry log.
+   - **3 Reels/Day Stagger Rule**: Space the 3 daily dispatches at least **40 minutes apart** so runs never compete for the same concurrent GitHub-hosted runner pool.
 7. **Monitor & Verify via `gh api` (Not `--log`)**
    - Prefer `gh run view <id> --repo rajatkolhapure/roblox-remotion --json status,conclusion,jobs` over long
      `gh run watch` streams (which can drop transiently).

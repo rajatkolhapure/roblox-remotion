@@ -1494,7 +1494,9 @@ EASY, CLEAR STORYTELLING (MOST IMPORTANT!):
 - Use plain words everyone knows: phone, bag, key, money, shoe, bike, door, receipt, cake, dog, camera, note, boss, friend, lie, watch, box, paper.
 - Plant one easy clue near the start, then use that exact clue at the end so the viewer goes "Ohhh, smart!"
 - Keep characters believable and fun: the rival just wants to win, show off, or hide a silly mistake. The main character stays calm, smart, and friendly.
-- End with one short, funny, or feel-good final line.
+- End with one short, funny, or feel-good final line that loops cleanly back into Beat 1's premise when the reel replays (seamless loop vibe — no slow sign-off or "thanks for watching").
+- MID-VIDEO RE-HOOK: around the middle of the story, drop ONE quick curiosity spike line (e.g., "Wait — nobody noticed what was behind the door.", "Then I checked the back pocket.") so viewers never swipe away mid-video.
+- NATURAL COMMENT TRIGGER & EASTER EGG: whenever it fits naturally, end with a cheeky, debatable twist (so viewers argue in comments over who was right) or slip ONE tiny fun background prop into a beat that observant viewers can spot and comment on. Never say "like and subscribe" or "comment below" robotically.
 
 STRICT RULES:
 1. Beat 1 ("hook_1") MUST be < 11 words, dropping straight into the moment. Use speaker "${openingSpeaker}", sfx "${openingSfx}", location "${startLocation}", and cameraPreset "${startCamera}". NEVER start with "In this town..." or "[Name] did X, not knowing Y...".
@@ -1526,6 +1528,10 @@ STRICT RULES:
 7. NO Unicode emojis anywhere. Clean English dialogue & narration only.
 8. DURATION & PACING (${durationConfig.label}): Generate ${durationConfig.minBeatsPrompt} to ${durationConfig.maxBeatsPrompt} beats totaling roughly ${durationConfig.minWordsPrompt} to ${durationConfig.maxWordsPrompt} words across all beats! Aim for crisp 1.8-2.6s cuts on cinematic_90s/epic_120s.
 9. Build a crisp 5-part arc across 2 to 4 different locations: Hook -> Escalation -> Twist -> Confrontation -> Payoff (${endingStyle} ending).
+   - TINY MOVE -> HUGE CONSEQUENCE: Have the MC stay calm and make ONE small move (one tap, one sentence, one text, one step) that triggers a massive reaction from the rival, crowd, or room.
+   - CALLBACK: Reuse one concrete prop or short phrase from Beat 1-2 in the twist/finale with a flipped meaning.
+   - PRE-DROP BREATH: Keep the beat right before the "twist" short and punchy (~2-3s) so the music riser and drop land cleanly.
+   - LOOP OPTION: When natural, make the final sentence flow smoothly back into Beat 1's opening hook/frame for higher rewatch rate.
 10. ${moodRule}
 11. Use ONLY these location IDs: ${availableLocations.join(', ')}.
 12. Use ONLY these camera presets per beat: "establishingWide", "centerMedium", "leftMedium", "rightMedium". (Whenever a character speaks, frame that character's slot!)
