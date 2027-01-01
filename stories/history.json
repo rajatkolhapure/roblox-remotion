@@ -604,5 +604,44 @@
     "thumbnailBeatIndex": 14,
     "premiseSummary": "When the class hamster escapes on picture day, Maya beats Hank's strict no-snacks rule with one tiny peanut from the hamster's own jar.",
     "title": "I Caught The Class Hamster With One Tiny Peanut"
+  },
+  {
+    "timestamp": "2027-01-01T13:38:09.437Z",
+    "storyModel": "gemini-3.8-flash",
+    "genre": "teen_outsmart",
+    "startLocation": "SchoolClassroom_WeekendHangout",
+    "locationsUsed": [
+      "SchoolClassroom_WeekendHangout",
+      "SchoolHallway_Day",
+      "SchoolClassroom_Day"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "ER_Doctor_Kenji",
+      "Astronomer_Dr_Sol"
+    ],
+    "characterNames": [
+      "Jules",
+      "Kenji",
+      "Sol"
+    ],
+    "propsUsed": [
+      "bulletin_board",
+      "prank_speaker_rig",
+      "boombox"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "fake_prank_backfire",
+    "hookPattern": "accused_in_public",
+    "openingClipPattern": "over_shoulder_angle",
+    "openingSpeaker": "mc",
+    "openingSfx": "thud",
+    "timeOfDay": "auto",
+    "cameraOpening": "leftMedium",
+    "thumbnailBeatIndex": 12,
+    "premiseSummary": "A sneaky classmate posts a cropped text screenshot to blame Jules for missing money, but Jules plays the unedited voice note on the room speaker.",
+    "title": "Fake Friend Cropped My Chat Until The Speaker Played"
   }
 ]
