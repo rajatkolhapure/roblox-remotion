@@ -643,5 +643,43 @@
     "thumbnailBeatIndex": 12,
     "premiseSummary": "A sneaky classmate posts a cropped text screenshot to blame Jules for missing money, but Jules plays the unedited voice note on the room speaker.",
     "title": "Fake Friend Cropped My Chat Until The Speaker Played"
+  },
+  {
+    "timestamp": "2027-01-01T19:31:39.970Z",
+    "storyModel": "gemini-helium",
+    "genre": "comedy_chaos",
+    "startLocation": "DanielBedroom_Night",
+    "locationsUsed": [
+      "DanielBedroom_Night",
+      "SchoolHallway_Morning",
+      "SchoolClassroom_Day",
+      "SchoolExterior_GoldenHour"
+    ],
+    "presetsUsed": [
+      "Hero_Blindfold_Academy",
+      "Construction_Foreman_Bob"
+    ],
+    "characterNames": [
+      "Jude",
+      "Bob"
+    ],
+    "propsUsed": [
+      "evidence_receipt",
+      "shop_stall",
+      "gift_box"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "receipt_paper_trail",
+    "hookPattern": "caught_holding_evidence",
+    "openingClipPattern": "diagonal_orbit_right",
+    "openingSpeaker": "rival",
+    "openingSfx": "gavel",
+    "timeOfDay": "auto",
+    "cameraOpening": "rightMedium",
+    "thumbnailBeatIndex": 11,
+    "premiseSummary": "Bob tries to scare Jude with a rubber spider, so Jude calmly asks for snacks instead and uncovers a long receipt revealing nine more spiders planned for a hallway prank.",
+    "title": "Bob's Rubber Spider Prank Backfired Over A Snack Receipt"
   }
 ]
