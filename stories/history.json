@@ -567,5 +567,42 @@
     "thumbnailBeatIndex": 14,
     "premiseSummary": "A pompous racer mocks Leo's cheap vintage bicycle, only for the camera replay to reveal Leo coasted to victory while casually holding a world record.",
     "title": "Rich Bully Laughed At My Rusty Bike Until The Replay Screen Screen Hit"
+  },
+  {
+    "timestamp": "2027-01-01T08:33:59.296Z",
+    "storyModel": "gemini-helium",
+    "genre": "action_heist",
+    "startLocation": "ArcadeHall_Morning",
+    "locationsUsed": [
+      "ArcadeHall_Morning",
+      "SchoolHallway_Morning",
+      "SchoolExterior_Morning"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "Night_Watch_Hank"
+    ],
+    "characterNames": [
+      "Maya",
+      "Hank"
+    ],
+    "propsUsed": [
+      "gate_camera_pole",
+      "velvet_rope_barrier",
+      "trophy_cup"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "rule_loophole",
+    "hookPattern": "stolen_prize_missing",
+    "openingClipPattern": "diagonal_orbit_left",
+    "openingSpeaker": "narrator",
+    "openingSfx": "boom",
+    "timeOfDay": "auto",
+    "cameraOpening": "leftMedium",
+    "thumbnailBeatIndex": 14,
+    "premiseSummary": "When the class hamster escapes on picture day, Maya beats Hank's strict no-snacks rule with one tiny peanut from the hamster's own jar.",
+    "title": "I Caught The Class Hamster With One Tiny Peanut"
   }
 ]
