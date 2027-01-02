@@ -60,7 +60,7 @@ import {
 import {CinematicPostProcessing} from '../components/CinematicPostProcessing';
 import {type ArmCounterSpec, type CounterFormat} from '../components/ArmCounter';
 import {ShortsHUD, type CaptionCue, type CaptionStyle} from '../components/ShortsHUD';
-import {IS_FAST_RENDER} from '../config/renderMode';
+import {FAST_CAST_SHADOWS, IS_FAST_RENDER} from '../config/renderMode';
 import {
   CHARACTER_PRESETS,
   FACE_EMOTIONS,
@@ -785,7 +785,7 @@ export const DynamicStoryShort: React.FC = () => {
         width={width}
         height={height}
         dpr={1}
-        shadows={false}
+        shadows={!IS_FAST_RENDER || FAST_CAST_SHADOWS ? 'percentage' : false}
         gl={{antialias: false, powerPreference: 'high-performance'}}
       >
         <CinematicCamera {...cam} />
