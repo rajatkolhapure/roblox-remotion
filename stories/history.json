@@ -681,5 +681,43 @@
     "thumbnailBeatIndex": 11,
     "premiseSummary": "Bob tries to scare Jude with a rubber spider, so Jude calmly asks for snacks instead and uncovers a long receipt revealing nine more spiders planned for a hallway prank.",
     "title": "Bob's Rubber Spider Prank Backfired Over A Snack Receipt"
+  },
+  {
+    "timestamp": "2027-01-02T08:52:09.717Z",
+    "storyModel": "gemini-helium",
+    "genre": "weird_status_rules",
+    "startLocation": "VIPLounge_WeekendHangout",
+    "locationsUsed": [
+      "VIPLounge_WeekendHangout",
+      "VIPLounge_Day",
+      "SchoolExterior_GoldenHour"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "Bailiff_Grant",
+      "VIP_Heir_Julian"
+    ],
+    "characterNames": [
+      "Arlo",
+      "Grant",
+      "Julian"
+    ],
+    "propsUsed": [
+      "titan_pantry_vault",
+      "gold_key"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "timer_bluff",
+    "hookPattern": "calm_comeback_tease",
+    "openingClipPattern": "establishing_drift_in",
+    "openingSpeaker": "narrator",
+    "openingSfx": "warn_beep",
+    "timeOfDay": "auto",
+    "cameraOpening": "establishingWide",
+    "thumbnailBeatIndex": 16,
+    "premiseSummary": "In a cafeteria where bragging forces a bank account swap with the janitor, Arlo uses a fast fake countdown to trick rich kid Grant into bragging right when the real swap clock rings.",
+    "title": "He Bragged On The Cafeteria Mic And Swapped Accounts With The Janitor"
   }
 ]
