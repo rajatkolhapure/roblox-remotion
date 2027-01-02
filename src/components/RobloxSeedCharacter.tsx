@@ -47,6 +47,14 @@ import {
   createHeroScarfGroup,
   createHeroWristCuffGroup,
 } from './HeroCharacterAccessories';
+import {
+  getFaceBaseParams,
+  getProceduralFaceTexture,
+  interpolateFaceParams,
+  smootherstep,
+  type FaceRuntimeParams,
+  type FaceStyle,
+} from './ProceduralFace';
 
 export type {HeroEmblemType, HeroUniformId};
 
@@ -291,7 +299,7 @@ let cachedContactShadowTex: THREE.CanvasTexture | null = null;
 function getContactShadowTexture(): THREE.CanvasTexture | null {
   if (cachedContactShadowTex) return cachedContactShadowTex;
   if (typeof document === 'undefined') return null;
-  const size = 64;
+  const size = 128;
   const canvas = document.createElement('canvas');
   canvas.width = size;
   canvas.height = size;
@@ -300,14 +308,16 @@ function getContactShadowTexture(): THREE.CanvasTexture | null {
   const grad = ctx.createRadialGradient(
     size * 0.5,
     size * 0.5,
-    size * 0.08,
+    size * 0.04,
     size * 0.5,
     size * 0.5,
     size * 0.5,
   );
-  grad.addColorStop(0, 'rgba(0, 0, 0, 0.52)');
-  grad.addColorStop(0.55, 'rgba(0, 0, 0, 0.24)');
-  grad.addColorStop(1, 'rgba(0, 0, 0, 0)');
+  grad.addColorStop(0.0, 'rgba(0, 0, 0, 0.48)');
+  grad.addColorStop(0.28, 'rgba(0, 0, 0, 0.31)');
+  grad.addColorStop(0.56, 'rgba(0, 0, 0, 0.13)');
+  grad.addColorStop(0.8, 'rgba(0, 0, 0, 0.035)');
+  grad.addColorStop(1.0, 'rgba(0, 0, 0, 0)');
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, size, size);
   const tex = new THREE.CanvasTexture(canvas);
@@ -323,24 +333,35 @@ let cachedClothBumpTex: THREE.CanvasTexture | null = null;
 function getClothBumpTexture(): THREE.CanvasTexture | null {
   if (cachedClothBumpTex) return cachedClothBumpTex;
   if (typeof document === 'undefined') return null;
-  const size = 64;
+  const size = 256;
   const canvas = document.createElement('canvas');
   canvas.width = size;
   canvas.height = size;
   const ctx = canvas.getContext('2d');
   if (!ctx) return null;
   const img = ctx.createImageData(size, size);
+  const twoPi = Math.PI * 2;
   for (let y = 0; y < size; y++) {
     for (let x = 0; x < size; x++) {
-      // Subtle woven-fabric twill + micro-grain pattern
-      const warp = Math.sin((x + (y % 2)) * Math.PI * 0.5) * 14;
-      const weft = Math.sin((y + (x % 2)) * Math.PI * 0.5) * 14;
-      const grain = (((x * 37 + y * 91) ^ (x * y)) & 15) - 8;
-      const v = Math.max(0, Math.min(255, Math.round(128 + warp + weft + grain)));
+      // Richer cached 256x256 woven twill + subtle jersey knit rib + micro-yarn grain
+      const u = x / size;
+      const v = y / size;
+      // Diagonal 2/2 twill weave structure (seamless periodic at 256px)
+      const twillPhase = ((x + y) % 8) / 8;
+      const twill = Math.sin(twillPhase * twoPi) * 16;
+      // Fine warp/weft thread undulations
+      const warp = Math.sin(u * twoPi * 32 + Math.sin(v * twoPi * 8) * 0.45) * 11;
+      const weft = Math.sin(v * twoPi * 32 + Math.cos(u * twoPi * 8) * 0.45) * 11;
+      // Subtle knit V-rib sheen
+      const rib = Math.cos((u * 64 + Math.abs((v * 32) % 1 - 0.5) * 2.0) * twoPi) * 6;
+      // Deterministic micro-fiber grain (seamless hash)
+      const h = Math.sin(x * 12.9898 + y * 78.233) * 43758.5453;
+      const grain = (h - Math.floor(h) - 0.5) * 14;
+      const lum = Math.max(0, Math.min(255, Math.round(128 + twill + warp + weft + rib + grain)));
       const idx = (y * size + x) * 4;
-      img.data[idx] = v;
-      img.data[idx + 1] = v;
-      img.data[idx + 2] = v;
+      img.data[idx] = lum;
+      img.data[idx + 1] = lum;
+      img.data[idx + 2] = lum;
       img.data[idx + 3] = 255;
     }
   }
@@ -348,10 +369,61 @@ function getClothBumpTexture(): THREE.CanvasTexture | null {
   const tex = new THREE.CanvasTexture(canvas);
   tex.wrapS = THREE.RepeatWrapping;
   tex.wrapT = THREE.RepeatWrapping;
-  tex.repeat.set(8, 8);
+  tex.repeat.set(6, 6);
   tex.needsUpdate = true;
   cachedClothBumpTex = tex;
   return tex;
+}
+
+interface CharacterRimUniforms {
+  uCharRimColor: {value: THREE.Color};
+  uCharRimStrength: {value: number};
+}
+
+function isFastRimEnabled(): boolean {
+  if (typeof process === 'undefined') return true;
+  return process.env?.REMOTION_FAST_RIM !== '0';
+}
+
+/**
+ * Attaches a lightweight 4-ALU Fresnel rim highlight to character cloth/skin
+ * MeshStandardMaterials via onBeforeCompile. Safe on CPU/swangle even when
+ * REMOTION_FAST_RENDER=1, controlled dynamically by scene.userData.__rimColor
+ * and scene.userData.__rimStrength (defaults to 0 when unset).
+ */
+function attachCharacterRimShader(
+  mat: THREE.MeshStandardMaterial,
+  sharedUniforms: CharacterRimUniforms,
+  kind: 'skin' | 'cloth',
+): void {
+  if (!isFastRimEnabled()) return;
+  const powExp = kind === 'skin' ? '2.45' : '2.85';
+  const baseMix = kind === 'skin' ? '0.42' : '0.32';
+  const cacheKey = `r6-char-rim-v1:${kind}`;
+  mat.customProgramCacheKey = () => cacheKey;
+  mat.onBeforeCompile = (shader) => {
+    shader.uniforms.uCharRimColor = sharedUniforms.uCharRimColor;
+    shader.uniforms.uCharRimStrength = sharedUniforms.uCharRimStrength;
+    shader.fragmentShader = shader.fragmentShader
+      .replace(
+        '#include <common>',
+        `#include <common>
+uniform vec3 uCharRimColor;
+uniform float uCharRimStrength;`,
+      )
+      .replace(
+        '#include <opaque_fragment>',
+        `if ( uCharRimStrength > 0.001 ) {
+  vec3 rimV = normalize( vViewPosition );
+  float rimDot = clamp( dot( normal, rimV ), 0.0, 1.0 );
+  float rimF = pow( 1.0 - rimDot, ${powExp} );
+  float rimUp = smoothstep( -0.45, 0.78, normal.y );
+  float rimWeight = rimF * ( 0.52 + 0.48 * rimUp );
+  outgoingLight += uCharRimColor * ( uCharRimStrength * rimWeight ) * ( ${baseMix} + ${String((1 - Number(baseMix)).toFixed(2))} * diffuseColor.rgb );
+}
+#include <opaque_fragment>`,
+      );
+  };
 }
 
 const gltfPromiseCache = new Map<string, Promise<GLTF>>();
@@ -535,6 +607,18 @@ export interface RobloxSeedCharacterProps {
   eyeColorPower?: string;
   /** Optional layered hero accessories (blindfold, scarf, wrist cuffs, chest emblem) */
   heroAccessory?: HeroAccessoryConfig;
+  /** Face rendering mode: 'procedural' (default for human) crisp parametric 2D canvas, or 'png' legacy fallback */
+  faceMode?: 'procedural' | 'png';
+  /** Drives deterministic multi-sine mouth cadence only when true (default false) */
+  isSpeaking?: boolean;
+  /** Speaking mouth opening intensity multiplier 0..1.5 (default 1.0) */
+  speakIntensity?: number;
+  /** Normalized horizontal gaze offset (-1..1) */
+  lookX?: number;
+  /** Normalized vertical gaze offset (-1..1) */
+  lookY?: number;
+  /** Parametric eye/brow/ink styling for procedural faces */
+  faceStyle?: FaceStyle;
 }
 
 interface EyeLayout {
@@ -617,19 +701,115 @@ function resolveSeamColor(
   return '#334155';
 }
 
-function resolveActiveFace(
+const EXPRESSION_TWEEN_FRAMES = 6;
+
+interface ExpressionTransitionState {
+  prevFace: FaceId | null;
+  activeFace: FaceId | null;
+  framesSinceChange: number;
+  blend: number;
+}
+
+function resolveExpressionTransition(
   baseFace: FaceId | null,
   expressions: FaceKeyframe[] | undefined,
   frame: number,
-): FaceId | null {
-  if (!expressions || expressions.length === 0) return baseFace;
+): ExpressionTransitionState {
+  if (!expressions || expressions.length === 0) {
+    return {prevFace: baseFace, activeFace: baseFace, framesSinceChange: Infinity, blend: 1};
+  }
+  let prev = baseFace;
   let active = baseFace;
+  let changeFrame = -Infinity;
   for (const kf of expressions) {
     if (frame >= kf.atFrame) {
-      active = kf.face;
+      if (kf.face !== active) {
+        prev = active;
+        active = kf.face;
+        changeFrame = kf.atFrame;
+      }
     }
   }
-  return active;
+  if (!Number.isFinite(changeFrame)) {
+    return {prevFace: baseFace, activeFace: active, framesSinceChange: Infinity, blend: 1};
+  }
+  const framesSinceChange = frame - changeFrame;
+  const blend =
+    framesSinceChange >= EXPRESSION_TWEEN_FRAMES
+      ? 1
+      : smootherstep(Math.max(0, framesSinceChange) / EXPRESSION_TWEEN_FRAMES);
+  return {prevFace: prev, activeFace: active, framesSinceChange, blend};
+}
+
+/** Deterministic 3–4 frame blink triggered on expression change so swaps feel animated. */
+function computeExpressionChangeBlink(
+  framesSinceChange: number,
+  prevFace: FaceId | null,
+  activeFace: FaceId | null,
+): number {
+  if (!activeFace || prevFace === activeFace || NON_BLINK_FACES.has(activeFace)) return 0;
+  if (framesSinceChange < 0 || framesSinceChange >= 4) return 0;
+  if (framesSinceChange === 0) return 0.65;
+  if (framesSinceChange === 1) return 1.0;
+  if (framesSinceChange === 2) return 0.88;
+  return 0.38;
+}
+
+/** Deterministic tk()-style multi-sine mouth cadence driven only when isSpeaking === true. */
+function computeTalkCadence(
+  frame: number,
+  fps: number,
+  phaseOffset: number,
+  intensity: number,
+): {talkOpen: number; talkRound: number} {
+  const t = frame / Math.max(1, fps);
+  const s = phaseOffset * 1.73;
+  const env =
+    0.52 +
+    0.26 * Math.sin(t * 11.3 + s) +
+    0.16 * Math.sin(t * 19.7 + s * 2.1) +
+    0.09 * Math.sin(t * 5.9 + s * 0.7);
+  const pause = 0.56 + 0.44 * Math.sin(t * 3.1 + s * 1.3);
+  const clampedInt = Math.max(0, Math.min(1.5, intensity));
+  const raw = Math.max(0, Math.min(1, (env - 0.14) * pause * 1.35));
+  const talkOpen = raw < 0.08 ? 0 : Math.min(1, raw * clampedInt);
+  const talkRound = Math.max(
+    0,
+    Math.min(1, 0.5 + 0.42 * Math.sin(t * 7.4 + s * 1.7) + 0.18 * Math.cos(t * 13.2 + s)),
+  );
+  return {talkOpen, talkRound};
+}
+
+/** Subtle micro head-acting offset derived from the active facial expression. */
+function computeFaceHeadOffset(face: FaceId | null): [number, number, number] {
+  switch (face) {
+    case 'angry':
+    case 'hmph':
+      return [0.062, 0, -0.02];
+    case 'shocked':
+    case 'woah':
+      return [-0.072, 0, 0.032];
+    case 'scared':
+    case 'ohMy':
+      return [-0.058, 0.022, -0.042];
+    case 'smug':
+    case 'yeah':
+      return [-0.022, 0.028, 0.062];
+    case 'crying':
+    case 'tired':
+      return [0.08, 0, -0.038];
+    case 'confused':
+      return [-0.015, 0.02, 0.08];
+    case 'disgusted':
+      return [-0.028, -0.032, 0.032];
+    case 'laugh':
+    case 'bigSmile':
+      return [-0.038, 0, 0.024];
+    case 'silly':
+      return [-0.018, 0, -0.07];
+    default:
+      return [0, 0, 0];
+  }
 }
 
 function computeFacePlaneSize(tex: THREE.Texture): [number, number] {
@@ -685,12 +865,24 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
   heroUniform,
   eyeColorPower,
   heroAccessory,
+  faceMode,
+  isSpeaking = false,
+  speakIntensity = 1.0,
+  lookX = 0,
+  lookY = 0,
+  faceStyle,
 }) => {
   const isCrispBevel = bevelStyle === 'crisp';
+  const effectiveFaceMode: 'procedural' | 'png' =
+    faceMode ?? (archetype === 'human' ? 'procedural' : 'png');
+  const resolvedFaceStyle: FaceStyle =
+    faceStyle ?? (heroUniform || isCrispBevel ? 'hero' : 'standard');
   const effectiveSurfaceLines = surfaceLines ?? (isCrispBevel ? false : !IS_FAST_RENDER);
   // Never route 'human' (or omitted default) to non-human CustomCharacterRig models
   const useCustomRig =
     archetype !== 'human' && (CUSTOM_RIG_ARCHETYPES.has(archetype) || Boolean(customAnatomy));
+  const useProceduralFace =
+    !useCustomRig && archetype !== 'robot' && effectiveFaceMode === 'procedural';
   const resolvedOutfitTrim = useMemo(
     () => normalizeOutfitTrim(outfitTrim, accentColor),
     [outfitTrim, accentColor],
@@ -703,14 +895,18 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
   const {fps} = useVideoConfig();
   const {gl, scene, camera} = useThree();
 
-  const activeFace = resolveActiveFace(face, expressions, frame);
+  const exprState = resolveExpressionTransition(face, expressions, frame);
+  const activeFace = exprState.activeFace;
   const cleanOutfit = OUTFITS[outfit]?.replace(/^(public\/|\/)/, '') ?? OUTFITS[outfit];
   const outfitUrl = staticFile(cleanOutfit);
   const cleanHair = hair && HAIRSTYLES[hair] ? HAIRSTYLES[hair].replace(/^(public\/|\/)/, '') : null;
   const hairUrl = cleanHair ? staticFile(cleanHair) : null;
   const cleanHat = hatPath ? hatPath.replace(/^(public\/|\/)/, '') : null;
   const hatUrl = cleanHat ? staticFile(cleanHat) : null;
-  const cleanFace = activeFace && FACE_EMOTIONS[activeFace] ? FACE_EMOTIONS[activeFace].replace(/^(public\/|\/)/, '') : null;
+  const cleanFace =
+    !useProceduralFace && activeFace && FACE_EMOTIONS[activeFace]
+      ? FACE_EMOTIONS[activeFace].replace(/^(public\/|\/)/, '')
+      : null;
   const faceUrl = cleanFace ? staticFile(cleanFace) : null;
 
   // Synchronous delayRender on mount so Remotion waits until GLBs + textures are drawn
@@ -760,6 +956,11 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
         if (cancelled) return;
 
         const body = bodyGltf.scene.clone(true);
+        const rimUniforms: CharacterRimUniforms = {
+          uCharRimColor: {value: new THREE.Color('#ffffff')},
+          uCharRimStrength: {value: 0},
+        };
+        body.userData.__rimUniforms = rimUniforms;
         const clothBump = getClothBumpTexture();
         const heroTexSet = heroUniform ? getHeroUniformTextures(heroUniform) : null;
         const makeClothMat = (map: THREE.Texture | null, color?: string) => {
@@ -772,8 +973,9 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
           });
           if (clothBump) {
             m.bumpMap = clothBump;
-            m.bumpScale = isCrispBevel ? 0.008 : 0.015;
+            m.bumpScale = isCrispBevel ? 0.01 : 0.02;
           }
+          attachCharacterRimShader(m, rimUniforms, 'cloth');
           m.needsUpdate = true;
           return m;
         };
@@ -848,9 +1050,10 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
                   mat.envMapIntensity = 0.38;
                   if (clothBump) {
                     mat.bumpMap = clothBump;
-                    mat.bumpScale = 0.015;
+                    mat.bumpScale = 0.02;
                   }
                 }
+                attachCharacterRimShader(mat, rimUniforms, obj.name === 'Head' ? 'skin' : 'cloth');
               } else if (archetype === 'superhero') {
                 if (obj.name === 'Head') {
                   mat.color = new THREE.Color(skinColor);
@@ -865,22 +1068,25 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
                   mat.envMapIntensity = 0.42;
                   if (clothBump) {
                     mat.bumpMap = clothBump;
-                    mat.bumpScale = 0.012;
+                    mat.bumpScale = 0.016;
                   }
                 }
+                attachCharacterRimShader(mat, rimUniforms, obj.name === 'Head' ? 'skin' : 'cloth');
               } else if (obj.name === 'Head') {
                 mat.color = new THREE.Color(skinColor);
                 mat.roughness = 0.54;
                 mat.metalness = 0.0;
                 mat.envMapIntensity = 0.32;
+                attachCharacterRimShader(mat, rimUniforms, 'skin');
               } else {
                 mat.roughness = 0.84;
                 mat.metalness = 0.0;
                 mat.envMapIntensity = 0.25;
                 if (clothBump) {
                   mat.bumpMap = clothBump;
-                  mat.bumpScale = 0.015;
+                  mat.bumpScale = 0.02;
                 }
+                attachCharacterRimShader(mat, rimUniforms, 'cloth');
               }
               mat.needsUpdate = true;
               obj.material = mat;
@@ -1803,6 +2009,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
           metalness: gloveColor ? 0.05 : 0.0,
           envMapIntensity: 0.32,
         });
+        attachCharacterRimShader(handCapMat, rimUniforms, gloveColor ? 'cloth' : 'skin');
         const resolvedShoeColor = shoeColor ?? (heroTexSet?.shoeColor ?? '#18181b');
         const shoeCapMat = new THREE.MeshStandardMaterial({
           color: resolvedShoeColor,
@@ -1973,9 +2180,9 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
     };
   }, [loaded]);
 
-  // Load face texture independently for instant, distortion-free facial acting
+  // Load PNG face texture only in legacy 'png' mode
   useEffect(() => {
-    if (useCustomRig) return;
+    if (useCustomRig || useProceduralFace) return;
     let cancelled = false;
     if (!faceUrl) {
       setLoadedFace({url: null, tex: null});
@@ -2002,9 +2209,9 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
     return () => {
       cancelled = true;
     };
-  }, [faceUrl]);
+  }, [faceUrl, useCustomRig, useProceduralFace]);
 
-  // Attach or update the aspect-correct face plane whenever body or face texture changes
+  // Attach face plane (procedural 2D canvas plane OR legacy PNG plane) + non-human emissive overlays
   useLayoutEffect(() => {
     if (!loaded || !loaded.faceMount) return;
     const faceMount = loaded.faceMount;
@@ -2077,8 +2284,31 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
         }
       });
     }
-    const eyeLayout = getEyeLayout(activeFace);
-    if (archetype !== 'robot' && loadedFace.url === faceUrl && loadedFace.tex) {
+    const eyeLayout = getEyeLayout(useProceduralFace ? face : activeFace);
+    const isBlindfolded = Boolean(heroAccessory?.blindfold);
+
+    if (useProceduralFace) {
+      // Single reusable plane mesh; its cached CanvasTexture is swapped per-frame in the animation effect.
+      // Never attach ProceduralEyelids boxes in procedural mode (top-down blinks are drawn eye-locally).
+      const faceGeo = new THREE.PlaneGeometry(0.84, 0.84);
+      const faceMat = new THREE.MeshStandardMaterial({
+        emissive: new THREE.Color('#ffffff'),
+        emissiveIntensity: eyeColorPower && !isBlindfolded ? 0.24 : 0.08,
+        transparent: true,
+        alphaTest: 0.02,
+        roughness: 0.42,
+        metalness: 0.0,
+        depthWrite: false,
+        polygonOffset: true,
+        polygonOffsetFactor: -1,
+      });
+      const faceMesh = new THREE.Mesh(faceGeo, faceMat);
+      faceMesh.name = 'AttachedFace';
+      faceMesh.receiveShadow = true;
+      faceMesh.position.set(0, 0, 0.015);
+      faceMesh.visible = Boolean(activeFace);
+      faceMount.add(faceMesh);
+    } else if (archetype !== 'robot' && loadedFace.url === faceUrl && loadedFace.tex) {
       const [w, h] = computeFacePlaneSize(loadedFace.tex);
       const faceGeo = new THREE.PlaneGeometry(w, h);
       const faceMat = new THREE.MeshStandardMaterial({
@@ -2100,7 +2330,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
       faceMesh.position.set(0, 0, 0.015);
       faceMount.add(faceMesh);
 
-      // Subtle skin-tinted procedural eyelid slats for natural periodic blinks
+      // Legacy PNG mode fallback: subtle skin-tinted eyelid slats for periodic blinks
       const lidGroup = new THREE.Group();
       lidGroup.name = 'ProceduralEyelids';
       lidGroup.visible = false;
@@ -2121,12 +2351,13 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
       }
       faceMount.add(lidGroup);
     }
-    const isBlindfolded = Boolean(heroAccessory?.blindfold);
-    // Avoid overlapping glowing 3D eyes on top of 2D human facial expression PNGs
-    // (causes visible "double eyes" when eye heights/tilts/closed lids differ).
-    // Only render 3D glowing eyes/visors on non-human archetypes (robot, demon, shadow_entity, beast, etc.).
+
+    // Avoid overlapping glowing 3D eyes on top of 2D human facial expressions (procedural or PNG)
     const hasLoadedHumanFace =
-      archetype === 'human' && loadedFace.url === faceUrl && Boolean(loadedFace.tex);
+      archetype === 'human' &&
+      (useProceduralFace
+        ? Boolean(face || (expressions && expressions.length > 0))
+        : loadedFace.url === faceUrl && Boolean(loadedFace.tex));
     const effectiveGlowColor = isBlindfolded || hasLoadedHumanFace
       ? undefined
       : (emissiveEyes ??
@@ -2191,7 +2422,18 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
       }
       faceMount.add(glowGroup);
     }
-  }, [loaded, loadedFace, faceUrl, activeFace, skinColor, emissiveEyes, eyeColorPower, heroAccessory?.blindfold, archetype]);
+  }, [
+    loaded,
+    loadedFace,
+    faceUrl,
+    useProceduralFace,
+    useProceduralFace ? face : activeFace,
+    skinColor,
+    emissiveEyes,
+    eyeColorPower,
+    heroAccessory?.blindfold,
+    archetype,
+  ]);
 
   // Attach or update live generic wristband counter screen on the character's forearm
   const armCounterText = armCounter ? resolveCounterText(armCounter, frame) : '';
@@ -2320,13 +2562,38 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
     };
   }, [loaded]);
 
-  // Apply deterministic pose synchronously (with smooth cascading transitions via evaluatePoseSequence)
+  // Apply deterministic pose, procedural face, blinking, mouth cadence, head micro-acting, and rim uniforms synchronously
   useLayoutEffect(() => {
     if (!joints) return;
     const p =
       poses && poses.length > 0
         ? evaluatePoseSequence(poses, frame, fps, phaseOffset, pose)
         : evaluatePose(pose, frame, fps, phaseOffset);
+
+    // Sync lightweight Fresnel rim uniforms from scene.userData (defaults to 0 if unset)
+    const rimUniforms = loaded?.body.userData.__rimUniforms as CharacterRimUniforms | undefined;
+    if (rimUniforms) {
+      const sceneRimColor = scene.userData.__rimColor;
+      const sceneRimStrength = scene.userData.__rimStrength;
+      if (sceneRimColor instanceof THREE.Color) {
+        rimUniforms.uCharRimColor.value.copy(sceneRimColor);
+      } else if (typeof sceneRimColor === 'string' || typeof sceneRimColor === 'number') {
+        rimUniforms.uCharRimColor.value.set(sceneRimColor);
+      }
+      rimUniforms.uCharRimStrength.value =
+        typeof sceneRimStrength === 'number' && Number.isFinite(sceneRimStrength)
+          ? Math.max(0, sceneRimStrength)
+          : 0;
+    }
+
+    // Smooth micro head-acting offset derived from expression (tweened over EXPRESSION_TWEEN_FRAMES)
+    const prevHeadAct = computeFaceHeadOffset(exprState.prevFace);
+    const currHeadAct = computeFaceHeadOffset(exprState.activeFace);
+    const headActT = exprState.blend;
+    const faceHeadX = prevHeadAct[0] + (currHeadAct[0] - prevHeadAct[0]) * headActT;
+    const faceHeadY = prevHeadAct[1] + (currHeadAct[1] - prevHeadAct[1]) * headActT;
+    const faceHeadZ = prevHeadAct[2] + (currHeadAct[2] - prevHeadAct[2]) * headActT;
+
     if (joints.torso) {
       joints.torso.position.set(
         p.torsoPosOffset[0],
@@ -2337,9 +2604,9 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
     }
     if (joints.neck) {
       joints.neck.rotation.set(
-        p.neckRot[0] + headRotOffset[0],
-        p.neckRot[1] + headRotOffset[1],
-        p.neckRot[2] + headRotOffset[2],
+        p.neckRot[0] + headRotOffset[0] + faceHeadX,
+        p.neckRot[1] + headRotOffset[1] + faceHeadY,
+        p.neckRot[2] + headRotOffset[2] + faceHeadZ,
       );
     }
     if (joints.lShoulder) {
@@ -2363,17 +2630,63 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
       );
     }
 
-    // Procedural eyelid blinks & synchronized emissive eye dimming
+    // Procedural 2D canvas face updates OR legacy PNG eyelid slats & non-human emissive dimming
     if (loaded?.faceMount && archetype !== 'robot') {
-      const blink = computeBlinkAmount(frame, fps, phaseOffset, activeFace);
-      const lids = loaded.faceMount.getObjectByName('ProceduralEyelids');
-      if (lids) {
-        lids.visible = blink > 0.02;
-        const sy = Math.max(0.05, blink);
-        for (const child of lids.children) {
-          child.scale.y = sy;
+      const periodicBlink = computeBlinkAmount(frame, fps, phaseOffset, activeFace);
+      const changeBlink = computeExpressionChangeBlink(
+        exprState.framesSinceChange,
+        exprState.prevFace,
+        exprState.activeFace,
+      );
+      const blink = Math.max(periodicBlink, changeBlink);
+
+      if (useProceduralFace) {
+        const faceMesh = loaded.faceMount.getObjectByName('AttachedFace');
+        if (faceMesh instanceof THREE.Mesh && faceMesh.material instanceof THREE.MeshStandardMaterial) {
+          if (!activeFace) {
+            faceMesh.visible = false;
+          } else {
+            const basePrev = getFaceBaseParams(exprState.prevFace);
+            const baseCurr = getFaceBaseParams(exprState.activeFace);
+            const blended = interpolateFaceParams(basePrev, baseCurr, exprState.blend);
+            const cadence = isSpeaking
+              ? computeTalkCadence(frame, fps, phaseOffset, speakIntensity)
+              : {talkOpen: 0, talkRound: 0};
+            const runtimeParams: FaceRuntimeParams = {
+              ...blended,
+              blink,
+              talkOpen: cadence.talkOpen,
+              talkRound: cadence.talkRound,
+              lookX,
+              lookY,
+            };
+            const nextTex = getProceduralFaceTexture(runtimeParams, {
+              style: resolvedFaceStyle,
+              irisColor: eyeColorPower && !heroAccessory?.blindfold ? eyeColorPower : undefined,
+              glowIris: Boolean(eyeColorPower && !heroAccessory?.blindfold),
+              hasBlindfold: Boolean(heroAccessory?.blindfold),
+            });
+            if (nextTex) {
+              faceMesh.visible = true;
+              if (faceMesh.material.map !== nextTex) {
+                faceMesh.material.map = nextTex;
+                faceMesh.material.emissiveMap = nextTex;
+                faceMesh.material.needsUpdate = true;
+              }
+            }
+          }
+        }
+      } else {
+        const lids = loaded.faceMount.getObjectByName('ProceduralEyelids');
+        if (lids) {
+          lids.visible = blink > 0.02;
+          const sy = Math.max(0.05, blink);
+          for (const child of lids.children) {
+            child.scale.y = sy;
+          }
         }
       }
+
       const glowEyes = loaded.faceMount.getObjectByName('AttachedEmissiveEyes');
       if (glowEyes) {
         glowEyes.visible = blink < 0.85;
@@ -2404,7 +2717,7 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
       gl.render(scene, camera);
     }
 
-    const faceReady = !faceUrl || loadedFace.url === faceUrl;
+    const faceReady = useProceduralFace || !faceUrl || loadedFace.url === faceUrl;
     if (loaded && loaded.key === bodyAssetKey && faceReady && pendingHandleRef.current !== null) {
       const h = pendingHandleRef.current;
       pendingHandleRef.current = null;
@@ -2416,7 +2729,19 @@ export const RobloxSeedCharacter: React.FC<RobloxSeedCharacterProps> = ({
     bodyAssetKey,
     loadedFace,
     faceUrl,
+    useProceduralFace,
+    resolvedFaceStyle,
     activeFace,
+    exprState.prevFace,
+    exprState.activeFace,
+    exprState.framesSinceChange,
+    exprState.blend,
+    isSpeaking,
+    speakIntensity,
+    lookX,
+    lookY,
+    eyeColorPower,
+    heroAccessory?.blindfold,
     archetype,
     pose,
     frame,
