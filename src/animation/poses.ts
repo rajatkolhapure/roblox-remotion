@@ -48,13 +48,23 @@ export interface PoseKeyframeSpec {
   blendFrames?: number;
   /** Optional easing curve for this transition */
   easing?: PoseEasing;
+  /** Optional travel distance metadata (world units) for distance-locked walk/run keyframes */
+  distance?: number;
+  /** Optional stride length metadata (world units per step) for distance-locked walk/run keyframes */
+  strideLength?: number;
+  /** Optional walk segment end frame used with `distance` to derive smootherstep arc length */
+  walkEndFrame?: number;
 }
 
 export interface EvaluatePoseOptions {
   /** Gesture amplitude multiplier for `talk` (default 1) */
   intensity?: number;
-  /** Leg height ratio vs standard R6 leg height (2.0) for `sit` torso offset (default 1) */
+  /** Leg height ratio vs standard R6 leg height (2.0) for `sit` torso offset and foot grounding (default 1) */
   legScale?: number;
+  /** Explicit stride phase in radians for distance-locked `walk`/`run` (overrides frame/fps time cycle) */
+  stridePhase?: number;
+  /** Normalized speed factor in [0, 1] scaling forward lean, counter-rotation, and sway on `walk`/`run` (default 1) */
+  speedFactor?: number;
 }
 
 export interface PoseSequenceOptions extends EvaluatePoseOptions {
@@ -79,6 +89,10 @@ export interface WalkPathOptions {
   startPose?: PoseName;
   /** Resting pose after walk-to-idle settling completes (default 'idle') */
   endPose?: PoseName;
+  /** World-space distance per half-cycle step (default 1.95 for walk, 2.75 for run) */
+  strideLength?: number;
+  /** Optional cumulative arc length override (world units) for curved/multi-segment paths */
+  distanceTraveled?: number;
 }
 
 export interface WalkPathResult {
@@ -91,9 +105,17 @@ export interface WalkPathResult {
   strideWeight: number;
   /** Smooth [0, 1] progress through the walk-to-idle settle window at the end of the path */
   settleProgress: number;
+  /** Cumulative horizontal arc length traveled so far (world units) */
+  distanceTraveled: number;
+  /** Total horizontal distance between `from` and `to` (world units) */
+  totalDistance: number;
+  /** Distance-locked stride phase in radians: `(distanceTraveled / strideLength) * Math.PI` */
+  stridePhase: number;
+  /** Effective stride length used to lock foot steps to distance traveled */
+  strideLength: number;
   /** Suggested discrete pose name for callers using `<RobloxSeedCharacter pose={...} />` */
   suggestedPose: PoseName;
-  /** Evaluate stride-damped rig pose with seamless walk-to-idle settling (zero snap) */
+  /** Evaluate stride-damped, distance-locked rig pose with foot grounding and seamless settle (zero snap) */
   evaluateRigPose: (frame: number, fps: number, phaseOffset?: number) => RigPoseState;
 }
 
@@ -106,6 +128,18 @@ export interface WalkPoseOptions {
   endPose?: PoseName;
   /** Normalized progress window [0.02..0.45] for ramp-in and walk-to-idle settling (default 0.16) */
   settleWindow?: number;
+  /** World-space distance per step (default 1.95 for walk, 2.75 for run) */
+  strideLength?: number;
+  /** Cumulative arc length traveled (world units); locks walk/run phase to distance instead of wall-clock time */
+  distanceTraveled?: number;
+  /** Optional total path distance (world units); computes `distanceTraveled = totalDistance * smootherstep(progress)` when `distanceTraveled` is omitted */
+  totalDistance?: number;
+  /** Optional explicit stride phase in radians (takes priority over `distanceTraveled` and frame/fps) */
+  stridePhase?: number;
+  /** Optional normalized speed factor in [0, 1] scaling forward lean, twist, and sway */
+  speedFactor?: number;
+  /** Optional leg height ratio vs standard R6 leg height (2.0) for foot grounding (default 1) */
+  legScale?: number;
 }
 
 export interface WalkToIdlePosesOptions {
@@ -118,6 +152,105 @@ export interface WalkToIdlePosesOptions {
   startBlendFrames?: number;
   /** Frames before `endFrame` to smoothly settle from walk into `endPose` (default 14) */
   settleFrames?: number;
+  /** Optional travel distance (world units) for plant-aligned settle timing & distance-locked phase metadata */
+  distance?: number;
+  /** Optional world-space distance per step (default 1.95 for walk, 2.75 for run) */
+  strideLength?: number;
+  /** Optional FPS used to align settle timing to a natural foot-plant crossing when `distance` is omitted (default 30) */
+  fps?: number;
+}
+
+/** Standard R6 geometry constants (local rig units before character scale) */
+export const R6_LEG_HEIGHT = 2.0;
+const R6_TORSO_REST_Y = 3.0;
+const R6_HIP_OFFSET_X = 0.5;
+const R6_HIP_OFFSET_Y = -1.0;
+const R6_FOOT_HALF_W = 0.5;
+/** Effective rounded shoe footprint along Z (+0.05 shoe forward offset, rounded bevel pulled slightly inside sharp edge) */
+const R6_FOOT_BACK = 0.52;
+const R6_FOOT_FRONT = 0.58;
+
+/** Default world-space travel distance per half-cycle step (phase advances by Math.PI per step) */
+export const DEFAULT_WALK_STRIDE_LENGTH = 1.95;
+export const DEFAULT_RUN_STRIDE_LENGTH = 2.75;
+
+const WALK_TIME_FREQ = 5.6;
+const RUN_TIME_FREQ = 10.2;
+
+function getDefaultStrideLength(movePose: 'walk' | 'run'): number {
+  return movePose === 'run' ? DEFAULT_RUN_STRIDE_LENGTH : DEFAULT_WALK_STRIDE_LENGTH;
+}
+
+function resolvePositiveStrideLength(
+  movePose: 'walk' | 'run',
+  strideLength?: number,
+): number {
+  if (strideLength !== undefined && Number.isFinite(strideLength) && strideLength > 0.05) {
+    return strideLength;
+  }
+  return getDefaultStrideLength(movePose);
+}
+
+/** Rotate vector `p` by Three.js intrinsic Euler `'XYZ'` (M = Rx * Ry * Rz, so Z -> Y -> X). */
+function rotateEulerXYZ(p: Vec3Tuple, r: Vec3Tuple): Vec3Tuple {
+  const [x, y, z] = p;
+  const cx = Math.cos(r[0]);
+  const sx = Math.sin(r[0]);
+  const cy = Math.cos(r[1]);
+  const sy = Math.sin(r[1]);
+  const cz = Math.cos(r[2]);
+  const sz = Math.sin(r[2]);
+
+  // Rz
+  const x1 = x * cz - y * sz;
+  const y1 = x * sz + y * cz;
+  const z1 = z;
+  // Ry
+  const x2 = x1 * cy + z1 * sy;
+  const y2 = y1;
+  const z2 = -x1 * sy + z1 * cy;
+  // Rx
+  const x3 = x2;
+  const y3 = y2 * cx - z2 * sx;
+  const z3 = y2 * sx + z2 * cx;
+  return [x3, y3, z3];
+}
+
+/**
+ * Compute world-Y coordinate (character root space, ground = 0, before `torsoPosOffset[1]`)
+ * of the lowest foot corner across both R6 legs including hip/torso rotations and rounded shoe depth.
+ * Negating this value (`-lo`) gives the exact `torsoPosOffset[1]` needed to keep the planted foot flush on y = 0.
+ */
+export function computeLowestFootY(
+  torsoRot: Vec3Tuple,
+  leftHipRot: Vec3Tuple,
+  rightHipRot: Vec3Tuple,
+  legScale = 1,
+): number {
+  const safeLegScale = Number.isFinite(legScale) && legScale > 0 ? legScale : 1;
+  const legH = R6_LEG_HEIGHT * safeLegScale;
+  const baseTorsoY = R6_TORSO_REST_Y + R6_LEG_HEIGHT * (safeLegScale - 1);
+  let lo = Infinity;
+
+  const legs: Array<[number, Vec3Tuple]> = [
+    [R6_HIP_OFFSET_X, leftHipRot],
+    [-R6_HIP_OFFSET_X, rightHipRot],
+  ];
+
+  for (let i = 0; i < legs.length; i++) {
+    const [hipX, hipRot] = legs[i];
+    for (let sx = -1; sx <= 1; sx += 2) {
+      const fx = sx * R6_FOOT_HALF_W;
+      for (const fz of [-R6_FOOT_BACK, R6_FOOT_FRONT]) {
+        const inHip = rotateEulerXYZ([fx, -legH, fz], hipRot);
+        const inTorso: Vec3Tuple = [inHip[0] + hipX, inHip[1] + R6_HIP_OFFSET_Y, inHip[2]];
+        const inWorld = rotateEulerXYZ(inTorso, torsoRot);
+        const worldY = baseTorsoY + inWorld[1];
+        if (worldY < lo) lo = worldY;
+      }
+    }
+  }
+  return Number.isFinite(lo) ? lo : 0;
 }
 
 function clamp01(v: number): number {
@@ -194,8 +327,9 @@ export function blendPose(
 }
 
 /**
- * Evaluate a walk/run pose at normalized path `progress` with smooth ease-in departure
- * and natural walk-to-idle settling so limbs decelerate to rest without mid-stride snaps.
+ * Evaluate a walk/run pose at normalized path `progress` with smooth ease-in departure,
+ * optional distance-locked stride phase (preventing foot sliding during smootherstep acceleration/deceleration),
+ * lowest-foot `-lo` Y grounding, and natural walk-to-idle settling without mid-stride snaps.
  */
 export function evaluateWalkPose(
   progress: number,
@@ -204,27 +338,77 @@ export function evaluateWalkPose(
   options?: WalkPoseOptions & {phaseOffset?: number},
 ): RigPoseState {
   const raw = clamp01(progress);
+  const eased = smootherstep(raw);
   const window = Math.max(0.02, Math.min(0.45, options?.settleWindow ?? 0.16));
-  const phaseOffset = options?.phaseOffset ?? 0;
+  const phaseOffset = Number.isFinite(options?.phaseOffset) ? (options?.phaseOffset ?? 0) : 0;
   const movePose = options?.movePose ?? 'walk';
   const startPose = options?.startPose ?? 'idle';
   const endPose = options?.endPose ?? 'idle';
+  const legScale =
+    options?.legScale !== undefined && Number.isFinite(options.legScale)
+      ? Math.max(0.4, Math.min(2.5, options.legScale))
+      : 1;
 
   const rampIn = raw < window ? smootherstep(raw / window) : 1;
   const settleOut = raw > 1 - window ? smootherstep((raw - (1 - window)) / window) : 0;
   const strideWeight = clamp01(rampIn * (1 - settleOut));
 
-  const moveState = evaluatePose(movePose, frame, fps, phaseOffset);
+  const strideLength = resolvePositiveStrideLength(movePose, options?.strideLength);
+  let stridePhase: number | undefined;
+  if (options?.stridePhase !== undefined && Number.isFinite(options.stridePhase)) {
+    stridePhase = options.stridePhase + phaseOffset;
+  } else if (
+    options?.distanceTraveled !== undefined &&
+    Number.isFinite(options.distanceTraveled)
+  ) {
+    stridePhase = (Math.max(0, options.distanceTraveled) / strideLength) * Math.PI + phaseOffset;
+  } else if (options?.totalDistance !== undefined && Number.isFinite(options.totalDistance)) {
+    const dist = Math.max(0, options.totalDistance) * eased;
+    stridePhase = (dist / strideLength) * Math.PI + phaseOffset;
+  }
+
+  const speedFactor =
+    options?.speedFactor !== undefined && Number.isFinite(options.speedFactor)
+      ? clamp01(options.speedFactor)
+      : strideWeight;
+
+  const moveState = evaluatePose(movePose, frame, fps, phaseOffset, {
+    legScale,
+    stridePhase,
+    speedFactor,
+  });
   const restPose = raw <= 0.5 ? startPose : endPose;
-  const restState = evaluatePose(restPose, frame, fps, phaseOffset);
+  const restState = evaluatePose(restPose, frame, fps, phaseOffset, {legScale});
+
+  if (strideWeight <= 0) {
+    return restState;
+  }
 
   // `strideWeight` is already quintic-eased, so linear blend avoids double-sharpening the curve
-  return blendPose(restState, moveState, strideWeight, {easing: 'linear'});
+  const blended = blendPose(restState, moveState, strideWeight, {easing: 'linear'});
+
+  // Re-ground the lowest foot corner on the nonlinearly blended pose (skip sit transitions)
+  if (restPose !== 'sit') {
+    const lo = computeLowestFootY(
+      blended.torsoRot,
+      blended.leftHipRot,
+      blended.rightHipRot,
+      legScale,
+    );
+    blended.torsoPosOffset = [
+      blended.torsoPosOffset[0],
+      -lo,
+      blended.torsoPosOffset[2],
+    ];
+  }
+
+  return blended;
 }
 
 /**
  * Generate a smooth `PoseKeyframeSpec[]` timeline (for `<RobloxSeedCharacter poses={...} />`)
- * that eases smoothly into walking/running and settles back to `endPose` before `endFrame`.
+ * that eases smoothly into walking/running and settles back to `endPose` at a plant-aligned frame
+ * before `endFrame` so characters finish balanced instead of stopping mid-stride.
  */
 export function createWalkToIdlePoses(options: WalkToIdlePosesOptions): PoseKeyframeSpec[] {
   const startFrame = Math.round(options.startFrame);
@@ -233,25 +417,95 @@ export function createWalkToIdlePoses(options: WalkToIdlePosesOptions): PoseKeyf
   const movePose = options.movePose ?? 'walk';
   const startPose = options.startPose ?? 'idle';
   const endPose = options.endPose ?? 'idle';
+  const safeFps =
+    options.fps !== undefined && Number.isFinite(options.fps) && options.fps > 0
+      ? options.fps
+      : 30;
+  const hasDistance =
+    options.distance !== undefined && Number.isFinite(options.distance) && options.distance > 0;
+  const strideLength = resolvePositiveStrideLength(movePose, options.strideLength);
 
   const startBlend = Math.min(
     Math.max(0, Math.round(options.startBlendFrames ?? 8)),
     Math.floor(duration * 0.35),
   );
-  const settleFrames = Math.min(
+  const rawSettleFrames = Math.min(
     Math.max(4, Math.round(options.settleFrames ?? 14)),
     Math.max(4, Math.floor(duration * 0.45)),
   );
-  const settleStart = Math.max(startFrame + 1, endFrame - settleFrames);
+  let settleFrames = Math.min(rawSettleFrames, Math.max(1, duration - 1));
+  let settleStart = Math.max(startFrame + 1, endFrame - settleFrames);
+
+  // Align settleStart to a balanced foot-plant passing phase (sin(phase) === 0, phase = n * PI)
+  const minSettleStart = Math.min(endFrame - 1, startFrame + Math.max(1, startBlend));
+  const maxSettleStart = Math.max(minSettleStart, endFrame - Math.min(4, duration - 1));
+  if (hasDistance && duration >= 8) {
+    const totalDist = options.distance as number;
+    const totalSteps = totalDist / strideLength;
+    const targetStep = Math.max(1, Math.round(totalSteps));
+    const targetDistRatio = clamp01(targetStep / Math.max(totalSteps, 0.001));
+    // Search normalized progress for the smootherstep value nearest the balanced plant step
+    let bestP = 1 - settleFrames / duration;
+    let bestErr = Infinity;
+    for (let i = 0; i <= 40; i++) {
+      const p = i / 40;
+      const err = Math.abs(smootherstep(p) - targetDistRatio);
+      if (err < bestErr) {
+        bestErr = err;
+        bestP = p;
+      }
+    }
+    const candidate = Math.round(startFrame + bestP * duration);
+    if (candidate >= minSettleStart && candidate <= maxSettleStart) {
+      settleStart = candidate;
+      settleFrames = Math.max(4, endFrame - settleStart);
+    }
+  } else if (duration >= 16) {
+    const freq = movePose === 'run' ? RUN_TIME_FREQ : WALK_TIME_FREQ;
+    const framesPerPlant = (Math.PI / freq) * safeFps;
+    if (framesPerPlant > 2) {
+      const idealSteps = (settleStart - startFrame) / framesPerPlant;
+      const aligned = Math.round(startFrame + Math.round(idealSteps) * framesPerPlant);
+      if (aligned >= minSettleStart && aligned <= maxSettleStart) {
+        settleStart = aligned;
+        settleFrames = Math.max(4, endFrame - settleStart);
+      }
+    }
+  }
+
+  const walkMeta: Partial<PoseKeyframeSpec> = hasDistance
+    ? {
+        distance: options.distance,
+        strideLength,
+        walkEndFrame: endFrame,
+      }
+    : {};
 
   const keyframes: PoseKeyframeSpec[] = [];
   if (startPose !== movePose && startBlend > 0 && startFrame + 1 < settleStart) {
-    keyframes.push({atFrame: startFrame, pose: startPose, blendFrames: 0});
-    keyframes.push({atFrame: startFrame + 1, pose: movePose, blendFrames: startBlend});
+    keyframes.push({atFrame: startFrame, pose: startPose, blendFrames: 0, easing: 'smootherstep'});
+    keyframes.push({
+      atFrame: startFrame + 1,
+      pose: movePose,
+      blendFrames: startBlend,
+      easing: 'smootherstep',
+      ...walkMeta,
+    });
   } else {
-    keyframes.push({atFrame: startFrame, pose: movePose, blendFrames: startBlend});
+    keyframes.push({
+      atFrame: startFrame,
+      pose: movePose,
+      blendFrames: startBlend,
+      easing: 'smootherstep',
+      ...walkMeta,
+    });
   }
-  keyframes.push({atFrame: settleStart, pose: endPose, blendFrames: settleFrames});
+  keyframes.push({
+    atFrame: settleStart,
+    pose: endPose,
+    blendFrames: settleFrames,
+    easing: 'smootherstep',
+  });
   return keyframes;
 }
 
@@ -268,8 +522,16 @@ export function evaluatePoseSequence(
   options?: PoseSequenceOptions,
 ): RigPoseState {
   const evalOpts: EvaluatePoseOptions | undefined =
-    options?.intensity !== undefined || options?.legScale !== undefined
-      ? {intensity: options.intensity, legScale: options.legScale}
+    options?.intensity !== undefined ||
+    options?.legScale !== undefined ||
+    options?.stridePhase !== undefined ||
+    options?.speedFactor !== undefined
+      ? {
+          intensity: options.intensity,
+          legScale: options.legScale,
+          stridePhase: options.stridePhase,
+          speedFactor: options.speedFactor,
+        }
       : undefined;
 
   if (!keyframes || keyframes.length === 0) {
@@ -282,7 +544,26 @@ export function evaluatePoseSequence(
   for (let i = 0; i < sorted.length; i++) {
     const kf = sorted[i];
     if (frame < kf.atFrame) break;
-    const target = evaluatePose(kf.pose, frame, fps, phaseOffset, evalOpts);
+    let targetOpts = evalOpts;
+    if (
+      (kf.pose === 'walk' || kf.pose === 'run') &&
+      kf.distance !== undefined &&
+      Number.isFinite(kf.distance) &&
+      kf.distance > 0 &&
+      kf.walkEndFrame !== undefined &&
+      kf.walkEndFrame > kf.atFrame
+    ) {
+      const p = clamp01((frame - kf.atFrame) / (kf.walkEndFrame - kf.atFrame));
+      const distTraveled = kf.distance * smootherstep(p);
+      const sLen = resolvePositiveStrideLength(kf.pose, kf.strideLength);
+      const speed = clamp01(16 * p * p * (1 - p) * (1 - p));
+      targetOpts = {
+        ...evalOpts,
+        stridePhase: (distTraveled / sLen) * Math.PI + phaseOffset,
+        speedFactor: Math.max(0.25, speed),
+      };
+    }
+    const target = evaluatePose(kf.pose, frame, fps, phaseOffset, targetOpts);
     const blendLen = kf.blendFrames ?? (i === 0 ? 0 : 12);
     const elapsed = frame - kf.atFrame;
     if (blendLen > 0 && elapsed < blendLen) {
@@ -298,7 +579,8 @@ export function evaluatePoseSequence(
 
 /**
  * Evaluate a natural quintic-eased locomotion path between two world positions.
- * Provides smooth acceleration, steady walking/running, and walk-to-idle settling without sliding or pose snaps.
+ * Derives stride phase from actual cumulative arc length traveled (`phase = (distTraveled / strideLength) * Math.PI`)
+ * so feet stay locked to the ground during smootherstep acceleration/deceleration with zero sliding.
  */
 export function evaluateWalkPath(
   from: Vec3Tuple,
@@ -334,6 +616,16 @@ export function evaluateWalkPath(
   const movePose = options?.movePose ?? 'walk';
   const startPose = options?.startPose ?? 'idle';
   const endPose = options?.endPose ?? 'idle';
+  const strideLength = resolvePositiveStrideLength(movePose, options?.strideLength);
+  const distanceTraveled =
+    options?.distanceTraveled !== undefined && Number.isFinite(options.distanceTraveled)
+      ? Math.max(0, options.distanceTraveled)
+      : distXZ * eased;
+  const stridePhase =
+    distXZ > 0.001 || options?.distanceTraveled !== undefined
+      ? (distanceTraveled / strideLength) * Math.PI
+      : 0;
+
   const suggestedPose: PoseName = isMoving
     ? movePose
     : raw <= thresh
@@ -351,6 +643,10 @@ export function evaluateWalkPath(
     speedFactor,
     strideWeight,
     settleProgress,
+    distanceTraveled,
+    totalDistance: distXZ,
+    stridePhase,
+    strideLength,
     suggestedPose,
     evaluateRigPose: (frame: number, fps: number, phaseOffset = 0) =>
       evaluateWalkPose(raw, frame, fps, {
@@ -358,6 +654,11 @@ export function evaluateWalkPath(
         startPose,
         endPose,
         settleWindow: window,
+        strideLength,
+        distanceTraveled,
+        totalDistance: distXZ,
+        stridePhase,
+        speedFactor,
         phaseOffset,
       }),
   };
@@ -388,36 +689,115 @@ export function evaluatePose(
       ? Math.max(0.4, Math.min(2.5, options.legScale))
       : 1;
   const t = safeFrame / safeFps + safePhase;
+  const speedFactor =
+    options?.speedFactor !== undefined && Number.isFinite(options.speedFactor)
+      ? clamp01(options.speedFactor)
+      : 1;
+  const explicitPhase =
+    options?.stridePhase !== undefined && Number.isFinite(options.stridePhase)
+      ? options.stridePhase
+      : undefined;
 
   switch (pose) {
     case 'walk': {
-      const w = t * 5.6;
+      // Distance-locked phase when provided; fallback to natural time cycle otherwise
+      const w = explicitPhase ?? t * WALK_TIME_FREQ;
       const swing = Math.sin(w);
-      // Smooth C-infinity double-frequency bounce (no V-cusp at foot plants)
-      const bounce = smoothBounce(w) * 0.055;
+      const cosW = Math.cos(w);
+      const pulse2 = Math.cos(w * 2 + 0.6);
+      const shoulderLift = Math.cos(w * 2 + 0.5);
+      // Speed-scaled forward lean + counter-rotating hip/torso/head yaw (inspired by chars.js)
+      const leanScale = 0.25 + 0.75 * speedFactor;
+      const torsoPitch = (0.048 + 0.024 * pulse2) * leanScale;
+      const torsoYaw = -swing * 0.125 * leanScale;
+      const torsoRoll = -cosW * 0.042 * leanScale;
+      const hipYawCounter = swing * 0.165 * leanScale;
+      const hipLeanComp = -torsoPitch * 0.35;
+      const torsoRot: Vec3Tuple = [torsoPitch, torsoYaw, torsoRoll];
+      const leftHipRot: Vec3Tuple = [
+        swing * 0.56 + hipLeanComp,
+        hipYawCounter,
+        0.02 + cosW * 0.02 * leanScale,
+      ];
+      const rightHipRot: Vec3Tuple = [
+        -swing * 0.56 + hipLeanComp,
+        hipYawCounter,
+        -0.02 + cosW * 0.02 * leanScale,
+      ];
+      // Exact lowest-foot Y grounding (-lo) so planted foot sits flush on y = 0
+      const lo = computeLowestFootY(torsoRot, leftHipRot, rightHipRot, legScale);
+      const leftArmSwing = Math.sin(w + 0.08);
+      const rightArmSwing = Math.sin(w - 0.06);
       return {
-        torsoPosOffset: [Math.sin(w) * 0.018, bounce, 0],
-        torsoRot: [0.055, swing * 0.06, swing * 0.02],
-        neckRot: [-0.03, -swing * 0.045, 0],
-        leftShoulderRot: [-swing * 0.54, swing * 0.08, 0.065],
-        rightShoulderRot: [swing * 0.54, swing * 0.08, -0.065],
-        leftHipRot: [swing * 0.6, 0, 0],
-        rightHipRot: [-swing * 0.6, 0, 0],
+        torsoPosOffset: [cosW * 0.055 * leanScale, -lo, 0],
+        torsoRot,
+        neckRot: [
+          (-0.028 + 0.02 * Math.cos(w * 2 + 1.2)) * leanScale,
+          swing * 0.105 * leanScale,
+          cosW * 0.028 * leanScale,
+        ],
+        // Asymmetric arm swing + subtle shoulder lift/flare keeping arms clear of torso
+        leftShoulderRot: [
+          -leftArmSwing * 0.56 * leanScale,
+          leftArmSwing * 0.075,
+          0.075 + 0.032 * shoulderLift + 0.026 * cosW * leanScale,
+        ],
+        rightShoulderRot: [
+          rightArmSwing * 0.51 * leanScale,
+          rightArmSwing * 0.065,
+          -0.07 - 0.03 * shoulderLift + 0.024 * cosW * leanScale,
+        ],
+        leftHipRot,
+        rightHipRot,
       };
     }
 
     case 'run': {
-      const w = t * 10.2;
+      const w = explicitPhase ?? t * RUN_TIME_FREQ;
       const swing = Math.sin(w);
-      const bounce = smoothBounce(w) * 0.13;
+      const cosW = Math.cos(w);
+      const pulse2 = Math.cos(w * 2 + 0.6);
+      const shoulderLift = Math.cos(w * 2 + 0.5);
+      const leanScale = 0.3 + 0.7 * speedFactor;
+      const torsoPitch = (0.175 + 0.042 * pulse2) * leanScale;
+      const torsoYaw = -swing * 0.175 * leanScale;
+      const torsoRoll = -cosW * 0.052 * leanScale;
+      const hipYawCounter = swing * 0.22 * leanScale;
+      const hipLeanComp = -torsoPitch * 0.35;
+      const torsoRot: Vec3Tuple = [torsoPitch, torsoYaw, torsoRoll];
+      const leftHipRot: Vec3Tuple = [
+        swing * 0.86 + hipLeanComp,
+        hipYawCounter,
+        0.025 + cosW * 0.025 * leanScale,
+      ];
+      const rightHipRot: Vec3Tuple = [
+        -swing * 0.86 + hipLeanComp,
+        hipYawCounter,
+        -0.025 + cosW * 0.025 * leanScale,
+      ];
+      const lo = computeLowestFootY(torsoRot, leftHipRot, rightHipRot, legScale);
+      const leftArmSwing = Math.sin(w + 0.09);
+      const rightArmSwing = Math.sin(w - 0.07);
       return {
-        torsoPosOffset: [Math.sin(w) * 0.025, bounce, 0],
-        torsoRot: [0.18, swing * 0.11, swing * 0.035],
-        neckRot: [-0.14, -swing * 0.065, 0],
-        leftShoulderRot: [-swing * 0.94 - 0.16, swing * 0.12, 0.095],
-        rightShoulderRot: [swing * 0.94 - 0.16, swing * 0.12, -0.095],
-        leftHipRot: [swing * 0.96, 0, 0],
-        rightHipRot: [-swing * 0.96, 0, 0],
+        torsoPosOffset: [cosW * 0.07 * leanScale, -lo, 0],
+        torsoRot,
+        neckRot: [
+          (-0.135 + 0.026 * Math.cos(w * 2 + 1.2)) * leanScale,
+          swing * 0.14 * leanScale,
+          cosW * 0.036 * leanScale,
+        ],
+        leftShoulderRot: [
+          (-leftArmSwing * 0.94 - 0.18) * leanScale,
+          leftArmSwing * 0.11,
+          0.1 + 0.045 * shoulderLift + 0.03 * cosW * leanScale,
+        ],
+        rightShoulderRot: [
+          (rightArmSwing * 0.88 - 0.14) * leanScale,
+          rightArmSwing * 0.1,
+          -0.095 - 0.042 * shoulderLift + 0.028 * cosW * leanScale,
+        ],
+        leftHipRot,
+        rightHipRot,
       };
     }
 
