@@ -719,5 +719,42 @@
     "thumbnailBeatIndex": 16,
     "premiseSummary": "In a cafeteria where bragging forces a bank account swap with the janitor, Arlo uses a fast fake countdown to trick rich kid Grant into bragging right when the real swap clock rings.",
     "title": "He Bragged On The Cafeteria Mic And Swapped Accounts With The Janitor"
+  },
+  {
+    "timestamp": "2027-01-02T10:34:13.668Z",
+    "storyModel": "gemini-4-hydrogen",
+    "genre": "weird_social_rules",
+    "startLocation": "RetroDiner_Night",
+    "locationsUsed": [
+      "RetroDiner_Night",
+      "SchoolHallway_Morning",
+      "SchoolHallway_CampusEvent"
+    ],
+    "presetsUsed": [
+      "Hero_GoldEye_Prodigy",
+      "Detective_Cole",
+      "Clinic_Nurse_Grace"
+    ],
+    "characterNames": [
+      "Nia",
+      "Cole",
+      "Grace"
+    ],
+    "propsUsed": [
+      "camera"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "hidden_camera_replay",
+    "hookPattern": "impossible_bet",
+    "openingClipPattern": "low_angle_push_in",
+    "openingSpeaker": "mc",
+    "openingSfx": "boom",
+    "timeOfDay": "auto",
+    "cameraOpening": "centerMedium",
+    "thumbnailBeatIndex": 13,
+    "premiseSummary": "In a school where reading someone's diary swaps your voices, Cole steals Nia's diary to frame her over the speaker, only for Nia's hidden locker camera replay to expose him.",
+    "title": "He Read My Diary, Swapped Voices, And Confessed On The Speaker"
   }
 ]
