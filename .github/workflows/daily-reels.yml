@@ -373,9 +373,19 @@ jobs:
               process.stdout.write("");
             }
           ')
+          GRADE_PRESET=$(node -e '
+            try {
+              const opts = JSON.parse(process.env.OPTIONS_JSON || "{}");
+              const p = opts && opts.grade_preset ? String(opts.grade_preset).trim() : "cinematic_clean";
+              process.stdout.write(/^[a-z0-9_]+$/i.test(p) ? p : "cinematic_clean");
+            } catch {
+              process.stdout.write("cinematic_clean");
+            }
+          ')
           TARGET_RUN_ID="${REUSE_RUN_ID:-${{ github.run_id }}}"
           echo "reuse_run_id=${REUSE_RUN_ID}" >> "$GITHUB_OUTPUT"
           echo "target_run_id=${TARGET_RUN_ID}" >> "$GITHUB_OUTPUT"
+          echo "grade_preset=${GRADE_PRESET}" >> "$GITHUB_OUTPUT"
 
       - name: Install Node dependencies
         if: github.event.inputs.skip_upload != 'true'
@@ -408,14 +418,18 @@ jobs:
           fi
 
       - name: Concatenate chunks, upscale to 1080x1920, and mux audio
+        env:
+          GRADE_PRESET: ${{ steps.parse-options.outputs.grade_preset || 'cinematic_clean' }}
         run: |
           mkdir -p out
           TARGET_RUN_ID="${{ steps.parse-options.outputs.target_run_id }}"
           ls -v artifacts/chunk-${TARGET_RUN_ID}-*/chunk-*.mp4 | sed "s|^|file '|;s|$|'|" > chunks.txt
           cat chunks.txt
+          GRADE_VF=$(node scripts/build-grade-filter.mjs --preset "${GRADE_PRESET}" || echo "scale=1080:1920:flags=bicubic")
+          echo "Applying pFin film grade (${GRADE_PRESET}): ${GRADE_VF}"
           ffmpeg -y -threads 0 -f concat -safe 0 -i chunks.txt \
             -i "${AUDIO_INPUT}" \
-            -vf "scale=1080:1920:flags=bicubic" \
+            -vf "${GRADE_VF}" \
             -c:v libx264 -preset veryfast -crf 21 \
             -c:a aac -b:a 192k -shortest \
             out/dynamic-story.mp4

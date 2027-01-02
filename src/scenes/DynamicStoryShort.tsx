@@ -1,4 +1,5 @@
-import React, {useMemo} from 'react';
+import React, {useLayoutEffect, useMemo} from 'react';
+import {useThree} from '@react-three/fiber';
 import {
   AbsoluteFill,
   Audio,
@@ -204,6 +205,7 @@ function sanitizeHair(hair: unknown): HairId {
 interface CharacterDef {
   id: string;
   name: string;
+  role?: string;
   presetId?: string;
   outfit?: OutfitId;
   hair?: HairId | null;
@@ -281,6 +283,10 @@ interface BeatSpec {
   id: string;
   location: string;
   mood?: SceneMood | 'alert';
+  shotType?: string;
+  cameraPreset?: string;
+  speaker?: string;
+  text?: string;
   camera: {
     start: CameraShot;
     end: CameraShot;
@@ -501,6 +507,118 @@ const INTERIOR_BOUNDS_KEYS: Partial<Record<BaseLocationId, RoomCameraId>> = {
   GrandMuseumHall: 'GrandMuseumHall',
 };
 
+const ShadowFrustumController: React.FC<{
+  lookAt: [number, number, number];
+  camPos: [number, number, number];
+  shotType?: string;
+}> = ({lookAt, camPos, shotType}) => {
+  const {scene} = useThree();
+  useLayoutEffect(() => {
+    const st = (shotType ?? '').toLowerCase();
+    let extent = 20;
+    if (
+      st.includes('closeup') ||
+      st.includes('close_up') ||
+      st === 'medium' ||
+      st === 'overshoulder' ||
+      st === 'reactionpunch'
+    ) {
+      extent = 14;
+    } else if (
+      st.includes('wide') ||
+      st.includes('establishing') ||
+      st === 'toweringreveal'
+    ) {
+      extent = 28;
+    } else if (st.includes('full')) {
+      extent = 20;
+    } else {
+      const dist = Math.hypot(
+        camPos[0] - lookAt[0],
+        camPos[1] - lookAt[1],
+        camPos[2] - lookAt[2],
+      );
+      extent = dist < 6.5 ? 14 : dist < 11.5 ? 20 : 28;
+    }
+    scene.userData.__shadowCenter = [lookAt[0], lookAt[1], lookAt[2]];
+    scene.userData.__shadowExtent = extent;
+  }, [scene, lookAt[0], lookAt[1], lookAt[2], camPos[0], camPos[1], camPos[2], shotType]);
+  return null;
+};
+
+function resolveActiveSpeakerId(
+  characters: CharacterDef[],
+  timingSpeaker: unknown,
+  beatSpeaker: unknown,
+): string | null {
+  if (characters.length === 0) return null;
+  const matchExact = (raw: unknown): string | null => {
+    if (typeof raw !== 'string') return null;
+    const s = raw.trim().toLowerCase();
+    if (!s || s === 'none' || s === 'sfx') return null;
+    const byId = characters.find((c) => c?.id?.toLowerCase() === s);
+    if (byId) return byId.id;
+    const byRole = characters.find((c) => c?.role?.toLowerCase() === s);
+    if (byRole) return byRole.id;
+    const byName = characters.find((c) => {
+      const n = (c?.name ?? '').toLowerCase();
+      return n !== '' && (n === s || n.split(/\s+/).includes(s));
+    });
+    if (byName) return byName.id;
+    return null;
+  };
+  const matchAlias = (raw: unknown): string | null => {
+    if (typeof raw !== 'string') return null;
+    const s = raw.trim().toLowerCase();
+    if (!s || s === 'none' || s === 'sfx') return null;
+    if (s === 'mc' || s === 'hero' || s === 'protagonist' || s === 'narrator') {
+      const hero = characters.find((c) => c?.presetId?.startsWith('Hero_'));
+      return hero?.id ?? characters[0]?.id ?? null;
+    }
+    if (s === 'rival' || s === 'bully' || s === 'antagonist' || s === 'villain') {
+      const rival = characters.find((c) => {
+        const p = `${c?.presetId ?? ''} ${c?.name ?? ''}`.toLowerCase();
+        return p.includes('rival') || p.includes('bully') || p.includes('broker');
+      });
+      return rival?.id ?? characters[1]?.id ?? characters[0]?.id ?? null;
+    }
+    if (s === 'ally' || s === 'friend' || s === 'sidekick') {
+      return characters[2]?.id ?? characters[1]?.id ?? characters[0]?.id ?? null;
+    }
+    if (
+      s === 'guard' ||
+      s === 'officer' ||
+      s === 'police' ||
+      s === 'principal' ||
+      s === 'judge' ||
+      s === 'boss' ||
+      s === 'authority' ||
+      s === 'teacher'
+    ) {
+      const auth = characters.find((c) => {
+        const meta = `${c?.name ?? ''} ${c?.presetId ?? ''} ${c?.outfit ?? ''}`.toLowerCase();
+        return (
+          meta.includes(s) ||
+          meta.includes('officer') ||
+          meta.includes('police') ||
+          meta.includes('guard') ||
+          meta.includes('principal') ||
+          meta.includes('judge')
+        );
+      });
+      return auth?.id ?? characters[3]?.id ?? characters[characters.length - 1]?.id ?? null;
+    }
+    return null;
+  };
+  return (
+    matchExact(timingSpeaker) ??
+    matchExact(beatSpeaker) ??
+    matchAlias(timingSpeaker) ??
+    matchAlias(beatSpeaker) ??
+    null
+  );
+}
+
 export const DynamicStoryShort: React.FC = () => {
   const frame = useCurrentFrame();
   const {width, height} = useVideoConfig();
@@ -628,11 +746,41 @@ export const DynamicStoryShort: React.FC = () => {
         ? 'contrast(1.14) saturate(1.14) brightness(0.88)'
         : 'contrast(1.12) saturate(1.14) brightness(0.89)';
 
+  const activeTimingSpeaker = (timing as {speaker?: string} | undefined)?.speaker;
+  const activeSpeakerId = resolveActiveSpeakerId(
+    characters,
+    activeTimingSpeaker,
+    beat.speaker,
+  );
+  const timingSpeakerLower = String(activeTimingSpeaker ?? beat.speaker ?? '').toLowerCase();
+  const beatText = String((timing as {text?: string} | undefined)?.text ?? beat.text ?? '');
+  const isShoutBeat = beatText.includes('!') || /\b[A-Z]{4,}\b/.test(beatText);
+  const isSpeakingWindow = frame >= startFrame && frame <= endFrame;
+  const speakFadeIn = Math.max(0, Math.min(1, (frame - startFrame + 1) / 4));
+  const speakFadeOut = Math.max(0, Math.min(1, (endFrame - frame + 1) / 5));
+  const speakFade = Math.min(speakFadeIn, speakFadeOut);
+  const speakEnvelope = isSpeakingWindow
+    ? speakFade * speakFade * (3 - 2 * speakFade) * (isShoutBeat ? 1.2 : 1.0)
+    : 0;
+
+  const isInkImpact =
+    (beatScene === 'twist' || beatSfx === 'boom' || beatSfx === 'alarm_mayor') &&
+    localBeatFrame < 3;
+  const activeFilter = isInkImpact
+    ? localBeatFrame === 1
+      ? 'grayscale(1) contrast(3.2) brightness(0.96)'
+      : 'grayscale(1) contrast(3.2) brightness(1.12)'
+    : cssGrade;
+  const previewGrade =
+    typeof process !== 'undefined' && process.env?.REMOTION_PREVIEW_GRADE === '1';
+  const showCssVignette = !IS_FAST_RENDER || previewGrade;
+  const activeShotType = beat.shotType ?? beat.cameraPreset;
+
   return (
     <AbsoluteFill style={{backgroundColor: '#000000'}}>
       <Audio src={staticFile('audio/dynamic-story.wav')} />
 
-      <div style={{width: '100%', height: '100%', filter: cssGrade}}>
+      <div style={{width: '100%', height: '100%', filter: activeFilter}}>
       <ThreeCanvas
         width={width}
         height={height}
@@ -641,6 +789,11 @@ export const DynamicStoryShort: React.FC = () => {
         gl={{antialias: false, powerPreference: 'high-performance'}}
       >
         <CinematicCamera {...cam} />
+        <ShadowFrustumController
+          lookAt={cam.lookAt}
+          camPos={cam.pos}
+          shotType={activeShotType}
+        />
 
         {/* === ACTIVE 3D LOCATION === */}
         {location === 'RobloxTown' && <RobloxTown mood={toTownMood(mood)} hideSigns />}
@@ -841,6 +994,29 @@ export const DynamicStoryShort: React.FC = () => {
                   }))
               : undefined;
           const charHeightMult = char.heightScale ?? 1.0;
+          const isSpeaking = activeSpeakerId === char.id && isSpeakingWindow;
+          const isHeroChar =
+            Boolean(char.presetId?.startsWith('Hero_')) ||
+            char.role?.toLowerCase() === 'mc' ||
+            char.id?.toLowerCase() === 'mc' ||
+            charIdx === 0;
+          const isIntenseContext =
+            resolvedFace === 'angry' ||
+            (isSpeaking &&
+              (isShoutBeat ||
+                timingSpeakerLower === 'rival' ||
+                timingSpeakerLower === 'bully' ||
+                timingSpeakerLower === 'guard' ||
+                beatScene === 'twist'));
+          const faceStyle: 'hero' | 'standard' | 'intense' = isIntenseContext
+            ? isHeroChar && resolvedFace !== 'angry' && !isShoutBeat
+              ? 'hero'
+              : 'intense'
+            : isHeroChar
+              ? 'hero'
+              : 'standard';
+          const resolvedFaceMode: 'procedural' | 'png' =
+            (char.archetype ?? 'human') === 'human' ? 'procedural' : 'png';
           return (
             <React.Fragment key={char.id}>
               <RobloxSeedCharacter
@@ -863,6 +1039,10 @@ export const DynamicStoryShort: React.FC = () => {
                 poses={poseTimelines[char.id]}
                 face={resolvedFace}
                 expressions={resolvedExpressions}
+                faceMode={resolvedFaceMode}
+                faceStyle={faceStyle}
+                isSpeaking={isSpeaking}
+                speakIntensity={isSpeaking ? speakEnvelope : 0}
                 phaseOffset={charIdx * 1.73}
                 position={safePos}
                 rotation={[0, safeRotY, 0]}
@@ -887,31 +1067,32 @@ export const DynamicStoryShort: React.FC = () => {
       </ThreeCanvas>
       </div>
 
-      {/* Lightweight 3-frame impact flash on twist / heavy boom cuts (0ms 3D render cost) */}
-      {(beatScene === 'twist' || beatSfx === 'boom' || beatSfx === 'alarm_mayor') &&
-        localBeatFrame < 3 && (
-          <div
-            style={{
-              position: 'absolute',
-              inset: 0,
-              pointerEvents: 'none',
-              backgroundColor: '#ffffff',
-              opacity: localBeatFrame === 0 ? 0.42 : localBeatFrame === 1 ? 0.2 : 0.08,
-            }}
-          />
-        )}
+      {/* Aura-reel 3-frame B&W ink impact pop overlay (subtle bright pop on frame 0, 0ms 3D cost) */}
+      {isInkImpact && localBeatFrame !== 1 && (
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            pointerEvents: 'none',
+            backgroundColor: '#ffffff',
+            opacity: localBeatFrame === 0 ? 0.22 : 0.08,
+          }}
+        />
+      )}
 
-      {/* Clearly visible cinematic radial vignette (softer when EffectComposer vignette is active) */}
-      <div
-        style={{
-          position: 'absolute',
-          inset: 0,
-          pointerEvents: 'none',
-          background: IS_FAST_RENDER
-            ? 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 42%, rgba(0,0,0,0.68) 100%)'
-            : 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.28) 100%)',
-        }}
-      />
+      {/* Radial vignette (skipped in IS_FAST_RENDER unless REMOTION_PREVIEW_GRADE=1 because FFmpeg pFin applies final vignette) */}
+      {showCssVignette && (
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            pointerEvents: 'none',
+            background: IS_FAST_RENDER
+              ? 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.42) 100%)'
+              : 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.28) 100%)',
+          }}
+        />
+      )}
 
       <ShortsHUD captions={CAPTIONS} captionStyle={captionStyle} />
     </AbsoluteFill>
