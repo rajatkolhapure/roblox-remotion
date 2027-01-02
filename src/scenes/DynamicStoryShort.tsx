@@ -50,6 +50,12 @@ import {
 import {ModularSceneProps, type ModularPropSpec} from '../components/ModularSceneProps';
 import {CinderWorm, CalamityTitan} from '../components/CalamityMonsters';
 import {
+  ShadowMonster,
+  type MonsterBodyType,
+  type MonsterHornStyle,
+  type MonsterRevealAnim,
+} from '../components/ShadowMonster';
+import {
   AuraRibbonVFX,
   FireballVFX,
   FloatingEmbersVFX,
@@ -72,7 +78,7 @@ import {
   type HairId,
   type OutfitId,
 } from '../assets/catalog';
-import {POSE_IDS, type PoseKeyframeSpec, type PoseName} from '../animation/poses';
+import {POSE_IDS, evaluateWalkPath, type PoseKeyframeSpec, type PoseName} from '../animation/poses';
 import {
   CinematicCamera,
   ROOM_CAMERA_BOUNDS,
@@ -228,7 +234,7 @@ interface CharacterDef {
 }
 
 interface MonsterBeatSpec {
-  type: 'cinder_worm' | 'calamity_titan';
+  type: 'cinder_worm' | 'calamity_titan' | 'shadow_monster';
   position?: [number, number, number];
   rotation?: [number, number, number];
   scale?: number;
@@ -239,6 +245,17 @@ interface MonsterBeatSpec {
   coreColor?: string;
   armorColor?: string;
   crown?: boolean;
+  seed?: number;
+  bodyType?: MonsterBodyType;
+  hornStyle?: MonsterHornStyle;
+  paletteId?: string;
+  rimColor?: string;
+  eyeColor?: string;
+  bodyColor?: string;
+  eyeCount?: 2 | 3 | 4 | 6;
+  revealAnim?: MonsterRevealAnim;
+  jawOpen?: number;
+  revealDurationFrames?: number;
 }
 
 interface VfxBeatSpec {
@@ -270,6 +287,10 @@ interface ActorBeatState {
   pose: PoseName;
   face?: FaceId;
   expressions?: FaceKeyframe[];
+  walkFrom?: [number, number, number];
+  walkStartProgress?: number;
+  walkEndProgress?: number;
+  gloveColor?: string;
   headNumber?: string | number;
   headNumberLabel?: string;
   headNumberColor?: string;
@@ -688,14 +709,14 @@ export const DynamicStoryShort: React.FC = () => {
   let cam = interpolateShot(camStart, camEnd, progress, {
     easing: 'smootherstep',
   });
-  // Subtle handheld micro-drift (0ms CPU cost — gives organic cinematic camera life)
-  const driftX = Math.sin(frame * 0.042) * 0.055;
-  const driftY = Math.cos(frame * 0.031) * 0.035;
+  // Subtle handheld micro-drift (0ms CPU cost — gentle, non-distracting film breath)
+  const driftX = Math.sin(frame * 0.036) * 0.014;
+  const driftY = Math.cos(frame * 0.028) * 0.009;
   cam = {
     ...cam,
     pos: [cam.pos[0] + driftX, cam.pos[1] + driftY, cam.pos[2]],
   };
-  // Deterministic punch-zoom + impact micro-shake on dramatic cuts, reveals & impact SFX
+  // Deterministic subtle punch-zoom + gentle impact shake (toned down so it never feels jarring)
   const localBeatFrame = Math.max(0, frame - startFrame);
   const beatSfx = String(
     (beat as {sfx?: string}).sfx ?? (timing as {sfx?: string} | undefined)?.sfx ?? '',
@@ -712,11 +733,26 @@ export const DynamicStoryShort: React.FC = () => {
   const isTwistReveal = beatScene === 'twist' || beatScene === 'climax';
   if (isHeavyImpact || isTwistReveal || safeBeatIdx === 0) {
     cam = applyCameraImpact(cam, localBeatFrame, {
-      shakeStrength: isHeavyImpact ? 0.24 : isTwistReveal ? 0.14 : 0.08,
-      punchFov: isTwistReveal ? 5.2 : isHeavyImpact ? 3.8 : 2.6,
-      decayFrames: isHeavyImpact ? 11 : 13,
+      shakeStrength: isHeavyImpact ? 0.055 : isTwistReveal ? 0.035 : 0.018,
+      punchFov: isTwistReveal ? 1.6 : isHeavyImpact ? 1.1 : 0.7,
+      decayFrames: isHeavyImpact ? 9 : 10,
       seed: safeBeatIdx * 7 + 1,
     });
+  }
+  // Pull camera 30% farther back along lookAt -> pos so framing breathes and shows the environment
+  {
+    const PULLBACK = 1.3;
+    const vx = cam.pos[0] - cam.lookAt[0];
+    const vy = cam.pos[1] - cam.lookAt[1];
+    const vz = cam.pos[2] - cam.lookAt[2];
+    cam = {
+      ...cam,
+      pos: [
+        cam.lookAt[0] + vx * PULLBACK,
+        cam.lookAt[1] + vy * PULLBACK,
+        cam.lookAt[2] + vz * PULLBACK,
+      ],
+    };
   }
   const variant = SCENE_VARIANTS[beat.location] ?? resolveSceneVariant(beat.location);
   const location: BaseLocationId = variant.baseLocation;
@@ -765,16 +801,155 @@ export const DynamicStoryShort: React.FC = () => {
 
   const isInkImpact =
     (beatScene === 'twist' || beatSfx === 'boom' || beatSfx === 'alarm_mayor') &&
-    localBeatFrame < 3;
+    localBeatFrame < 2;
   const activeFilter = isInkImpact
-    ? localBeatFrame === 1
-      ? 'grayscale(1) contrast(3.2) brightness(0.96)'
-      : 'grayscale(1) contrast(3.2) brightness(1.12)'
+    ? localBeatFrame === 0
+      ? 'grayscale(1) contrast(1.85) brightness(1.06)'
+      : 'grayscale(0.6) contrast(1.35) brightness(1.02)'
     : cssGrade;
   const previewGrade =
     typeof process !== 'undefined' && process.env?.REMOTION_PREVIEW_GRADE === '1';
   const showCssVignette = !IS_FAST_RENDER || previewGrade;
   const activeShotType = beat.shotType ?? beat.cameraPreset;
+
+  // Deterministic actor states: real walk interpolation + 4-pass actor/prop collision resolver
+  interface SolidObstacle {
+    x: number;
+    z: number;
+    r: number;
+  }
+  const obstacles: SolidObstacle[] = [];
+  for (const p of mergedProps) {
+    const pt = String(p?.type ?? '');
+    const pos = sanitizeVec3(p?.position, [0, 0, 0]);
+    const sc = typeof p?.scale === 'number' && Number.isFinite(p.scale) ? p.scale : 1;
+    if (pt.startsWith('crown_case') || pt === 'crown_display_case') {
+      obstacles.push({x: pos[0], z: pos[2], r: 1.95 * sc});
+    } else if (pt === 'museum_statue') {
+      obstacles.push({x: pos[0], z: pos[2], r: 1.2 * sc});
+    } else if (pt === 'open_backpack' || pt === 'ink_stained_duffel') {
+      obstacles.push({x: pos[0], z: pos[2], r: 0.72 * sc});
+    }
+  }
+
+  const resolvedActors = characters
+    .map((char, charIdx) => {
+      if (!char?.id) return null;
+      const actor = beat.actors?.[char.id];
+      if (!actor) return null;
+      const targetPos = sanitizeVec3(actor.pos, [0, 0, 0]);
+      const targetRotY =
+        typeof actor.rotY === 'number' && Number.isFinite(actor.rotY) ? actor.rotY : 0;
+
+      const prevActor = safeBeatIdx > 0 ? beats[safeBeatIdx - 1]?.actors?.[char.id] : undefined;
+      const rawPose = sanitizePose(actor.pose);
+      const hasExplicitWalkFrom =
+        Array.isArray(actor.walkFrom) && actor.walkFrom.length === 3;
+      let walkFromPos: [number, number, number] | null = hasExplicitWalkFrom
+        ? sanitizeVec3(actor.walkFrom, targetPos)
+        : null;
+      if (!walkFromPos && prevActor?.pos) {
+        const prevPos = sanitizeVec3(prevActor.pos, targetPos);
+        const jumpDist = Math.hypot(targetPos[0] - prevPos[0], targetPos[2] - prevPos[2]);
+        if (jumpDist > 0.35 && jumpDist < 12) {
+          walkFromPos = prevPos;
+        }
+      }
+      if (!walkFromPos && (rawPose === 'walk' || rawPose === 'run')) {
+        const distBack = rawPose === 'run' ? 3.2 : 2.3;
+        walkFromPos = [
+          targetPos[0] - Math.sin(targetRotY) * distBack,
+          targetPos[1],
+          targetPos[2] - Math.cos(targetRotY) * distBack,
+        ];
+      }
+
+      let safePos: [number, number, number] = [...targetPos];
+      let safeRotY = targetRotY;
+      let activeWalkPose: PoseName | null = null;
+      if (walkFromPos) {
+        const moveDist = Math.hypot(
+          targetPos[0] - walkFromPos[0],
+          targetPos[2] - walkFromPos[2],
+        );
+        if (moveDist > 0.2) {
+          const wStart =
+            typeof actor.walkStartProgress === 'number'
+              ? Math.max(0, Math.min(0.8, actor.walkStartProgress))
+              : 0;
+          const wEnd =
+            typeof actor.walkEndProgress === 'number'
+              ? Math.max(wStart + 0.1, Math.min(1, actor.walkEndProgress))
+              : rawPose === 'walk' || rawPose === 'run'
+                ? 0.96
+                : 0.72;
+          const walkT = Math.max(
+            0,
+            Math.min(1, (progress - wStart) / Math.max(0.05, wEnd - wStart)),
+          );
+          const walkState = evaluateWalkPath(walkFromPos, targetPos, walkT, {
+            fromRotY:
+              typeof prevActor?.rotY === 'number' && Number.isFinite(prevActor.rotY)
+                ? prevActor.rotY
+                : undefined,
+            endRotY: targetRotY,
+            fallbackRotY: targetRotY,
+            movePose: rawPose === 'run' ? 'run' : 'walk',
+            startPose: rawPose === 'walk' || rawPose === 'run' ? 'idle' : rawPose,
+            endPose: rawPose === 'walk' || rawPose === 'run' ? 'idle' : rawPose,
+          });
+          safePos = [...walkState.position];
+          safeRotY = walkState.rotY;
+          if (walkState.isMoving) {
+            activeWalkPose = walkState.suggestedPose;
+          }
+        }
+      }
+
+      return {char, charIdx, actor, rawPose, activeWalkPose, safePos, safeRotY};
+    })
+    .filter((x): x is NonNullable<typeof x> => x !== null);
+
+  const ACTOR_MIN_DIST = 2.65;
+  const ACTOR_RADIUS = 0.65;
+  for (let iter = 0; iter < 4; iter++) {
+    for (let i = 0; i < resolvedActors.length; i++) {
+      for (let j = i + 1; j < resolvedActors.length; j++) {
+        const a = resolvedActors[i];
+        const b = resolvedActors[j];
+        const dx = b.safePos[0] - a.safePos[0];
+        const dz = b.safePos[2] - a.safePos[2];
+        const dist = Math.hypot(dx, dz);
+        if (dist < ACTOR_MIN_DIST) {
+          const nx = dist > 1e-4 ? dx / dist : i % 2 === 0 ? 1 : -1;
+          const nz = dist > 1e-4 ? dz / dist : 0.25;
+          const push = ACTOR_MIN_DIST - dist;
+          const aMoving = a.activeWalkPose !== null;
+          const bMoving = b.activeWalkPose !== null;
+          const wa = aMoving && !bMoving ? 0.85 : !aMoving && bMoving ? 0.15 : 0.5;
+          const wb = 1 - wa;
+          a.safePos[0] -= nx * push * wa;
+          a.safePos[2] -= nz * push * wa;
+          b.safePos[0] += nx * push * wb;
+          b.safePos[2] += nz * push * wb;
+        }
+      }
+    }
+    for (const item of resolvedActors) {
+      for (const ob of obstacles) {
+        const minR = ob.r + ACTOR_RADIUS;
+        const dx = item.safePos[0] - ob.x;
+        const dz = item.safePos[2] - ob.z;
+        const dist = Math.hypot(dx, dz);
+        if (dist < minR) {
+          const nx = dist > 1e-4 ? dx / dist : -1;
+          const nz = dist > 1e-4 ? dz / dist : 0.35;
+          item.safePos[0] = ob.x + nx * minR;
+          item.safePos[2] = ob.z + nz * minR;
+        }
+      }
+    }
+  }
 
   return (
     <AbsoluteFill style={{backgroundColor: '#000000'}}>
@@ -851,6 +1026,28 @@ export const DynamicStoryShort: React.FC = () => {
                   coreColor={m.coreColor ?? m.color ?? '#38bdf8'}
                   armorColor={m.armorColor ?? '#1e293b'}
                   crown={m.crown ?? true}
+                />
+              );
+            }
+            if (m.type === 'shadow_monster') {
+              return (
+                <ShadowMonster
+                  key={`monster-${safeBeatIdx}-${mIdx}`}
+                  seed={m.seed ?? 101 + safeBeatIdx * 17 + mIdx * 31}
+                  bodyType={m.bodyType}
+                  hornStyle={m.hornStyle}
+                  paletteId={m.paletteId}
+                  rimColor={m.rimColor}
+                  eyeColor={m.eyeColor ?? m.color}
+                  bodyColor={m.bodyColor}
+                  eyeCount={m.eyeCount}
+                  revealAnim={m.revealAnim}
+                  position={sanitizeVec3(m.position, [0, 0, -4.5])}
+                  rotation={sanitizeVec3(m.rotation, [0, 0, 0])}
+                  scale={m.scale ?? 0.9}
+                  jawOpen={m.jawOpen ?? 0.85}
+                  revealStartFrame={startFrame}
+                  revealDurationFrames={m.revealDurationFrames ?? 22}
                 />
               );
             }
@@ -954,13 +1151,7 @@ export const DynamicStoryShort: React.FC = () => {
         })}
 
         {/* === MAIN CAST === */}
-        {characters.map((char, charIdx) => {
-          if (!char?.id) return null;
-          const actor = beat.actors?.[char.id];
-          if (!actor) return null;
-          const safePos = sanitizeVec3(actor.pos, [0, 0, 0]);
-          const safeRotY =
-            typeof actor.rotY === 'number' && Number.isFinite(actor.rotY) ? actor.rotY : 0;
+        {resolvedActors.map(({char, charIdx, actor, rawPose, activeWalkPose, safePos, safeRotY}) => {
           const preset = char.presetId
             ? (CHARACTER_PRESETS[char.presetId] ?? getCharacterPreset(char.presetId))
             : undefined;
@@ -1036,7 +1227,9 @@ export const DynamicStoryShort: React.FC = () => {
                 heroUniform={char.heroUniform ?? preset?.heroUniform}
                 eyeColorPower={char.eyeColorPower ?? preset?.eyeColorPower}
                 heroAccessory={char.heroAccessory ?? preset?.heroAccessory}
-                poses={poseTimelines[char.id]}
+                gloveColor={actor.gloveColor}
+                pose={activeWalkPose ?? rawPose}
+                poses={activeWalkPose ? undefined : poseTimelines[char.id]}
                 face={resolvedFace}
                 expressions={resolvedExpressions}
                 faceMode={resolvedFaceMode}
@@ -1067,15 +1260,15 @@ export const DynamicStoryShort: React.FC = () => {
       </ThreeCanvas>
       </div>
 
-      {/* Aura-reel 3-frame B&W ink impact pop overlay (subtle bright pop on frame 0, 0ms 3D cost) */}
-      {isInkImpact && localBeatFrame !== 1 && (
+      {/* Subtle 2-frame B&W ink impact pop overlay (toned down so it's crisp, not blinding) */}
+      {isInkImpact && localBeatFrame === 0 && (
         <div
           style={{
             position: 'absolute',
             inset: 0,
             pointerEvents: 'none',
             backgroundColor: '#ffffff',
-            opacity: localBeatFrame === 0 ? 0.22 : 0.08,
+            opacity: 0.08,
           }}
         />
       )}

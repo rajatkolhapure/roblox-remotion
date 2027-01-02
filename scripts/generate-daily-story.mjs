@@ -112,7 +112,7 @@ const VALID_HERO_UNIFORMS = [
   'knight_white',
 ];
 
-const VALID_MONSTER_TYPES = ['cinder_worm', 'calamity_titan'];
+const VALID_MONSTER_TYPES = ['cinder_worm', 'calamity_titan', 'shadow_monster'];
 
 const VALID_VFX_TYPES = [
   'fireball',
@@ -680,80 +680,69 @@ function findOverusedTitleFormula(title, history) {
 
 const GENRE_CATALOG = [
   {
-    id: 'teen_outsmart',
-    label: 'Clever Teen Tricks & Easy Comebacks',
-    preferredLocations: ['SchoolHallway', 'SchoolClassroom', 'SchoolExterior', 'DanielBedroom', 'BakeryInterior', 'MansionInterior'],
+    id: 'weird_school_rules',
+    label: 'Weird Simple School Rules & Instant Chaos',
+    preferredLocations: ['SchoolHallway', 'SchoolClassroom', 'SchoolExterior', 'CafeteriaInterior', 'SchoolBasement'],
     themes: [
-      'a neighbor blames the main kid for scratching a new bike, until a delivery photo shows who really hit it',
-      'someone steals the main kid’s lunch every Tuesday, so they put in a super sour candy sandwich and wait',
-      'a fake friend posts half of a text message to make the main kid look bad, so they play the full voice note',
-      'a strict teacher says no phones in class, so everyone writes funny paper notes until the teacher laughs',
+      'in this school, the second you tell a lie, your hair turns bright red — and the principal just walked in with fire-red hair',
+      'in this school, every time someone talks behind your back, a glowing crown rises over their head — and the nicest kid just hit the ceiling',
+      'in this hallway, the floor turns slippery like ice if you feel guilty — and the teacher who blamed me cannot even stand up',
+      'in this class, every fake friend makes a loud beep whenever they smile — and the whole front row just sounded like a fire alarm',
     ],
   },
   {
-    id: 'workplace_drama',
-    label: 'First Jobs, Shops & Fair Karma',
-    preferredLocations: ['VIPLounge', 'BakeryInterior', 'MansionInterior', 'SchoolExterior'],
+    id: 'weird_town_rules',
+    label: 'Weird Town Laws & Wild Karma',
+    preferredLocations: ['RobloxTown', 'MansionNeighborhood', 'MansionInterior', 'CourtroomInterior', 'RetroDiner'],
     themes: [
-      'a lazy worker takes credit for the main kid’s cake, until the boss asks what goes inside it',
-      'a mean shift leader blames the main kid for missing cash, until the store receipt shows the real mistake',
-      'a picky customer tries not to pay for a birthday cake, until the baker shows the order photo',
-      'a rival swaps sugar and salt at the bakery, and the main kid turns it into hot salty pretzels everyone loves',
+      'in this town, you only get 100 spoken words a day — and my rival wasted 99 of them insulting me right before the judge asked one question',
+      'in this town, every broken promise drops one brick off your roof — and my best friend’s whole house just turned to dust',
+      'in this town, shadows always tell the truth — so when the bully smiled and blamed me, his shadow pointed straight at himself',
+      'in this diner, you pay with one childhood memory instead of cash — and the richest bully just forgot his own name',
     ],
   },
   {
-    id: 'mystery_thriller',
-    label: 'Simple Night Mysteries & Fun Clues',
-    preferredLocations: ['SecretSleepBunker', 'SchoolBasement', 'ShadowForest', 'MansionInterior'],
+    id: 'weird_night_rules',
+    label: 'Weird 3 AM Rules & Creepy Twists',
+    preferredLocations: ['DanielBedroom', 'SecretSleepBunker', 'SchoolBasement', 'ShadowForest', 'SubwayTrainCar'],
     themes: [
-      'the gym lights blink after school, and muddy shoe prints lead straight to a kid hiding a lost puppy',
-      'a lost wallet shows up in the main kid’s locker with a weird note, and they follow the pen color to find who dropped it',
-      'someone leaves a warm cookie on the desk every Friday, and the main kid stays late to say thanks',
-      'a glowing light moves in the woods at night, and it turns out to be a neighbor’s runaway dog',
+      'in this house, nobody is allowed to whisper after 11 PM — until someone whispered my exact secret from inside my locked closet',
+      'in this building, you never press the top elevator button after midnight — because the door opens to whoever you lied to most',
+      'on this train, if the lights blink three times, never look at the empty seat — my friend looked and saw himself sitting there',
+      'in this basement, whatever you say out loud happens one minute later — and my rival just yelled that he was trapped forever',
     ],
   },
   {
-    id: 'luxury_flex',
-    label: 'Mean Kids Getting Humbled & Nice Surprises',
-    preferredLocations: ['MansionNeighborhood', 'MansionInterior', 'VIPLounge', 'BakeryInterior'],
+    id: 'weird_status_rules',
+    label: 'Weird Money/Status Rules & Humbled Bullies',
+    preferredLocations: ['CafeteriaInterior', 'VIPLounge', 'MansionInterior', 'MansionNeighborhood', 'GrandMuseumHall'],
     themes: [
-      'a rich kid makes fun of the main kid’s old shoes, until the party star asks to buy the main kid’s drawing',
-      'a loud kid brags they baked all the cupcakes, until a little kid asks where the strawberry jam came from',
-      'a rude guy cuts in front of an old man in line for coffee, so the main kid pays for the old man’s whole order',
-      'a bully laughs at a cheap bike, until the main kid wins the race easily without even trying hard',
+      'in this cafeteria, whoever gets caught bragging has to swap bank accounts with the janitor — and the richest kid just grabbed the mic',
+      'in this mall, everything you steal turns 10 times heavier every minute — and the bully can barely lift the ring he tried to blame on me',
+      'in this house, every fake compliment adds $100 to the bill — and my jealous cousin just bankrupted his own party',
+      'in this town, your backpack only opens if you tell your biggest secret — and the class snitch panicked before opening his own bag',
     ],
   },
   {
-    id: 'school_drama',
-    label: 'School Fights, Tests & Funny Payoffs',
-    preferredLocations: ['SchoolHallway', 'SchoolClassroom', 'SchoolExterior', 'BakeryInterior'],
+    id: 'weird_bet_rules',
+    label: 'Weird Games, Bets & Double-Twist Traps',
+    preferredLocations: ['ArcadeHall', 'SchoolClassroom', 'SchoolHallway', 'GrandMuseumHall', 'BakeryInterior'],
     themes: [
-      'a classmate deletes the group project by mistake, and the main kid saves the day with a paper copy in their bag',
-      'the loud team captain bets the main kid cannot make one free throw, so they shoot a silly underhand shot and swish it',
-      'a fake rumor goes around the hallway before class, and the main kid stops it with one calm question',
-      'two kids who hate each other have to share one science poster, and end up becoming best friends',
+      'in this arcade, whoever cheats shrinks one inch every round — until the loud champ vanished straight inside the coin slot',
+      'in this classroom, whoever speaks first during the test gets the whole class’s lowest grade — and the teacher’s pet just yelled at me',
+      'in this museum, every time someone takes a picture of something stolen, the thief freezes like a statue — and the guard just snapped a selfie',
+      'in this bakery, the cake tastes bitter to whoever has a secret grudge — and the smiling best friend just spit it across the table',
     ],
   },
   {
-    id: 'action_heist',
-    label: 'Lost Items, Games & Beat-the-Clock Stories',
-    preferredLocations: ['GrandMuseumHall', 'ArcadeHall', 'RobloxTown', 'SecretSleepBunker'],
+    id: 'weird_social_rules',
+    label: 'Weird Friendship Rules & Brutal Karma',
+    preferredLocations: ['SchoolHallway', 'DanielBedroom', 'RooftopSunset', 'CafeteriaInterior', 'RetroDiner'],
     themes: [
-      'the main kid has ten minutes before the bus leaves to find a missing trophy hidden in the yard',
-      'an arcade cheater blocks the prize hole so no one can win, until the main kid spots the coin stuck inside',
-      'two black backpacks get mixed up at the coat rack, and the main kid has to swap them back before closing',
-      'the class hamster gets out on picture day, and the main kid catches it with one tiny peanut',
-    ],
-  },
-  {
-    id: 'comedy_chaos',
-    label: 'Silly Pranks, Bets & Funny Karma',
-    preferredLocations: ['BakeryInterior', 'RobloxTown', 'DanielBedroom', 'SchoolClassroom'],
-    themes: [
-      'a grumpy neighbor yells at a lemonade stand, until their own yard sprinkler sprays them in the face',
-      'a prankster tries to scare the main kid with a rubber spider, and the main kid calmly asks to trade for snacks',
-      'a loud friend bets five bucks they can stay quiet all lunch, and loses in ten seconds over a dropped spoon',
-      'a kid tries to act cool on a skateboard in front of their crush and slides straight into a pile of leaves',
+      'in this town, a floating number shows how many people actually trust you — and the most popular kid just dropped from 500 to 0 in one sentence',
+      'in this school, if you read someone else’s diary, your voice switches with theirs — and my rival just confessed in my own voice over the speaker',
+      'in this town, you have to live inside your own lie for 24 hours — so the guy who claimed he owned a mansion just got locked out of his own shed',
+      'in this group chat, every deleted message prints out on the hallway bulletin board — and my fake friend forgot the printer was turned on',
     ],
   },
 ];
@@ -1487,19 +1476,19 @@ Also include top-level JSON fields:
 - "thumbnailBeatIndex": integer index (NOT 0 unless beat 0 is a huge prop reveal) pointing to the single most visually dramatic hero-prop / reveal beat for the YouTube/Instagram cover!
 - "thumbnailReason": short phrase explaining why that beat pops as a thumbnail
 
-EASY, CLEAR STORYTELLING (MOST IMPORTANT!):
-- Write in SUPER SIMPLE, everyday English — like a 10-year-old or normal teenager telling a funny, clear story to a friend at lunch.
-- Short sentences! Keep almost every beat under 15 words so ANY viewer understands it right away on the first listen.
-- One clear problem -> one simple clue -> one fun twist -> one satisfying ending. No confusing side plots, no tricky math, no complicated business words!
-- Use plain words everyone knows: phone, bag, key, money, shoe, bike, door, receipt, cake, dog, camera, note, boss, friend, lie, watch, box, paper.
-- Plant one easy clue near the start, then use that exact clue at the end so the viewer goes "Ohhh, smart!"
-- Keep characters believable and fun: the rival just wants to win, show off, or hide a silly mistake. The main character stays calm, smart, and friendly.
-- End with one short, funny, or feel-good final line that loops cleanly back into Beat 1's premise when the reel replays (seamless loop vibe — no slow sign-off or "thanks for watching").
-- MID-VIDEO RE-HOOK: around the middle of the story, drop ONE quick curiosity spike line (e.g., "Wait — nobody noticed what was behind the door.", "Then I checked the back pocket.") so viewers never swipe away mid-video.
-- NATURAL COMMENT TRIGGER & EASTER EGG: whenever it fits naturally, end with a cheeky, debatable twist (so viewers argue in comments over who was right) or slip ONE tiny fun background prop into a beat that observant viewers can spot and comment on. Never say "like and subscribe" or "comment below" robotically.
+WEIRD SIMPLE RULES STORYTELLING (MOST IMPORTANT — HIGH STAKES, SIMPLE WORDS!):
+- Write a **scroll-stopping "Weird Simple Rule" story**: one bizarre, instantly clear rule everyone obeys (e.g., "one lie turns your hair bright red", "you only get 100 words a day", "never whisper after 11 PM", "shadows always tell the truth").
+- Keep the English SUPER SIMPLE (5th-7th grade everyday words — phone, hair, lie, door, shadow, rule, voice, brick, bed, bag, word, red, freeze, clock), **NEVER** tame elementary-school morals (NO lost puppies, warm cookies, science posters, or "they became best friends").
+- **STAKES + FALSE TURN + DOUBLE TWIST:**
+  1. Beat 1 (Hook, 0-2s): Drop the weird rule + live trouble right NOW (< 12 words).
+  2. Escalate (2-7s): Someone arrogant breaks the rule or frames the MC — the crowd laughs or doors lock.
+  3. **FALSE TURN (~50-60%)**: Make it genuinely look like the MC is SCREWED and the rival won!
+  4. **REAL TWIST (~75-85%)**: The weird rule snaps back on the rival (or the authority figure!) in a shocking, visual way — **show it, don't lecture it**. NEVER write exposition lines like "Because I painted the fake handle with blue ink!"
+  5. Punchline / Loop (final beat): One sharp, unforgettable line (or chilling cliffhanger / cheeky question) that loops cleanly back into Beat 1.
+- AVOID boring recycled evidence plots (NO "check his bag", NO "receipt proves it", NO "blue ink stain", NO "framed me with a fake crown").
 
 STRICT RULES:
-1. Beat 1 ("hook_1") MUST be < 11 words, dropping straight into the moment. Use speaker "${openingSpeaker}", sfx "${openingSfx}", location "${startLocation}", and cameraPreset "${startCamera}". NEVER start with "In this town..." or "[Name] did X, not knowing Y...".
+1. Beat 1 ("hook_1") MUST be < 12 words, dropping straight into the weird rule + live conflict (e.g., "In this school, one lie turns your hair bright red." or "Never whisper after midnight—my closet just did."). Use speaker "${openingSpeaker}", sfx "${openingSfx}", location "${startLocation}", and cameraPreset "${startCamera}". NEVER start with slow background exposition or "[Name] did X, not knowing Y...".
 2. ANTI-CLUNK NARRATIVE & SPEAKER IDENTITY:
    - NEVER open Beat 1 with an orphan pronoun ("she/he/they/it") without naming or showing who/what it refers to!
    - Use characters' natural first names ONLY (e.g., "Kevin", "Sora", "Tessa"). NEVER describe characters by their clothes, tie, jacket, cardigan, or hair color in dialogue or narration (e.g. NEVER write "Kevin with the red tie" or "Sora in the beige cardigan" — viewers can already see them on screen!).
