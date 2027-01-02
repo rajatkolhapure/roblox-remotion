@@ -838,8 +838,8 @@ function drawMouth(
   ctx.save();
   ctx.translate(cx + p.mouthSkew * 8, cy);
 
-  // Gritted/clenched teeth (e.g. angry shouting)
-  if (p.gritShape > 0.45 && effectiveOpen < 0.75) {
+  // Gritted/clenched teeth only when mouth is closed/tight (never locks active speech or shouts)
+  if (p.gritShape > 0.45 && effectiveOpen <= 0.22 && p.talkOpen <= 0.22) {
     const gw = halfW * 1.05;
     const gh = 22 + effectiveOpen * 18;
     ctx.beginPath();
@@ -952,7 +952,7 @@ function drawMouth(
   ctx.fillRect(-oRX * 1.5, topY - 40, oRX * 3, botY - topY + 80);
 
   // Subtle upper teeth band on wide openings (never harsh neon white)
-  if (effectiveOpen > 0.24 && talkO < 0.72) {
+  if (effectiveOpen > 0.22 && talkO < 0.72) {
     const teethH = Math.min(20, (botY - topY) * 0.3);
     ctx.fillStyle = '#f2ede6';
     ctx.beginPath();
@@ -961,7 +961,7 @@ function drawMouth(
   }
 
   // Warm soft tongue tint on bottom of wide openings
-  if (effectiveOpen > 0.28) {
+  if (effectiveOpen > 0.22) {
     ctx.fillStyle = '#d95f6e';
     ctx.beginPath();
     ctx.ellipse(0, botY + 8, oRX * 0.7, Math.max(12, (botY - topY) * 0.42), 0, 0, Math.PI * 2);
