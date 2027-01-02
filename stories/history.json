@@ -525,5 +525,161 @@
     "thumbnailBeatIndex": 14,
     "premiseSummary": "Tessa finds a lost wallet with a creepy green-ink note in her locker, tracks down Kevin the hall monitor, and discovers her friend Sora secretly borrowed Kevin's pen to hide her brother's wallet.",
     "title": "I Followed A Green Ink Clue In My Locker"
+  },
+  {
+    "timestamp": "2026-12-31T19:38:09.467Z",
+    "storyModel": "gemini-3.6-flash",
+    "genre": "luxury_flex",
+    "startLocation": "RobloxTown_WeekendHangout",
+    "locationsUsed": [
+      "RobloxTown_WeekendHangout",
+      "RobloxTown_Day",
+      "RobloxTown_GoldenHour"
+    ],
+    "presetsUsed": [
+      "Hero_Blindfold_Academy",
+      "Airline_Captain_Ace",
+      "Band_Drummer_Luka",
+      "BMX_Rider_Toby"
+    ],
+    "characterNames": [
+      "Leo",
+      "Ace",
+      "Luka",
+      "Toby"
+    ],
+    "propsUsed": [
+      "prize_bike_stand",
+      "replay_screen_board",
+      "bicycle",
+      "trophy_cup"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "witness_reveal",
+    "hookPattern": "countdown_deadline",
+    "openingClipPattern": "high_wide_drop",
+    "openingSpeaker": "rival",
+    "openingSfx": "warn_beep",
+    "timeOfDay": "auto",
+    "cameraOpening": "rightMedium",
+    "thumbnailBeatIndex": 14,
+    "premiseSummary": "A pompous racer mocks Leo's cheap vintage bicycle, only for the camera replay to reveal Leo coasted to victory while casually holding a world record.",
+    "title": "Rich Bully Laughed At My Rusty Bike Until The Replay Screen Screen Hit"
+  },
+  {
+    "timestamp": "2027-01-01T08:33:59.296Z",
+    "storyModel": "gemini-helium",
+    "genre": "action_heist",
+    "startLocation": "ArcadeHall_Morning",
+    "locationsUsed": [
+      "ArcadeHall_Morning",
+      "SchoolHallway_Morning",
+      "SchoolExterior_Morning"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "Night_Watch_Hank"
+    ],
+    "characterNames": [
+      "Maya",
+      "Hank"
+    ],
+    "propsUsed": [
+      "gate_camera_pole",
+      "velvet_rope_barrier",
+      "trophy_cup"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "rule_loophole",
+    "hookPattern": "stolen_prize_missing",
+    "openingClipPattern": "diagonal_orbit_left",
+    "openingSpeaker": "narrator",
+    "openingSfx": "boom",
+    "timeOfDay": "auto",
+    "cameraOpening": "leftMedium",
+    "thumbnailBeatIndex": 14,
+    "premiseSummary": "When the class hamster escapes on picture day, Maya beats Hank's strict no-snacks rule with one tiny peanut from the hamster's own jar.",
+    "title": "I Caught The Class Hamster With One Tiny Peanut"
+  },
+  {
+    "timestamp": "2027-01-01T13:38:09.437Z",
+    "storyModel": "gemini-3.8-flash",
+    "genre": "teen_outsmart",
+    "startLocation": "SchoolClassroom_WeekendHangout",
+    "locationsUsed": [
+      "SchoolClassroom_WeekendHangout",
+      "SchoolHallway_Day",
+      "SchoolClassroom_Day"
+    ],
+    "presetsUsed": [
+      "Hero_BlueEye_Academy",
+      "ER_Doctor_Kenji",
+      "Astronomer_Dr_Sol"
+    ],
+    "characterNames": [
+      "Jules",
+      "Kenji",
+      "Sol"
+    ],
+    "propsUsed": [
+      "bulletin_board",
+      "prank_speaker_rig",
+      "boombox"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "fake_prank_backfire",
+    "hookPattern": "accused_in_public",
+    "openingClipPattern": "over_shoulder_angle",
+    "openingSpeaker": "mc",
+    "openingSfx": "thud",
+    "timeOfDay": "auto",
+    "cameraOpening": "leftMedium",
+    "thumbnailBeatIndex": 12,
+    "premiseSummary": "A sneaky classmate posts a cropped text screenshot to blame Jules for missing money, but Jules plays the unedited voice note on the room speaker.",
+    "title": "Fake Friend Cropped My Chat Until The Speaker Played"
+  },
+  {
+    "timestamp": "2027-01-01T19:31:39.970Z",
+    "storyModel": "gemini-helium",
+    "genre": "comedy_chaos",
+    "startLocation": "DanielBedroom_Night",
+    "locationsUsed": [
+      "DanielBedroom_Night",
+      "SchoolHallway_Morning",
+      "SchoolClassroom_Day",
+      "SchoolExterior_GoldenHour"
+    ],
+    "presetsUsed": [
+      "Hero_Blindfold_Academy",
+      "Construction_Foreman_Bob"
+    ],
+    "characterNames": [
+      "Jude",
+      "Bob"
+    ],
+    "propsUsed": [
+      "evidence_receipt",
+      "shop_stall",
+      "gift_box"
+    ],
+    "archetypesUsed": [
+      "human"
+    ],
+    "twistType": "receipt_paper_trail",
+    "hookPattern": "caught_holding_evidence",
+    "openingClipPattern": "diagonal_orbit_right",
+    "openingSpeaker": "rival",
+    "openingSfx": "gavel",
+    "timeOfDay": "auto",
+    "cameraOpening": "rightMedium",
+    "thumbnailBeatIndex": 11,
+    "premiseSummary": "Bob tries to scare Jude with a rubber spider, so Jude calmly asks for snacks instead and uncovers a long receipt revealing nine more spiders planned for a hallway prank.",
+    "title": "Bob's Rubber Spider Prank Backfired Over A Snack Receipt"
   }
 ]
