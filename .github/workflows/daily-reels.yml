@@ -216,6 +216,9 @@ jobs:
         timeout-minutes: 5
         env:
           REMOTION_FAST_RENDER: '1'
+          REMOTION_FAST_SHADOWS: '1'
+          REMOTION_SHADOW_SIZE: '1024'
+          REMOTION_FAST_RIM: '1'
         run: npx remotion bundle src/index.ts --out-dir build
 
       - name: Compute parallel frame chunks
@@ -262,7 +265,7 @@ jobs:
   render-chunk:
     needs: prepare
     runs-on: ubuntu-latest
-    timeout-minutes: 26
+    timeout-minutes: 28
     strategy:
       fail-fast: false
       matrix:
@@ -308,10 +311,13 @@ jobs:
       - name: Render chunk ${{ matrix.chunk.index }} (frames ${{ matrix.chunk.start }}-${{ matrix.chunk.end }})
         env:
           REMOTION_FAST_RENDER: '1'
+          REMOTION_FAST_SHADOWS: '1'
+          REMOTION_SHADOW_SIZE: '1024'
+          REMOTION_FAST_RIM: '1'
         run: |
           mkdir -p out
           run_render() {
-            timeout 18m npx remotion render build DynamicStoryShort "out/chunk-${{ matrix.chunk.index }}.mp4" \
+            timeout 22m npx remotion render build DynamicStoryShort "out/chunk-${{ matrix.chunk.index }}.mp4" \
               --frames="${{ matrix.chunk.start }}-${{ matrix.chunk.end }}" \
               --gl=swangle \
               --chromium-flags='{"enable-unsafe-swiftshader":true}' \
